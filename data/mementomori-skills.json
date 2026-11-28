@@ -293,9 +293,17 @@
           "endDate": "2025-12-11",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true,
+          "startTimeSource": "ゲーム内「星の導きガチャ」予告（2026-11-28 11:30 JST掲載、同日確認）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 4
     },
     {
       "id": "sabrina",
@@ -373,9 +381,17 @@
           "endDate": "2026-06-15",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true,
+          "startTimeSource": "ゲーム内「星の導きガチャ」予告（2026-11-28 11:30 JST掲載、同日確認）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 4
     },
     {
       "id": "amleth_summer",
@@ -607,9 +623,17 @@
           "endDate": "2026-08-06",
           "kind": "星の導き",
           "round": 4
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 5,
+          "announced": true,
+          "startTimeSource": "ゲーム内「星の導きガチャ」予告（2026-11-28 11:30 JST掲載、同日確認）。"
         }
       ],
-      "pickupCount": 4
+      "pickupCount": 5
     },
     {
       "id": "eureka",
@@ -1042,9 +1066,17 @@
           "endDate": "2026-08-06",
           "kind": "星の導き",
           "round": 4
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 5,
+          "announced": true,
+          "startTimeSource": "ゲーム内「星の導きガチャ」予告（2026-11-28 11:30 JST掲載、同日確認）。"
         }
       ],
-      "pickupCount": 4
+      "pickupCount": 5
     },
     {
       "id": "irene",
@@ -1403,9 +1435,17 @@
           "endDate": "2026-05-28",
           "kind": "星の導き",
           "round": 5
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 6,
+          "announced": true,
+          "startTimeSource": "ゲーム内「星の導きガチャ」予告（2026-11-28 11:30 JST掲載、同日確認）。"
         }
       ],
-      "pickupCount": 5
+      "pickupCount": 6
     },
     {
       "id": "natasha_bouquet",
@@ -1936,9 +1976,17 @@
           "endDate": "2025-12-11",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true,
+          "startTimeSource": "ゲーム内「星の導きガチャ」予告（2026-11-28 11:30 JST掲載、同日確認）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 4
     },
     {
       "id": "asahi",
@@ -2623,9 +2671,20 @@
           "endDate": "2025-12-18",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true,
+          "startTimeSource": "公式X予告 https://x.com/mementomori_boi/status/2126503868846711246 およびゲーム内「選択ピックアップガチャ開催！」予告（2026-11-28確認、JST）。",
+          "endDate": "2026-12-14",
+          "endTime": "14:29",
+          "endTimeSource": "公式X予告 https://x.com/mementomori_boi/status/2126503868846711246 およびゲーム内「選択ピックアップガチャ開催！」予告（2026-11-28確認、JST）。"
         }
       ],
-      "pickupCount": 2
+      "pickupCount": 3
     },
     {
       "id": "artoria",
@@ -2723,9 +2782,17 @@
           "endDate": "2026-07-07",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true,
+          "startTimeSource": "ゲーム内「星の導きガチャ」予告（2026-11-28 11:30 JST掲載、同日確認）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 4
     },
     {
       "id": "flack",
@@ -3215,9 +3282,17 @@
           "endDate": "2026-05-28",
           "kind": "星の導き",
           "round": 5
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 6,
+          "announced": true,
+          "startTimeSource": "ゲーム内「星の導きガチャ」予告（2026-11-28 11:30 JST掲載、同日確認）。"
         }
       ],
-      "pickupCount": 5
+      "pickupCount": 6
     },
     {
       "id": "lunalynn_holy_night",
@@ -3248,9 +3323,20 @@
           "endDate": "2025-12-18",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true,
+          "startTimeSource": "公式X予告 https://x.com/mementomori_boi/status/2126503868846711246 およびゲーム内「選択ピックアップガチャ開催！」予告（2026-11-28確認、JST）。",
+          "endDate": "2026-12-14",
+          "endTime": "14:29",
+          "endTimeSource": "公式X予告 https://x.com/mementomori_boi/status/2126503868846711246 およびゲーム内「選択ピックアップガチャ開催！」予告（2026-11-28確認、JST）。"
         }
       ],
-      "pickupCount": 2
+      "pickupCount": 3
     },
     {
       "id": "tilly",
