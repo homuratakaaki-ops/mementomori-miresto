@@ -537,6 +537,14 @@
       "kind": "サイト更新",
       "text": "特殊効果ガイド「通常攻撃強化」を公開。通常攻撃の変化・重ね掛けの優先順位・キャラごとの違いを比較表と図解3枚で整理。",
       "url": "pages/status/normal-attack-enhancement.html"
+    },
+    {
+      "id": "2026-11-28-november-30-gacha-announcement",
+      "date": "2026-11-28",
+      "kind": "サイト更新",
+      "announcement": true,
+      "url": "pages/characters/index.html",
+      "text": "11/30 16:30開始のガチャ予告を反映。選択ピックアップは［温かな記憶］ソルティーナ・［聖夜の妖精］ルナリンド（12/14 14:29まで）。星の導きはメリアなど8人（終了日時は未確認）。"
     }
   ]
 }

@@ -15843,7 +15843,7 @@
       "attribute": "黄",
       "pageSlug": "amour_holy_night",
       "availability": "星の導き",
-      "pickupCount": 3,
+      "pickupCount": 4,
       "pickupHistory": [
         {
           "date": "2023-11-30",
@@ -15855,6 +15855,13 @@
           "endDate": "2025-12-11",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true
         }
       ]
     },
@@ -16802,7 +16809,7 @@
       "attribute": "冥",
       "pageSlug": "kaguya",
       "availability": "星の導き",
-      "pickupCount": 5,
+      "pickupCount": 6,
       "pickupHistory": [
         {
           "date": "2024-06-28",
@@ -16814,6 +16821,13 @@
           "endDate": "2026-05-28",
           "kind": "星の導き",
           "round": 5
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 6,
+          "announced": true
         }
       ]
     },
@@ -17005,7 +17019,7 @@
       "attribute": "紅",
       "pageSlug": "lucile",
       "availability": "星の導き",
-      "pickupCount": 3,
+      "pickupCount": 4,
       "pickupHistory": [
         {
           "date": "2025-05-14",
@@ -17017,6 +17031,13 @@
           "endDate": "2026-07-07",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true
         }
       ]
     },
@@ -17097,7 +17118,7 @@
       "attribute": "翠",
       "pageSlug": "lunalynn_holy_night",
       "availability": "冬イベント",
-      "pickupCount": 2,
+      "pickupCount": 3,
       "pickupHistory": [
         {
           "date": "2024-12-13",
@@ -17109,6 +17130,15 @@
           "endDate": "2025-12-18",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-11-30",
+          "endDate": "2026-12-14",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true
         }
       ]
     },
@@ -17143,7 +17173,7 @@
       "attribute": "天",
       "pageSlug": "meria",
       "availability": "星の導き",
-      "pickupCount": 4,
+      "pickupCount": 5,
       "pickupHistory": [
         {
           "date": "2024-10-18",
@@ -17155,6 +17185,13 @@
           "endDate": "2026-08-06",
           "kind": "星の導き",
           "round": 4
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 5,
+          "announced": true
         }
       ]
     },
@@ -17299,7 +17336,7 @@
       "attribute": "翠",
       "pageSlug": "mira",
       "availability": "星の導き",
-      "pickupCount": 5,
+      "pickupCount": 6,
       "pickupHistory": [
         {
           "date": "2024-08-16",
@@ -17311,6 +17348,13 @@
           "endDate": "2026-05-28",
           "kind": "星の導き",
           "round": 5
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 6,
+          "announced": true
         }
       ]
     },
@@ -17606,7 +17650,7 @@
       "attribute": "黄",
       "pageSlug": "potpourri",
       "availability": "PU・運命",
-      "pickupCount": 3,
+      "pickupCount": 4,
       "pickupHistory": [
         {
           "date": "2025-03-31",
@@ -17618,6 +17662,13 @@
           "endDate": "2026-06-15",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true
         }
       ]
     },
@@ -17893,7 +17944,7 @@
       "attribute": "藍",
       "pageSlug": "serruria",
       "availability": "星の導き",
-      "pickupCount": 4,
+      "pickupCount": 5,
       "pickupHistory": [
         {
           "date": "2024-09-12",
@@ -17905,6 +17956,13 @@
           "endDate": "2026-08-06",
           "kind": "星の導き",
           "round": 4
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 5,
+          "announced": true
         }
       ]
     },
@@ -18000,7 +18058,7 @@
       "attribute": "紅",
       "pageSlug": "soltina_warm_memory",
       "availability": "星の導き",
-      "pickupCount": 2,
+      "pickupCount": 3,
       "pickupHistory": [
         {
           "date": "2024-11-29",
@@ -18012,6 +18070,15 @@
           "endDate": "2025-12-18",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-11-30",
+          "endDate": "2026-12-14",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true
         }
       ]
     },
@@ -18334,7 +18401,7 @@
       "attribute": "藍",
       "pageSlug": "tropon_holy_night",
       "availability": "星の導き",
-      "pickupCount": 3,
+      "pickupCount": 4,
       "pickupHistory": [
         {
           "date": "2023-12-13",
@@ -18346,6 +18413,13 @@
           "endDate": "2025-12-11",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true
         }
       ]
     },
