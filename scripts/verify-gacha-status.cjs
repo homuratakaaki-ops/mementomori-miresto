@@ -35,7 +35,8 @@ check("レジーナ @2026-10-09 (復刻後)", gs.gachaStatusText(byId.get("regin
 check("ステラ @2026-10-04 (星の導き 9/24〜10/15)", gs.gachaStatusText(byId.get("stella"), "2026-10-04"), "星の導き開催中（〜10/15）");
 
 console.log("\n=== 2. 恒常22体 ===");
-const launch = data.characters.filter((c) => (c.pickupHistory || []).every((e) => e.kind === "初回実装") && (c.pickupHistory || []).length > 0);
+const launch = data.characters.filter((c) => (c.pickupHistory || []).some((e) => e.kind === "初回実装" && e.date < "2026-10-04") && c.pickupHistory.every((e) => e.kind === "初回実装"));
+check("既存の恒常リリース組は22体", launch.length, 22);
 console.log(`  リリース組: ${launch.length}体`);
 for (const day of ["2026-10-04", "2026-10-16", "2027-05-01"]) {
   const wrong = launch.filter((c) => gs.gachaStatusText(c, day) !== "恒常");
@@ -44,7 +45,27 @@ for (const day of ["2026-10-04", "2026-10-16", "2027-05-01"]) {
 check("恒常キャラは「復刻待ち」にならない", launch.some((c) => gs.gachaStatusText(c, "2026-10-16") === "復刻待ち"), false);
 
 console.log("\n=== 3. 履歴が初回実装のみ／空の体は availability をそのまま ===");
-// 現データでは「初回実装のみ」の22体はすべて availability が恒常なのでルール2に吸収される。
+// 11/30のゲーム内告知3件。対象・回次・実際の切替分を固定値で検証する。
+const banners1130 = [
+  { kind: "PU", endDate: "2026-12-25", display: "PU中（〜12/25 14:29）", ids: { tilly_winter: 1 } },
+  { kind: "復刻", endDate: "2026-12-14", display: "復刻中（〜12/14 14:29）", ids: { soltina_warm_memory: 3, lunalynn_holy_night: 3 } },
+  { kind: "星の導き", endDate: "2026-12-21", display: "星の導き開催中（〜12/21 14:29）", ids: { meria: 5, kaguya: 6, serruria: 5, tropon_holy_night: 4, lucile: 4, mira: 6, potpourri: 4, amour_holy_night: 4 } }
+];
+for (const { kind, endDate, display, ids } of banners1130) {
+  const matching = data.characters.filter(c => (c.pickupHistory || []).some(e => e.date === "2026-11-30" && e.kind === kind)).map(c => c.id).sort();
+  check(kind + "の対象キャラが告知と一致", JSON.stringify(matching), JSON.stringify(Object.keys(ids).sort()));
+  for (const [id, round] of Object.entries(ids)) {
+    const c = byId.get(id), entries = c.pickupHistory.filter(e => e.date === "2026-11-30");
+    const e = entries[0];
+    check(id + " 告知期間・回次と重複なし", entries.length === 1 && e.kind === kind && e.round === round && c.pickupCount === round && e.startTime === "16:30" && e.endDate === endDate && e.endTime === "14:29", true);
+    for (const [at, state] of [["2026-11-30T16:29", "upcoming"], ["2026-11-30T16:30", "ongoing"], [endDate+"T14:29", "ongoing"], [endDate+"T14:30", "waiting"]]) {
+      check(id + " 一覧 @" + at, gs.gachaStatus(c, at).state, state);
+      check(id + " アルカナ @" + at, gs.arcanaGachaSummary(c, at).state, state);
+    }
+    check(id + " 開催中の終了時刻表示", gs.gachaStatusText(c, "2026-11-30T16:30"), display);
+    check(id + " 履歴の終了表示", gs.periodSuffix(e, endDate+"T14:30"), "（終了）");
+  }
+}
 // ルール4（復刻待ちと出さない）は合成ケースで確認する。
 check("初回実装のみ＋availability=PU・運命", gs.gachaStatusText({ availability: "PU・運命", pickupHistory: [{ date: "2022-10-18", kind: "初回実装" }] }, "2026-10-04"), "PU・運命");
 check("履歴が空＋availability=星の導き", gs.gachaStatusText({ availability: "星の導き", pickupHistory: [] }, "2026-10-04"), "星の導き");

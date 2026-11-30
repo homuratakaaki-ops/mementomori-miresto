@@ -2,9 +2,9 @@
   "schema": "character-index/1",
   "note": "data/mementomori-skills.json の characters から自動生成。直接編集しないこと（scripts/build-character-pages.mjs が上書きする）。",
   "generatedFrom": "data/mementomori-skills.json",
-  "updatedAt": "2026-11-16T16:37:24.149205+09:00",
-  "generatedAt": "2026-11-16T16:37:24.343+09:00",
-  "statusDate": "2026-11-16",
+  "updatedAt": "2026-11-30T16:30:00+09:00",
+  "generatedAt": "2026-11-30T16:36:19.604+09:00",
+  "statusDate": "2026-11-30",
   "characters": [
     {
       "id": "aa_dark",
@@ -1420,6 +1420,19 @@
       "weaponType": "ソーサラー",
       "speed": 3074,
       "availability": "星の導き"
+    },
+    {
+      "id": "tilly_winter",
+      "pageSlug": "tilly_winter",
+      "name": "[冬麗の渡り鳥]ティリー",
+      "reading": {
+        "name": "てぃりー",
+        "title": "とうれいのわたりどり"
+      },
+      "attribute": "紅",
+      "weaponType": "ソーサラー",
+      "speed": 3414,
+      "availability": "ピックアップ"
     },
     {
       "id": "tricksy",

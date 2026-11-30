@@ -1,7 +1,7 @@
 {
   "schema": "miresto_arcana_v1",
   "schemaVersion": 1,
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-30",
   "note": "採用値だけを置く。原文・出典URL・取得日・画像IDは非公開の管理資料にあり、ここには置かない。",
   "arcana": [
     {
@@ -33290,6 +33290,55 @@
       "evidenceIds": [
         "ev-game-SR-A102-01"
       ]
+    },
+    {
+      "id": "A103",
+      "name": "アクルックスの幸福",
+      "aliases": [],
+      "nameVerification": "game_record",
+      "members": [
+        {
+          "slot": 1,
+          "characterId": "tilly_winter",
+          "resolutionStatus": "resolved"
+        },
+        {
+          "slot": 2,
+          "characterId": null,
+          "resolutionStatus": "unresolved"
+        }
+      ],
+      "stages": [
+        {
+          "id": "A103:SR",
+          "label": "SR",
+          "condition": {
+            "kind": "other",
+            "rarity": null,
+            "displayText": "今後解放予定（ゲーム内のSR表示）",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A103:SR:1",
+              "statKey": "debuff_resistance",
+              "target": "members",
+              "displayText": "弱体効果耐性 +1.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 1
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-SR-A103-01"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-game-SR-A103-01"
+      ]
     }
   ],
   "evidence": [
@@ -34311,6 +34360,13 @@
       "sourceKind": "game_image_review_record",
       "covers": [
         "A102:SR"
+      ]
+    },
+    {
+      "id": "ev-game-SR-A103-01",
+      "sourceKind": "game_image_review_record",
+      "covers": [
+        "A103:SR"
       ]
     }
   ]

@@ -787,6 +787,11 @@
       "origin": "canonical",
       "initialRarity": "SR",
       "releaseClass": "unknown"
+    },
+    "tilly_winter": {
+      "origin": "canonical",
+      "initialRarity": "SR",
+      "releaseClass": "unknown"
     }
   }
 }

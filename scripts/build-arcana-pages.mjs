@@ -14,7 +14,7 @@ const { arcanaGachaSummary, jstNow } = require("../js/gacha-status.js");
 const SITE = "https://memento.musoudc.com";
 const SITE_NAME = "ミレストのメメントモリ分析データ室";
 const TITLE = `アルカナ検索 | ${SITE_NAME}`;
-const DESCRIPTION = "アルカナ101件の効果と構成キャラ、ガチャの開催状況を確認できます。";
+const DESCRIPTION = "アルカナ103件の効果と構成キャラ、ガチャの開催状況を確認できます。";
 const HISTORY_KEYS = ["date", "endDate", "startTime", "endTime", "kind", "round", "announced"];
 
 export function searchIndex(baseData, arcana, meta) {

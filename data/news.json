@@ -537,6 +537,14 @@
       "kind": "サイト更新",
       "text": "特殊効果ガイド「通常攻撃強化」を公開。通常攻撃の変化・重ね掛けの優先順位・キャラごとの違いを比較表と図解3枚で整理。",
       "url": "pages/status/normal-attack-enhancement.html"
+    },
+    {
+      "id": "2026-11-30-tilly-winter",
+      "date": "2026-11-30",
+      "kind": "新キャラ",
+      "characterId": "tilly_winter",
+      "url": "pages/characters/tilly_winter.html",
+      "text": "［冬麗の渡り鳥］ティリーを追加。3つのガチャはいずれも11/30 16:30開始。冬ティリーのPUは12/25、星の導き（メリアなど8人）は12/21、選択PU（［温かな記憶］ソルティーナ・［聖夜の妖精］ルナリンド）は12/14まで（いずれも14:29）。"
     }
   ]
 }

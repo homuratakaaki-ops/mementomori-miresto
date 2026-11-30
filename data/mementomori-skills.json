@@ -1,6 +1,6 @@
 {
   "schema": "mementomori_skill_compare_v1",
-  "updatedAt": "2026-11-16T16:37:24.149205+09:00",
+  "updatedAt": "2026-11-30T16:30:00+09:00",
   "gachaStatusUpdatedAt": "2026-10-03",
   "notes": [
     "Skill effects are summarized for comparison and are not copied as full official text.",
@@ -163,7 +163,10 @@
           "kind": "星の導き",
           "round": 10,
           "announced": true,
-          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は未告知。"
+          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は当時の予告に記載なし。",
+          "endDate": "2026-11-30",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-11-30確認）：この6人は11/30 14:29 JSTまで。11/30の終了日はichigo Games「復刻待ち日数一覧」 https://ichigogames.net/mementomori/pickup_que/ とも一致。終了時刻のゲーム内告知は未確認。"
         }
       ],
       "pickupCount": 10
@@ -293,9 +296,20 @@
           "endDate": "2025-12-11",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 4
     },
     {
       "id": "sabrina",
@@ -373,9 +387,20 @@
           "endDate": "2026-06-15",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 4
     },
     {
       "id": "amleth_summer",
@@ -607,9 +632,20 @@
           "endDate": "2026-08-06",
           "kind": "星の導き",
           "round": 4
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 5,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 4
+      "pickupCount": 5
     },
     {
       "id": "eureka",
@@ -833,7 +869,10 @@
           "kind": "星の導き",
           "round": 11,
           "announced": true,
-          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は未告知。"
+          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は当時の予告に記載なし。",
+          "endDate": "2026-11-30",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-11-30確認）：この6人は11/30 14:29 JSTまで。11/30の終了日はichigo Games「復刻待ち日数一覧」 https://ichigogames.net/mementomori/pickup_que/ とも一致。終了時刻のゲーム内告知は未確認。"
         }
       ],
       "pickupCount": 11
@@ -1042,9 +1081,20 @@
           "endDate": "2026-08-06",
           "kind": "星の導き",
           "round": 4
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 5,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 4
+      "pickupCount": 5
     },
     {
       "id": "irene",
@@ -1234,7 +1284,10 @@
           "kind": "星の導き",
           "round": 10,
           "announced": true,
-          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は未告知。"
+          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は当時の予告に記載なし。",
+          "endDate": "2026-11-30",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-11-30確認）：この6人は11/30 14:29 JSTまで。11/30の終了日はichigo Games「復刻待ち日数一覧」 https://ichigogames.net/mementomori/pickup_que/ とも一致。終了時刻のゲーム内告知は未確認。"
         }
       ],
       "pickupCount": 10
@@ -1403,9 +1456,20 @@
           "endDate": "2026-05-28",
           "kind": "星の導き",
           "round": 5
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 6,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 5
+      "pickupCount": 6
     },
     {
       "id": "natasha_bouquet",
@@ -1772,7 +1836,10 @@
           "kind": "星の導き",
           "round": 10,
           "announced": true,
-          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は未告知。"
+          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は当時の予告に記載なし。",
+          "endDate": "2026-11-30",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-11-30確認）：この6人は11/30 14:29 JSTまで。11/30の終了日はichigo Games「復刻待ち日数一覧」 https://ichigogames.net/mementomori/pickup_que/ とも一致。終了時刻のゲーム内告知は未確認。"
         }
       ],
       "pickupCount": 10
@@ -1936,9 +2003,20 @@
           "endDate": "2025-12-11",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 4
     },
     {
       "id": "asahi",
@@ -2356,7 +2434,10 @@
           "kind": "星の導き",
           "round": 11,
           "announced": true,
-          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は未告知。"
+          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は当時の予告に記載なし。",
+          "endDate": "2026-11-30",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-11-30確認）：この6人は11/30 14:29 JSTまで。11/30の終了日はichigo Games「復刻待ち日数一覧」 https://ichigogames.net/mementomori/pickup_que/ とも一致。終了時刻のゲーム内告知は未確認。"
         }
       ],
       "pickupCount": 11
@@ -2623,9 +2704,20 @@
           "endDate": "2025-12-18",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-14",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「選択ピックアップガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「選択ピックアップガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 2
+      "pickupCount": 3
     },
     {
       "id": "artoria",
@@ -2723,9 +2815,20 @@
           "endDate": "2026-07-07",
           "kind": "復刻",
           "round": 3
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 4,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 4
     },
     {
       "id": "flack",
@@ -2981,7 +3084,10 @@
           "kind": "星の導き",
           "round": 10,
           "announced": true,
-          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は未告知。"
+          "startTimeSource": "ゲーム内公式告知「【予告】星の導きガチャ」（2026-11-07 12:00 JST掲載、ユーザー提供画像を2026-11-07確認）。終了日時は当時の予告に記載なし。",
+          "endDate": "2026-11-30",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-11-30確認）：この6人は11/30 14:29 JSTまで。11/30の終了日はichigo Games「復刻待ち日数一覧」 https://ichigogames.net/mementomori/pickup_que/ とも一致。終了時刻のゲーム内告知は未確認。"
         }
       ],
       "pickupCount": 10
@@ -3215,9 +3321,20 @@
           "endDate": "2026-05-28",
           "kind": "星の導き",
           "round": 5
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 6,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「星の導きガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 5
+      "pickupCount": 6
     },
     {
       "id": "lunalynn_holy_night",
@@ -3248,9 +3365,20 @@
           "endDate": "2025-12-18",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-14",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「選択ピックアップガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「選択ピックアップガチャ開催！」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
-      "pickupCount": 2
+      "pickupCount": 3
     },
     {
       "id": "tilly",
@@ -3856,6 +3984,38 @@
           "endTimeSource": "ゲーム内「ガチャ詳細」ラミスのピックアップガチャ（2026-11-16確認）。2026年11月30日14:29 JSTまで。",
           "kind": "PU",
           "round": 1
+        }
+      ],
+      "pickupCount": 1
+    },
+    {
+      "id": "tilly_winter",
+      "pageSlug": "tilly_winter",
+      "name": "[冬麗の渡り鳥]ティリー",
+      "reading": {
+        "name": "てぃりー",
+        "title": "とうれいのわたりどり"
+      },
+      "catchcopy": "自傷をシールドに変え、開幕から自身と隣接する味方を支える紅属性ソーサラー。",
+      "attribute": "紅",
+      "weaponType": "ソーサラー",
+      "availability": "ピックアップ",
+      "roleMemo": "自傷ダメージを活用する魔法アタッカー兼支援役。",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "https://x.com/mementomori_boi/status/2126511961051680876",
+      "speed": 3414,
+      "pickupHistory": [
+        {
+          "date": "2026-11-30",
+          "startTime": "16:30",
+          "endDate": "2026-12-25",
+          "endTime": "14:29",
+          "kind": "PU",
+          "round": 1,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「新魔女の登場！「ティリー（冬）」」（夢爽提供の開催画面、2026-11-30確認、JST）。",
+          "endTimeSource": "ゲーム内告知「新魔女の登場！「ティリー（冬）」」（夢爽提供の開催画面、2026-11-30確認、JST）。"
         }
       ],
       "pickupCount": 1
@@ -39710,6 +39870,311 @@
         }
       ],
       "synergyNotes": []
+    },
+    {
+      "id": "tilly_winter-s1",
+      "characterId": "tilly_winter",
+      "number": 1,
+      "name": "蒼光のカヴェア",
+      "skillType": "アクティブ",
+      "category": "火力",
+      "majorCategory": "攻撃",
+      "subCategory": "自傷 / 防御力減少",
+      "target": "自身 / ランダムな敵3体",
+      "multiplierText": "魔法590%",
+      "duration": "4ターン",
+      "ct": 4,
+      "condition": "自傷を2回行い、対象の防御力を下げてから魔法攻撃。防御力減少はバトルの種類によって変わる。",
+      "exclusiveWeapon": "専用Lv1: 対象がランダムな敵5体に増える。専用Lv3: 魔法攻撃の倍率が650%になる",
+      "compareMemo": "専用武器：冬麗のラクリモーサ。",
+      "weaponPassive": "攻撃力+18% / 防御力+5% / クリティカル+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "自傷を2回行い、対象の防御力を下げてから魔法攻撃。防御力減少はバトルの種類によって変わる。",
+      "steps": [
+        {
+          "text": "現在HP20%の自傷ダメージを2回受ける"
+        },
+        {
+          "text": "防御力を25%減少"
+        },
+        {
+          "text": "魔法攻撃"
+        }
+      ],
+      "flow": [
+        {
+          "when": "攻撃前",
+          "mode": "sequence",
+          "order": 1,
+          "target": "自身",
+          "effects": [
+            {
+              "text": "現在HP20%の自傷ダメージを2回受ける",
+              "term": "自傷"
+            }
+          ]
+        },
+        {
+          "when": "攻撃前",
+          "mode": "sequence",
+          "order": 2,
+          "target": "ランダムな敵3体",
+          "effects": [
+            {
+              "text": "防御力を25%減少",
+              "duration": "4ターン",
+              "note": "オートバトル・ボスバトルでは解除不可。無窮の塔では減少量が50%になる。"
+            }
+          ],
+          "exclusiveTarget": [
+            {
+              "lv": 1,
+              "target": "ランダムな敵5体"
+            }
+          ]
+        },
+        {
+          "when": "攻撃時",
+          "mode": "sequence",
+          "order": 3,
+          "target": "ランダムな敵3体",
+          "effects": [
+            {
+              "text": "魔法攻撃",
+              "multiplier": "魔法590%",
+              "damageTotal": "base",
+              "exclusive": [
+                {
+                  "lv": 3,
+                  "kind": "change",
+                  "multiplier": "魔法650%",
+                  "hits": 5
+                }
+              ]
+            }
+          ],
+          "exclusiveTarget": [
+            {
+              "lv": 1,
+              "target": "ランダムな敵5体"
+            }
+          ]
+        }
+      ],
+      "synergyNotes": [],
+      "exclusiveIntegrated": [
+        1,
+        3
+      ],
+      "damage": {
+        "singleMultiplier": 590,
+        "hitCount": 3,
+        "baseTotal": 1770,
+        "exclusiveLv1Total": 2950,
+        "exclusiveLv2Total": 2950,
+        "exclusiveLv3Total": 3250,
+        "conditionMaxTotal": 1770,
+        "conditionMaxNote": "専用武器なしでは590%×3体。",
+        "powerType": "複数体魔法攻撃",
+        "damageMemo": "専用Lv1・2は590%×5体、Lv3は650%×5体。"
+      }
+    },
+    {
+      "id": "tilly_winter-s2",
+      "characterId": "tilly_winter",
+      "number": 2,
+      "name": "カエルラの氷閃",
+      "skillType": "アクティブ",
+      "category": "火力",
+      "majorCategory": "攻撃",
+      "subCategory": "自傷 / シールド条件",
+      "target": "自身 / ランダムな敵",
+      "multiplierText": "魔法440%×5回 / 条件付き880%×5回",
+      "duration": "",
+      "ct": 4,
+      "condition": "自傷を2回行い、ランダムな敵を5回攻撃。魔法攻撃の直前にS4のシールドが自身に残っていれば、1発あたりの倍率が上がる。",
+      "exclusiveWeapon": "",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / 防御力+5% / クリティカル+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "自傷を2回行い、ランダムな敵を5回攻撃。魔法攻撃の直前にS4のシールドが自身に残っていれば、1発あたりの倍率が上がる。",
+      "steps": [
+        {
+          "text": "現在HP20%の自傷ダメージを2回受ける"
+        },
+        {
+          "text": "魔法攻撃を5回"
+        },
+        {
+          "text": "5回の魔法攻撃の倍率がこの値に変わる"
+        }
+      ],
+      "flow": [
+        {
+          "when": "攻撃前",
+          "mode": "sequence",
+          "order": 1,
+          "target": "自身",
+          "effects": [
+            {
+              "text": "現在HP20%の自傷ダメージを2回受ける",
+              "term": "自傷"
+            }
+          ]
+        },
+        {
+          "when": "攻撃時",
+          "mode": "sequence",
+          "order": 2,
+          "target": "ランダムな敵",
+          "effects": [
+            {
+              "text": "魔法攻撃を5回",
+              "multiplier": "魔法440%×5回",
+              "damageTotal": "base"
+            },
+            {
+              "text": "5回の魔法攻撃の倍率がこの値に変わる",
+              "condition": "S4「冬麗を飛ぶ渡り鳥」で付与したシールドを、魔法攻撃の直前に自身が付帯している場合",
+              "multiplier": "魔法880%×5回",
+              "damageTotal": "conditionMax"
+            }
+          ]
+        }
+      ],
+      "synergyNotes": [],
+      "damage": {
+        "singleMultiplier": 440,
+        "hitCount": 5,
+        "baseTotal": 2200,
+        "conditionMaxTotal": 4400,
+        "conditionMaxNote": "魔法攻撃の直前に自身がS4のシールドを付帯している場合。",
+        "powerType": "複数回魔法攻撃",
+        "damageMemo": "通常2200%、S4のシールド付帯時4400%。"
+      }
+    },
+    {
+      "id": "tilly_winter-s3",
+      "characterId": "tilly_winter",
+      "number": 3,
+      "name": "夜に編む祈り",
+      "skillType": "パッシブ",
+      "category": "支援",
+      "majorCategory": "バフ",
+      "subCategory": "攻撃力増加 / 命中率増加 / 防御力増加",
+      "target": "自身と自身に隣接する味方2体",
+      "multiplierText": "",
+      "duration": "4ターン",
+      "condition": "バトル開始時、自身と隣接する味方2体を4ターン強化する。いずれも解除不可。",
+      "exclusiveWeapon": "",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / 防御力+5% / クリティカル+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "バトル開始時、自身と隣接する味方2体を4ターン強化する。いずれも解除不可。",
+      "steps": [
+        {
+          "text": "攻撃力を付与者の攻撃力の50%分増加"
+        },
+        {
+          "text": "命中率と防御力をそれぞれ50%増加"
+        }
+      ],
+      "flow": [
+        {
+          "when": "バトル開始時",
+          "mode": "sequence",
+          "order": 1,
+          "target": "自身と自身に隣接する味方2体",
+          "effects": [
+            {
+              "text": "攻撃力を付与者の攻撃力の50%分増加",
+              "duration": "4ターン",
+              "note": "解除不可"
+            },
+            {
+              "text": "命中率と防御力をそれぞれ50%増加",
+              "duration": "4ターン",
+              "note": "解除不可"
+            }
+          ]
+        }
+      ],
+      "synergyNotes": []
+    },
+    {
+      "id": "tilly_winter-s4",
+      "characterId": "tilly_winter",
+      "number": 4,
+      "name": "冬麗を飛ぶ渡り鳥",
+      "skillType": "パッシブ",
+      "category": "支援",
+      "majorCategory": "バフ",
+      "subCategory": "シールド / 多重バリア / 自傷ダメージ参照",
+      "target": "自身 / 自身に隣接する味方",
+      "multiplierText": "",
+      "duration": "シールド4ターン",
+      "condition": "開幕に多重バリアを得る。1ターン目の自身の行動終了時には、自身と味方が受けた自傷ダメージの合計を参照してシールドを張る。",
+      "exclusiveWeapon": "専用Lv2: シールド付与対象が自身と自身に隣接する味方2体に増える",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / 防御力+5% / クリティカル+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "開幕に多重バリアを得る。1ターン目の自身の行動終了時には、自身と味方が受けた自傷ダメージの合計を参照してシールドを張る。",
+      "steps": [
+        {
+          "text": "多重バリアを1層付与"
+        },
+        {
+          "text": "シールドを付与"
+        }
+      ],
+      "flow": [
+        {
+          "when": "バトル開始時",
+          "mode": "sequence",
+          "order": 1,
+          "target": "自身",
+          "effects": [
+            {
+              "text": "多重バリアを1層付与",
+              "term": "多重バリア",
+              "note": "解除不可。自身の最大HPの20%以上のダメージを受けると、1層を消費してそのダメージを無効化。"
+            }
+          ]
+        },
+        {
+          "when": "行動終了時",
+          "mode": "sequence",
+          "order": 2,
+          "target": "自身と自身に隣接する味方1体",
+          "effects": [
+            {
+              "text": "シールドを付与",
+              "term": "シールド",
+              "duration": "4ターン",
+              "condition": "1ターン目の自身の行動終了時。オートバトル・ボスバトル・無窮の塔では5ターン目の自身の行動終了時にも発動",
+              "note": "解除不可。自身と味方がバトル中に受けた自傷ダメージの合計の40%。上限は付与者の攻撃力の300%。"
+            }
+          ],
+          "exclusiveTarget": [
+            {
+              "lv": 2,
+              "target": "自身と自身に隣接する味方2体"
+            }
+          ]
+        }
+      ],
+      "synergyNotes": [],
+      "exclusiveIntegrated": [
+        2
+      ]
     }
   ],
   "tags": [
