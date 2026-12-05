@@ -17281,13 +17281,20 @@
       "attribute": "藍",
       "pageSlug": "merlyn_winter",
       "availability": "PU・運命",
-      "pickupCount": 1,
+      "pickupCount": 2,
       "pickupHistory": [
         {
           "date": "2025-11-27",
           "endDate": "2025-12-25",
           "kind": "PU",
           "round": 1
+        },
+        {
+          "date": "2026-12-07",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 2,
+          "announced": true
         }
       ]
     },
@@ -18214,13 +18221,20 @@
       "attribute": "翠",
       "pageSlug": "stella_holy_dark_star",
       "availability": "PU・運命",
-      "pickupCount": 1,
+      "pickupCount": 2,
       "pickupHistory": [
         {
           "date": "2025-12-11",
           "endDate": "2026-01-06",
           "kind": "PU",
           "round": 1
+        },
+        {
+          "date": "2026-12-07",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 2,
+          "announced": true
         }
       ]
     },

@@ -545,6 +545,24 @@
       "characterId": "tilly_winter",
       "url": "pages/characters/tilly_winter.html",
       "text": "［冬麗の渡り鳥］ティリーを追加。3つのガチャはいずれも11/30 16:30開始。冬ティリーのPUは12/25、星の導き（メリアなど8人）は12/21、選択PU（［温かな記憶］ソルティーナ・［聖夜の妖精］ルナリンド）は12/14まで（いずれも14:29）。"
+    },
+    {
+      "id": "2026-12-05-merlyn-winter-announcement",
+      "date": "2026-12-05",
+      "kind": "復刻",
+      "characterId": "merlyn_winter",
+      "announcement": true,
+      "url": "pages/characters/merlyn_winter.html",
+      "text": "[深き森の賢者]マーリンの復刻予告。12/7 14:30開始予定、終了日時は未告知。ピックアップガチャ・期間限定運命キャラリスト追加・魔女の贈り物。"
+    },
+    {
+      "id": "2026-12-05-stella-holy-dark-star-announcement",
+      "date": "2026-12-05",
+      "kind": "復刻",
+      "characterId": "stella_holy_dark_star",
+      "announcement": true,
+      "url": "pages/characters/stella_holy_dark_star.html",
+      "text": "[聖なる漆黒の輝く星]ステラの復刻予告。12/7 14:30開始予定、終了日時は未告知。ピックアップガチャ・期間限定運命キャラリスト追加・魔女の贈り物。"
     }
   ]
 }

@@ -736,9 +736,17 @@
           "endDate": "2025-12-25",
           "kind": "PU",
           "round": 1
+        },
+        {
+          "date": "2026-12-07",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 2,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「【予告】魔女「マーリン(冬)」の復刻」（2026-12-05 12:00 JST掲載、夢爽提供画像で同日確認）。"
         }
       ],
-      "pickupCount": 1
+      "pickupCount": 2
     },
     {
       "id": "evelyn",
@@ -3532,9 +3540,17 @@
           "endDate": "2026-01-06",
           "kind": "PU",
           "round": 1
+        },
+        {
+          "date": "2026-12-07",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 2,
+          "announced": true,
+          "startTimeSource": "ゲーム内告知「【予告】魔女「ステラ(冬)」の復刻」（2026-12-05 12:00 JST掲載、夢爽提供画像で同日確認）。"
         }
       ],
-      "pickupCount": 1
+      "pickupCount": 2
     },
     {
       "id": "kobell",
