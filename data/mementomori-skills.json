@@ -743,7 +743,10 @@
           "kind": "復刻",
           "round": 2,
           "announced": true,
-          "startTimeSource": "ゲーム内告知「【予告】魔女「マーリン(冬)」の復刻」（2026-12-05 12:00 JST掲載、夢爽提供画像で同日確認）。"
+          "startTimeSource": "ゲーム内告知「【予告】魔女「マーリン(冬)」の復刻」（2026-12-05 12:00 JST掲載、夢爽提供画像で同日確認）。",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "endTimeSource": "ゲーム内告知「魔女の復刻『マーリン(冬)』」の開催期間（2026-12-08 JST確認）。公式X開催告知 https://x.com/mementomori_boi/status/2129810687644074337 と一致。"
         }
       ],
       "pickupCount": 2
@@ -3547,7 +3550,10 @@
           "kind": "復刻",
           "round": 2,
           "announced": true,
-          "startTimeSource": "ゲーム内告知「【予告】魔女「ステラ(冬)」の復刻」（2026-12-05 12:00 JST掲載、夢爽提供画像で同日確認）。"
+          "startTimeSource": "ゲーム内告知「【予告】魔女「ステラ(冬)」の復刻」（2026-12-05 12:00 JST掲載、夢爽提供画像で同日確認）。",
+          "endDate": "2026-12-21",
+          "endTime": "14:29",
+          "endTimeSource": "ゲーム内告知「魔女の復刻『ステラ(冬)』」の開催期間（2026-12-08 JST確認）。公式X開催告知 https://x.com/mementomori_boi/status/2129810905848553932 と一致。"
         }
       ],
       "pickupCount": 2

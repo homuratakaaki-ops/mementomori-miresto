@@ -553,7 +553,7 @@
       "characterId": "merlyn_winter",
       "announcement": true,
       "url": "pages/characters/merlyn_winter.html",
-      "text": "[深き森の賢者]マーリンの復刻予告。12/7 14:30開始予定、終了日時は未告知。ピックアップガチャ・期間限定運命キャラリスト追加・魔女の贈り物。"
+      "text": "[深き森の賢者]マーリンの復刻予告。12/7 14:30開始予定。ピックアップガチャ・期間限定運命キャラリスト追加・魔女の贈り物。"
     },
     {
       "id": "2026-12-05-stella-holy-dark-star-announcement",
@@ -562,7 +562,14 @@
       "characterId": "stella_holy_dark_star",
       "announcement": true,
       "url": "pages/characters/stella_holy_dark_star.html",
-      "text": "[聖なる漆黒の輝く星]ステラの復刻予告。12/7 14:30開始予定、終了日時は未告知。ピックアップガチャ・期間限定運命キャラリスト追加・魔女の贈り物。"
+      "text": "[聖なる漆黒の輝く星]ステラの復刻予告。12/7 14:30開始予定。ピックアップガチャ・期間限定運命キャラリスト追加・魔女の贈り物。"
+    },
+    {
+      "id": "2026-12-07-merlyn-stella-winter-period",
+      "date": "2026-12-07",
+      "kind": "サイト更新",
+      "url": "pages/arcana/index.html?character=merlyn_winter&open=A084&scope=named",
+      "text": "［深き森の賢者］マーリンと［聖なる漆黒の輝く星］ステラの復刻開催期間を反映。どちらも12/7 14:30〜12/21 14:29。"
     }
   ]
 }
