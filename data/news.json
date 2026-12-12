@@ -570,6 +570,13 @@
       "kind": "サイト更新",
       "url": "pages/arcana/index.html?character=merlyn_winter&open=A084&scope=named",
       "text": "［深き森の賢者］マーリンと［聖なる漆黒の輝く星］ステラの復刻開催期間を反映。どちらも12/7 14:30〜12/21 14:29。"
+    },
+    {
+      "id": "2026-12-12-defense-ignore-guide",
+      "date": "2026-12-12",
+      "kind": "サイト更新",
+      "text": "特殊効果ガイド「防御効果無視」を公開。多重バリア・シールド・ダメージ無効を無視する攻撃と発動条件を5キャラで比較。",
+      "url": "pages/status/defense-ignore.html"
     }
   ]
 }
