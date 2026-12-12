@@ -4,12 +4,12 @@
   "id": "defense-ignore",
   "name": "防御効果無視",
   "label": "特殊効果ガイド",
-  "term": "多重バリアを無視",
+  "term": "防御効果無視",
   "additionalTerms": [
+    "多重バリアを無視",
     "シールドを無視",
     "多重バリア」を無視"
   ],
-  "visibility": "unlisted",
   "lastCrossCheck": "2026-12-12",
   "crossCheckNote": "当サイト掲載キャラのスキル説明を確認しています。",
   "description": "メメントモリで多重バリア・シールド・ダメージ無効を無視する攻撃をキャラ別に比較。解除や直接攻撃との違い、発動条件と対策を解説します。",
