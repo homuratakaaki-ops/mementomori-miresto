@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>防御効果無視｜特殊効果ガイド | ミレストのメメントモリ分析データ室</title>
+  <meta name="description" content="メメントモリで多重バリア・シールド・ダメージ無効を無視する攻撃をキャラ別に比較。解除や直接攻撃との違い、発動条件と対策を解説します。">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://memento.musoudc.com/pages/status/defense-ignore.html">
+  <!-- OGP。画像は共通のものを使う（ガイドごとの画像生成は未対応） -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="防御効果無視｜特殊効果ガイド | ミレストのメメントモリ分析データ室">
+  <meta property="og:description" content="メメントモリで多重バリア・シールド・ダメージ無効を無視する攻撃をキャラ別に比較。解除や直接攻撃との違い、発動条件と対策を解説します。">
+  <meta property="og:url" content="https://memento.musoudc.com/pages/status/defense-ignore.html">
+  <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
+  <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+  <link rel="stylesheet" href="../../assets/status-guide.css?v=71746d66">
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head>
+<body data-status-guide="defense-ignore" data-prerendered>
+  <header class="page-header">
+    <div class="header-inner">
+      <a class="top-link" href="/">トップ</a>
+      <a class="top-link" href="./index.html">状態異常・特殊効果ガイドの一覧へ</a>
+      <p class="eyebrow">STATUS GUIDE</p>
+      <h1>防御効果無視｜特殊効果ガイド</h1>
+      <div class="guide-meta">
+        <span class="tag">最終横断確認 2026-12-12</span>
+      </div>
+      <p class="guide-meta-note">当サイト掲載キャラのスキル説明を確認しています。</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="guide-list">
+      <section class="guide-card" id="oneline" aria-labelledby="oneline-title">
+        <div class="guide-card-head">
+          <h2 id="oneline-title">ひとことで</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>防御効果無視が付いた攻撃は、多重バリア・シールド・ダメージ無効のうち、スキルで指定された効果を通り抜けます。直接攻撃が防御力を無視するのとは別の仕組みです。</p>
+          <p>見るところは<strong>何を無視するか</strong>と<strong>どの攻撃に付くか</strong>です。最初の攻撃には付かず、追加攻撃にだけ付くスキルもあります。</p>
+          <div class="guide-figure-mobile is-only" data-figure-series>
+            <div class="guide-series-track" tabindex="0" role="region" aria-label="図解3枚。横にスクロールして次の図へ">
+              <figure class="guide-figure-panel" aria-label="1 / 3">
+                <a href="../../assets/status/defense-ignore-guide-m1.jpg?v=3c2e9111" aria-label="図1を拡大して開く（3枚中1枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/defense-ignore-guide-m1.webp?v=b538a440">
+                    <img src="../../assets/status/defense-ignore-guide-m1.jpg?v=3c2e9111" width="1080" height="1350" alt="防御効果無視。1 / 3。何を無視する？。多重バリア。防がれず、層も減らない。シールド。ダメージを吸収されない。ダメージ無効。無効化されずに通る。無視できるのはスキルで指定された効果だけ。" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+              <figure class="guide-figure-panel" aria-label="2 / 3">
+                <a href="../../assets/status/defense-ignore-guide-m2.jpg?v=a023c071" aria-label="図2を拡大して開く（3枚中2枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/defense-ignore-guide-m2.webp?v=5ee0a6a2">
+                    <img src="../../assets/status/defense-ignore-guide-m2.jpg?v=a023c071" width="1080" height="1350" alt="防御効果無視。2 / 3。解除と無視の違い。ルーク S2　① 解除。敵１体のシールドを全解除。② 同じ敵に直接攻撃。シールド・多重バリア・。ダメージ無効を無視。③ 攻撃後。無視したバリアの層は残る。「無視」だけでは効果は消えません。" loading="lazy" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+              <figure class="guide-figure-panel" aria-label="3 / 3">
+                <a href="../../assets/status/defense-ignore-guide-m3.jpg?v=9333f697" aria-label="図3を拡大して開く（3枚中3枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/defense-ignore-guide-m3.webp?v=e75bfd06">
+                    <img src="../../assets/status/defense-ignore-guide-m3.jpg?v=9333f697" width="1080" height="1350" alt="防御効果無視。3 / 3。４回目はいつ？。メルラン S2　使用３回目。630%　シールド無視なし。同じバトルで使用４回目以降。840%　シールドを無視。対象は７連撃のどこ？。１発目から７発目まですべて。数えるのは連撃の回数ではなく、S2の使用回数。" loading="lazy" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+            </div>
+            <div class="guide-slides-controls guide-series-controls" hidden>
+              <button type="button" data-series-prev aria-label="前の図へ">‹</button>
+              <span class="guide-slides-dots">
+                <button type="button" data-series-dot="0" aria-label="1枚目へ" aria-current="true"></button>
+                <button type="button" data-series-dot="1" aria-label="2枚目へ"></button>
+                <button type="button" data-series-dot="2" aria-label="3枚目へ"></button>
+              </span>
+              <span class="guide-series-count" aria-live="polite">1 / 3</span>
+              <button type="button" data-series-next aria-label="次の図へ">›</button>
+            </div>
+            <p class="guide-figure-note"><span class="is-narrow">横にスワイプで次の図へ。図をタップすると拡大して開きます。</span><span class="is-wide">‹ › で次の図へ。図をクリックすると拡大して開きます。</span></p>
+          </div>
+        </div>
+      </section>
+      <section class="guide-card" id="mechanism" aria-labelledby="mechanism-title">
+        <div class="guide-card-head">
+          <h2 id="mechanism-title">仕組み</h2>
+        </div>
+        <div class="guide-card-body">
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">無視する効果</th>
+                  <th scope="col">その攻撃で起きること</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">多重バリア</th>
+                  <td data-label="その攻撃で起きること">多重バリアでダメージを防がれず、無視した層も減りません。</td>
+                </tr>
+                <tr>
+                  <th scope="row">シールド</th>
+                  <td data-label="その攻撃で起きること">シールドに吸収されずにダメージが通ります。</td>
+                </tr>
+                <tr>
+                  <th scope="row">ダメージ無効</th>
+                  <td data-label="その攻撃で起きること">「ダメージ無効」という効果で、その攻撃のダメージを無効にされません。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>このガイドでは上の効果をまとめて「防御効果無視」と呼びます。どれか1つを無視できても、残りも無視できるとは限りません。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="rules" aria-labelledby="rules-title">
+        <div class="guide-card-head">
+          <h2 id="rules-title">重複・上書きなどの固有ルール</h2>
+        </div>
+        <div class="guide-card-body">
+          <p><strong>無視と解除は別です。</strong> ルークS2は、ランダムな敵1体のシールドを先にすべて解除し、そのあと同じ敵に直接攻撃します。この直接攻撃には、ダメージ無効・シールド・多重バリアの3種類の無視が付きます。無視された多重バリアの層は残ります。</p>
+          <p><strong>直接攻撃だけでは、防御効果無視にはなりません。</strong> 直接攻撃は防御力・物理防御力・魔法防御力を無視します。シールドや多重バリアまで無視するかは、各スキルの記載を見ます。</p>
+          <p><strong>同じスキルでも、無視が付く攻撃は限られます。</strong> ［魔法のキャンディ］ケルベロスS2と［スペルビアの眷属］エルフリンデS2では、前半には付かず、条件を満たして行う追加の直接攻撃にだけ付きます。</p>
+        </div>
+      </section>
+      <!-- ad:mid -->
+      <aside class="ad-slot ad-slot--mid" aria-label="広告">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6389066329814944"
+             data-ad-slot="9192142429"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+      <!-- /ad:mid -->
+      <section class="guide-card" id="givers" aria-labelledby="givers-title">
+        <div class="guide-card-head">
+          <h2 id="givers-title">付与・使用するキャラ</h2>
+        </div>
+        <div class="guide-card-body">
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">スキル</th>
+                  <th scope="col">無視する防御効果</th>
+                  <th scope="col">どの攻撃に付くか</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="../characters/luke.html#skill-2">ルーク S2｜ナイトプライド</a></th>
+                  <td data-label="無視する防御効果">ダメージ無効・シールド・多重バリア</td>
+                  <td data-label="どの攻撃に付くか">ランダムな敵1体のシールドをすべて解除したあと、同じ敵に自身の腕力520%の直接攻撃。対象にシールドがなければ直接攻撃ダメージが1.5倍になります。シールドの有無を解除の前と後のどちらで判定するかは未確認です。毎回1.5倍になるとは言い切れません。1.5倍の条件は、3種類を無視するための条件ではありません。</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/merlyn.html#skill-2">メルラン S2｜フォトンレイ</a></th>
+                  <td data-label="無視する防御効果">シールド</td>
+                  <td data-label="どの攻撃に付くか">同じバトルでS2を4回目に使ったときから、魔法防御力が最も低い敵への攻撃力840%の魔法攻撃7回すべてがシールドを無視します。1〜2回目は420%、3回目は630%で、シールドは無視しません。</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/lumika.html#skill-1">ルミカ S1｜元気いっぱい!</a></th>
+                  <td data-label="無視する防御効果">多重バリア</td>
+                  <td data-label="どの攻撃に付くか">ランダムな敵への攻撃力580%の物理攻撃3回。専用武器Lv1では、攻撃前に対象が多重バリアを付帯していると870%に上がります。多重バリア無視自体に専用武器は不要です。</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/cerberus_candy.html#skill-2">［魔法のキャンディ］ケルベロス S2｜ハデスの冥雷</a></th>
+                  <td data-label="無視する防御効果">多重バリア</td>
+                  <td data-label="どの攻撃に付くか">魔法攻撃のあとの直接攻撃だけ。このターン中に多重バリアでダメージを無効化した敵へ、それぞれが無効化したダメージの20%を与えます。この直接攻撃はクリティカルヒットしません。</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/elfriede_superbia.html#skill-2">［スペルビアの眷属］エルフリンデ S2｜聖魔の黒槍</a></th>
+                  <td data-label="無視する防御効果">ダメージ無効・多重バリア</td>
+                  <td data-label="どの攻撃に付くか">最初の物理攻撃前に自身の「傲慢の悪魔」が10スタックなら、物理攻撃5回のあと、攻撃力が最も高い敵に自身の腕力1500%の直接攻撃を3回。無視と必ずクリティカルヒットが付くのはこの3回だけです。シールド無視の記載はありません。</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section class="guide-card" id="users" aria-labelledby="users-title">
+        <div class="guide-card-head">
+          <h2 id="users-title">参照・利用するキャラ</h2>
+        </div>
+        <div class="guide-card-body">
+          <p><strong>ルミカS1と［魔法のキャンディ］ケルベロスS2</strong>：ルミカの専用武器Lv1が見るのは、攻撃前の多重バリアの有無です。ケルベロスが見るのは、そのターン中に実際に多重バリアが無効化したダメージです。バリアを無視して通ったダメージは、後者には入りません。</p>
+          <p><a href="../characters/fia_trace.html#skill-1">［在りし日の面影］フィアー S1</a>、<a href="../characters/aa_rusted_sky.html#skill-1">［錆鉄の空］A.A. S1</a>・<a href="../characters/aa_rusted_sky.html#skill-2">S2</a>：最初の攻撃を多重バリアで無効化されたとき、同じ敵に追加攻撃します。追加攻撃に多重バリア無視の記載はありません。</p>
+          <p><a href="../characters/elfriede_superbia.html#skill-3">［スペルビアの眷属］エルフリンデ S3</a>：「傲慢の悪魔」を付与します。専用武器Lv2で上がるのは1スタックあたりの与ダメージ増加量です。S2が無視する効果や10スタックの条件は変わりません。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="countermeasures" aria-labelledby="countermeasures-title">
+        <div class="guide-card-head">
+          <h2 id="countermeasures-title">防ぐ・対策する方法</h2>
+        </div>
+        <div class="guide-card-body">
+          <p><strong>無視される効果だけに頼らない。</strong> ルミカS1に対して多重バリアを重ねても、ルミカS1を多重バリアで止めることはできません。</p>
+          <p><strong>いつ無視が付くかを見る。</strong> メルランS2にシールド無視が付くのは4回目から。［スペルビアの眷属］エルフリンデS2は、攻撃前に10スタックあるときの追加攻撃です。「傲慢の悪魔」は解除不可で、バフ解除では消せません。</p>
+          <p>無視の対象にない防御効果でも、実際に働くかは、その効果自体の発動条件によります。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="relationships" aria-labelledby="relationships-title">
+        <div class="guide-card-head">
+          <h2 id="relationships-title">関連する特殊効果</h2>
+        </div>
+        <div class="guide-card-body">
+          <p><a href="./barrier.html">結界</a>や遮断はダメージを軽減する効果で、多重バリアとは別です。</p>
+          <p>必ずクリティカルヒットは、命中した攻撃がクリティカルになる効果です。それだけではシールドなどを無視しません。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="sources" aria-labelledby="sources-title">
+        <div class="guide-card-head">
+          <h2 id="sources-title">出典</h2>
+        </div>
+        <div class="guide-card-body">
+          <p class="guide-source">出典：公式FAQ「その他の効果」／公式FAQ「バフの種類」／公式FAQ「攻撃について」</p>
+          <p class="guide-source">スキルごとの対象・条件・倍率・専用武器による違いは、各キャラのスキル欄を参照してください。</p>
+          <ul class="guide-bullets guide-source">
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46414238259097" target="_blank" rel="noopener">公式FAQ「その他の効果」</a></li>
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46412799595545" target="_blank" rel="noopener">公式FAQ「バフの種類」</a></li>
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46412572261273" target="_blank" rel="noopener">公式FAQ「攻撃について」</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <!-- ad:bottom -->
+    <aside class="ad-slot" aria-label="広告">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6389066329814944"
+           data-ad-slot="6111654373"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+    <!-- /ad:bottom -->
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>ミレストのメメントモリ分析データ室 / 非公式ファンサイト</span>
+      <nav class="footer-links" aria-label="サイト内のページ">
+        <a href="/">トップ</a>
+        <a href="../characters/index.html">キャラ一覧</a>
+        <a href="/pages/guide/">このサイトでできること</a>
+        <a href="/privacy.html">プライバシーポリシー</a>
+        <a href="/disclaimer.html">免責事項</a>
+        <a href="/about.html">このサイトについて</a>
+        <a href="/contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../../js/figure-series.js?v=8b71cecf" defer></script>
+</body>
+</html>
