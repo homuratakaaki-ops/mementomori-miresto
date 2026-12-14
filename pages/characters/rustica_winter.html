@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[冬暁の渡り鳥]ルスティカ | ミレストのメメントモリ分析データ室</title>
+  <meta name="description" content="[冬暁の渡り鳥]ルスティカ(翠属性・スナイパー)のスキル4種を効果の順番・対象・倍率で分解。S1 灰雪を纏う乙鳥、S2 真紅の露霜ほか。">
+  <link rel="canonical" href="https://memento.musoudc.com/pages/characters/rustica_winter.html">
+  <!-- OGP。画像は共通のものを使う（キャラごとの画像生成は未対応） -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="[冬暁の渡り鳥]ルスティカ | ミレストのメメントモリ分析データ室">
+  <meta property="og:description" content="[冬暁の渡り鳥]ルスティカ(翠属性・スナイパー)のスキル4種を効果の順番・対象・倍率で分解。S1 灰雪を纏う乙鳥、S2 真紅の露霜ほか。">
+  <meta property="og:url" content="https://memento.musoudc.com/pages/characters/rustica_winter.html">
+  <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
+  <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+  <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
+  <script src="../../js/render-character.js?v=09ff2177" defer></script>
+  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/gacha-switch.js?v=017ee83b" defer></script>
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head>
+<body data-character-page data-character-id="rustica_winter" data-attribute="翠" data-prerendered>
+  <header class="page-header">
+    <div class="header-inner">
+      <a class="top-link" href="/">トップ</a>
+      <a class="top-link" href="./index.html">キャラ一覧へ戻る</a>
+      <p class="eyebrow">CHARACTER SKILL DATA</p>
+      <h1 id="characterName">[冬暁の渡り鳥]ルスティカ</h1>
+      <p class="role" id="roleMemo">自己回復と耐久で戦い、7ターン目以降に物理攻撃が強くなる。</p>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">スナイパー</span><span class="badge">スピード 3087</span><span class="badge">入手 ピックアップ</span><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-06T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全1回：1回目 2026\u002f12\u002f14〜1\u002f6（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全1回：1回目 2026/12/14〜1/6（開催中〜1/6 14:29）</span></div>
+    </div>
+  </header>
+
+  <main>
+    <section class="note-panel" id="notePanel" hidden>
+      <strong>評価・運用メモはnoteへ</strong><br>
+      このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
+      <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
+    </section>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <header class="skill-head">
+          <div class="tag-row">
+            <span class="tag">S1</span>
+            <span class="tag">アクティブ</span>
+            <span class="tag major">攻撃</span>
+            <span class="tag">CT 4</span>
+          </div>
+          <h2>灰雪を纏う乙鳥</h2>
+          <p class="summary">自身を回復した後、攻撃力が最も低い敵を4回攻撃する。7ターン目以降はこの自己回復が発動せず、物理ダメージが2倍になる。</p>
+        </header>
+        <div class="skill-body">
+          
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">6ターン目までに発動した場合</span>自身の攻撃力の15%分、自身のHPを回復</li></ul></div>
+          </li>
+        
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も低い敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">310%</span>×4回</span><span class="flow-total">倍率合計 1240%（4回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">340%</span>に変更（倍率合計 1360%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降に発動した場合</span>物理攻撃<span class="flow-chip num">物理<span class="ratio">620%</span>×4回</span><span class="flow-total">条件時：倍率合計 2480%</span></li></ul></div>
+          </li>
+        
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">味方全体に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>クリティカル耐性率を20%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">クリティカル耐性率を30%増加に変更</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+      
+          
+          
+          
+          
+          
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身を回復した後、攻撃力が最も低い敵を4回攻撃する。7ターン目以降はこの自己回復が発動せず、物理ダメージが2倍になる。</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            
+          </div>
+        </details>
+      
+        </div>
+      </article>
+    
+      <article class="skill-card" id="skill-2">
+        <header class="skill-head">
+          <div class="tag-row">
+            <span class="tag">S2</span>
+            <span class="tag">アクティブ</span>
+            <span class="tag major">攻撃</span>
+            <span class="tag">CT 4</span>
+          </div>
+          <h2>真紅の露霜</h2>
+          <p class="summary">自身を回復した後、攻撃力が最も低い敵を6回攻撃する。自身より攻撃力が低い敵には倍率が上がる。7ターン目以降はこの自己回復が発動せず、物理ダメージが2倍になる。</p>
+        </header>
+        <div class="skill-body">
+          
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">6ターン目までに発動した場合</span>自身の攻撃力の15%分、自身のHPを回復</li></ul></div>
+          </li>
+        
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も低い敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">380%</span>×6回</span><span class="flow-total">倍率合計 2280%（6回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象の攻撃力が自身より低い場合</span>物理攻撃<span class="flow-chip num">物理<span class="ratio">570%</span>×6回</span></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降に発動した場合、対象の攻撃力が自身以上の場合</span>物理攻撃<span class="flow-chip num">物理<span class="ratio">760%</span>×6回</span></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降に発動した場合、かつ対象の攻撃力が自身より低い場合</span>物理攻撃<span class="flow-chip num">物理<span class="ratio">1140%</span>×6回</span><span class="flow-total">条件時：倍率合計 6840%</span></li></ul></div>
+          </li>
+        
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">自身のHP割合が50%以上の場合</span>自身のスキルクールタイムカウントが1減少</li></ul></div>
+          </li>
+        </ol>
+        </div>
+      
+          
+          
+          
+          
+          
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身を回復した後、攻撃力が最も低い敵を6回攻撃する。自身より攻撃力が低い敵には倍率が上がる。7ターン目以降はこの自己回復が発動せず、物理ダメージが2倍になる。</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            
+          </div>
+        </details>
+      
+        </div>
+      </article>
+    
+      <!-- ad:mid -->
+      <aside class="ad-slot ad-slot--mid" aria-label="広告">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6389066329814944"
+             data-ad-slot="9192142429"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+      <!-- /ad:mid -->
+      <article class="skill-card" id="skill-3">
+        <header class="skill-head">
+          <div class="tag-row">
+            <span class="tag">S3</span>
+            <span class="tag">パッシブ</span>
+            <span class="tag major">バフ</span>
+            
+          </div>
+          <h2>冬に巡りし願い</h2>
+          <p class="summary">アクティブスキルで回復を受けると、ターン終了まで味方全体の防御力を上げる。開幕には自身に沈黙無効を付与する。</p>
+        </header>
+        <div class="skill-body">
+          
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 自身がアクティブスキルで回復を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力を50%増加（自身のみ75%）<span class="flow-chip">そのターンの終了まで</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>沈黙無効を付与<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+      
+          
+          
+          
+          
+          
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">アクティブスキルで回復を受けると、ターン終了まで味方全体の防御力を上げる。開幕には自身に沈黙無効を付与する。</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            
+          </div>
+        </details>
+      
+        </div>
+      </article>
+    
+      <article class="skill-card" id="skill-4">
+        <header class="skill-head">
+          <div class="tag-row">
+            <span class="tag">S4</span>
+            <span class="tag">パッシブ</span>
+            <span class="tag major">バフ</span>
+            
+          </div>
+          <h2>冬暁に留まる渡り鳥</h2>
+          <p class="summary">開幕に最大HP増加と被ダメージ減少。7ターン目の開始時に自身の攻撃力を上げる。</p>
+        </header>
+        <div class="skill-body">
+          
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>最大HPを75%増加<span class="flow-note">解除不可</span></li><li>被ダメージを60%減少<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 7ターン目のターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を75%増加<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+      
+          
+          
+          
+          
+          
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">開幕に最大HP増加と被ダメージ減少。7ターン目の開始時に自身の攻撃力を上げる。</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            
+          </div>
+        </details>
+      
+        </div>
+      </article>
+    </section>
+<!-- arcana:affiliation -->
+<section class="arcana-affiliation" id="arcana">
+<h2>所属アルカナ</h2>
+<p>現在の収録資料では所属を確認できていません</p>
+<p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=rustica_winter&amp;scope=named">アルカナ検索へ</a></p>
+</section>
+<!-- /arcana:affiliation -->
+    <!-- ad:bottom -->
+    <aside class="ad-slot" aria-label="広告">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6389066329814944"
+           data-ad-slot="6111654373"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+    <!-- /ad:bottom -->
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>ミレストのメメントモリ分析データ室 / 非公式ファンサイト</span>
+      <nav class="footer-links" aria-label="サイト内のページ">
+        <a href="/">トップ</a>
+        <a href="./index.html">キャラ一覧</a>
+        <a href="../../compare-prototype.html">スキル比較DB</a>
+        <a href="/pages/guide/">このサイトでできること</a>
+        <a href="/privacy.html">プライバシーポリシー</a>
+        <a href="/disclaimer.html">免責事項</a>
+        <a href="/about.html">このサイトについて</a>
+        <a href="/contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </footer>
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+      window.MirestoCharacterPage.init().catch((error) => {
+        document.querySelector('#roleMemo').textContent = error.message;
+        console.error(error);
+      });
+    });
+  </script>
+</body>
+</html>

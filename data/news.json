@@ -577,6 +577,17 @@
       "kind": "サイト更新",
       "text": "特殊効果ガイド「防御効果無視」を公開。多重バリア・シールド・ダメージ無効を無視する攻撃と発動条件を5キャラで比較。",
       "url": "pages/status/defense-ignore.html"
+    },
+    {
+      "id": "2026-12-14-rustica-monica",
+      "characterIds": [
+        "rustica_winter",
+        "monica_working_fairy"
+      ],
+      "date": "2026-12-14",
+      "kind": "新キャラ",
+      "text": "［冬暁の渡り鳥］ルスティカ・［働く妖精］モニカを追加",
+      "url": "pages/characters/index.html"
     }
   ]
 }

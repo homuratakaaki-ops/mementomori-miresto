@@ -14,7 +14,7 @@
 
   const STORAGE_KEY = "miresto.partyBuilder.v1";
   const SLOT_COUNT = 5;
-  const ATTRIBUTES = ["藍", "紅", "翠", "黄", "天", "冥"];
+  const ATTRIBUTES = ["藍", "紅", "翠", "黄", "天", "冥", "灯"];
   const SKILL_NUMBERS = [1, 2, 3, 4];
 
   /** S1/S2はアクティブ、S3/S4はパッシブ。 */
