@@ -4072,7 +4072,8 @@
           "startTimeSource": "ゲーム内ガチャ詳細「ピックアップガチャ」（2026-12-14確認、JST）",
           "endTimeSource": "同ガチャのゲーム内開催期間（2026-12-14確認、JST）"
         }
-      ]
+      ],
+      "showWeaponPassive": true
     },
     {
       "id": "monica_working_fairy",
@@ -40337,7 +40338,14 @@
               "text": "物理攻撃",
               "multiplier": "物理620%×4回",
               "condition": "7ターン目以降に発動した場合",
-              "damageTotal": "conditionMax"
+              "damageTotal": "conditionMax",
+              "exclusive": [
+                {
+                  "lv": 3,
+                  "kind": "change",
+                  "multiplier": "物理680%×4回（倍率合計2720%）"
+                }
+              ]
             }
           ],
           "order": 2
