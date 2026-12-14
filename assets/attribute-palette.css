@@ -41,4 +41,28 @@
   --miresto-attr-dark-faint: rgba(123, 85, 184, 0.12);
   --miresto-attr-dark-page-soft: #e8ddf5;
   --miresto-attr-dark-page-faint: #f7f2fc;
+
+  /* 灯：ゲーム内の属性アイコンの青みがかったグレーと淡い灯火。 */
+  --miresto-attr-lamp-accent: #52627d;
+  --miresto-attr-lamp-strong: #3c4a62;
+  --miresto-attr-lamp-page-soft: #e1e7f0;
+  --miresto-attr-lamp-page-faint: #f3f5fa;
+  --miresto-attr-lamp-badge-text: #fff0dc;
+}
+
+/* 灯の配色はキャラ詳細・編成・アルカナで共通にする。 */
+body[data-attribute="灯"],
+[data-pb-attr="灯"] {
+  --accent: var(--miresto-attr-lamp-accent);
+  --accent-strong: var(--miresto-attr-lamp-strong);
+  --accent-soft: var(--miresto-attr-lamp-page-soft);
+  --accent-faint: var(--miresto-attr-lamp-page-faint);
+  --attribute-badge-bg: var(--miresto-attr-lamp-accent);
+  --attribute-badge-border: var(--miresto-attr-lamp-accent);
+  --attribute-badge-text: var(--miresto-attr-lamp-badge-text);
+}
+
+.arcana-attribute[data-attribute="灯"] {
+  --attribute-color: var(--miresto-attr-lamp-accent);
+  color: var(--miresto-attr-lamp-badge-text);
 }
