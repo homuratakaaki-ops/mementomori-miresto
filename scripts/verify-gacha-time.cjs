@@ -161,6 +161,8 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
       // 所属アルカナ欄とジャンプは旧ビルドが生成しないため、開催判定の比較から外す。
       .replace(/<!-- arcana:affiliation -->[\s\S]*?<!-- \/arcana:affiliation -->\n/g, '')
       .replace(/<!-- arcana:jump -->[\s\S]*?<!-- \/arcana:jump -->\n/g, '')
+      // 専用武器パッシブ欄は開催判定と無関係。旧ビルドが出さない当該欄だけ比較から外す。
+      .replace(/[ \t]*<!-- dedicated-weapon:passive -->[\s\S]*?<!-- \/dedicated-weapon:passive -->\n/g, '')
       // 計測タグ（GA4）は開催判定と無関係で、比較元の旧ビルドが書き出さないので比較から外す
       .replace(/[ \t]*<!-- ga:head -->[\s\S]*?<!-- \/ga:head -->\n/g, '')
       .replace(/  <script src="\.\.\/\.\.\/js\/gacha-switch\.js\?v=[^"]+" defer><\/script>\n/g, '')
@@ -183,6 +185,17 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
       fs.rmSync(oldFixture, { recursive: true, force: true });
     }
   }
+});
+test('冬ルスティカの専用武器補足は対象ページだけに出る', () => {
+  build('2026-12-14T21:25');
+  const p = 'pages/characters/rustica_winter.html';
+  const section = read(p).match(/<!-- dedicated-weapon:passive -->([\s\S]*?)<!-- \/dedicated-weapon:passive -->/);
+  assert.ok(section);
+  assert.match(section[1], /専用武器：冬暁のインジェミスコ/);
+  assert.match(section[1], /攻撃力\+18% \/ 命中\+10% \/ クリティカル耐性\+10%/);
+  assert.match(read(p), /7ターン目以降に発動した場合[^\n]+物理<span class="ratio">680%<\/span>×4回（倍率合計2720%）/);
+  const actual = files.filter(f => f.startsWith('pages/characters/') && f.endsWith('.html') && read(f).includes('<!-- dedicated-weapon:passive -->'));
+  assert.deepEqual(actual, [p]);
 });
 test('不正な時刻・終了日欠落・出典欠落・開始終了逆転でビルド停止', () => {
   for (const [patch, message] of [

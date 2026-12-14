@@ -139,7 +139,7 @@ function withMidAdSlot(skillListHtml, ads) {
  * JSが埋めていた箇所（roleMemo / characterMeta / skillList / notePanel）を
  * 生成時に埋めてある。
  */
-function characterPageHtml({ character, metaHtml, skillListHtml, description, ads, analytics, affiliation }) {
+function characterPageHtml({ character, metaHtml, skillListHtml, description, ads, analytics, affiliation, weaponPassive }) {
   const notePanel = character.noteUrl
     ? `    <section class="note-panel" id="notePanel">
       <strong>評価・運用メモはnoteへ</strong><br>
@@ -194,7 +194,13 @@ ${affiliation.count ? `<!-- arcana:jump --><p class="arcana-jump"><a href="#arca
   <main>
 ${notePanel}
     <section class="skill-list" id="skillList">${skillListHtml}</section>
-${affiliation.html}
+${weaponPassive ? `    <!-- dedicated-weapon:passive -->
+    <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
+      <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：${renderer.escapeHtml(weaponPassive.name)}</h2>
+      <p>専用パッシブ（LR Lv240で確認）：${renderer.escapeHtml(weaponPassive.effects)}</p>
+    </section>
+    <!-- /dedicated-weapon:passive -->
+` : ""}${affiliation.html}
 ${adRenderer.renderAdSlot(ads, "    ")}
   </main>
 
@@ -778,7 +784,14 @@ function buildCharacterPages({ baseData, newsData, terms, ads, analytics, arcana
 
     // ページのファイル名は既存ページと同じ pageSlug を使う。
     const slug = character.pageSlug || character.id;
+    const weaponSkill = character.showWeaponPassive === true
+      ? skills.find(skill => skill.weaponPassive && /^専用武器：.+。$/.test(skill.compareMemo || ""))
+      : null;
     const html = characterPageHtml({
+      weaponPassive: weaponSkill ? {
+        name: weaponSkill.compareMemo.slice("専用武器：".length, -1),
+        effects: weaponSkill.weaponPassive
+      } : null,
       character: { ...character, pageSlug: slug },
       metaHtml: renderer.renderMetaHtml(character, newsData, NOW),
       skillListHtml: withMidAdSlot(renderer.renderSkillList(skills, terms), ads),
