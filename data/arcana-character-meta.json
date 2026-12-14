@@ -792,6 +792,16 @@
       "origin": "canonical",
       "initialRarity": "SR",
       "releaseClass": "unknown"
+    },
+    "rustica_winter": {
+      "origin": "canonical",
+      "initialRarity": "SR",
+      "releaseClass": "unknown"
+    },
+    "monica_working_fairy": {
+      "origin": "canonical",
+      "initialRarity": "SR",
+      "releaseClass": "unknown"
     }
   }
 }

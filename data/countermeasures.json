@@ -63,6 +63,15 @@
   ],
   "records": [
     {
+      "skillId": "rustica_winter-s3",
+      "types": ["statusImmune"],
+      "timing": "バトル開始時",
+      "target": "自身",
+      "effect": "沈黙無効を付与（2ターン・解除不可）",
+      "statuses": ["沈黙"],
+      "evidence": ["沈黙無効を付与"]
+    },
+    {
       "skillId": "aa_rusted_sky-s3",
       "types": [
         "statusImmune"

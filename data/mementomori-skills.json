@@ -1,6 +1,6 @@
 {
   "schema": "mementomori_skill_compare_v1",
-  "updatedAt": "2026-11-30T16:30:00+09:00",
+  "updatedAt": "2026-12-14T17:30:00+09:00",
   "gachaStatusUpdatedAt": "2026-10-03",
   "notes": [
     "Skill effects are summarized for comparison and are not copied as full official text.",
@@ -4041,6 +4041,70 @@
         }
       ],
       "pickupCount": 1
+    },
+    {
+      "id": "rustica_winter",
+      "pageSlug": "rustica_winter",
+      "name": "[冬暁の渡り鳥]ルスティカ",
+      "reading": {
+        "name": "るすてぃか",
+        "title": "とうぎょうのわたりどり"
+      },
+      "catchcopy": "自己回復と耐久で戦い、7ターン目以降に物理攻撃が強くなる。",
+      "attribute": "翠",
+      "weaponType": "スナイパー",
+      "availability": "ピックアップ",
+      "roleMemo": "自己回復と耐久で戦い、7ターン目以降に物理攻撃が強くなる。",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "https://www.youtube.com/watch?v=NI27W2IwH7A",
+      "speed": 3087,
+      "pickupCount": 1,
+      "pickupHistory": [
+        {
+          "date": "2026-12-14",
+          "startTime": "17:30",
+          "endDate": "2027-01-06",
+          "endTime": "14:29",
+          "kind": "PU",
+          "round": 1,
+          "announced": true,
+          "startTimeSource": "ゲーム内ガチャ詳細「ピックアップガチャ」（2026-12-14確認、JST）",
+          "endTimeSource": "同ガチャのゲーム内開催期間（2026-12-14確認、JST）"
+        }
+      ]
+    },
+    {
+      "id": "monica_working_fairy",
+      "pageSlug": "monica_working_fairy",
+      "name": "[働く妖精]モニカ",
+      "reading": {
+        "name": "もにか",
+        "title": "はたらくようせい"
+      },
+      "catchcopy": "開幕のスピード強化と味方の回復を持ち、ギルドバトル・グランドバトルで攻撃が強くなる。初登場は灯影ガチャ。",
+      "attribute": "灯",
+      "weaponType": "スナイパー",
+      "availability": "灯影ガチャ",
+      "roleMemo": "開幕のスピード強化と味方の回復を持ち、ギルドバトル・グランドバトルで攻撃が強くなる。初登場は灯影ガチャ。",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "https://x.com/mementomori_boi/status/2132022798919057526",
+      "speed": 3038,
+      "pickupCount": 1,
+      "pickupHistory": [
+        {
+          "date": "2026-12-14",
+          "startTime": "17:30",
+          "endDate": "2027-01-28",
+          "endTime": "14:29",
+          "kind": "PU",
+          "round": 1,
+          "announced": true,
+          "startTimeSource": "ゲーム内ガチャ詳細「灯影ガチャ」（2026-12-14確認、JST）",
+          "endTimeSource": "同ガチャのゲーム内開催期間（2026-12-14確認、JST）"
+        }
+      ]
     }
   ],
   "skills": [
@@ -40202,6 +40266,624 @@
       "exclusiveIntegrated": [
         2
       ]
+    },
+    {
+      "id": "rustica_winter-s1",
+      "characterId": "rustica_winter",
+      "number": 1,
+      "name": "灰雪を纏う乙鳥",
+      "skillType": "アクティブ",
+      "category": "火力",
+      "majorCategory": "攻撃",
+      "subCategory": "",
+      "target": "自身 / 攻撃力が最も低い敵",
+      "multiplierText": "物理310%×4回 / 7ターン目以降620%×4回",
+      "duration": "",
+      "ct": 4,
+      "condition": "自身を回復した後、攻撃力が最も低い敵を4回攻撃する。7ターン目以降はこの自己回復が発動せず、物理ダメージが2倍になる。",
+      "exclusiveWeapon": "専用Lv1: クリティカル耐性率の増加量が30%になる。専用Lv2: クリティカル耐性率増加の対象が味方全体になる。専用Lv3: 物理攻撃の倍率が340%になる（7ターン目以降は680%×4回）。",
+      "compareMemo": "専用武器：冬暁のインジェミスコ。",
+      "weaponPassive": "攻撃力+18% / 命中+10% / クリティカル耐性+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "自身を回復した後、攻撃力が最も低い敵を4回攻撃する。7ターン目以降はこの自己回復が発動せず、物理ダメージが2倍になる。",
+      "steps": [
+        {
+          "text": "自身の攻撃力の15%分、自身のHPを回復"
+        },
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "クリティカル耐性率を20%増加"
+        }
+      ],
+      "flow": [
+        {
+          "when": "攻撃前",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "自身の攻撃力の15%分、自身のHPを回復",
+              "condition": "6ターン目までに発動した場合"
+            }
+          ],
+          "order": 1
+        },
+        {
+          "when": "攻撃時",
+          "mode": "sequence",
+          "target": "攻撃力が最も低い敵",
+          "effects": [
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理310%×4回",
+              "damageTotal": "base",
+              "exclusive": [
+                {
+                  "lv": 3,
+                  "kind": "change",
+                  "multiplier": "物理340%",
+                  "hits": 4
+                }
+              ]
+            },
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理620%×4回",
+              "condition": "7ターン目以降に発動した場合",
+              "damageTotal": "conditionMax"
+            }
+          ],
+          "order": 2
+        },
+        {
+          "when": "最後の攻撃後",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "クリティカル耐性率を20%増加",
+              "duration": "2ターン",
+              "note": "解除不可",
+              "exclusive": [
+                {
+                  "lv": 1,
+                  "kind": "change",
+                  "text": "クリティカル耐性率を30%増加"
+                }
+              ]
+            }
+          ],
+          "exclusiveTarget": [
+            {
+              "lv": 2,
+              "target": "味方全体"
+            }
+          ],
+          "order": 3
+        }
+      ],
+      "synergyNotes": [],
+      "exclusiveIntegrated": [
+        1,
+        2,
+        3
+      ],
+      "damage": {
+        "singleMultiplier": 310,
+        "hitCount": 4,
+        "baseTotal": 1240,
+        "conditionMaxTotal": 2480,
+        "conditionMaxNote": "7ターン目以降に発動した場合",
+        "powerType": "物理攻撃",
+        "exclusiveLv3Total": 1360,
+        "damageMemo": "専用Lv3は340%×4回、7ターン目以降は680%×4回（合計2720%）。"
+      }
+    },
+    {
+      "id": "rustica_winter-s2",
+      "characterId": "rustica_winter",
+      "number": 2,
+      "name": "真紅の露霜",
+      "skillType": "アクティブ",
+      "category": "火力",
+      "majorCategory": "攻撃",
+      "subCategory": "",
+      "target": "自身 / 攻撃力が最も低い敵",
+      "multiplierText": "物理380%×6回 / 条件付き570%×6回（7ターン目以降は2倍）",
+      "duration": "",
+      "ct": 4,
+      "condition": "自身を回復した後、攻撃力が最も低い敵を6回攻撃する。自身より攻撃力が低い敵には倍率が上がる。7ターン目以降はこの自己回復が発動せず、物理ダメージが2倍になる。",
+      "exclusiveWeapon": "",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / 命中+10% / クリティカル耐性+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "自身を回復した後、攻撃力が最も低い敵を6回攻撃する。自身より攻撃力が低い敵には倍率が上がる。7ターン目以降はこの自己回復が発動せず、物理ダメージが2倍になる。",
+      "steps": [
+        {
+          "text": "自身の攻撃力の15%分、自身のHPを回復"
+        },
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "自身のスキルクールタイムカウントが1減少"
+        }
+      ],
+      "flow": [
+        {
+          "when": "攻撃前",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "自身の攻撃力の15%分、自身のHPを回復",
+              "condition": "6ターン目までに発動した場合"
+            }
+          ],
+          "order": 1
+        },
+        {
+          "when": "攻撃時",
+          "mode": "sequence",
+          "target": "攻撃力が最も低い敵",
+          "effects": [
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理380%×6回",
+              "damageTotal": "base"
+            },
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理570%×6回",
+              "condition": "対象の攻撃力が自身より低い場合"
+            },
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理760%×6回",
+              "condition": "7ターン目以降に発動した場合、対象の攻撃力が自身以上の場合"
+            },
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理1140%×6回",
+              "condition": "7ターン目以降に発動した場合、かつ対象の攻撃力が自身より低い場合",
+              "damageTotal": "conditionMax"
+            }
+          ],
+          "order": 2
+        },
+        {
+          "when": "最後の攻撃後",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "自身のスキルクールタイムカウントが1減少",
+              "condition": "自身のHP割合が50%以上の場合"
+            }
+          ],
+          "order": 3
+        }
+      ],
+      "synergyNotes": [],
+      "damage": {
+        "singleMultiplier": 380,
+        "hitCount": 6,
+        "baseTotal": 2280,
+        "conditionMaxTotal": 6840,
+        "conditionMaxNote": "7ターン目以降で、対象の攻撃力が自身より低い場合。",
+        "powerType": "物理攻撃"
+      }
+    },
+    {
+      "id": "rustica_winter-s3",
+      "characterId": "rustica_winter",
+      "number": 3,
+      "name": "冬に巡りし願い",
+      "skillType": "パッシブ",
+      "category": "支援",
+      "majorCategory": "バフ",
+      "subCategory": "",
+      "target": "味方全体 / 自身",
+      "multiplierText": "",
+      "duration": "",
+      "condition": "アクティブスキルで回復を受けると、ターン終了まで味方全体の防御力を上げる。開幕には自身に沈黙無効を付与する。",
+      "exclusiveWeapon": "",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / 命中+10% / クリティカル耐性+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "アクティブスキルで回復を受けると、ターン終了まで味方全体の防御力を上げる。開幕には自身に沈黙無効を付与する。",
+      "steps": [
+        {
+          "text": "防御力を50%増加（自身のみ75%）"
+        },
+        {
+          "text": "沈黙無効を付与"
+        }
+      ],
+      "flow": [
+        {
+          "when": "自身がアクティブスキルで回復を受けたとき",
+          "mode": "sequence",
+          "target": "味方全体",
+          "effects": [
+            {
+              "text": "防御力を50%増加（自身のみ75%）",
+              "duration": "そのターンの終了まで",
+              "note": "解除不可"
+            }
+          ],
+          "order": 1
+        },
+        {
+          "when": "バトル開始時",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "沈黙無効を付与",
+              "duration": "2ターン",
+              "note": "解除不可"
+            }
+          ],
+          "order": 2
+        }
+      ],
+      "synergyNotes": []
+    },
+    {
+      "id": "rustica_winter-s4",
+      "characterId": "rustica_winter",
+      "number": 4,
+      "name": "冬暁に留まる渡り鳥",
+      "skillType": "パッシブ",
+      "category": "支援",
+      "majorCategory": "バフ",
+      "subCategory": "",
+      "target": "自身",
+      "multiplierText": "",
+      "duration": "",
+      "condition": "開幕に最大HP増加と被ダメージ減少。7ターン目の開始時に自身の攻撃力を上げる。",
+      "exclusiveWeapon": "",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / 命中+10% / クリティカル耐性+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "開幕に最大HP増加と被ダメージ減少。7ターン目の開始時に自身の攻撃力を上げる。",
+      "steps": [
+        {
+          "text": "最大HPを75%増加"
+        },
+        {
+          "text": "被ダメージを60%減少"
+        },
+        {
+          "text": "攻撃力を75%増加"
+        }
+      ],
+      "flow": [
+        {
+          "when": "バトル開始時",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "最大HPを75%増加",
+              "note": "解除不可"
+            },
+            {
+              "text": "被ダメージを60%減少",
+              "note": "解除不可"
+            }
+          ],
+          "order": 1
+        },
+        {
+          "when": "7ターン目のターン開始時",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "攻撃力を75%増加",
+              "note": "解除不可"
+            }
+          ],
+          "order": 2
+        }
+      ],
+      "synergyNotes": []
+    },
+    {
+      "id": "monica_working_fairy-s1",
+      "characterId": "monica_working_fairy",
+      "number": 1,
+      "name": "お掃除です！",
+      "skillType": "アクティブ",
+      "category": "火力",
+      "majorCategory": "攻撃",
+      "subCategory": "",
+      "target": "ランダムな敵3体",
+      "multiplierText": "物理460%×3体 / ギルドバトル・グランドバトル920%×3体",
+      "duration": "",
+      "ct": 4,
+      "condition": "ランダムな敵3体を物理攻撃する。ギルドバトル・グランドバトルでは倍率が上がる。",
+      "exclusiveWeapon": "専用Lv1: 対象がランダムな敵5体になる。専用Lv3: 1体あたり490%、ギルドバトル・グランドバトルでは980%になる。",
+      "compareMemo": "専用武器：お洗濯日和。",
+      "weaponPassive": "攻撃力+18% / クリティカル+10% / 弱体効果耐性+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "ランダムな敵3体を物理攻撃する。ギルドバトル・グランドバトルでは倍率が上がる。",
+      "steps": [
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "物理攻撃"
+        }
+      ],
+      "flow": [
+        {
+          "when": "攻撃時",
+          "mode": "sequence",
+          "target": "ランダムな敵3体",
+          "effects": [
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理460%",
+              "damageTotal": "base",
+              "exclusive": [
+                {
+                  "lv": 3,
+                  "kind": "change",
+                  "multiplier": "物理490%",
+                  "hits": 5
+                }
+              ]
+            },
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理920%",
+              "condition": "ギルドバトル・グランドバトルで発動した場合",
+              "damageTotal": "conditionMax",
+              "exclusive": [
+                {
+                  "lv": 3,
+                  "kind": "change",
+                  "text": "ギルドバトル・グランドバトルでは物理980%（5体合計4900%）"
+                }
+              ]
+            }
+          ],
+          "exclusiveTarget": [
+            {
+              "lv": 1,
+              "target": "ランダムな敵5体"
+            }
+          ],
+          "order": 1
+        }
+      ],
+      "synergyNotes": [],
+      "exclusiveIntegrated": [
+        1,
+        3
+      ],
+      "damage": {
+        "singleMultiplier": 460,
+        "hitCount": 3,
+        "baseTotal": 1380,
+        "conditionMaxTotal": 2760,
+        "conditionMaxNote": "ギルドバトル・グランドバトルで発動した場合",
+        "powerType": "物理攻撃",
+        "exclusiveLv1Total": 2300,
+        "exclusiveLv2Total": 2300,
+        "exclusiveLv3Total": 2450,
+        "damageMemo": "専用Lv3のギルドバトル・グランドバトルでは980%×5体、合計4900%。"
+      }
+    },
+    {
+      "id": "monica_working_fairy-s2",
+      "characterId": "monica_working_fairy",
+      "number": 2,
+      "name": "侍女の務め",
+      "skillType": "アクティブ",
+      "category": "火力",
+      "majorCategory": "攻撃",
+      "subCategory": "",
+      "target": "ランダムな敵 / HP割合が低い味方3体",
+      "multiplierText": "物理410%×6回 / ギルドバトル・グランドバトル820%×6回",
+      "duration": "",
+      "ct": 4,
+      "condition": "ランダムな敵を6回攻撃した後、HP割合が低い味方3体を回復する。ギルドバトル・グランドバトルでは攻撃倍率が上がる。",
+      "exclusiveWeapon": "",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / クリティカル+10% / 弱体効果耐性+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "ランダムな敵を6回攻撃した後、HP割合が低い味方3体を回復する。ギルドバトル・グランドバトルでは攻撃倍率が上がる。",
+      "steps": [
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "物理攻撃"
+        },
+        {
+          "text": "付与者の攻撃力の50%分、HPを回復"
+        }
+      ],
+      "flow": [
+        {
+          "when": "攻撃時",
+          "mode": "sequence",
+          "target": "ランダムな敵",
+          "effects": [
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理410%×6回",
+              "damageTotal": "base"
+            },
+            {
+              "text": "物理攻撃",
+              "multiplier": "物理820%×6回",
+              "condition": "ギルドバトル・グランドバトルで発動した場合",
+              "damageTotal": "conditionMax"
+            }
+          ],
+          "order": 1
+        },
+        {
+          "when": "攻撃後",
+          "mode": "sequence",
+          "target": "HP割合が低い味方3体",
+          "effects": [
+            {
+              "text": "付与者の攻撃力の50%分、HPを回復"
+            }
+          ],
+          "order": 2
+        }
+      ],
+      "synergyNotes": [],
+      "damage": {
+        "singleMultiplier": 410,
+        "hitCount": 6,
+        "baseTotal": 2460,
+        "conditionMaxTotal": 4920,
+        "conditionMaxNote": "ギルドバトル・グランドバトルで発動した場合",
+        "powerType": "物理攻撃"
+      }
+    },
+    {
+      "id": "monica_working_fairy-s3",
+      "characterId": "monica_working_fairy",
+      "number": 3,
+      "name": "働く妖精",
+      "skillType": "パッシブ",
+      "category": "支援",
+      "majorCategory": "バフ",
+      "subCategory": "",
+      "target": "自身",
+      "multiplierText": "",
+      "duration": "",
+      "condition": "開幕2ターン、自身のスピードと命中率を上げる。",
+      "exclusiveWeapon": "専用Lv2: ギルドバトル・グランドバトルでは効果の対象が、自身と自身に隣接する味方2体になる。",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / クリティカル+10% / 弱体効果耐性+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "開幕2ターン、自身のスピードと命中率を上げる。",
+      "steps": [
+        {
+          "text": "スピードを30%増加"
+        },
+        {
+          "text": "命中率を50%増加"
+        }
+      ],
+      "flow": [
+        {
+          "when": "バトル開始時",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "スピードを30%増加",
+              "duration": "2ターン",
+              "note": "解除不可"
+            },
+            {
+              "text": "命中率を50%増加",
+              "duration": "2ターン",
+              "note": "解除不可"
+            }
+          ],
+          "exclusiveTarget": [
+            {
+              "lv": 2,
+              "target": "ギルドバトル・グランドバトルでは自身と自身に隣接する味方2体"
+            }
+          ],
+          "order": 1
+        }
+      ],
+      "synergyNotes": [],
+      "exclusiveIntegrated": [
+        2
+      ]
+    },
+    {
+      "id": "monica_working_fairy-s4",
+      "characterId": "monica_working_fairy",
+      "number": 4,
+      "name": "侍女の心得",
+      "skillType": "パッシブ",
+      "category": "支援",
+      "majorCategory": "バフ",
+      "subCategory": "",
+      "target": "自身",
+      "multiplierText": "",
+      "duration": "",
+      "condition": "味方編成の属性が4種類以上なら、開幕に自身の最大HPと攻撃力を上げる。",
+      "exclusiveWeapon": "",
+      "compareMemo": "",
+      "weaponPassive": "攻撃力+18% / クリティカル+10% / 弱体効果耐性+10%",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "",
+      "plainSummary": "味方編成の属性が4種類以上なら、開幕に自身の最大HPと攻撃力を上げる。",
+      "steps": [
+        {
+          "text": "最大HPを40%増加"
+        },
+        {
+          "text": "攻撃力を50%増加"
+        }
+      ],
+      "flow": [
+        {
+          "when": "バトル開始時",
+          "mode": "sequence",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "最大HPを40%増加",
+              "note": "解除不可",
+              "condition": "味方編成内の属性が4種類以上の場合"
+            },
+            {
+              "text": "攻撃力を50%増加",
+              "note": "解除不可",
+              "condition": "味方編成内の属性が4種類以上の場合"
+            }
+          ],
+          "order": 1
+        }
+      ],
+      "synergyNotes": []
     }
   ],
   "tags": [

@@ -2,9 +2,9 @@
   "schema": "character-index/1",
   "note": "data/mementomori-skills.json の characters から自動生成。直接編集しないこと（scripts/build-character-pages.mjs が上書きする）。",
   "generatedFrom": "data/mementomori-skills.json",
-  "updatedAt": "2026-11-30T16:30:00+09:00",
-  "generatedAt": "2026-11-30T16:36:19.604+09:00",
-  "statusDate": "2026-11-30",
+  "updatedAt": "2026-12-14T17:30:00+09:00",
+  "generatedAt": "2026-12-14T17:47:46.733+09:00",
+  "statusDate": "2026-12-14",
   "characters": [
     {
       "id": "aa_dark",
@@ -991,6 +991,19 @@
       "availability": "PU・運命"
     },
     {
+      "id": "monica_working_fairy",
+      "pageSlug": "monica_working_fairy",
+      "name": "[働く妖精]モニカ",
+      "reading": {
+        "name": "もにか",
+        "title": "はたらくようせい"
+      },
+      "attribute": "灯",
+      "weaponType": "スナイパー",
+      "speed": 3038,
+      "availability": "灯影ガチャ"
+    },
+    {
       "id": "morgana",
       "pageSlug": "morgana",
       "name": "モルガナ",
@@ -1245,6 +1258,19 @@
       "weaponType": "ウォーリア",
       "speed": 3187,
       "availability": "星の導き"
+    },
+    {
+      "id": "rustica_winter",
+      "pageSlug": "rustica_winter",
+      "name": "[冬暁の渡り鳥]ルスティカ",
+      "reading": {
+        "name": "るすてぃか",
+        "title": "とうぎょうのわたりどり"
+      },
+      "attribute": "翠",
+      "weaponType": "スナイパー",
+      "speed": 3087,
+      "availability": "ピックアップ"
     },
     {
       "id": "sabrina",
