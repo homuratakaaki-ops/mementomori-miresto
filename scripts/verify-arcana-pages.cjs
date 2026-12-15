@@ -94,17 +94,15 @@ check("P04", () => {
   assert.ok(locations.slice(arcanaAt + 1, charactersAt).every(url => url.startsWith("https://memento.musoudc.com/pages/status/")), "間に入るのはガイドのみ");
   const hrefs = text => [...text.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(match => match[1]);
   const count = (text, href) => hrefs(text).filter(url => url === href).length;
-  // TOPはメインナビに1つ、できること欄のカードに1つ（計2つ）。
+  // TOPの攻略DBはメインナビの一部。重複カードを作らず、同じ公開URLへ直接遷移できること。
   const top = read("index.html");
-  const topNav = (top.match(/<nav class="actions" aria-label="メインナビ">[\s\S]*?<\/nav>/) || [""])[0];
-  const topContents = (top.match(/<section aria-labelledby="contents-title">[\s\S]*?<\/section>/) || [""])[0];
+  const topNav = (top.match(/<nav class="top-navigation" aria-label="メインナビ">[\s\S]*?<\/nav>/) || [""])[0];
   assert.equal(count(topNav, "./pages/arcana/index.html"), 1, "index.html メインナビ");
-  assert.equal(count(topContents, "./pages/arcana/index.html"), 1, "index.html できること");
-  assert.equal(count(top, "./pages/arcana/index.html"), 2, "index.html 合計");
+  assert.equal(count(top, "./pages/arcana/index.html"), 1, "index.html 合計");
   assert.equal(count(read("pages/characters/index.html"), "../arcana/index.html"), 1, "pages/characters/index.html");
   // 公開のお知らせ（2026-10-29-arcana-search）がちょうど1つ。改修のお知らせなど同じURLの項目は他にあってよい。
   assert.equal(JSON.parse(read("data/news.json")).items.filter(item => item.id === "2026-10-29-arcana-search" && item.url === "pages/arcana/index.html").length, 1);
-  return "公開状態：noindexなし・canonicalあり / sitemap・キャラ一覧・news 各1件 / TOPはメインナビ・できること各1件";
+  return "公開状態：noindexなし・canonicalあり / sitemap・キャラ一覧・news 各1件 / TOPは攻略DBのメインナビに1件";
 });
 check("P05", () => {
   // LR概要は数えず、各カードの段階詳細だけを数える。

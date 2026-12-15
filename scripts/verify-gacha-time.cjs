@@ -166,6 +166,8 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
       // 計測タグ（GA4）は開催判定と無関係で、比較元の旧ビルドが書き出さないので比較から外す
       .replace(/[ \t]*<!-- ga:head -->[\s\S]*?<!-- \/ga:head -->\n/g, '')
       .replace(/  <script src="\.\.\/\.\.\/js\/gacha-switch\.js\?v=[^"]+" defer><\/script>\n/g, '')
+      // TOPの開催中欄は旧ビルドに生成処理がない。この欄だけ別の境界テストで検証する。
+      .replace(/<!-- top-gacha:begin -->[\s\S]*?<!-- top-gacha:end -->/g, '')
       .replace(/ data-gacha-timeline="[^"]*"/g, '')
       .replace(/\?v=[a-f0-9]{8}/g, '')
       .replace(/    \.badge\[data-gacha-timeline\]\[hidden\] \{ display: none; \}\n\n/g, '');
@@ -219,6 +221,10 @@ test('テストデータの境界前後を実ビルドし一覧・詳細を共�
     const c = { ...character, pickupHistory: [{ ...entry, announced: true }] };
     assert.ok(read(indexPath).replace(/\r\n/g, '\n').includes(cards.renderCard(c, at).trim()));
     assert.ok(read(detailPath).includes(detail.renderMetaHtml(c, news, at)));
+    const top = read('index.html').match(/<!-- top-gacha:begin -->([\s\S]*?)<!-- top-gacha:end -->/)[1];
+    const row = [...top.matchAll(/<a class="gacha-row"[^>]*href="\.\/pages\/characters\/([^"]+)">([\s\S]*?)<\/a>/g)]
+      .find(match => match[1] === `${character.pageSlug}.html`);
+    assert.equal(Boolean(row && !/<span class="gacha-kind"[^>]* hidden>/.test(row[2])), gs.isOngoing(entry, at), `TOP ${at}`);
     snapshots.set(at, { index: read(indexPath), detail: read(detailPath) });
   }
   const before = files.map(hash);
