@@ -16961,7 +16961,7 @@
       "attribute": "紅",
       "pageSlug": "liebe",
       "availability": "星の導き",
-      "pickupCount": 2,
+      "pickupCount": 3,
       "pickupHistory": [
         {
           "date": "2025-09-30",
@@ -16973,6 +16973,15 @@
           "endDate": "2026-05-21",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-12-14",
+          "endDate": "2026-12-28",
+          "startTime": "17:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true
         }
       ]
     },
