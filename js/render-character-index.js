@@ -52,8 +52,13 @@
     return hasPage(character) ? `./${character.pageSlug}.html` : "#";
   }
 
+  function debut(c) {
+    return (c.pickupHistory || []).find(h => h.kind === "初回実装" || (h.kind === "PU" && h.round === 1))?.date || "";
+  }
+
   function filterCharacters(characters, activeAttribute) {
-    return characters.filter((character) => activeAttribute === "all" || character.attribute === activeAttribute);
+    return characters.filter((character) => activeAttribute === "all" || character.attribute === activeAttribute)
+      .sort((a, b) => debut(b).localeCompare(debut(a)));
   }
 
   function countText(filteredLength, totalLength) {
@@ -69,16 +74,17 @@
       return { text: next.text, cls: `badge ${statusClass(next)}` };
     });
     return `
-          <article class="card">
+          <article class="card" data-card-attribute="${character.attribute}">
             <div class="badge-row">
               <span class="badge">${character.attribute}</span>
               <span class="badge ${statusClass(status)}"${gachaStatus.timelineAttribute(timeline)}${timeline.length && !status.text ? " hidden" : ""}>${displayGachaStatus(status)}</span>
+              ${debut(character) ? `<time datetime="${debut(character)}">初登場 ${debut(character).replaceAll("-", ".")}</time>` : ""}
             </div>
             <div>
               <h2>${character.name}</h2>
               <p>${character.catchcopy || character.roleMemo}</p>
             </div>
-            <a class="button ${linked ? "primary" : "disabled"}" href="${hrefFor(character)}">${linked ? "詳細を見る" : "準備中"}</a>
+            <a class="button ${linked ? "primary" : "disabled"}" href="${hrefFor(character)}" aria-label="${character.name}の詳細">${linked ? "詳細を見る" : "準備中"}</a>
           </article>
         `;
   }
