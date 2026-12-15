@@ -40,6 +40,7 @@ const arcanaRenderer = require(join(ROOT, "js", "render-arcana.js"));
 const indexRenderer = require(join(ROOT, "js", "render-character-index.js"));
 const gachaStatus = require(join(ROOT, "js", "gacha-status.js"));
 const newsRenderer = require(join(ROOT, "js", "render-news.js"));
+const topContent = require("./top-content.cjs");
 const adRenderer = require(join(ROOT, "js", "render-ad-slot.js"));
 const analyticsRenderer = require(join(ROOT, "js", "render-analytics.js"));
 
@@ -868,7 +869,7 @@ function buildCharacterIndex({ baseData }) {
  * JSを無効にしても直近のお知らせが読める状態を保つ。
  * 選別と組み立ては js/render-news.js に集約してある（ブラウザ側と同じモジュール）。
  */
-function buildTopPage({ newsData }) {
+function buildTopPage({ newsData, baseData }) {
   const path = join(ROOT, "index.html");
   const html = readFileSync(path, "utf8");
   const items = newsRenderer.selectNews(newsData, undefined, NOW);
@@ -890,6 +891,10 @@ function buildTopPage({ newsData }) {
   // 本文を書き込んだ目印。ブラウザ側はこれを見て再描画しない。
   output = output.replace(/<body(?![^>]*\sdata-prerendered)([^>]*)>/, (match, attrs) => `<body${attrs} data-prerendered>`);
 
+  const gachaSlot = /<!-- top-gacha:begin -->[\s\S]*?<!-- top-gacha:end -->/;
+  if (!gachaSlot.test(output)) throw new Error("index.html: TOP ガチャ欄の目印が見つかりません");
+  output = output.replace(gachaSlot, () =>
+    `<!-- top-gacha:begin -->\n${topContent.renderGacha(baseData.characters || [], NOW)}\n<!-- top-gacha:end -->`);
   return { changed: writeIfChanged(path, output), total: items.length };
 }
 
@@ -948,7 +953,9 @@ function main() {
   const status = buildStatusGuides({ baseData, terms, ads, analytics, writeIfChanged });
   const index = buildIndexPage({ baseData });
   const charIndex = buildCharacterIndex({ baseData });
-  const topPage = buildTopPage({ newsData });
+  const topPage = buildTopPage({ newsData, baseData });
+  const topSearch = topContent.buildSearch(ROOT, readFileSync(join(ROOT, "index.html"), "utf8"));
+  writeIfChanged(join(DATA_DIR, "top-search-index.json"), `[\n${topSearch.map(row => "  " + JSON.stringify(row)).join(",\n")}\n]\n`);
   buildArcanaPages({ index: arcanaIndex, now: NOW, analytics, writeIfChanged });
   // 広告枠は全ページを書き終えた最後に差し込む（手書きページの目印もここで置き換える）。
   const ads2 = buildAds({ writeIfChanged });

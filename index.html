@@ -18,355 +18,7 @@
   <meta property="og:url" content="https://memento.musoudc.com/">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #172033;
-      --muted: #647086;
-      --line: #d9dfeb;
-      --paper: #fbfaf7;
-      --panel: #ffffff;
-      --navy: #0b2a57;
-      --gold: #b88932;
-      --warm: #fff7e8;
-      --shadow: 0 12px 30px rgba(28, 40, 68, 0.12);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: var(--paper);
-      color: var(--ink);
-      font-family: "Yu Gothic", "Hiragino Sans", "Meiryo", system-ui, sans-serif;
-      letter-spacing: 0;
-    }
-
-    a {
-      color: inherit;
-    }
-
-    .hero {
-      min-height: 82vh;
-      display: grid;
-      align-items: center;
-      padding: 34px clamp(16px, 5vw, 64px);
-      border-bottom: 1px solid var(--line);
-      background: linear-gradient(180deg, #fbfaf7 0%, #f5efe3 100%);
-    }
-
-    /* 左に見出し、右にミレスト。画像は width/height 属性で場所を先に取るのでCLSが出ない。 */
-    .hero-inner {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      align-items: center;
-      gap: clamp(20px, 4vw, 48px);
-    }
-
-    .hero-figure {
-      margin: 0;
-      display: grid;
-      justify-items: center;
-      gap: 10px;
-    }
-
-    .hero-figure img {
-      display: block;
-      width: clamp(400px, 30vw, 440px);
-      height: auto;
-    }
-
-    .hero-caption {
-      text-align: center;
-      line-height: 1.5;
-    }
-
-    .hero-caption b {
-      display: block;
-      color: var(--ink);
-      font-size: 17px;
-      letter-spacing: 0.08em;
-    }
-
-    .hero-caption span {
-      display: block;
-      color: var(--muted);
-      font-size: 13px;
-    }
-
-    .hero-inner,
-    main,
-    .footer-inner {
-      max-width: 1180px;
-      width: 100%;
-      margin: 0 auto;
-    }
-
-    .eyebrow {
-      margin: 0 0 10px;
-      color: var(--gold);
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    h1,
-    h2,
-    h3,
-    p {
-      margin-top: 0;
-    }
-
-    h1 {
-      max-width: 760px;
-      margin-bottom: 16px;
-      font-size: clamp(38px, 7vw, 76px);
-      line-height: 1.04;
-    }
-
-    .hero-copy {
-      max-width: 620px;
-      margin-bottom: 26px;
-      color: #48566d;
-      font-size: clamp(17px, 2vw, 22px);
-      line-height: 1.8;
-    }
-
-    .actions,
-    .nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .hero .actions {
-      max-width: min(760px, 100%);
-    }
-
-    .button {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-height: 44px;
-      padding: 10px 16px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #fff;
-      color: var(--ink);
-      text-decoration: none;
-      font-weight: 800;
-    }
-
-    .button.primary {
-      border-color: var(--navy);
-      background: var(--navy);
-      color: #fff;
-    }
-
-    .button.disabled {
-      color: var(--muted);
-      background: #f1f3f7;
-      pointer-events: none;
-    }
-
-    main {
-      padding: 42px clamp(14px, 4vw, 32px) 48px;
-    }
-
-    section + section {
-      margin-top: 42px;
-    }
-
-    .section-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: end;
-      gap: 16px;
-      margin-bottom: 16px;
-    }
-
-    .section-head p {
-      margin-bottom: 0;
-      color: var(--muted);
-    }
-
-    .feature-grid,
-    .character-grid,
-    .news-list {
-      display: grid;
-      gap: 14px;
-    }
-
-    .feature-grid,
-    .character-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-
-    .feature,
-    .character-card,
-    .news-item {
-      padding: 18px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--panel);
-      box-shadow: var(--shadow);
-    }
-
-    .feature {
-      display: grid;
-      gap: 8px;
-    }
-
-    /* 見出しの右に表情チップ。装飾なので、無くても文章の意味は変わらない。 */
-    .feature-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .feature-head h3 {
-      margin-bottom: 0;
-    }
-
-    .chip {
-      flex: none;
-      width: 72px;
-      height: 72px;
-    }
-
-    .section-head .chip {
-      width: 64px;
-      height: 64px;
-      margin: 0;
-    }
-
-    .section-head .title-with-chip {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .feature h3,
-    .character-card h3 {
-      margin-bottom: 6px;
-      font-size: 22px;
-    }
-
-    .feature p,
-    .character-card p {
-      color: var(--muted);
-      line-height: 1.7;
-    }
-
-    .character-card {
-      display: grid;
-      gap: 12px;
-      min-height: 100%;
-    }
-
-    .badge-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
-
-    .badge {
-      display: inline-flex;
-      align-items: center;
-      min-height: 28px;
-      padding: 4px 9px;
-      border-radius: 999px;
-      background: #edf1f8;
-      color: #3b4b65;
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .badge.pickup {
-      background: #fff0cc;
-      color: #805519;
-    }
-
-    .character-card .button {
-      align-self: end;
-      width: 100%;
-    }
-
-    .news-item {
-      display: grid;
-      grid-template-columns: auto auto minmax(0, 1fr);
-      align-items: center;
-      gap: 10px;
-    }
-
-    .news-date {
-      color: var(--muted);
-      font-size: 13px;
-      font-weight: 800;
-    }
-
-    .news-text {
-      min-width: 0;
-      line-height: 1.7;
-    }
-
-    .empty {
-      grid-column: 1 / -1;
-      padding: 22px;
-      border: 1px dashed #c4af82;
-      border-radius: 8px;
-      background: #fffdf7;
-      color: var(--muted);
-    }
-
-    footer {
-      padding: 24px clamp(14px, 4vw, 32px);
-      border-top: 1px solid var(--line);
-      background: #fff;
-      color: var(--muted);
-    }
-
-    .footer-inner {
-      display: flex;
-      justify-content: space-between;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    .footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px 14px;
-    }
-
-    .footer-links a {
-      color: var(--ink);
-      text-decoration: none;
-      font-weight: 700;
-    }
-
-    @media (max-width: 900px) {
-      .hero {
-        min-height: auto;
-      }
-
-      /* 縦に積む。ミレストは見出しの下に回す。 */
-      .hero-inner {
-        grid-template-columns: 1fr;
-      }
-
-      .hero-figure img {
-        width: clamp(240px, 56vw, 280px);
-      }
-
-      .feature-grid,
-      .character-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="./assets/miresto-top.css">
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -378,138 +30,43 @@
   <!-- /ga:head -->
 </head>
 <body data-prerendered>
-  <header class="hero">
-    <div class="hero-inner">
-      <div class="hero-text">
-        <p class="eyebrow">MEMENTOMORI FAN DATA ROOM</p>
-        <h1>ミレストのメメントモリ分析データ室</h1>
-        <p class="hero-copy">火力・シールド・行動阻害を数字で比べ、スキルの仕組みを順番どおりに読める非公式データ室です。使う・引くの判断はnoteの評価記事にまとめています。</p>
-        <nav class="actions" aria-label="メインナビ">
-          <a class="button primary" href="./pages/characters/index.html">キャラ一覧</a>
-          <a class="button" href="./party-builder.html">編成と比較</a>
-          <a class="button" href="./compare-prototype.html">スキル比較DB</a>
-          <a class="button" href="./pages/status/index.html">状態異常・特殊効果ガイド</a>
-          <a class="button" href="./pages/arcana/index.html">アルカナ検索</a>
-          <a class="button" href="./gacha-calc.html">ガチャ計算ツール</a>
-          <a class="button" href="./gacha-simulator.html">ガチャシミュレーター</a>
-          <a class="button" href="./evolution-calc.html">進化必要枚数ツール</a>
-          <a class="button" href="./dedicated-weapon-calc.html">魔水晶・専用武器ツール</a>
-          <a class="button" href="./speed-calc.html">スピード計算ツール</a>
-        </nav>
-      </div>
-      <figure class="hero-figure">
-        <picture>
-          <source media="(max-width: 600px)" type="image/webp" srcset="./assets/miresto/miresto-hero-640.webp">
-          <source type="image/webp" srcset="./assets/miresto/miresto-hero.webp">
-          <img src="./assets/miresto/miresto-hero.png" width="1200" height="1492"
-               alt="ミレスト（データと効率が大好きな魔女）"
-               loading="eager" fetchpriority="high" decoding="async">
-        </picture>
-        <figcaption class="hero-caption">
-          <b>ミレスト</b>
-          <span>数字で紐解く、魔女たちの真実。</span>
-        </figcaption>
-      </figure>
-    </div>
-  </header>
-
-  <main>
-    <section aria-labelledby="contents-title">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">CONTENTS</p>
-          <h2 id="contents-title">できること</h2>
-        </div>
-      </div>
-      <div class="feature-grid">
-        <article class="feature">
-          <div class="feature-head">
-            <h3>編成と比較</h3>
-            <picture>
-              <source type="image/webp" srcset="./assets/miresto/miresto-collecting-192.webp">
-              <img class="chip" src="./assets/miresto/miresto-collecting.png" width="72" height="72" alt="データ収集中" loading="lazy" decoding="async">
-            </picture>
-          </div>
-          <p>最大5枠のPTを仮組みして、候補キャラのスキルをキャラ詳細と同じ分解表示で見比べられます。属性の絞り込み・お気に入り・候補A/B比較・スピード順の目安を1画面で行き来できます。</p>
-          <a class="button" href="./party-builder.html">編成と比較へ</a>
-        </article>
-        <article class="feature">
-          <div class="feature-head">
-            <h3>スキル比較DB</h3>
-            <picture>
-              <source type="image/webp" srcset="./assets/miresto/miresto-analyzing-192.webp">
-              <img class="chip" src="./assets/miresto/miresto-analyzing.png" width="72" height="72" alt="分析中…" loading="lazy" decoding="async">
-            </picture>
-          </div>
-          <p>火力・シールド・行動阻害を横断比較。基本火力と条件MAX火力を分けて、誤解しにくい形で見られます。</p>
-          <a class="button primary" href="./compare-prototype.html">比較DBへ</a>
-        </article>
-        <article class="feature">
-          <div class="feature-head">
-            <h3>キャラ詳細</h3>
-            <picture>
-              <source type="image/webp" srcset="./assets/miresto/miresto-found-192.webp">
-              <img class="chip" src="./assets/miresto/miresto-found.png" width="72" height="72" alt="データ発見！" loading="lazy" decoding="async">
-            </picture>
-          </div>
-          <p>全キャラのスキルを「ひとことで」「いつ・誰に・何が起きる？」「かみ合わせ」の3段で分解。数値と条件はゲーム内の説明文と照合済み。専用武器の変化も同じ画面で確認できます</p>
-          <a class="button" href="./pages/characters/index.html">キャラ一覧へ</a>
-        </article>
-        <article class="feature">
-          <div class="feature-head">
-            <h3>状態異常・特殊効果ガイド</h3>
-            <picture>
-              <source type="image/webp" srcset="./assets/miresto/miresto-hmm-192.webp">
-              <img class="chip" src="./assets/miresto/miresto-hmm.png" width="72" height="72" alt="うーん、どういう仕組み…？" loading="lazy" decoding="async">
-            </picture>
-          </div>
-          <p>毒やカウンタなど、スキル説明だけでは分かりにくい効果の仕組みを、効果そのものの側からまとめています。発動のタイミング・重ねたときの扱い・どのキャラが使うのかを確認できます。</p>
-          <a class="button" href="./pages/status/index.html">状態異常・特殊効果ガイドへ</a>
-        </article>
-        <article class="feature">
-          <div class="feature-head">
-            <h3>アルカナ検索</h3>
-            <picture>
-              <source type="image/webp" srcset="./assets/miresto/miresto-break-192.webp">
-              <img class="chip" src="./assets/miresto/miresto-break.png" width="72" height="72" alt="ひと息つきながら探せる" loading="lazy" decoding="async">
-            </picture>
-          </div>
-          <p>欲しい効果と対象から、アルカナ101件を絞り込めます。構成キャラのガチャ開催状況と前回終了からの日数も並べて表示し、各キャラページの所属アルカナからも開けます。</p>
-          <a class="button" href="./pages/arcana/index.html">アルカナ検索へ</a>
-        </article>
-        <article class="feature">
-          <div class="feature-head">
-            <h3>進化必要枚数</h3>
-            <picture>
-              <source type="image/webp" srcset="./assets/miresto/miresto-plan-192.webp">
-              <img class="chip" src="./assets/miresto/miresto-plan.png" width="72" height="72" alt="育成計画大事！" loading="lazy" decoding="async">
-            </picture>
-          </div>
-          <p>SRから目標レアリティまでに必要な同名キャラと同属性素材を分けて確認できます。</p>
-          <a class="button" href="./evolution-calc.html">進化ツールへ</a>
-        </article>
-      </div>
-    </section>
-
-    <!--
-      ニュース欄の本文は scripts/build-character-pages.mjs が公開前に書き込む。
-      JSを無効にしても読める状態を保つため、ここは空のまま置いておく。
-      hidden は生成時に外れる（ニュースが0件のときだけ hidden のまま残る）。
-    -->
-    <section aria-labelledby="news-title" id="newsSection">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow">NEWS</p>
-          <div class="title-with-chip">
-            <h2 id="news-title">ニュース</h2>
-            <picture>
-              <source type="image/webp" srcset="./assets/miresto/miresto-efficient-192.webp">
-              <img class="chip" src="./assets/miresto/miresto-efficient.png" width="64" height="64" alt="よし、効率最高！" loading="lazy" decoding="async">
-            </picture>
-          </div>
-        </div>
-      </div>
-      <div class="news-list" id="newsList">
+<header class="hero">
+ <div class="hero-inner">
+  <div class="brand"><div><h1>ミレストの<br>メメントモリ<span class="mobile-break"></span>分析データ室</h1><p>キャラの性能・編成・育成を数字で調べる非公式攻略サイト</p></div><img src="./assets/miresto/miresto-icon-180.png" alt="ミレスト" width="180" height="180"></div>
+  <form class="search" id="searchForm" role="search" hidden><label for="query">攻略情報を検索</label><input id="query" type="search" placeholder="キャラ名・効果・ツール名" autocomplete="off"><button type="submit">検索</button></form>
+  <div class="suggestions" aria-label="検索例" hidden><button type="button" data-query="ルスティカ">ルスティカ</button><button type="button" data-query="カウンタ">カウンタ</button><button type="button" data-query="CT">CT</button></div>
+  <p class="search-help" id="searchHelp" role="status">サイト内検索は利用できません。 <a href="./pages/characters/index.html">キャラ一覧</a><a href="./pages/guide/">総合案内所</a></p>
+  <section class="results" id="results" hidden aria-label="検索結果"><div class="result-head"><strong id="resultCount" aria-live="polite"></strong><button id="closeResults" type="button">閉じる</button></div><div class="result-list" id="resultList"></div></section>
+ </div>
+</header>
+<main><div class="layout"><div class="primary"><nav class="top-navigation" aria-label="メインナビ">
+ <section class="panel"><header class="section-head"><h2>攻略データベース</h2></header><div class="tiles db-grid"><a class="tile db" href="./pages/characters/index.html"><span class="tile-mark" aria-hidden="true">人</span><span class="tile-copy"><strong>キャラ一覧</strong><small>属性・スキル・育成</small></span></a><a class="tile db" href="./compare-prototype.html"><span class="tile-mark" aria-hidden="true">比</span><span class="tile-copy"><strong>スキル比較DB</strong><small>火力・シールド・妨害</small></span></a><a class="tile db" href="./pages/status/index.html"><span class="tile-mark" aria-hidden="true">効</span><span class="tile-copy"><strong>状態異常・特殊効果</strong><small>効果の仕組み・対策</small></span></a><a class="tile db" href="./party-builder.html"><span class="tile-mark" aria-hidden="true">組</span><span class="tile-copy"><strong>編成と比較</strong><small>パーティーを仮組み</small></span></a><a class="tile db" href="./pages/arcana/index.html"><span class="tile-mark" aria-hidden="true">絆</span><span class="tile-copy"><strong>アルカナ検索</strong><small>効果・構成キャラ</small></span></a><a class="tile db guide" href="./pages/guide/"><span class="tile-mark" aria-hidden="true">案</span><span class="tile-copy"><strong>総合案内所</strong><small>目的別に探す</small></span></a></div></section>
+ <section class="panel"><header class="section-head"><h2>計算ツール</h2></header><div class="tiles"><a class="tile tool" href="./gacha-calc.html"><span class="tile-mark" aria-hidden="true">計</span><span class="tile-copy"><strong>ガチャ計算</strong><small>必要ダイヤ・引き数</small></span></a><a class="tile tool" href="./gacha-simulator.html"><span class="tile-mark" aria-hidden="true">抽</span><span class="tile-copy"><strong>ガチャシミュレーター</strong><small>抽選のばらつき</small></span></a><a class="tile tool" href="./speed-calc.html"><span class="tile-mark" aria-hidden="true">速</span><span class="tile-copy"><strong>スピード計算</strong><small>行動順の目安</small></span></a><a class="tile tool" href="./evolution-calc.html"><span class="tile-mark" aria-hidden="true">進</span><span class="tile-copy"><strong>進化必要枚数</strong><small>同名・素材キャラ</small></span></a><a class="tile tool" href="./dedicated-weapon-calc.html"><span class="tile-mark" aria-hidden="true">武</span><span class="tile-copy"><strong>魔水晶・専用武器</strong><small>育成に必要な素材</small></span></a></div></section>
+ </nav><section class="panel"><header class="section-head"><h2>おすすめガイド・ツール</h2><a class="section-link" href="./pages/guide/">総合案内所</a></header><div class="guide-links"><a class="simple-link" href="./pages/status/counter.html"><span><strong>カウンタ・カウンタ変更</strong><small>反撃の仕組み</small></span><span class="pill">ガイド</span></a><a class="simple-link" href="./pages/status/cooldown-reduction.html"><span><strong>スキルクールタイム減少</strong><small>CT減少とCT0化</small></span><span class="pill">ガイド</span></a><a class="simple-link" href="./speed-calc.html"><span><strong>スピード計算</strong><small>編成の行動順</small></span><span class="pill">ツール</span></a></div></section>
+</div><aside class="side">
+ <section class="panel" id="gacha"><header class="section-head"><h2>開催中のガチャ</h2><a class="section-link" href="./pages/characters/index.html">キャラ一覧</a></header><!-- top-gacha:begin -->
+<div class="gacha-list" data-gacha-group="regular"><a class="gacha-row" href="./pages/characters/liebe.html"><span class="attr" style="--attr:#a83b4a">紅</span><span class="gacha-name">リーベ</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-28T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">復刻中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-28T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/28 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/rustica_winter.html"><span class="attr" style="--attr:#276b56">翠</span><span class="gacha-name">[冬暁の渡り鳥]ルスティカ</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-06T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">PU中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-06T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">1/6 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/monica_working_fairy.html"><span class="attr" style="--attr:#52627d">灯</span><span class="gacha-name">[働く妖精]モニカ</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-28T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">PU中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-28T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">1/28 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/merlyn_winter.html"><span class="attr" style="--attr:#3d65a0">藍</span><span class="gacha-name">[深き森の賢者]マーリン</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">復刻中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/stella_holy_dark_star.html"><span class="attr" style="--attr:#276b56">翠</span><span class="gacha-name">[聖なる漆黒の輝く星]ステラ</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">復刻中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/tilly_winter.html"><span class="attr" style="--attr:#a83b4a">紅</span><span class="gacha-name">[冬麗の渡り鳥]ティリー</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-25T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">PU中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-25T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/25 14:29まで</span></span></a></div>
+<details class="gacha-details" data-gacha-group="guidance"><summary>星の導き開催中（<span id="guidanceCount">8</span>キャラ）</summary><div class="gacha-list"><a class="gacha-row" href="./pages/characters/tropon_holy_night.html"><span class="attr" style="--attr:#3d65a0">藍</span><span class="gacha-name">[聖夜の祈り]トロポン</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/potpourri.html"><span class="attr" style="--attr:#795710">黄</span><span class="gacha-name">ポプリ</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/serruria.html"><span class="attr" style="--attr:#3d65a0">藍</span><span class="gacha-name">セルリア</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/meria.html"><span class="attr" style="--attr:#356280">天</span><span class="gacha-name">メリア</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/kaguya.html"><span class="attr" style="--attr:#765a9c">冥</span><span class="gacha-name">カグヤ</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/amour_holy_night.html"><span class="attr" style="--attr:#795710">黄</span><span class="gacha-name">[聖夜の贈り物]アモール</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/lucile.html"><span class="attr" style="--attr:#a83b4a">紅</span><span class="gacha-name">ルシール</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a>
+<a class="gacha-row" href="./pages/characters/mira.html"><span class="attr" style="--attr:#276b56">翠</span><span class="gacha-name">ミラ</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">12/21 14:29まで</span></span></a></div></details>
+<p class="gacha-empty">現在開催中の対象ガチャはありません。</p>
+<!-- top-gacha:end --></section>
+ <section class="panel" aria-labelledby="news-title" id="newsSection"><header class="section-head"><h2 id="news-title">最新のお知らせ</h2></header><div class="news-list" id="newsList">
+          <article class="news-item">
+            <time class="news-date" datetime="2026-12-15">2026/12/15</time>
+            <span class="badge pickup">サイト更新</span>
+            <span class="news-text">トップページをリニューアル。キャラ名・効果名・ツール名などから検索できるようにし、攻略データベース・計算ツール・開催中のガチャを見やすく整理しました。</span>
+          </article>
           <article class="news-item">
             <time class="news-date" datetime="2026-12-15">2026/12/15</time>
             <span class="badge pickup">サイト更新</span>
@@ -530,33 +87,22 @@
             <span class="badge pickup">サイト更新</span>
             <span class="news-text"><a href="pages/arcana/index.html?character=merlyn_winter&amp;open=A084&amp;scope=named">［深き森の賢者］マーリンと［聖なる漆黒の輝く星］ステラの復刻開催期間を反映。どちらも12/7 14:30〜12/21 14:29。</a></span>
           </article>
-          <article class="news-item">
-            <time class="news-date" datetime="2026-12-05">2026/12/5</time>
-            <span class="badge pickup">復刻</span>
-            <span class="news-text"><a href="pages/characters/stella_holy_dark_star.html">[聖なる漆黒の輝く星]ステラの復刻予告。12/7 14:30開始予定。ピックアップガチャ・期間限定運命キャラリスト追加・魔女の贈り物。</a></span>
-          </article>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="footer-inner">
-      <span>ミレストのメメントモリ分析データ室 / 非公式ファンサイト</span>
-      <nav class="footer-links" aria-label="固定ページ">
-        <a href="/pages/guide/">このサイトでできること</a>
+      </div></section>
+</aside></div></main>
+<footer><p>ミレストのメメントモリ分析データ室 / 非公式ファンサイト</p><nav class="footer-links" aria-label="固定ページ">
+        <a href="/pages/guide/">総合案内所</a>
         <a href="./privacy.html">プライバシーポリシー</a>
         <a href="./disclaimer.html">免責事項</a>
         <a href="./about.html">このサイトについて</a>
         <a href="./contact.html">お問い合わせ</a>
         <a href="https://x.com/Ak93iOQrxZ69806">X: @Ak93iOQrxZ69806</a>
-      </nav>
-    </div>
-  </footer>
-
+      </nav></footer>
+  <script defer src="./js/search-normalize.js"></script>
+  <script defer src="./js/top-search.js"></script>
+  <script defer src="./js/gacha-switch.js"></script>
+  <script defer src="./js/top-gacha.js"></script>
   <script src="./js/render-news.js"></script>
   <script>
-    // PU中キャラの一覧欄は未実装（復活させるときは開催状況の判定を js/gacha-status.js から取る）。
-
     // 描画の組み立ては js/render-news.js に集約してある（二重管理の禁止）。
     function renderNews(newsData) {
       const renderer = window.MirestoRenderNews;
