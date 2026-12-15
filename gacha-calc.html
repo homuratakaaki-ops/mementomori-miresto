@@ -18,239 +18,62 @@
   <meta name="twitter:card" content="summary_large_image">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500&display=swap');:root{
+ --ink:#162238;--navy:#112d50;--muted:#596a7f;--gold:#c89e4d;--line:#dbe2ed;--paper:#f6f7fa;--white:#fff;
+ --gold-dim:#dce3ec;--gold-bg:#f7f1e4;--text-dim:#52657e;--text-dark:#5c6c80;--green:#1b7645;--green-bg:#eaf6ee;--green-border:#c5e5d0;--border:#dbe2ed;
+ font:16px/1.5 "Noto Sans CJK JP","Yu Gothic",Meiryo,system-ui,sans-serif;color:var(--ink);background:var(--paper);
+}
+*{box-sizing:border-box}body{margin:0}h1,h2,h3,p{margin:0}button,input,select{font:inherit}button,summary{cursor:pointer}a{color:var(--navy);text-underline-offset:3px}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #af8534;outline-offset:2px}button:disabled{opacity:.65;cursor:default}
+.hero{background:linear-gradient(120deg,#0c2545,#1d4167);border-bottom:3px solid var(--gold);color:#fff;padding:14px 18px 20px}
+.hero-inner{max-width:1040px;margin:auto}.hero nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}.hero nav a{color:#e3ebf5;font-size:.82rem;display:inline-flex;align-items:center;min-height:44px}.hero .prototype{border:1px solid #ffffff55;border-radius:6px;padding:3px 8px;color:#e7d4a8;font-size:.76rem;white-space:nowrap}
+.brand{display:flex;align-items:center;gap:14px}.brand img{width:56px;height:56px;object-fit:contain;border-radius:12px;background:#ffffff10;border:1px solid #ffffff25}.brand h1{font-size:clamp(1.35rem,4vw,2rem);line-height:1.3;letter-spacing:-.03em}.brand p{font-size:.84rem;color:#dce6f1;margin-top:4px}
+main{max-width:1080px;padding:18px 20px 30px;margin:auto}.workspace{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}.input-stack{display:grid;gap:12px;min-width:0}.card,.settings{background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px;box-shadow:0 3px 14px #233b5b0a;min-width:0}.section-title{display:flex;align-items:center;gap:8px;font-size:1rem;font-weight:800;margin:0 0 11px;color:var(--navy);line-height:1.4}.section-title:before{content:"";width:4px;height:18px;border-radius:2px;background:var(--gold);flex:none}
+.field-label{font-size:.85rem;font-weight:700;color:#344962;display:block;margin-bottom:5px}.field-note{font-size:.77rem;line-height:1.5;color:var(--muted);margin:4px 0 6px}.field-group{margin-bottom:12px;min-width:0}.field-group:last-child{margin-bottom:0}.btn-group,.rank-grid,.gacha-mode-group{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+button.btn-toggle,button.btn-gacha-mode{min-height:45px;border:1px solid #ccd7e5;border-radius:8px;background:#f6f8fb;color:#344962;text-align:center;font-size:.87rem;font-weight:700;padding:7px 5px;min-width:0}
+button.active{background:#e9f0f9;color:#143d6b;border:2px solid #315d8e;box-shadow:0 0 0 1px #315d8e10}button.active:before{content:"✓ ";font-weight:900}.btn-gacha-mode.active:before{content:none}.btn-gacha-mode.active .btn-gacha-mode-name:before{content:"✓ "}.btn-gacha-mode-name{font-size:.85rem;font-weight:800}.btn-gacha-mode-cost{font-size:.71rem;color:#516378;margin-top:2px;font-weight:500}.btn-gacha-mode{line-height:1.35}
+.rank-grid{grid-template-columns:minmax(0,1fr) 22px minmax(0,1fr);align-items:end;gap:5px;margin-top:10px}.rank-arrow{color:#8995a5;font-size:1.25rem;text-align:center;align-self:end;line-height:46px}.rank-field{min-width:0}
+select,input[type=number]{border:1px solid #c5d0df;border-radius:8px;color:var(--ink);background:#fff;font-weight:700;min-height:46px;padding:6px 9px;width:100%;min-width:0;font-size:16px}select{cursor:pointer}input[type=number]{text-align:center;font-variant-numeric:tabular-nums;appearance:textfield}input[type=number]::-webkit-inner-spin-button,input[type=number]::-webkit-outer-spin-button{appearance:none}
+.extra-copies-row{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:12px}.extra-copies-label{font-size:.85rem;font-weight:700;min-width:0}.num-input-row{display:flex;align-items:center;gap:6px;min-width:0}.extra-copies-row .num-input-row{width:154px;max-width:55%}.btn-num{flex:0 0 44px;height:44px;border:1px solid #c8d3df;border-radius:8px;background:#f1f5fa;color:var(--navy);font-size:20px;font-weight:700;line-height:1;padding:0}.num-input-row input{flex:1;min-width:0;padding:4px}.owned-summary{font-size:.74rem;color:var(--muted);text-align:right;margin-top:5px;min-height:1.15em}.eligibility{color:var(--muted);font-size:.74rem;margin-top:8px}
+.settings{padding:0;overflow:hidden}.settings summary{list-style:none;min-height:54px;display:flex;align-items:center;gap:10px;padding:11px 14px}.settings summary::-webkit-details-marker{display:none}.settings summary:after{content:"⌄";font-size:1.3rem;font-weight:700;color:var(--navy);margin-left:auto;align-self:center}.settings[open] summary:after{transform:rotate(180deg)}.settings-label{font-weight:800;font-size:.92rem;color:var(--navy);flex:none}.settings-summary{font-size:.76rem;color:var(--muted);overflow-wrap:anywhere}.settings[open] summary{border-bottom:1px solid var(--line)}.settings .card{border:0;padding:14px;box-shadow:none;background:transparent}.settings .section-title{font-size:.88rem;margin-bottom:10px}.input-grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:14px}.input-col{min-width:0}.input-col-title{font-size:.83rem;color:var(--navy);background:#edf2f8;padding:5px 7px;margin-bottom:8px;border-radius:5px;font-weight:800}.btn-quick-row{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}.btn-quick{min-height:44px;padding:4px 10px;background:#f4f6f9;border:1px solid #d0dae7;border-radius:7px;color:#294b70;font-weight:700;font-size:.83rem;flex:1;white-space:nowrap}
+.results-panel{background:#fff;border:1px solid #cdd9e8;border-radius:13px;overflow:hidden;box-shadow:0 4px 18px #233b5b12;min-width:0}.copy-hero{background:linear-gradient(125deg,#102d50,#1c4269);color:white;padding:16px 17px 15px}.copy-eyebrow{font-size:.79rem;color:#d4e1f0;font-weight:700}.copy-main{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:end}.copy-number{font-size:clamp(2rem,7vw,2.65rem);font-weight:800;line-height:1.2;color:#f2d38e;font-variant-numeric:tabular-nums;letter-spacing:-.035em}.copy-number small{font-size:1rem;color:#f0e3c6;margin-left:3px;letter-spacing:0}.copy-context{font-size:.8rem;color:#e1e8f3;text-align:right;line-height:1.5}.progress{height:6px;background:#ffffff28;border-radius:5px;overflow:hidden;margin:10px 0 5px}.progress-fill{height:100%;border-radius:5px;background:#e7c16f}.copy-note{font-size:.74rem;color:#dbe5f2;line-height:1.5;margin-top:6px}.badge-complete{font-weight:800;color:#dcf5df;font-size:1.12rem;margin:5px 0}
+#step3ResultArea>.card{padding:15px 16px 16px;border:0;border-radius:0;box-shadow:none;background:white}.diamond-block,.diamond-block-red{padding:11px 12px;border:1px solid #cbdbea;background:#edf4fc;border-radius:9px;margin-bottom:8px}.diamond-block-red{background:#f8f5ed;border-color:#e4d9bd}.diamond-label,.diamond-label-red{font-weight:800;font-size:.83rem;color:#245584;margin-bottom:7px}.diamond-label-red{color:#76551b}.result-row{display:grid;grid-template-columns:minmax(0,1fr) 1px minmax(0,1.65fr);gap:8px;align-items:center;margin:0!important}.result-divider{height:37px;background:#c6d4e5}.result-item{min-width:0;text-align:left}.result-label{font-size:.73rem;color:var(--muted);line-height:1.3;margin-bottom:3px}.result-num{font-size:clamp(1.33rem,4.9vw,1.88rem);line-height:1.2;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:#174b82!important;white-space:nowrap}.diamond-block-red .result-num{color:#785615!important}.result-unit{font-size:.72rem;letter-spacing:0;margin-left:3px}.result-note{font-size:.76rem;color:var(--muted);margin-top:6px;line-height:1.55}
+.shortfall-box{border:1px solid #d5deeb;background:#f8fafc;border-radius:8px;padding:10px;margin-top:10px}.shortfall-row{display:flex;gap:6px;justify-content:space-between;text-align:center}.shortfall-item{flex:1;min-width:0}.shortfall-label{font-size:.78rem;color:var(--muted)}.shortfall-val{font-size:1.03rem;font-weight:800;color:#a34b2c!important;overflow-wrap:anywhere}.shortfall-val[style*="var(--green)"]{color:var(--green)!important}.footer-note{font-size:.75rem;color:var(--muted);line-height:1.65;text-align:left}.share-row{display:flex;gap:7px;margin-top:12px}.btn-share{flex:1;min-height:44px;padding:6px 5px;border:1px solid #cbd6e4;background:white;color:#28496f;border-radius:7px;font-weight:700;font-size:.8rem}.btn-share:hover{background:#eff4fa}.btn-share.copied{color:var(--green)}
+.cmp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.cmp-card{border:1px solid #d5dfeb;background:#f6f8fb;min-width:0;border-radius:8px;padding:8px 5px;text-align:center}.cmp-card.hi-exp,.cmp-card.hi-ceil,.cmp-card.hi-both{border:2px solid #a98943;padding:7px 4px;background:#fdf8ec}.cmp-card-title{font-size:.82rem;font-weight:800;color:#274765;margin-bottom:4px;line-height:1.45}.cmp-val-exp,.cmp-val-ceil{font-size:clamp(.88rem,2.6vw,1.05rem);font-variant-numeric:tabular-nums;font-weight:800;color:#174b82;letter-spacing:-.03em;line-height:1.55;overflow-wrap:anywhere}.cmp-val-ceil{color:#785615}.cmp-badge{display:inline-block;background:#e5d4a4;border-radius:4px;padding:3px 4px;color:#5c4515;font-size:.66rem;font-weight:800}.cmp-detail,.cmp-breakdown{font-size:.73rem;line-height:1.6;color:var(--muted);margin-top:5px}.cmp-breakdown{border:1px solid var(--line);background:#f7f9fb;border-radius:8px;padding:10px;overflow-wrap:anywhere}.cmp-breakdown strong[style*="#a0b4f0"],.footer-note span[style*="#a0b4f0"]{color:#174b82!important}.cmp-breakdown strong[style*="#d09090"],.footer-note span[style*="#d09090"]{color:#785615!important}.note-panel{margin-top:16px;border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px 14px}.note-panel summary{font-size:.85rem;font-weight:700;color:var(--navy);min-height:44px;display:flex;align-items:center}.note-panel summary:after{content:"⌄";margin-left:auto}.note-panel p{font-size:.79rem;color:var(--muted);margin:0 0 6px}.note-panel a{font-size:.82rem;display:inline-flex;align-items:center;min-height:44px}.site-footer{margin-top:24px;padding:14px 16px;background:#edf1f6;border-top:1px solid var(--line);text-align:center;color:#526378;font-size:.78rem}.site-footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px}.site-footer a{min-height:44px;display:inline-flex;align-items:center}
+@media(min-width:800px){.results-panel{position:sticky;top:16px}.hero{padding-top:16px;padding-bottom:22px}.brand img{width:64px;height:64px}}
+@media(max-width:799px){main{padding:12px 12px 24px}.hero{padding:8px 14px 13px}.hero nav{margin-bottom:1px}.brand img{width:44px;height:44px}.brand{gap:10px}.brand p{font-size:.73rem}.workspace{grid-template-columns:minmax(0,1fr);gap:12px}.card{padding:12px}.input-stack{gap:10px}.copy-hero{padding:12px 14px}.settings summary{padding:8px 11px}.settings-label{font-size:.85rem}.settings-summary{font-size:.73rem}.gacha-mode-group{gap:6px}.btn-gacha-mode-name{font-size:.83rem}.btn-gacha-mode-cost{font-size:.69rem}.input-grid-2{grid-template-columns:minmax(0,1fr)}.input-col{padding-bottom:9px;border-bottom:1px solid var(--line)}.input-col:last-child{border-bottom:0;padding-bottom:0}.extra-copies-row{margin-top:9px}.result-num{font-size:clamp(1.22rem,5.3vw,1.75rem)}.section-title{font-size:.95rem;margin-bottom:8px}.field-group{margin-bottom:9px}#step3ResultArea>.card{padding:12px}.share-row{margin-top:9px}.cmp-val-exp,.cmp-val-ceil{font-size:clamp(.78rem,3.4vw,.98rem)}}
+@media(max-width:360px){.extra-copies-row .num-input-row{width:145px}.rank-grid{gap:4px}.settings summary{gap:8px}.settings-summary{font-size:.69rem}.result-row{gap:5px}.result-num{font-size:1.19rem}.result-unit{font-size:.65rem}.cmp-card{padding:7px 3px}}
+/* Comparison: three strategies read as rows; each amount is directly labeled. */
+.cmp-grid{grid-template-columns:minmax(0,1fr);gap:7px}
+.cmp-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3px 10px;padding:9px 11px;text-align:left;align-items:center}
+.cmp-card.hi-exp,.cmp-card.hi-ceil,.cmp-card.hi-both{padding:8px 10px}
+.cmp-card-title{grid-column:1;grid-row:1;font-size:.87rem;margin:0}
+.cmp-card-title br{display:none}
+.cmp-card>div:has(.cmp-badge){grid-column:2;grid-row:1;text-align:right}
+.cmp-val-exp,.cmp-val-ceil{font-size:1.06rem;grid-row:2;letter-spacing:0}
+.cmp-val-exp{grid-column:1}.cmp-val-ceil{grid-column:2}
+.cmp-val-exp::before,.cmp-val-ceil::before{display:block;font-size:.71rem;color:var(--muted);font-weight:700;letter-spacing:0;line-height:1.35}
+.cmp-val-exp::before{content:"平均（必要ダイヤ）"}.cmp-val-ceil::before{content:"天井（必要ダイヤ）"}
+.cmp-detail{grid-column:1/-1;line-height:1.4;margin-top:3px;font-size:.73rem}
+.cmp-detail br{display:none}.cmp-detail br:after{content:" / "}
+.cmp-detail{white-space:normal}
+.cmp-card[style*="opacity"]{opacity:1!important}
+.cmp-card[style*="opacity"]>div:nth-child(2){grid-column:2;grid-row:1;font-size:.79rem!important;margin:0!important;text-align:right}
+.cmp-card[style*="opacity"] br{display:none}
+@media(max-width:799px){
+ .hero{padding-bottom:11px}.hero nav{margin-bottom:0}.brand p{display:none}
+ .workspace{gap:9px}.input-stack{gap:7px}
+ .card{padding:11px 12px}.field-group{margin-bottom:6px}.extra-copies-row{margin-top:8px}
+ .owned-summary{min-height:0;margin-top:2px}
+ .copy-hero{padding:10px 12px}.copy-number{font-size:2rem}.progress{margin:7px 0 4px}.copy-note{margin-top:4px}
+ #step3ResultArea>.card>.section-title{font-size:.82rem;margin-bottom:5px}
+ .diamond-block,.diamond-block-red{padding:8px 10px}.diamond-label,.diamond-label-red{margin-bottom:5px}
+}
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  :root {
-    --gold: #c8aa64;
-    --gold-dim: rgba(200,170,100,0.2);
-    --gold-bg: rgba(200,170,100,0.1);
-    --bg: #0d0a14;
-    --bg2: #1a1025;
-    --card: rgba(255,255,255,0.04);
-    --text: #e8d9c0;
-    --text-dim: #a08060;
-    --text-dark: #604030;
-    --green: #6ec97a;
-    --green-bg: rgba(110,201,122,0.12);
-    --green-border: rgba(110,201,122,0.3);
-    --border: rgba(200,170,100,0.25);
-  }
-
-  body {
-    background: linear-gradient(135deg, var(--bg) 0%, var(--bg2) 50%, var(--bg) 100%);
-    color: var(--text);
-    font-family: 'Noto Sans JP', sans-serif;
-    min-height: 100vh;
-    padding: 24px 16px 40px;
-    overflow-x: hidden;
-  }
-
-  .container { max-width: 460px; margin: 0 auto; overflow-x: hidden; }
-
-  .site-nav { margin-bottom: 18px; }
-  .site-nav.bottom { margin: 18px 0 0; text-align: center; }
-  .site-back {
-    display: inline-flex; align-items: center; gap: 6px;
-    color: var(--gold); font-size: 13px; font-weight: 700; text-decoration: none;
-  }
-  .site-back:hover { text-decoration: underline; }
-
-  .header { text-align: center; margin-bottom: 28px; }
-  .header-sub { font-size: 11px; letter-spacing: 4px; color: var(--gold); margin-bottom: 6px; text-transform: uppercase; font-family: 'Noto Serif JP', serif; }
-  .header h1 { font-size: 20px; font-weight: 700; color: #f0e0c0; font-family: 'Noto Serif JP', serif; line-height: 1.4; }
-  .header-line { width: 48px; height: 2px; background: linear-gradient(90deg, transparent, var(--gold), transparent); margin: 10px auto 0; }
-
-  .card {
-    background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-    padding: 24px 20px; margin-bottom: 16px;
-    box-shadow: 0 4px 24px rgba(0,0,0,0.4), inset 0 1px 0 rgba(200,170,100,0.08);
-    max-width: 100%;
-  }
-  .section-title {
-    font-size: 11px; letter-spacing: 2px; color: var(--gold);
-    margin-bottom: 16px; display: flex; align-items: center; gap: 8px;
-  }
-  .section-title::after { content: ''; flex: 1; height: 1px; background: var(--gold-dim); }
-
-  label.field-label { font-size: 12px; color: var(--text-dim); letter-spacing: 1px; display: block; margin-bottom: 4px; }
-  .field-note { font-size: 10px; color: var(--text-dark); margin-bottom: 8px; }
-  .field-group { margin-bottom: 18px; }
-
-  .btn-group { display: flex; gap: 8px; }
-  .btn-toggle {
-    flex: 1; padding: 10px 8px; border-radius: 8px;
-    border: 1px solid var(--gold-dim); background: rgba(255,255,255,0.03);
-    color: #806040; font-size: 13px; cursor: pointer; transition: all 0.2s; font-family: inherit;
-  }
-  .btn-toggle.active { border-color: var(--gold); background: var(--gold-bg); color: #f0e0c0; }
-
-  .rarity-group { display: flex; flex-wrap: wrap; gap: 6px; }
-  .btn-rarity, .btn-current {
-    padding: 7px 11px; border-radius: 6px;
-    border: 1px solid var(--gold-dim); background: rgba(255,255,255,0.03);
-    color: #806040; font-size: 12px; cursor: pointer; transition: all 0.15s; font-family: inherit;
-  }
-  .btn-rarity.active, .btn-current.active { border-color: var(--gold); background: var(--gold-bg); color: #f0e0c0; }
-
-  .extra-copies-row {
-    margin-top: 12px; display: flex; align-items: center; gap: 8px;
-    max-width: 100%; overflow: hidden;
-  }
-  .extra-copies-label { font-size: 12px; color: var(--text-dim); flex-shrink: 0; white-space: nowrap; }
-
-  .num-input-row { display: flex; align-items: center; gap: 10px; max-width: 100%; }
-  .num-input-row input { min-width: 0; }
-  .btn-num {
-    width: 36px; height: 36px; border-radius: 8px;
-    border: 1px solid var(--gold-dim); background: rgba(255,255,255,0.05);
-    color: var(--gold); font-size: 20px; cursor: pointer;
-    display: flex; align-items: center; justify-content: center;
-    flex-shrink: 0; font-family: inherit; transition: background 0.15s;
-  }
-  .btn-num:hover { background: var(--gold-bg); }
-  input[type="number"] {
-    flex: 1; background: rgba(255,255,255,0.05); border: 1px solid var(--gold-dim);
-    border-radius: 8px; color: #f0e0c0; font-size: 20px; text-align: center;
-    padding: 8px 0; font-family: inherit; outline: none; -moz-appearance: textfield;
-  }
-  input[type="number"]::-webkit-inner-spin-button,
-  input[type="number"]::-webkit-outer-spin-button { -webkit-appearance: none; }
-
-  /* ===== STEP2 ガチャ4択ボタン ===== */
-  .gacha-mode-group {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-  }
-  .btn-gacha-mode {
-    padding: 14px 8px;
-    border-radius: 10px;
-    border: 1px solid var(--gold-dim);
-    background: rgba(255,255,255,0.03);
-    color: var(--text-dim);
-    cursor: pointer;
-    transition: all 0.15s;
-    font-family: inherit;
-    text-align: center;
-  }
-  .btn-gacha-mode:hover { background: var(--gold-bg); border-color: var(--gold); }
-  .btn-gacha-mode.active {
-    border-color: var(--gold);
-    background: var(--gold-bg);
-    color: #f0e0c0;
-    box-shadow: 0 0 0 1px var(--gold);
-  }
-  .btn-gacha-mode-name { font-size: 13px; font-weight: 700; margin-bottom: 4px; }
-  .btn-gacha-mode-cost { font-size: 10px; color: var(--text-dark); }
-  .btn-gacha-mode.active .btn-gacha-mode-cost { color: var(--text-dim); }
-
-  /* 入力グリッド */
-  .input-grid-2 {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 16px; max-width: 100%;
-  }
-  @media (max-width: 480px) { .input-grid-2 { grid-template-columns: 1fr; } }
-  .input-col { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
-  .input-col input[type="number"] { min-width: 0; }
-  .input-col-title {
-    font-size: 11px; color: var(--gold); letter-spacing: 1px;
-    text-align: center; padding-bottom: 6px; border-bottom: 1px solid var(--gold-dim);
-  }
-
-  /* 結果カード */
-  .result-card {
-    background: var(--gold-bg); border: 1px solid var(--gold-dim);
-    border-radius: 12px; padding: 20px 16px; margin-bottom: 16px;
-  }
-  .result-title { font-size: 11px; color: var(--text-dim); letter-spacing: 2px; text-align: center; margin-bottom: 14px; }
-  .result-row { display: flex; justify-content: space-around; margin-bottom: 14px; align-items: center; }
-  .result-item { text-align: center; }
-  .result-label { font-size: 11px; color: var(--text-dim); margin-bottom: 4px; }
-  .result-num { font-size: 32px; font-weight: 700; color: var(--gold); line-height: 1; }
-  .result-unit { font-size: 13px; margin-left: 3px; }
-  .result-divider { width: 1px; height: 48px; background: var(--gold-dim); }
-  .result-note { font-size: 11px; color: var(--text-dark); text-align: center; line-height: 1.7; padding-top: 10px; border-top: 1px solid var(--gold-dim); }
-  .badge-complete {
-    background: var(--green-bg); border: 1px solid var(--green-border);
-    border-radius: 8px; padding: 8px 12px; font-size: 13px; color: var(--green); text-align: center; margin-bottom: 8px;
-  }
-
-  /* ダイヤブロック */
-  .diamond-block {
-    background: rgba(100,120,200,0.08); border: 1px solid rgba(100,120,200,0.25);
-    border-radius: 12px; padding: 16px; margin-bottom: 8px;
-  }
-  .diamond-block-red {
-    background: rgba(200,100,100,0.08); border: 1px solid rgba(200,100,100,0.25);
-    border-radius: 12px; padding: 16px; margin-bottom: 8px;
-  }
-  .diamond-label { font-size: 11px; color: #7080b0; margin-bottom: 6px; text-align: center; }
-  .diamond-label-red { font-size: 11px; color: #b07070; margin-bottom: 6px; text-align: center; }
-
-  /* 差額ボックス */
-  .shortfall-box {
-    margin-top: 12px; padding: 12px 14px;
-    background: rgba(255,255,255,0.03); border: 1px solid var(--gold-dim); border-radius: 10px;
-  }
-  .shortfall-row { display: flex; justify-content: space-around; gap: 8px; }
-  .shortfall-item { text-align: center; }
-  .shortfall-label { font-size: 10px; color: var(--text-dark); margin-bottom: 3px; }
-  .shortfall-val { font-size: 18px; font-weight: 700; }
-
-  /* 比較グリッド */
-  .cmp-section-label {
-    font-size: 11px; color: var(--text-dim); text-align: center;
-    margin: 14px 0 6px; letter-spacing: 1px;
-  }
-  .cmp-grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
-  .cmp-card {
-    background: rgba(255,255,255,0.04); border: 1px solid var(--border);
-    border-radius: 10px; padding: 10px 6px; text-align: center;
-  }
-  .cmp-card.hi-exp  { border-color: #a0b4f0; background: rgba(100,120,200,0.1); }
-  .cmp-card.hi-ceil { border-color: #d09090; background: rgba(200,100,100,0.08); }
-  .cmp-card.hi-both { border-color: var(--gold); background: var(--gold-bg); }
-  .cmp-card-title { font-size: 10px; color: var(--text-dim); margin-bottom: 4px; line-height: 1.4; }
-  .cmp-val-exp  { font-size: 15px; font-weight: 700; color: #a0b4f0; line-height: 1.2; }
-  .cmp-val-ceil { font-size: 15px; font-weight: 700; color: #d09090; line-height: 1.2; }
-  .cmp-val-gold { font-size: 15px; font-weight: 700; color: var(--gold); line-height: 1.2; }
-  .cmp-badge {
-    display: inline-block; font-size: 8px; border-radius: 3px;
-    padding: 1px 4px; margin-bottom: 3px; font-weight: 700;
-  }
-  .badge-exp  { background: #a0b4f0; color: #0d0a14; }
-  .badge-ceil { background: #d09090; color: #0d0a14; }
-  .badge-both { background: var(--gold); color: #1a1025; }
-  .cmp-detail { font-size: 10px; color: var(--text-dark); margin-top: 3px; line-height: 1.5; }
-  .cmp-breakdown {
-    font-size: 10px; color: var(--text-dim); margin-top: 10px; padding: 8px 10px;
-    background: rgba(255,255,255,0.02); border: 1px solid var(--gold-dim);
-    border-radius: 8px; line-height: 1.9; text-align: left;
-  }
-
-  .footer-note { font-size: 10px; color: var(--text-dark); line-height: 1.8; text-align: center; margin-top: 8px; }
-
-  /* クイック入力ボタン */
-  .btn-quick-row { display: flex; gap: 6px; margin-top: 6px; flex-wrap: wrap; }
-  .btn-quick {
-    padding: 5px 10px; border-radius: 6px;
-    border: 1px solid var(--gold-dim); background: rgba(255,255,255,0.03);
-    color: var(--text-dim); font-size: 11px; cursor: pointer;
-    font-family: inherit; transition: all 0.15s; white-space: nowrap;
-  }
-  .btn-quick:hover { background: var(--gold-bg); border-color: var(--gold); color: #f0e0c0; }
-
-  .share-row { display: flex; gap: 10px; margin-top: 12px; }
-  .btn-share {
-    flex: 1; padding: 12px 8px; border-radius: 10px;
-    border: 1px solid var(--gold-dim); background: rgba(255,255,255,0.04);
-    color: var(--text); font-size: 13px; font-family: inherit; cursor: pointer;
-    transition: all 0.2s; display: flex; align-items: center; justify-content: center; gap: 6px;
-  }
-  .btn-share:hover { background: var(--gold-bg); border-color: var(--gold); }
-  .btn-share:active { transform: scale(0.97); }
-  .btn-share.copied { color: var(--green); border-color: var(--green-border); }
+.site-footer-links a,.note-panel a{display:inline-flex;align-items:center;min-height:44px}.site-footer-links{flex-wrap:wrap}
+.bottom-back{display:inline-flex;min-height:44px;align-items:center;color:var(--navy);font-weight:700}
+.ad-slot{max-width:1120px;margin:12px auto}
+#resultCard .result-num[style], #resultCard .cmp-breakdown strong[style]{color:#294e77!important}
+.btn-num,.btn-quick,.btn-share,.btn-toggle,.btn-gacha-mode,summary,.hero nav a{min-height:44px}
 </style>
   <link rel="stylesheet" href="/assets/site-footer.css">
   <!-- ga:head -->
@@ -267,85 +90,27 @@
   <link rel="stylesheet" href="/assets/ad-slot.css">
   <!-- /ad:head -->
 </head>
-<body>
-<div class="container">
-
-  <nav class="site-nav" aria-label="サイト内ナビゲーション">
-    <a class="site-back" href="/">← サイトトップへ戻る</a>
-  </nav>
-
-  <div class="header">
-    <div class="header-sub">MementoMori</div>
-    <h1>ガチャ計算ツール</h1>
-    <div class="header-line"></div>
-  </div>
-
-
-  <!-- STEP1 -->
-  <div class="card">
-    <div class="section-title">STEP 1　キャラ設定</div>
-
-    <div class="field-group">
-      <label class="field-label">① キャラ属性</label>
-      <div class="btn-group">
-        <button class="btn-toggle active" onclick="setAttr('normal4',this)">藍・紅・翠・黄</button>
-        <button class="btn-toggle" onclick="setAttr('lightDark',this)">天・冥</button>
-      </div>
-    </div>
-
-    <div class="field-group">
-      <label class="field-label">② 現在のレアリティ</label>
-      <div class="field-note">※ 素体未所持の場合は選択しない（未選択 = 0枚）</div>
-      <div class="rarity-group" id="currentRarityGroup">
-        <button class="btn-current" onclick="setCurrentRarity('SR',this)">SR</button>
-        <button class="btn-current" onclick="setCurrentRarity('SRp',this)">SR+</button>
-        <button class="btn-current" onclick="setCurrentRarity('SSR',this)">SSR</button>
-        <button class="btn-current" onclick="setCurrentRarity('SSRp',this)">SSR+</button>
-        <button class="btn-current" onclick="setCurrentRarity('UR',this)">UR</button>
-        <button class="btn-current" onclick="setCurrentRarity('URp',this)">UR+</button>
-        <button class="btn-current" onclick="setCurrentRarity('LR',this)">LR</button>
-        <button class="btn-current" onclick="setCurrentRarity('LRp1',this)">LR+1</button>
-        <button class="btn-current" onclick="setCurrentRarity('LRp2',this)">LR+2</button>
-        <button class="btn-current" onclick="setCurrentRarity('LRp3',this)">LR+3</button>
-        <button class="btn-current" onclick="setCurrentRarity('LRp4',this)">LR+4</button>
-        <button class="btn-current" onclick="setCurrentRarity('LRp5',this)">LR+5</button>
-      </div>
-      <div class="extra-copies-row">
-        <span class="extra-copies-label">余り同名カード（枚）</span>
-        <button class="btn-num" onclick="changeExtra(-1)">−</button>
-        <input type="number" id="extraInput" value="0" min="0" style="flex:1;min-width:0" oninput="onExtraInput(this.value)" onchange="commitExtra(this)">
-        <button class="btn-num" onclick="changeExtra(1)">＋</button>
-      </div>
-      <div id="ownedSummary" style="font-size:11px;color:var(--text-dim);margin-top:6px;text-align:right"></div>
-    </div>
-
-    <div class="field-group" style="margin-bottom:0">
-      <label class="field-label">③ 目標レアリティ</label>
-      <div class="rarity-group" id="rarityGroup">
-        <button class="btn-rarity" onclick="setTarget('SR',this)">SR</button>
-        <button class="btn-rarity" onclick="setTarget('SRp',this)">SR+</button>
-        <button class="btn-rarity" onclick="setTarget('SSR',this)">SSR</button>
-        <button class="btn-rarity" onclick="setTarget('SSRp',this)">SSR+</button>
-        <button class="btn-rarity" onclick="setTarget('UR',this)">UR</button>
-        <button class="btn-rarity" onclick="setTarget('URp',this)">UR+</button>
-        <button class="btn-rarity active" onclick="setTarget('LR',this)">LR</button>
-        <button class="btn-rarity" onclick="setTarget('LRp1',this)">LR+1</button>
-        <button class="btn-rarity" onclick="setTarget('LRp2',this)">LR+2</button>
-        <button class="btn-rarity" onclick="setTarget('LRp3',this)">LR+3</button>
-        <button class="btn-rarity" onclick="setTarget('LRp4',this)">LR+4</button>
-        <button class="btn-rarity" onclick="setTarget('LRp5',this)">LR+5</button>
-      </div>
-    </div>
-  </div>
-
-  <!-- 枚数結果 -->
-  <div class="result-card" id="copyResult" style="display:none"></div>
-
-  <!-- STEP2 -->
-  <div class="card">
-    <div class="section-title">STEP 2　使用するガチャを選択</div>
-    <div class="gacha-mode-group">
-      <button class="btn-gacha-mode active" id="mode-pickup" onclick="setMode('pickup')">
+<body><header class="hero"><div class="hero-inner">
+<nav aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← ミレスト TOP</a></nav>
+<div class="brand"><img src="./assets/miresto/miresto-icon-180.png" alt=""><div><h1>ガチャ計算ツール</h1><p>目標までに必要な同名カード・ダイヤを計算</p></div></div></div></header>
+<main><div class="workspace">
+<div class="input-stack">
+<section class="card" aria-label="育成目標">
+<h2 class="section-title">育成目標</h2>
+<div class="field-group"><span class="field-label">キャラ属性</span><div class="btn-group" role="group" aria-label="キャラ属性">
+<button class="btn-toggle active" type="button" onclick="setAttr('normal4',this)">藍・紅・翠・黄</button>
+<button class="btn-toggle" type="button" onclick="setAttr('lightDark',this)">天・冥</button></div></div>
+<div class="rank-grid">
+<div class="rank-field"><label class="field-label" for="currentSelect">現在のレアリティ</label><select id="currentSelect" onchange="chooseCurrent(this.value)"><option value="none" selected>未所持</option><option value="SR">SR</option><option value="SRp">SR+</option><option value="SSR">SSR</option><option value="SSRp">SSR+</option><option value="UR">UR</option><option value="URp">UR+</option><option value="LR">LR</option><option value="LRp1">LR+1</option><option value="LRp2">LR+2</option><option value="LRp3">LR+3</option><option value="LRp4">LR+4</option><option value="LRp5">LR+5</option></select></div>
+<div class="rank-arrow" aria-hidden="true">→</div>
+<div class="rank-field"><label class="field-label" for="targetSelect">目標レアリティ</label><select id="targetSelect" onchange="chooseTarget(this.value)"><option value="SR">SR</option><option value="SRp">SR+</option><option value="SSR">SSR</option><option value="SSRp">SSR+</option><option value="UR">UR</option><option value="URp">UR+</option><option value="LR" selected>LR</option><option value="LRp1">LR+1</option><option value="LRp2">LR+2</option><option value="LRp3">LR+3</option><option value="LRp4">LR+4</option><option value="LRp5">LR+5</option></select></div>
+</div>
+<div class="extra-copies-row"><label class="extra-copies-label" for="extraInput">余り同名カード</label><div class="num-input-row"><button class="btn-num" aria-label="余り同名カードを1枚減らす" onclick="changeExtra(-1)">−</button><input type="number" id="extraInput" value="0" min="0" inputmode="numeric" oninput="onExtraInput(this.value)" onchange="commitExtra(this)"><button class="btn-num" aria-label="余り同名カードを1枚増やす" onclick="changeExtra(1)">＋</button></div></div>
+<div class="owned-summary" id="ownedSummary">所持合計 0枚</div>
+<p class="eligibility">灯属性はこの計算の対象外です。</p>
+</section>
+<section class="card" aria-label="ガチャ種別"><h2 class="section-title">使用するガチャ</h2><div class="gacha-mode-group">
+      <button type="button" class="btn-gacha-mode active" id="mode-pickup" onclick="setMode('pickup')">
         <div class="btn-gacha-mode-name">ピックアップ</div>
         <div class="btn-gacha-mode-cost">300ダイヤ / 天井100回</div>
       </button>
@@ -361,22 +126,17 @@
         <div class="btn-gacha-mode-name">PU ＋ 運命</div>
         <div class="btn-gacha-mode-cost">併用比較モード</div>
       </button>
-    </div>
-  </div>
-
-  <!-- STEP3（動的レンダリング） -->
-  <div id="step3Area"></div>
-
-  <nav class="site-nav bottom" aria-label="サイト内ナビゲーション">
-    <a class="site-back" href="/">← サイトトップへ戻る</a>
-  </nav>
-
-  <div class="footer-note">
-    ※ 平均は通常確率と天井（ピックアップ100回・運命／星の導き70回）で計算しています<br>
-    ※ 運命・星の導きの57回目以降の確率上昇は計算に入れていません（70回の天井は反映）<br>
-    ※ 通常4属性はSSR・UR進化時に同属性別キャラを素材に使用可能
-  </div>
-
+    </div></section>
+<details class="settings" id="settings"><summary><span class="settings-label">詳細設定</span><span class="settings-summary" id="settingSummary"></span></summary><div id="step3Area"></div></details>
+</div>
+<section class="results-panel" aria-label="計算結果"><div id="copyResult" class="copy-hero"></div><div id="step3ResultArea"></div></section>
+</div>
+<details class="note-panel"><summary>計算条件・注意事項</summary>
+<p>平均は通常確率と天井（ピックアップ100回・運命／星の導き70回）で計算します。実際の抽選は平均どおりになるとは限りません。</p>
+<p>運命・星の導きの57回目以降の確率上昇は未反映です（70回の天井は反映）。通常4属性はSSR・UR進化時に同属性別キャラを素材に使用できます。</p>
+<a href="./evolution-calc.html">進化必要枚数計算ツールを見る →</a></details>
+<nav class="site-nav bottom" aria-label="サイト内ナビゲーション"><a class="site-back bottom-back" href="/">← サイトトップへ戻る</a></nav>
+</main>
   <!-- ad:bottom -->
   <aside class="ad-slot" aria-label="広告">
     <ins class="adsbygoogle"
@@ -388,8 +148,7 @@
     <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
   </aside>
   <!-- /ad:bottom -->
-
-  <footer class="site-footer">
+<footer class="site-footer">
     <nav class="site-footer-links" aria-label="サイト内のページ">
       <a href="/">トップ</a>
       <a href="/pages/guide/">このサイトでできること</a>
@@ -400,8 +159,6 @@
     </nav>
     <p class="site-footer-note">ミレストのメメントモリ分析データ室 / 非公式ファンサイト</p>
   </footer>
-
-</div>
 <script>
 // ===== データ =====
 const COPIES = {
@@ -490,7 +247,7 @@ function updateOwnedSummary() {
   if (!el) return;
   const base  = state.currentRarity === 'none' ? 0 : COPIES[state.attr][state.currentRarity];
   const total = base + state.extraCopies;
-  if (total === 0) { el.textContent = ''; return; }
+  if (total === 0) { el.textContent = '所持合計 0枚'; return; }
   const lbl = state.currentRarity === 'none' ? '' : RARITY_LABELS[state.currentRarity] + '(' + base + '枚) ＋ ';
   el.textContent = `合計所持 ${lbl}余り${state.extraCopies}枚 ＝ ${total}枚`;
 }
@@ -624,21 +381,17 @@ function modelNotes(keys) {
 function tn(used) { return used>0 ? `<br>チケット${used}枚使用` : ''; }
 
 function buildCopyHTML(rem) {
-  const note = state.attr==='normal4' ? '※別途、同属性の進化素材が必要な段階があります' : '※天・冥は進化素材にも同名キャラを使用します';
-  if (rem === 0) return `
-    <div class="result-title">枚数チェック</div>
-    <div class="badge-complete">✓ 目標までの同名カードはそろっています</div>
-    <div class="result-note">${state.attr==='normal4'?'藍・紅・翠・黄（通常4属性）':'天・冥（特殊2属性）'} / ${RARITY_LABELS[state.target]}</div>
-    <div class="result-note">${note}</div>`;
   const req = COPIES[state.attr][state.target];
-  return `
-    <div class="result-title">枚数チェック</div>
-    <div class="result-row">
-      <div class="result-item"><div class="result-label">総必要枚数</div><div class="result-num">${req}<span class="result-unit">枚</span></div></div>
-      <div class="result-divider"></div>
-      <div class="result-item"><div class="result-label">あと必要</div><div class="result-num">${rem}<span class="result-unit">枚</span></div></div>
-    </div>
-    <div class="result-note">${note}</div>`;
+  const owned = getOwned();
+  const now = state.currentRarity === 'none' ? '未所持' : RARITY_LABELS[state.currentRarity];
+  const note = state.attr === 'normal4' ? '別途、同属性の進化素材が必要な段階があります。' : '天・冥は進化素材にも同名キャラを使用します。';
+  const ratio = Math.min(100, owned / req * 100);
+  return `<div class="copy-eyebrow">目標までの不足同名カード</div>
+  <div class="copy-main"><div class="copy-number">${rem}<small>枚</small></div>
+  <div class="copy-context">${now} → ${RARITY_LABELS[state.target]}<br>所持 ${owned} / 必要 ${req}枚</div></div>
+  <div class="progress" role="progressbar" aria-label="同名カードの必要枚数に対する所持割合" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${Math.round(ratio)}"><div class="progress-fill" style="width:${ratio}%"></div></div>
+  ${rem===0?'<div class="badge-complete">✓ 必要な同名カードはそろっています</div>':''}
+  <p class="copy-note">${note}</p>`;
 }
 
 function pityFieldHTML(gKey) {
@@ -648,7 +401,7 @@ function pityFieldHTML(gKey) {
           <div class="field-note">※ 0〜${g.pity-1}（${g.pity}回で確定）</div>
           <div class="num-input-row">
             <button class="btn-num" onclick="changePity('${gKey}',-1)">−</button>
-            <input type="number" id="pityInput_${gKey}" value="${getPity(gKey)}" min="0" oninput="onPityInput('${gKey}',this.value)" onchange="commitPity('${gKey}',this)">
+            <input type="number" id="pityInput_${gKey}" inputmode="numeric" aria-label="${GACHA_NAMES[gKey]}の天井カウント" value="${getPity(gKey)}" min="0" oninput="onPityInput('${gKey}',this.value)" onchange="commitPity('${gKey}',this)">
             <button class="btn-num" onclick="changePity('${gKey}',1)">＋</button>
           </div>
           <div class="btn-quick-row">
@@ -662,7 +415,7 @@ function ticketFieldHTML(gKey, style) {
           <div class="field-note">※ ${GACHA_NAMES[gKey]}ガチャのチケット。1枚 = 1回分</div>
           <div class="num-input-row">
             <button class="btn-num" onclick="changeTicket('${gKey}',-1)">−</button>
-            <input type="number" id="ticketInput_${gKey}" value="${state.ticket[gKey]}" min="0" oninput="onTicketInput('${gKey}',this.value)" onchange="commitTicket('${gKey}',this)">
+            <input type="number" id="ticketInput_${gKey}" inputmode="numeric" aria-label="${GACHA_NAMES[gKey]}のチケット枚数" value="${state.ticket[gKey]}" min="0" oninput="onTicketInput('${gKey}',this.value)" onchange="commitTicket('${gKey}',this)">
             <button class="btn-num" onclick="changeTicket('${gKey}',1)">＋</button>
           </div>
           <div class="btn-quick-row">
@@ -676,7 +429,7 @@ function diamondFieldHTML() {
         <label class="field-label">ダイヤ所持数（任意）</label>
         <div class="num-input-row">
           <button class="btn-num" onclick="changeDiamond(-100)">−</button>
-          <input type="number" id="diamondInput" value="${state.diamond}" min="0" oninput="onDiamondInput(this.value)" onchange="commitDiamond(this)">
+          <input type="number" id="diamondInput" inputmode="numeric" aria-label="所持ダイヤ数" value="${state.diamond}" min="0" oninput="onDiamondInput(this.value)" onchange="commitDiamond(this)">
           <button class="btn-num" onclick="changeDiamond(100)">＋</button>
         </div>
         <div class="btn-quick-row">
@@ -692,7 +445,7 @@ function buildSoloHTML(rem) {
   const gKey = soloKey();
   const inputHTML = `
     <div class="card">
-      <div class="section-title">STEP 3　計算設定（${GACHA_NAMES[gKey]}）</div>
+      <div class="section-title">計算設定（${GACHA_NAMES[gKey]}）</div>
       <div class="input-grid-2">
         <div class="input-col">${pityFieldHTML(gKey)}
         </div>
@@ -756,7 +509,7 @@ function buildCombinedHTML(rem) {
   const gP = GACHA.pickup[state.attr], gD = GACHA.destiny[state.attr];
   const inputHTML = `
     <div class="card">
-      <div class="section-title">STEP 3　計算設定（ピックアップ × 運命）</div>
+      <div class="section-title">計算設定（ピックアップ × 運命）</div>
       <div class="input-grid-2">
         <div class="input-col">
           <div class="input-col-title">ピックアップ</div>${pityFieldHTML('pickup')}${ticketFieldHTML('pickup', 'margin-top:8px')}
@@ -794,11 +547,11 @@ function buildCombinedHTML(rem) {
   // 併用列
   const col2 = c.can ? `
     <div class="${cardCls(2)}">
-      <div class="cmp-card-title">最安<br>併用</div>
+      <div class="cmp-card-title">最安併用</div>
       ${badge(2)}
       <div class="cmp-val-exp">${c.bestE.total.toLocaleString()}<span style="font-size:9px">💎</span></div>
       <div class="cmp-val-ceil">${c.bestC.total.toLocaleString()}<span style="font-size:9px">💎</span></div>
-      <div class="cmp-detail">${c.bestE.rolls}回（平均）<br>${c.bestC.rolls}回（天井）</div>
+      <div class="cmp-detail">${c.bestE.rolls}回（平均） ／ ${c.bestC.rolls}回（天井）</div>
     </div>` : `
     <div class="cmp-card" style="opacity:0.38">
       <div class="cmp-card-title">併用</div>
@@ -847,19 +600,19 @@ function buildCombinedHTML(rem) {
           ${badge(0)}
           <div class="cmp-val-exp">${c.spE.diamond.toLocaleString()}<span style="font-size:9px">💎</span></div>
           <div class="cmp-val-ceil">${c.spC.diamond.toLocaleString()}<span style="font-size:9px">💎</span></div>
-          <div class="cmp-detail">${c.spE.rolls}回（平均）${tn(c.spE.ticketUsed)}<br>${c.spC.rolls}回（天井）${tn(c.spC.ticketUsed)}</div>
+          <div class="cmp-detail">${c.spE.rolls}回（平均）${tn(c.spE.ticketUsed)} ／ ${c.spC.rolls}回（天井）${tn(c.spC.ticketUsed)}</div>
         </div>
         <div class="${cardCls(1)}">
           <div class="cmp-card-title">運命のみ</div>
           ${badge(1)}
           <div class="cmp-val-exp">${c.sdE.diamond.toLocaleString()}<span style="font-size:9px">💎</span></div>
           <div class="cmp-val-ceil">${c.sdC.diamond.toLocaleString()}<span style="font-size:9px">💎</span></div>
-          <div class="cmp-detail">${c.sdE.rolls}回（平均）${tn(c.sdE.ticketUsed)}<br>${c.sdC.rolls}回（天井）${tn(c.sdC.ticketUsed)}</div>
+          <div class="cmp-detail">${c.sdE.rolls}回（平均）${tn(c.sdE.ticketUsed)} ／ ${c.sdC.rolls}回（天井）${tn(c.sdC.ticketUsed)}</div>
         </div>
         ${col2}
       </div>
       <div class="footer-note" style="margin-top:4px;margin-bottom:4px">
-        <span style="color:#a0b4f0">■</span> 平均（天井込み）　<span style="color:#d09090">■</span> 天井保証
+        <span style="color:#174b82">■</span> 平均（天井込み）　<span style="color:#785615">■</span> 天井保証
       </div>
       ${bdHTML}
       ${sfHTML}
@@ -884,23 +637,26 @@ function splitStep3HTML(html) {
 function buildStep3HTML(rem) {
   return state.mode === 'both' ? buildCombinedHTML(rem) : buildSoloHTML(rem);
 }
-function renderResult() {
-  const area = document.getElementById('step3ResultArea');
-  if (!area) { render(); return; }
-  const rem = getRemaining();
-  const copyEl = document.getElementById('copyResult');
-  copyEl.innerHTML = buildCopyHTML(rem);
-  copyEl.style.display = '';
-  area.innerHTML = splitStep3HTML(buildStep3HTML(rem)).result;
+function chooseCurrent(value){state.currentRarity=value;updateOwnedSummary();render();}
+function chooseTarget(value){state.target=value;render();}
+function updateControlSummary(){
+  const keys = state.mode==='both' ? ['pickup','destiny'] : [soloKey()];
+  const info = keys.map(k=>`${state.mode==='both'?GACHA_NAMES[k]+' ':''}天井 ${getPity(k)}回 / 券 ${state.ticket[k]}枚`).join(' · ');
+  document.getElementById('settingSummary').textContent=info+' · ダイヤ '+state.diamond.toLocaleString();
+  document.querySelectorAll('.btn-toggle,.btn-gacha-mode').forEach(b=>b.setAttribute('aria-pressed',String(b.classList.contains('active'))));
+  if(getOwned()===0)document.getElementById('ownedSummary').textContent='所持合計 0枚';
 }
-function render() {
-  const rem = getRemaining();
-  const copyEl = document.getElementById('copyResult');
-  copyEl.innerHTML = buildCopyHTML(rem);
-  copyEl.style.display = '';
-  const parts = splitStep3HTML(buildStep3HTML(rem));
-  document.getElementById('step3Area').innerHTML =
-    `${parts.input}<div id="step3ResultArea">${parts.result}</div>`;
+function renderResult() {
+  const rem=getRemaining();
+  document.getElementById('copyResult').innerHTML=buildCopyHTML(rem);
+  const result=splitStep3HTML(buildStep3HTML(rem)).result;
+  document.getElementById('step3ResultArea').innerHTML=result || `<div class="card" id="resultCard"><div class="section-title">計算結果</div><p class="result-note">必要ガチャ回数 0回・必要ダイヤ 0個</p><p class="result-note">同名カード以外の進化素材は別途確認してください。</p><div class="share-row"><button class="btn-share" id="btnCopy" onclick="copyResult()">📋 テキストコピー</button><button class="btn-share" id="btnSave" onclick="saveImage('resultCard')">🖼️ 画像を保存</button></div></div>`;
+  updateControlSummary();
+}
+function render(){
+  const parts=splitStep3HTML(buildStep3HTML(getRemaining()));
+  document.getElementById('step3Area').innerHTML=parts.input;
+  renderResult();
 }
 // ===== シェア =====
 function buildShareText() {
@@ -971,7 +727,7 @@ function saveImage(cardId) {
   const t=document.getElementById(cardId);
   if(!t){if(btn){btn.textContent='🖼️ 画像を保存';btn.disabled=false;}return;}
   html2canvas(t,{
-    backgroundColor:'#1a1025',scale:2,useCORS:true,logging:false,
+    backgroundColor:'#ffffff',scale:2,useCORS:true,logging:false,
     ignoreElements: el => el.classList && el.classList.contains('share-row')
   })
     .then(c=>{
@@ -986,6 +742,7 @@ function saveImage(cardId) {
 
 // ===== 初期化 =====
 render();
+
 </script>
 </body>
 </html>
