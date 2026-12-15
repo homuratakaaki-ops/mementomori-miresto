@@ -2901,9 +2901,20 @@
           "endDate": "2026-05-21",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-12-14",
+          "startTime": "17:30",
+          "endDate": "2026-12-28",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true,
+          "startTimeSource": "https://x.com/mementomori_boi/status/2132393444287111372",
+          "endTimeSource": "https://x.com/mementomori_boi/status/2132393444287111372"
         }
       ],
-      "pickupCount": 2
+      "pickupCount": 3
     },
     {
       "id": "aishe",
