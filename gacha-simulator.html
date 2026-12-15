@@ -19,437 +19,25 @@
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
   <style>
-    :root {
-      --bg: #0e1016;
-      --panel: #171b24;
-      --panel-2: #202635;
-      --ink: #f3efe6;
-      --muted: #b8af9f;
-      --line: #3b4354;
-      --gold: #d1ae68;
-      --red: #e17878;
-      --blue: #77a6e8;
-      --green: #7cc58d;
-      --yellow: #dac465;
-      --danger-bg: rgba(225, 120, 120, 0.14);
-    }
+:root{--navy:#112d50;--ink:#162238;--muted:#5b6b80;--gold:#c89e4d;--line:#dbe2ed;--paper:#f6f7fa;--green:#1c7448;--red:#a34b35;--blue:#276cb2;--yellow:#826418;font:16px/1.55 "Noto Sans CJK JP","Yu Gothic",Meiryo,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}h1,h2,h3,p{margin:0}a{color:var(--navy);text-underline-offset:3px}button,input{font:inherit}button,summary{cursor:pointer}button:focus-visible,input:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #b68b37;outline-offset:2px}button:disabled{opacity:.5;cursor:not-allowed}
+.hero{background:linear-gradient(120deg,#0c2545,#1d4167);color:white;padding:12px 18px 17px;border-bottom:3px solid var(--gold)}.hero-inner{max-width:1040px;margin:auto}.hero nav{display:flex;align-items:center;justify-content:space-between;gap:12px}.hero nav a{font-size:.82rem;color:#e3ebf5;display:flex;align-items:center;min-height:44px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:54px;height:54px;object-fit:contain;border-radius:12px;background:#ffffff10}.brand h1{font-size:clamp(1.35rem,4vw,2rem);line-height:1.3;letter-spacing:-.03em}.brand p{font-size:.82rem;color:#dce6f1;margin-top:3px}
+.shell{max-width:1080px;padding:14px 20px 30px;margin:auto}.lead{font-size:.8rem;color:var(--muted);margin-bottom:10px}.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}.input-stack{display:grid;gap:10px;min-width:0}.panel,.result-panel{min-width:0;border:1px solid var(--line);border-radius:13px;background:white;padding:14px;box-shadow:0 3px 14px #233b5b0a}.panel h2{display:flex;align-items:center;gap:8px;font-size:1rem;color:var(--navy);line-height:1.4;margin-bottom:10px}.panel h2:before{content:"";width:4px;height:18px;border-radius:2px;background:var(--gold);flex:none}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:7px}button{min-height:44px;background:#f4f7fb;border:1px solid #cbd7e4;border-radius:8px;color:#274767;font-size:.84rem;font-weight:700;padding:7px 9px}button.active{border:2px solid #315d8e;background:#e9f0f9;color:#153e6a}button.active:before{content:"✓ "}button:hover{border-color:#6489ad}.quick-actions>button{background:#163b65;color:white;border-color:#163b65;font-size:1.02rem;min-height:48px}.quick-actions>button:hover{background:#244d78}.primary{background:#e9f0f9;border-color:#a3b9d0}.danger{color:#a13c32;border-color:#d8b8b4;background:#fff7f5}
+.settings{border:1px solid var(--line);border-radius:9px;overflow:hidden;background:#f8fafc;margin-top:9px}.settings summary,.adjust summary{list-style:none;display:flex;gap:7px;align-items:center;min-height:46px;padding:8px 10px;color:var(--navy);font-size:.82rem;font-weight:700}.settings summary::-webkit-details-marker,.adjust summary::-webkit-details-marker{display:none}.settings summary:after,.adjust summary:after{content:"⌄";margin-left:auto;color:#345d7e;font-size:1.2rem;flex:none}.settings[open]>summary:after,.adjust[open]>summary:after{transform:rotate(180deg)}.settings summary span{flex-shrink:0}.settings summary small{font-size:.69rem;font-weight:500;color:var(--muted);line-height:1.5}.settings[open]>summary{border-bottom:1px solid var(--line)}.details-inner{padding:10px}.info-note,.field-note,.footer-note{font-size:.76rem;line-height:1.6;color:var(--muted)}.info-note{background:#f7f1e4;color:#765b27;border:1px solid #e4d9bc;border-radius:7px;padding:8px 9px;margin:0 0 10px}
+.form-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}.wallet-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}.form-grid label,.custom-row label{display:grid;gap:5px;font-size:.8rem;color:#40556c;font-weight:700;min-width:0}input[type=number],input[type=text]{width:100%;min-width:0;min-height:44px;background:white;border:1px solid #c5d0df;border-radius:8px;padding:6px 9px;color:var(--ink);font-size:16px;font-weight:700;text-align:center;font-variant-numeric:tabular-nums}input[type=text]{text-align:left}.number-control{display:grid;gap:5px;min-width:0}.adjust{border:1px solid #dce4ed;border-radius:7px;background:#f7f9fc;min-width:0}.adjust summary{font-size:.72rem;padding:6px 7px;min-height:44px}.step-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:5px}.step-buttons button{padding:5px;font-size:.75rem;min-width:0;overflow-wrap:anywhere}.pickup-only{display:none}body[data-gacha="pickup"] .pickup-only{display:block}body[data-gacha="pickup"] .pickup-hidden,body[data-gacha="platinum"] .platinum-hidden{display:none}
+.attr-block{border-top:1px solid var(--line);margin-top:10px;padding-top:9px}.attr-head{display:flex;justify-content:space-between;font-size:.83rem;font-weight:700;margin-bottom:6px}.attr-name.blue{color:var(--blue)}.attr-name.red{color:var(--red)}.attr-name.green{color:var(--green)}.attr-name.yellow{color:var(--yellow)}.count-badge{color:var(--muted)}.char-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.char-option{display:flex;align-items:center;gap:7px;border:1px solid #ccd7e5;border-radius:7px;padding:6px;min-height:44px;font-size:.75rem;background:white;cursor:pointer;overflow-wrap:anywhere}.char-option:has(input:checked){background:#e9f0f9;border-color:#96aec9}.char-option input{accent-color:#315d8e;width:17px;height:17px;flex:none}.char-option.disabled{opacity:.56;cursor:not-allowed}
+.quick-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}.custom-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;grid-column:1/-1;align-items:start;padding-top:8px;border-top:1px solid var(--line);margin-top:2px}.custom-row button#runCustom{min-height:44px;margin-top:24px}.execute .field-note{margin-top:8px}.errors{display:none;background:#fff0ed;border:1px solid #dec0b9;border-radius:8px;color:#9a342a;padding:8px;font-size:.81rem;margin-bottom:8px}.errors.active{display:block}.notice{background:#fff0ed;border-radius:8px;color:#9a342a;padding:8px;font-size:.81rem}
+.result-panel{padding:0;overflow:hidden}.result-head{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:linear-gradient(125deg,#102d50,#1c4269);color:white}.result-head h2{font-size:1.08rem}.result-head small{font-size:.75rem;color:#e9d7ab}.summary-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:12px}.metric{border:1px solid #dce3ec;border-radius:8px;background:#f7f9fc;min-width:0;padding:8px 10px}.metric span{display:block;font-size:.74rem;color:#536982;font-weight:700}.metric strong{display:block;font-size:1.21rem;color:#183d69;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;line-height:1.3;margin-top:4px}#summaryGrid .metric:nth-child(-n+2){background:#edf4fc;border-color:#cbdbea}#summaryGrid .metric:nth-child(-n+2) strong{font-size:clamp(1.6rem,6vw,2.15rem);letter-spacing:-.035em}#resultNote{padding:0 13px 10px}.result-panel>.settings{margin:0 12px 9px}.breakdown .summary-grid{padding:8px}.breakdown .metric strong{font-size:1rem}.history #srList{display:grid;gap:6px;max-height:360px;overflow:auto;padding:8px}.sr-item{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:5px;align-items:center;border:1px solid var(--line);border-radius:7px;padding:7px;background:white;font-size:.78rem;overflow-wrap:anywhere}.sr-item strong{color:var(--muted)}.tag{background:#eaf0f7;border-radius:5px;padding:3px 6px;color:#234d76;font-size:.7rem;white-space:nowrap}.muted{font-size:.8rem;color:var(--muted)}.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:0!important}.reset .field-note{margin-top:8px}.notes{margin-top:14px}.notes p{font-size:.8rem;color:var(--muted)}.notes a{font-size:.82rem;display:inline-flex;min-height:44px;align-items:center}
+@media(min-width:800px){.results{position:sticky;top:12px}}@media(max-width:799px){.hero{padding:7px 14px 12px}.brand img{width:44px;height:44px}.brand p{display:none}.shell{padding:10px 12px 24px}.layout{grid-template-columns:minmax(0,1fr);gap:10px}.panel{padding:11px 12px}.panel h2{margin-bottom:8px;font-size:.95rem}.input-stack{gap:8px}.lead{font-size:.75rem}.summary-grid{padding:10px}.result-head{padding:11px 13px}}
+.jump{font-size:.82rem;font-weight:700;display:flex;min-height:44px;justify-content:flex-end;align-items:center}.results{scroll-margin-top:12px}@media(min-width:800px){.jump{display:none}}
 
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: "Yu Gothic", "Hiragino Sans", "Meiryo", system-ui, sans-serif;
-      letter-spacing: 0;
-    }
-
-    a { color: var(--gold); }
-
-    .shell {
-      width: min(1180px, calc(100% - 28px));
-      margin: 0 auto;
-      padding: 24px 0 42px;
-    }
-
-    .back {
-      display: inline-flex;
-      margin-bottom: 18px;
-      color: var(--gold);
-      font-size: 13px;
-      font-weight: 700;
-      text-decoration: none;
-    }
-
-    header {
-      margin-bottom: 20px;
-      border-bottom: 1px solid var(--line);
-      padding-bottom: 18px;
-    }
-
-    .eyebrow {
-      margin: 0 0 8px;
-      color: var(--gold);
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    h1 {
-      margin: 0 0 8px;
-      font-size: clamp(26px, 4vw, 42px);
-      line-height: 1.2;
-    }
-
-    .lead {
-      max-width: 760px;
-      margin: 0;
-      color: var(--muted);
-      line-height: 1.8;
-    }
-
-    .notice {
-      margin-top: 14px;
-      border: 1px solid rgba(225, 120, 120, 0.45);
-      border-radius: 8px;
-      background: var(--danger-bg);
-      color: #ffd0d0;
-      padding: 12px 14px;
-      line-height: 1.7;
-    }
-
-    .info-note {
-      margin-top: 12px;
-      border: 1px solid rgba(209, 174, 104, 0.35);
-      border-radius: 8px;
-      background: rgba(209, 174, 104, 0.1);
-      color: #f1ddb3;
-      padding: 10px 12px;
-      line-height: 1.7;
-      font-size: 13px;
-    }
-
-    .layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(320px, 0.76fr);
-      gap: 14px;
-      align-items: start;
-    }
-
-    .panel {
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--panel);
-      padding: 16px;
-    }
-
-    .panel + .panel { margin-top: 14px; }
-
-    h2 {
-      margin: 0 0 12px;
-      color: var(--gold);
-      font-size: 17px;
-    }
-
-    h3 {
-      margin: 0 0 8px;
-      font-size: 14px;
-    }
-
-    .tabs,
-    .actions,
-    .quick-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    button,
-    input {
-      font: inherit;
-    }
-
-    button {
-      min-height: 38px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: var(--panel-2);
-      color: var(--ink);
-      cursor: pointer;
-      font-weight: 700;
-      padding: 8px 12px;
-    }
-
-    button:hover,
-    button.active {
-      border-color: var(--gold);
-      color: #fff8df;
-    }
-
-    button.primary {
-      border-color: var(--gold);
-      background: rgba(209, 174, 104, 0.16);
-    }
-
-    button.danger {
-      border-color: rgba(225, 120, 120, 0.5);
-      color: #ffd0d0;
-    }
-
-    button:disabled {
-      cursor: not-allowed;
-      opacity: 0.42;
-    }
-
-    label {
-      display: grid;
-      gap: 5px;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    input[type="number"],
-    input[type="text"] {
-      width: 100%;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #10141d;
-      color: var(--ink);
-      padding: 9px 10px;
-      outline: none;
-    }
-
-    input[type="number"]:focus,
-    input[type="text"]:focus {
-      border-color: var(--gold);
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 10px;
-    }
-
-    .wallet-grid {
-      grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
-    }
-
-    .diamond-field {
-      grid-column: 1 / -1;
-    }
-
-    .number-control {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) auto;
-      gap: 6px;
-      align-items: center;
-    }
-
-    .number-control input {
-      min-width: 72px;
-    }
-
-    #diamonds {
-      width: 72px !important;
-      min-width: unset;
-      max-width: unset;
-      box-sizing: border-box;
-    }
-
-    #platTickets {
-      width: 72px !important;
-      min-width: unset;
-      max-width: unset;
-      box-sizing: border-box;
-    }
-
-    #puTickets {
-      width: 72px !important;
-      min-width: unset;
-      max-width: unset;
-      box-sizing: border-box;
-    }
-
-    /*
-     * 数値入力＋ステップボタンの並び。
-     * width は fit-content（中身の幅。ただし置ける幅を超えない）にすること。
-     * max-content にすると狭い画面でもボタンが1行のままになり、その幅が
-     * .form-grid → .layout → .panel を押し広げて横あふれになる。
-     */
-    .pickup-hidden .number-control,
-    .platinum-hidden .number-control {
-      grid-template-columns: 72px auto;
-      width: fit-content;
-      max-width: 100%;
-    }
-
-    .diamond-field .number-control {
-      grid-template-columns: 72px auto;
-      align-items: center;
-      width: fit-content;
-      max-width: 100%;
-    }
-
-    .diamond-field .step-buttons {
-      justify-content: flex-start;
-    }
-
-    .step-buttons {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-      justify-content: flex-end;
-    }
-
-    .step-buttons button {
-      min-height: 34px;
-      padding: 6px 8px;
-      font-size: 12px;
-    }
-
-    .pickup-only { display: none; }
-    body[data-gacha="pickup"] .pickup-only { display: block; }
-    body[data-gacha="platinum"] .platinum-hidden { display: none; }
-    body[data-gacha="pickup"] .pickup-hidden { display: none; }
-
-    .attr-block {
-      border-top: 1px solid var(--line);
-      padding-top: 12px;
-      margin-top: 12px;
-    }
-
-    .attr-head {
-      display: flex;
-      justify-content: space-between;
-      gap: 10px;
-      align-items: center;
-      margin-bottom: 8px;
-    }
-
-    .attr-name {
-      font-weight: 800;
-    }
-
-    .attr-name.blue { color: var(--blue); }
-    .attr-name.red { color: var(--red); }
-    .attr-name.green { color: var(--green); }
-    .attr-name.yellow { color: var(--yellow); }
-
-    .count-badge {
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 700;
-    }
-
-    .char-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 7px;
-    }
-
-    .char-option {
-      display: flex;
-      min-height: 38px;
-      align-items: center;
-      gap: 7px;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #111722;
-      padding: 8px;
-      color: var(--ink);
-      font-size: 12px;
-      cursor: pointer;
-    }
-
-    .char-option input {
-      width: 16px;
-      height: 16px;
-      accent-color: var(--gold);
-      flex: 0 0 auto;
-    }
-
-    .char-option.disabled {
-      opacity: 0.46;
-      cursor: not-allowed;
-    }
-
-    .errors {
-      display: none;
-      margin-bottom: 12px;
-      border: 1px solid rgba(225, 120, 120, 0.5);
-      border-radius: 8px;
-      background: var(--danger-bg);
-      color: #ffd0d0;
-      padding: 10px 12px;
-      line-height: 1.7;
-    }
-
-    .errors.active { display: block; }
-
-    .summary-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-    }
-
-    .metric {
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #111722;
-      padding: 10px;
-    }
-
-    .metric span {
-      display: block;
-      color: var(--muted);
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    .metric strong {
-      display: block;
-      margin-top: 4px;
-      color: var(--ink);
-      font-size: 20px;
-    }
-
-    .sr-list {
-      max-height: 360px;
-      overflow: auto;
-      display: grid;
-      gap: 7px;
-      margin-top: 10px;
-    }
-
-    .sr-item {
-      display: grid;
-      grid-template-columns: 72px minmax(0, 1fr) auto;
-      gap: 8px;
-      align-items: center;
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #111722;
-      padding: 8px 10px;
-      font-size: 13px;
-    }
-
-    .tag {
-      border-radius: 999px;
-      background: rgba(209, 174, 104, 0.14);
-      color: #ffe1a0;
-      padding: 3px 8px;
-      font-size: 11px;
-      font-weight: 800;
-      white-space: nowrap;
-    }
-
-    .muted {
-      color: var(--muted);
-    }
-
-    .footer-note {
-      margin-top: 14px;
-      color: var(--muted);
-      font-size: 12px;
-      line-height: 1.7;
-    }
-
-    @media (max-width: 860px) {
-      /*
-       * 1列にするときは minmax(0, 1fr) にすること。
-       * 素の 1fr は minmax(auto, 1fr) と同じで、中身の最小幅より狭くできない。
-       * 幅の広い子要素が1つ入ると、その幅がそのまま外へ伝わって横あふれになる。
-       */
-      .layout { grid-template-columns: minmax(0, 1fr); }
-      .form-grid { grid-template-columns: minmax(0, 1fr); }
-      .wallet-grid { grid-template-columns: 1fr; }
-      .diamond-field { grid-column: auto; }
-      .number-control { grid-template-columns: 1fr; }
-      .step-buttons { justify-content: flex-start; }
-      .char-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .sr-item { grid-template-columns: 58px minmax(0, 1fr); }
-      .sr-item .tag { grid-column: 2; justify-self: start; }
-    }
+.gacha-bottom{max-width:1080px;padding:0 20px;margin:auto}
+.char-option:focus-within{outline:2px solid #b68b37;outline-offset:1px}
+#results:focus{outline:2px solid #b68b37;outline-offset:3px}
+@media(max-width:380px){
+  .char-option span,.sr-item span{min-width:0}
+  .sr-item{grid-template-columns:42px minmax(0,1fr) auto}
+}
   </style>
   <link rel="stylesheet" href="/assets/site-footer.css">
   <!-- ga:head -->
@@ -467,36 +55,17 @@
   <!-- /ad:head -->
 </head>
 <body data-gacha="platinum">
-  <div class="shell">
-    <a class="back" href="./index.html">← トップへ戻る</a>
-    <header>
-      <p class="eyebrow">MEMENTO MORI GACHA SIMULATOR</p>
-      <h1>ガチャシミュレーター</h1>
-      <p class="lead">プラチナガチャとピックアップガチャの抽選結果をシミュレーションできます。セレクト設定やチケット優先消費、ダイヤ不足、PU天井にも対応しています。</p>
-      <div id="placeholderNotice" class="notice" hidden>プレースホルダーキャラが残っています。この状態では本番公開用の導線を追加しないでください。</div>
-    </header>
-
-    <div id="fatalErrors" class="errors"></div>
-
-    <main class="layout">
-      <section>
-        <div class="panel">
-          <h2>ガチャ種別</h2>
-          <div class="tabs" id="gachaTabs">
+<header class="hero"><div class="hero-inner"><nav aria-label="サイト内のページ"><a href="./index.html">← メメントモリ TOP</a></nav><div class="brand"><img alt="ミレスト" src="./assets/miresto/miresto-icon-180.png"><div><h1>ガチャシミュレーター</h1><p>手持ちのチケット・ダイヤで抽選結果を試す</p></div></div></div></header>
+<main class="shell"><p class="lead">このページはシミュレーションです。ゲーム内の資源は消費しません。</p><div id="placeholderNotice" class="notice" hidden>プレースホルダーキャラが残っています。この状態では本番公開用の導線を追加しないでください。</div><div id="fatalErrors" class="errors" role="alert"></div>
+<div class="layout">
+<section class="input-stack">
+<div class="panel"><h2>ガチャ種別</h2>          <div class="tabs" id="gachaTabs">
             <button type="button" class="active" data-gacha-tab="platinum">プラチナガチャ</button>
             <button type="button" data-gacha-tab="pickup">ピックアップガチャ</button>
           </div>
-        </div>
-
-        <div class="panel">
-          <h2>セレクト設定</h2>
-          <p class="info-note">初期状態では各属性5体を選択済みにしています。調整したい場合は、不要なキャラのチェックを外してから選び直してください。</p>
-          <div id="selectArea"></div>
-        </div>
-
-        <div class="panel pickup-only">
-          <h2>ピックアップ設定</h2>
-          <p class="info-note">このシミュレーターのピックアップ確率は、藍・紅・翠・黄の4属性キャラが対象の場合を前提にしています。天・冥キャラがピックアップ対象の場合は確率テーブルが異なる可能性があります。</p>
+<details class="settings" id="selectSettings"><summary><span>セレクト設定</span><small id="selectSummary">各属性5体</small></summary><div class="details-inner">          <p class="info-note">初期状態では各属性5体を選択済みにしています。調整したい場合は、不要なキャラのチェックを外してから選び直してください。</p>
+          <div id="selectArea"></div></div></details></div>
+<div class="panel pickup-only"><h2>ピックアップ設定</h2>          <p class="info-note">このシミュレーターのピックアップ確率は、藍・紅・翠・黄の4属性キャラが対象の場合を前提にしています。天・冥キャラがピックアップ対象の場合は確率テーブルが異なる可能性があります。</p>
           <div class="form-grid">
             <label>
               ピックアップキャラ名
@@ -506,24 +75,20 @@
               現在の天井カウント
               <span class="number-control">
                 <input id="pityCount" type="number" min="0" max="99" step="1" value="0">
-                <span class="step-buttons">
+                <details class="adjust"><summary>増減・リセット</summary><div class="step-buttons">
                   <button type="button" data-add-to="pityCount" data-add="10" data-max="99">+10</button>
                   <button type="button" data-add-to="pityCount" data-add="50" data-max="99">+50</button>
                   <button type="button" data-reset-input="pityCount" data-reset-value="0">リセット</button>
-                </span>
+                </div></details>
               </span>
             </label>
-          </div>
-        </div>
-
-        <div class="panel">
-          <h2>手持ち</h2>
-          <div class="form-grid wallet-grid">
+          </div></div>
+<div class="panel"><h2>手持ち</h2>          <div class="form-grid wallet-grid">
             <label class="pickup-hidden">
               プラチナチケット
               <span class="number-control">
                 <input id="platTickets" type="number" min="0" step="1" value="0">
-                <span class="step-buttons">
+                <details class="adjust"><summary>増減・リセット</summary><div class="step-buttons">
                   <button type="button" data-add-to="platTickets" data-add="10">+10</button>
                   <button type="button" data-add-to="platTickets" data-add="50">+50</button>
                   <button type="button" data-add-to="platTickets" data-add="100">+100</button>
@@ -531,14 +96,14 @@
                   <button type="button" data-add-to="platTickets" data-add="-50">-50</button>
                   <button type="button" data-add-to="platTickets" data-add="-100">-100</button>
                   <button type="button" data-clear-input="platTickets">クリア</button>
-                </span>
+                </div></details>
               </span>
             </label>
             <label class="platinum-hidden">
               PUチケット
               <span class="number-control">
                 <input id="puTickets" type="number" min="0" step="1" value="0">
-                <span class="step-buttons">
+                <details class="adjust"><summary>増減・リセット</summary><div class="step-buttons">
                   <button type="button" data-add-to="puTickets" data-add="10">+10</button>
                   <button type="button" data-add-to="puTickets" data-add="50">+50</button>
                   <button type="button" data-add-to="puTickets" data-add="100">+100</button>
@@ -546,14 +111,14 @@
                   <button type="button" data-add-to="puTickets" data-add="-50">-50</button>
                   <button type="button" data-add-to="puTickets" data-add="-100">-100</button>
                   <button type="button" data-clear-input="puTickets">クリア</button>
-                </span>
+                </div></details>
               </span>
             </label>
             <label class="diamond-field">
               所持ダイヤ
               <span class="number-control">
                 <input id="diamonds" type="number" min="0" step="1" value="0">
-                <span class="step-buttons">
+                <details class="adjust"><summary>増減・リセット</summary><div class="step-buttons">
                   <button type="button" data-add-to="diamonds" data-add="100">+100</button>
                   <button type="button" data-add-to="diamonds" data-add="1000">+1000</button>
                   <button type="button" data-add-to="diamonds" data-add="10000">+10000</button>
@@ -561,54 +126,46 @@
                   <button type="button" data-add-to="diamonds" data-add="-1000">-1000</button>
                   <button type="button" data-add-to="diamonds" data-add="-10000">-10000</button>
                   <button type="button" data-clear-input="diamonds">クリア</button>
-                </span>
+                </div></details>
               </span>
             </label>
-          </div>
-        </div>
-
-        <div class="panel">
-          <h2>実行</h2>
-          <div id="inputErrors" class="errors"></div>
+          </div></div>
+<div class="panel execute"><h2>抽選する</h2>          <div id="inputErrors" class="errors" role="alert"></div>
           <div class="quick-actions">
             <button type="button" data-run="10">10連</button>
             <button type="button" data-run="100">100連</button>
-            <label>
-              任意回数
+            <div class="custom-row"><label>
+              指定回数（1〜10,000）
               <span class="number-control">
                 <input id="pulls" type="number" min="1" max="10000" step="1" value="10">
-                <span class="step-buttons">
+                <details class="adjust"><summary>増減・リセット</summary><div class="step-buttons">
                   <button type="button" data-add-to="pulls" data-add="10" data-max="10000">+10</button>
                   <button type="button" data-add-to="pulls" data-add="50" data-max="10000">+50</button>
                   <button type="button" data-add-to="pulls" data-add="100" data-max="10000">+100</button>
                   <button type="button" data-reset-input="pulls" data-reset-value="10">リセット</button>
-                </span>
+                </div></details>
               </span>
             </label>
-            <button class="primary" type="button" id="runCustom">続きから実行</button>
+            <button class="primary" type="button" id="runCustom">指定回数で実行</button></div>
           </div>
-          <div class="actions" style="margin-top: 12px;">
+          <p class="field-note">実行するたびに結果が累積します。チケットから優先して消費します。</p><a class="jump" href="#results">結果を見る ↓</a></div>
+</section>
+<aside class="results" id="results" tabindex="-1">
+<section class="result-panel"><div class="result-head"><h2>抽選結果</h2><small>累積結果</small></div>          <div class="summary-grid" id="summaryGrid"></div>
+          <p class="footer-note" id="resultNote" aria-live="polite">まだ実行していません。</p>
+<details class="settings breakdown"><summary><span>詳しい内訳</span><small>排出区分・使用資源など</small></summary><div id="detailGrid" class="summary-grid"></div></details>
+<details class="settings history" id="history"><summary><span>SR履歴</span><small id="historyCount">0体</small></summary>          <div id="srList" class="sr-list">
+            <p class="muted">SRが出るとここに表示されます。</p>
+          </div></details>
+<details class="settings reset"><summary><span>結果・条件のリセット</span></summary><div class="details-inner"><div class="actions">
             <button type="button" id="resetResult">結果をリセット</button>
             <button class="danger" type="button" id="resetAll">全条件リセット</button>
-          </div>
-        </div>
-      </section>
-
-      <aside>
-        <div class="panel">
-          <h2>結果</h2>
-          <div class="summary-grid" id="summaryGrid"></div>
-          <p class="footer-note" id="resultNote">まだ実行していません。</p>
-        </div>
-        <div class="panel">
-          <h2>SR履歴</h2>
-          <div id="srList" class="sr-list">
-            <p class="muted">SRが出るとここに表示されます。</p>
-          </div>
-        </div>
-      </aside>
-    </main>
-
+          </div><p class="field-note">結果のみ：直前の実行前の入力値に戻る。全条件：設定と保存済み状態を初期化。</p></div></details>
+</section>
+</aside></div>
+<div class="panel notes"><h2>計算条件</h2><p>抽選はランダムです。結果は実際の排出や必要回数を保証しません。ピックアップは藍・紅・翠・黄の4属性を対象とした既存確率表を使用します。</p><a href="./gacha-calc.html">必要回数・ダイヤを計算する</a></div>
+</main>
+<div class="gacha-bottom">
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"
@@ -620,8 +177,8 @@
       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
     </aside>
     <!-- /ad:bottom -->
-
-    <footer class="site-footer">
+</div>
+<footer class="site-footer">
       <nav class="site-footer-links" aria-label="サイト内のページ">
         <a href="/">トップ</a>
         <a href="/pages/guide/">このサイトでできること</a>
@@ -632,8 +189,6 @@
       </nav>
       <p class="site-footer-note">ミレストのメメントモリ分析データ室 / 非公式ファンサイト</p>
     </footer>
-  </div>
-
   <script>
     const INPUT_LIMITS = {
       MAX_PULLS: 10000,
@@ -1110,10 +665,11 @@
       return ticketState[gachaType] > 0 || diamondsOwned >= cfg.cost_per_pull;
     }
 
-    function renderSelectArea() {
+    function renderSelectArea(focusId = null) {
       const cfg = state.config.gacha_types[state.gachaType];
       const area = $("#selectArea");
       area.innerHTML = "";
+      let focusTarget;
       state.selectState = sanitizeSelectState(state.selectState, state.gachaType);
 
       for (const attr of cfg.attrs) {
@@ -1139,6 +695,7 @@
           label.title = disabled ? `1属性あたり最大${cfg.max_select_per_attr}体まで選択できます。` : "";
           label.innerHTML = `<input type="checkbox" value="${escapeHtml(ch.id)}" ${selected ? "checked" : ""} ${disabled ? "disabled" : ""}> <span>${escapeHtml(characterName(ch))}</span>`;
           const input = label.querySelector("input");
+          if (ch.id === focusId) focusTarget = input;
           input.addEventListener("change", () => {
             const current = state.selectState[attr] || [];
             if (input.checked) {
@@ -1150,21 +707,26 @@
             } else {
               state.selectState[attr] = current.filter((id) => id !== ch.id);
             }
-            renderSelectArea();
+            renderSelectArea(ch.id);
           });
           grid.append(label);
         }
         area.append(block);
       }
+      $("#selectSummary").textContent = cfg.attrs.map((attr) =>
+        `${ATTR_LABELS[attr] || attr} ${state.selectState[attr].length}/${cfg.max_select_per_attr}`
+      ).join(" ・ ");
+      focusTarget?.focus({ preventScroll: true });
     }
 
     function renderSummary(summary = null) {
       const grid = $("#summaryGrid");
       if (!summary) {
+        $("#detailGrid").innerHTML = "";
         grid.innerHTML = [
           ["総抽選回数", "0回"],
           ["SR排出総数", "0体"],
-          ["必要ダイヤ", "0個"],
+          ["消費ダイヤ", "0個"],
           ["不足ダイヤ", "0個"]
         ].map(metricHtml).join("");
         return;
@@ -1180,12 +742,15 @@
         ["天井発動", state.gachaType === "pickup" ? `${summary.pityTriggeredCount.toLocaleString()}回` : "-"],
         ["使用チケット", `${summary.ticketsUsed.toLocaleString()}枚`],
         ["チケット残数", `${summary.ticketsRemaining.toLocaleString()}枚`],
-        ["必要ダイヤ", `${summary.diamondsUsed.toLocaleString()}個`],
+        ["消費ダイヤ", `${summary.diamondsUsed.toLocaleString()}個`],
         ["所持ダイヤ", `${summary.diamondsOwned.toLocaleString()}個`],
         ["不足ダイヤ", summary.diamondsShortfall > 0 ? `${summary.diamondsShortfall.toLocaleString()}個` : "なし"],
         ["抽選後天井", state.gachaType === "pickup" ? `${summary.pityCountAfter}` : "-"]
       ];
-      grid.innerHTML = metrics.map(metricHtml).join("");
+      const prominent = ["総抽選回数","SR排出総数","PU排出","消費ダイヤ","所持ダイヤ","チケット残数","不足ダイヤ","抽選後天井"];
+      const primary = metrics.filter(([label]) => prominent.includes(label) && !(state.gachaType !== "pickup" && ["PU排出","抽選後天井"].includes(label)));
+      grid.innerHTML = primary.map(metricHtml).join("");
+      $("#detailGrid").innerHTML = metrics.filter(m => !primary.includes(m)).map(metricHtml).join("");
     }
 
     function metricHtml([label, value]) {
@@ -1204,6 +769,7 @@
 
     function renderSrList(srList = []) {
       const list = $("#srList");
+      $("#historyCount").textContent = `${srList.length.toLocaleString()}体`;
       if (srList.length === 0) {
         list.innerHTML = `<p class="muted">この実行ではSR排出がありません。</p>`;
         return;
