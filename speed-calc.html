@@ -17,430 +17,47 @@
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="./assets/attribute-palette.css">
-<style>
-  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500&display=swap');
+<style>:root{--navy:#112d50;--ink:#162238;--muted:#5b6b80;--gold:#c89e4d;--line:#dbe2ed;--paper:#f6f7fa;--blue:#275e92;--red:#9b5039;font:16px/1.5 "Noto Sans CJK JP","Yu Gothic",Meiryo,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body{margin:0}h1,h2,p{margin:0}button,input,select,textarea{font:inherit}button,summary{cursor:pointer}a{color:var(--navy);text-underline-offset:3px}button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #b68b37;outline-offset:2px}button:disabled,input:disabled{opacity:.5;cursor:not-allowed}
+.hero{background:linear-gradient(120deg,#0c2545,#1d4167);color:white;padding:9px 18px 17px;border-bottom:3px solid var(--gold)}.hero-inner{max-width:1110px;margin:auto}.hero nav{display:flex;align-items:center;justify-content:space-between;gap:12px}.hero nav a{font-size:.82rem;color:#e3ebf5;display:flex;align-items:center;min-height:44px}.brand{display:flex;align-items:center;gap:12px}.brand img{width:54px;height:54px;object-fit:contain;border-radius:12px}.brand h1{font-size:clamp(1.2rem,4.5vw,1.9rem);line-height:1.3;letter-spacing:-.03em}.brand p{font-size:.82rem;color:#dce6f1;margin-top:3px}
+.shell{max-width:1150px;margin:auto;padding:14px 20px 30px}.workspace{display:grid;grid-template-columns:minmax(0, .88fr) minmax(0,1.12fr);gap:15px;align-items:start}.main-column,.overview-column{min-width:0;display:grid;gap:12px}.card{min-width:0;border:1px solid var(--line);background:white;border-radius:13px;padding:14px;box-shadow:0 3px 14px #233b5b0a}.card h2{display:flex;align-items:center;gap:8px;font-size:1.02rem;color:var(--navy);line-height:1.4;margin-bottom:10px}.card h2:before{content:"";width:4px;height:18px;border-radius:2px;background:var(--gold);flex:none}
+button{min-height:44px;background:#f2f6fb;border:1px solid #cbd7e4;border-radius:8px;color:#274767;font-size:.82rem;font-weight:700;padding:6px 8px;min-width:0}button:hover{border-color:#6489ad}button.active{border:2px solid #315d8e;background:#e9f0f9;color:#153e6a}button.active:before{content:"✓ "}button.primary{background:#163b65;border-color:#163b65;color:white}button.danger{color:#a13c32;background:#fff7f5;border-color:#e2c9c5}button.full{width:100%;min-height:48px;font-size:.96rem;margin-top:8px}
+label{display:block;font-size:.78rem;font-weight:700;color:#40556c;margin:5px 0 4px}input:not([type=checkbox]),select,textarea{width:100%;min-width:0;min-height:44px;background:white;border:1px solid #c5d0df;border-radius:8px;padding:6px 8px;color:var(--ink);font-size:16px}input[type=number]{font-variant-numeric:tabular-nums}textarea{resize:vertical;min-height:62px}input[type=checkbox]{accent-color:#275e92;width:17px;height:17px;flex:none}input.active{border-color:#b18b41;background:#fff9ec}.builder{scroll-margin-top:10px}.builder-grid{display:grid;gap:10px}.filter-grid{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:8px}.draft-summary{background:#edf4fc;border:1px solid #cbdbea;border-radius:9px;padding:10px 12px;margin-top:9px;font-size:.82rem;color:var(--navy);display:flex;flex-direction:column;gap:3px}.draft-name{font-weight:700;font-size:1rem}.draft-meta{font-size:.72rem;color:var(--muted);order:3;overflow-wrap:anywhere}.draft-speed{font-size:1.65rem;font-weight:800;letter-spacing:-.035em;font-variant-numeric:tabular-nums}.draft-speed.manual,.lineup-speed.manual,.result-speed.manual{color:#805917}.editing-banner{font-size:.76rem;font-weight:700;color:#805917}.rune-panel{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.rune-row{display:grid;gap:4px;margin:0}.rune-row select{font-size:.78rem;padding:6px 3px}.rune-label{font-size:.73rem}.settings{border:1px solid var(--line);border-radius:9px;background:#f8fafc;margin-top:8px;overflow:hidden}.settings summary,.result-detail summary{list-style:none;display:flex;align-items:center;gap:6px;min-height:44px;padding:7px 9px;color:var(--navy);font-size:.8rem;font-weight:700}.settings summary::-webkit-details-marker,.result-detail summary::-webkit-details-marker{display:none}.settings summary:after,.result-detail summary:after{content:"⌄";margin-left:auto;flex:none;color:#315d8e;font-size:1.1rem}.settings[open]>summary:after,.result-detail[open]>summary:after{transform:rotate(180deg)}.settings summary small{font-size:.66rem;font-weight:500;color:var(--muted)}.details-inner{padding:8px;min-width:0}.settings[open]>summary{border-bottom:1px solid var(--line)}.quick-rune-actions{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;padding:6px}.quick-rune-actions button{font-size:.73rem;padding:4px}.buff-input-row{display:grid;grid-template-columns:1fr 1fr;gap:6px}.manual-toggle{display:flex;align-items:center;gap:4px;min-height:44px;font-size:.72rem}.manual-badge{display:inline-block;color:#785819;background:#fff4d8;padding:2px 4px;border-radius:3px;font-size:.65rem}.side-tabs,.draft-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px}.next-target{font-size:.78rem;color:var(--muted);padding-top:5px}.target-grid{margin-top:6px!important}.draft-actions button:first-child{grid-column:1/-1;min-height:48px;font-size:.94rem}.draft-actions button:last-child{grid-column:1/-1}
+.team-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.team-card{min-width:0;border:1px solid var(--line);background:#f8fafc;border-radius:9px;padding:7px}.team-title{display:flex;justify-content:space-between;gap:4px;align-items:center;color:var(--blue);font-size:.91rem;font-weight:800;border-bottom:2px solid #adc6e0;padding:0 3px 6px;margin-bottom:5px}.enemy-team .team-title{color:var(--red);border-color:#d9b7a8}.team-note{font-size:.73rem;color:var(--muted)}.lineup-slot{border:1px solid #e1e6ec;border-radius:7px;background:white;margin-bottom:5px;display:grid;grid-template-columns:20px minmax(0,1fr);align-items:start;gap:4px;padding:5px;min-width:0}.lineup-num{font-size:.74rem;color:#52667d;font-weight:700;text-align:center;padding-top:3px}.lineup-empty{font-size:.73rem;color:#77889a}.lineup-slot.empty{min-height:35px;align-content:center;border-style:dashed;background:transparent}.lineup-slot.empty .lineup-num{padding-top:0}.lineup-slot.empty>span:last-child{display:none}.lineup-name{font-size:.82rem;font-weight:800;overflow-wrap:anywhere;line-height:1.3}.lineup-main-speed{display:flex;align-items:baseline;gap:3px;flex-wrap:wrap;color:var(--navy);margin-top:2px}.lineup-main-speed small{font-size:.65rem;color:var(--muted)}.lineup-speed{font-size:1.13rem;font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}.lineup-meta{font-size:.7rem;color:var(--muted);overflow-wrap:anywhere}.lineup-actions{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:4px}.lineup-actions button{font-size:.72rem;padding:3px}.slot-details{margin-top:4px}.slot-details summary{font-size:.69rem;padding:4px}.slot-details .details-inner{padding:5px}.slot-details select,.slot-details input:not([type=checkbox]){font-size:.83rem;padding:4px}.lineup-manual-field{font-size:.68rem}.add-team{width:100%;margin-top:3px;border-color:#aec7e0;color:#275e92;background:#edf4fc}.enemy-team .add-team{background:#f9efea;color:#914a36;border-color:#d8bba9}.team-clear-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px;padding:6px}.team-clear-actions button{font-size:.7rem;padding:4px}
+.result-area{scroll-margin-top:12px}.result-area h2{margin-bottom:8px}#resultArea:empty:before{content:"編成を追加して「行動順を計算する」を押してください。";display:block;color:var(--muted);font-size:.8rem;padding:8px 0}.caution{background:#faf4e7;border:1px solid #e7dac0;border-radius:6px;padding:8px 9px;font-size:.73rem;color:#785922;margin-bottom:8px}.turn-title{font-weight:800;font-size:.85rem;color:var(--navy);padding:7px 0}.turn-section{min-width:0}.result-row{display:grid;grid-template-columns:25px 36px minmax(0,1fr) minmax(0, .8fr);gap:5px;align-items:start;border:1px solid #dae3ee;border-radius:8px;padding:8px 6px;margin-bottom:5px;background:#fff;min-width:0}.result-rank{font-weight:800;font-size:1.12rem;color:#52667d;text-align:center}.result-rank.rank1{background:#f6ecd4;color:#8e681b;border-radius:5px}.side-chip{font-size:.7rem;font-weight:700;border-radius:5px;text-align:center;padding:3px 1px;background:#e5eff9;color:var(--blue)}.side-chip.enemy{background:#f6e9e1;color:var(--red)}.result-name{font-size:.82rem;font-weight:800;overflow-wrap:anywhere}.result-skill,.result-memo{font-size:.7rem;color:var(--muted);overflow-wrap:anywhere}.result-speeds{text-align:right;min-width:0}.result-speed{font-size:.9rem;font-weight:800;color:var(--navy);overflow-wrap:anywhere;font-variant-numeric:tabular-nums}.result-gap{color:#52667d;font-size:.69rem;font-weight:700;overflow-wrap:anywhere}.result-detail summary{font-size:.66rem;padding:0;min-height:44px}.result-diff{font-size:.67rem;color:var(--muted);overflow-wrap:anywhere}.result-tools{display:flex;gap:5px;align-items:center;justify-content:space-between;margin-bottom:7px}.memo-box{min-width:0;font-size:.72rem;color:var(--muted);overflow-wrap:anywhere}.result-tools button{flex:none}.turn-section.settings .result-row{margin:5px}.preset-panel,.notes{padding:0;margin-top:0}.preset-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.preset-grid>div:first-child{grid-column:1/-1}.preset-status,.hint{font-size:.76rem;color:var(--muted);margin-top:6px}.notes{margin-top:12px}.notes .details-inner{padding:11px}footer{background:#edf1f6;padding:14px;text-align:center;font-size:.75rem;color:var(--muted)}
+@media(min-width:900px){.main-column{position:sticky;top:10px}.lineup-slot.occupied{grid-template-columns:20px minmax(0,1fr)}.lineup-actions{grid-column:2}.team-card{padding:9px}.lineup-main-speed{gap:5px}}
+@media(max-width:899px){.hero{padding:4px 12px 12px}.brand img{width:44px;height:44px}.brand p{font-size:.7rem}.shell{padding:9px 10px 24px}.workspace{display:flex;flex-direction:column;gap:9px}.main-column,.overview-column{display:contents}.team-area{order:1}.builder{order:2}.result-area{order:3}.preset-panel{order:4}.workspace>.card,.workspace .card{width:100%;padding:10px}.workspace .preset-panel{padding:0}.card h2{font-size:.96rem}.team-card{padding:5px}.lineup-slot{padding:4px;grid-template-columns:16px minmax(0,1fr);gap:3px}.lineup-actions{gap:3px}.result-row{grid-template-columns:23px 32px minmax(0,1fr) minmax(0,.9fr);gap:4px}.lineup-name{font-size:.77rem}.result-speed{font-size:.83rem}}
+.result-speeds{display:grid;gap:3px;align-content:start}.result-row{min-height:58px;align-items:center}.breakdown-row{padding:8px 4px;border-bottom:1px solid var(--line);font-size:.74rem;color:var(--muted);overflow-wrap:anywhere}.breakdown-row strong{color:var(--navy);font-size:.79rem}.breakdown-row:last-child{border-bottom:0}.mobile-calc{display:none}@media(max-width:899px){.mobile-calc{display:block}.builder .mobile-calc{margin-top:9px}}
 
-  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-  :root {
-    --gold: var(--miresto-attr-yellow-accent);
-    --gold-dim: var(--miresto-attr-yellow-soft);
-    --gold-bg: var(--miresto-attr-yellow-faint);
-    --bg: #0d0a14;
-    --bg2: #1a1025;
-    --card: rgba(255,255,255,0.04);
-    --text: #e8d9c0;
-    --text-dim: #a08060;
-    --text-dark: #604030;
-    --blue: var(--miresto-attr-blue-accent);
-    --red: var(--miresto-attr-red-accent);
-    --border: var(--miresto-attr-yellow-soft);
-  }
-
-  body {
-    background: linear-gradient(135deg, var(--bg) 0%, var(--bg2) 50%, var(--bg) 100%);
-    color: var(--text);
-    font-family: 'Noto Sans JP', sans-serif;
-    min-height: 100vh;
-    padding: 24px 14px 40px;
-  }
-
-  .container { max-width: 1120px; margin: 0 auto; }
-  .site-nav { margin-bottom: 18px; }
-  .site-nav.bottom { margin: 18px 0 0; text-align: center; }
-  .site-back {
-    display: inline-flex; align-items: center; gap: 6px; color: var(--gold);
-    font-size: 13px; font-weight: 700; text-decoration: none;
-  }
-  .site-back:hover { text-decoration: underline; }
-
-  .header { text-align: center; margin-bottom: 24px; }
-  .header-sub {
-    font-size: 11px; letter-spacing: 4px; color: var(--gold); margin-bottom: 6px;
-    text-transform: uppercase; font-family: 'Noto Serif JP', serif;
-  }
-  .header h1 {
-    font-size: clamp(21px, 4vw, 32px); font-weight: 700; color: #f0e0c0;
-    font-family: 'Noto Serif JP', serif; line-height: 1.4;
-  }
-  .header-line {
-    width: 48px; height: 2px;
-    background: linear-gradient(90deg, transparent, var(--gold), transparent);
-    margin: 10px auto 0;
-  }
-
-  .card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 18px 16px;
-    margin-bottom: 14px;
-    box-shadow: 0 4px 24px rgba(0,0,0,0.4);
-  }
-
-  .section-title {
-    font-size: 12px; letter-spacing: 2px; color: var(--gold);
-    margin-bottom: 14px; display: flex; align-items: center; gap: 8px;
-    font-family: 'Noto Serif JP', serif; font-weight: 700;
-  }
-  .section-title::after { content: ''; flex: 1; height: 1px; background: var(--gold-dim); }
-
-  label { display: block; font-size: 11px; color: var(--text-dim); margin-bottom: 5px; }
-  select,
-  input[type="search"],
-  textarea {
-    width: 100%;
-    background: rgba(255,255,255,0.05);
-    border: 1px solid var(--gold-dim);
-    border-radius: 8px;
-    color: #f0e0c0;
-    font-size: 13px;
-    padding: 9px 10px;
-    font-family: inherit;
-    outline: none;
-  }
-  select option { background: #1a1025; }
-  textarea { min-height: 48px; resize: vertical; line-height: 1.5; }
-
-  .btn {
-    min-height: 38px;
-    padding: 8px 12px;
-    border-radius: 8px;
-    border: 1px solid var(--gold-dim);
-    background: transparent;
-    color: var(--text);
-    font-family: inherit;
-    font-weight: 700;
-    cursor: pointer;
-  }
-  .btn:hover { background: var(--gold-bg); border-color: var(--gold); }
-  .btn.primary {
-    border-color: var(--gold);
-    color: #f0e0c0;
-    background: var(--gold-bg);
-  }
-  .btn.primary.editing {
-    border-color: var(--blue);
-    color: #dbe5ff;
-    background: rgba(131,162,255,0.16);
-  }
-  .btn.danger { border-color: rgba(224,112,112,0.45); color: #f2a0a0; }
-  .btn.full { width: 100%; min-height: 48px; font-size: 15px; font-family: 'Noto Serif JP', serif; }
-
-  .builder-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-    gap: 14px;
-  }
-  .filter-grid,
-  .target-grid,
-  .draft-actions {
-    display: grid;
-    gap: 10px;
-  }
-  .filter-grid { grid-template-columns: minmax(130px, 0.8fr) minmax(180px, 1.2fr); }
-  .target-grid { grid-template-columns: 1fr; align-items: end; }
-  .draft-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-
-  .draft-summary {
-    display: grid;
-    gap: 6px;
-    margin-top: 10px;
-    padding: 10px 12px;
-    border: 1px solid var(--gold-dim);
-    border-radius: 10px;
-    background: rgba(255,255,255,0.03);
-  }
-  .draft-name { color: #f0e0c0; font-weight: 800; font-size: 15px; }
-  .draft-meta { color: var(--text-dark); font-size: 11px; }
-  .draft-speed { color: var(--gold); font-weight: 800; }
-  .draft-speed.manual,
-  .lineup-speed.manual,
-  .result-speed.manual {
-    color: #dbe5ff;
-  }
-  .manual-speed-input {
-    border-color: var(--gold-dim);
-  }
-  .manual-speed-input.active {
-    border-color: var(--blue);
-    background: rgba(131,162,255,0.1);
-    color: #dbe5ff;
-  }
-  .buff-input-row {
-    display: grid;
-    grid-template-columns: minmax(120px, 1fr) minmax(100px, 140px);
-    gap: 8px;
-    align-items: end;
-  }
-  .buff-custom-input[disabled] {
-    opacity: 0.5;
-  }
-  .manual-badge {
-    display: inline-block;
-    margin-left: 6px;
-    padding: 1px 6px;
-    border: 1px solid rgba(131,162,255,0.35);
-    border-radius: 999px;
-    color: #dbe5ff;
-    background: rgba(131,162,255,0.1);
-    font-size: 10px;
-    font-weight: 700;
-  }
-  .editing-banner {
-    padding: 7px 9px;
-    border: 1px solid rgba(131,162,255,0.35);
-    border-radius: 8px;
-    color: #dbe5ff;
-    background: rgba(131,162,255,0.1);
-    font-size: 12px;
-    font-weight: 700;
-  }
-  .next-target {
-    margin-top: 8px;
-    padding: 9px 10px;
-    border: 1px solid var(--gold-dim);
-    border-radius: 8px;
-    background: rgba(255,255,255,0.03);
-    color: var(--text-dim);
-    font-size: 12px;
-  }
-  .next-target strong {
-    color: var(--gold);
-  }
-
-  .side-tabs {
-    display: grid;
-    gap: 6px;
-  }
-  .side-tabs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .pick-btn {
-    min-height: 34px;
-    padding: 6px 8px;
-    border-radius: 8px;
-    border: 1px solid var(--gold-dim);
-    background: rgba(255,255,255,0.03);
-    color: var(--text-dim);
-    font-family: inherit;
-    cursor: pointer;
-  }
-  .pick-btn.active {
-    border-color: var(--gold);
-    background: var(--gold-bg);
-    color: #f0e0c0;
-    font-weight: 800;
-  }
-  .pick-btn.occupied:not(.active) {
-    color: #d7b184;
-    border-style: dashed;
-  }
-
-  .rune-panel { display: grid; gap: 8px; }
-  .rune-row {
-    display: grid;
-    grid-template-columns: 58px minmax(0, 1fr);
-    gap: 7px;
-    align-items: center;
-  }
-  .rune-label { color: var(--text-dim); font-size: 11px; }
-  .rune-buttons {
-    display: grid;
-    grid-template-columns: repeat(8, minmax(0, 1fr));
-    gap: 4px;
-  }
-  .rune-btn {
-    min-height: 28px;
-    padding: 3px 2px;
-    border-radius: 6px;
-    border: 1px solid rgba(200,170,100,0.18);
-    background: rgba(255,255,255,0.03);
-    color: var(--text-dim);
-    font-size: 10px;
-    cursor: pointer;
-    font-family: inherit;
-  }
-  .rune-btn.active {
-    border-color: var(--gold);
-    background: var(--gold-bg);
-    color: #f0e0c0;
-    font-weight: 700;
-  }
-
-  .team-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
-  }
-  .team-clear-actions {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 8px;
-    margin: 10px 0 14px;
-  }
-  .team-title {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    gap: 8px;
-    margin-bottom: 10px;
-    color: var(--gold);
-    font-weight: 700;
-  }
-  .team-note { color: var(--text-dark); font-size: 11px; font-weight: 400; }
-  .lineup-slot {
-    display: grid;
-    grid-template-columns: 30px minmax(0, 1fr) auto;
-    gap: 8px;
-    align-items: center;
-    background: rgba(255,255,255,0.03);
-    border: 1px solid var(--gold-dim);
-    border-radius: 10px;
-    padding: 10px;
-    margin-bottom: 8px;
-  }
-  .lineup-num { color: var(--gold); font-size: 12px; text-align: center; }
-  .lineup-empty { color: var(--text-dark); font-size: 13px; }
-  .lineup-name { color: #f0e0c0; font-weight: 800; font-size: 14px; }
-  .lineup-meta { color: var(--text-dark); font-size: 11px; margin-top: 3px; line-height: 1.5; }
-  .lineup-speed { color: var(--gold); font-weight: 800; }
-  .lineup-manual-field {
-    display: grid;
-    grid-template-columns: auto minmax(120px, 180px);
-    gap: 8px;
-    align-items: center;
-    margin-top: 8px;
-    color: var(--text-dim);
-    font-size: 11px;
-  }
-  .lineup-manual-field input {
-    min-height: 30px;
-    padding: 5px 8px;
-    font-size: 12px;
-  }
-  .manual-toggle {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    margin-top: 7px;
-    color: var(--text-dim);
-    font-size: 12px;
-    font-weight: 700;
-  }
-  .manual-toggle input {
-    width: 16px;
-    height: 16px;
-    accent-color: var(--blue);
-  }
-  .lineup-actions { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
-  .lineup-actions .btn { min-height: 30px; padding: 5px 8px; font-size: 11px; }
-  .quick-rune-actions {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 6px;
-    margin: 8px 0 10px;
-  }
-  .quick-rune-actions .btn {
-    min-height: 32px;
-    padding: 5px 8px;
-    font-size: 11px;
-  }
-
-  .result-tools {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    gap: 10px;
-    margin-bottom: 12px;
-  }
-  .preset-panel {
-    margin: 14px 0;
-  }
-  .preset-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) repeat(6, auto);
-    gap: 8px;
-    align-items: end;
-  }
-  .preset-status {
-    margin-top: 8px;
-    color: var(--text-dark);
-    font-size: 11px;
-    line-height: 1.6;
-  }
-  .memo-box {
-    background: rgba(255,255,255,0.03);
-    border: 1px solid var(--gold-dim);
-    border-radius: 10px;
-    padding: 10px 12px;
-    color: var(--text-dim);
-    font-size: 12px;
-    line-height: 1.7;
-  }
-  .memo-box strong { color: var(--gold); }
-  .turn-section { margin-bottom: 14px; }
-  .turn-title {
-    font-size: 12px; letter-spacing: 2px; color: var(--gold);
-    margin-bottom: 8px; display: flex; align-items: center; gap: 8px;
-  }
-  .turn-title::after { content: ''; flex: 1; height: 1px; background: var(--gold-dim); }
-  .result-row {
-    display: grid;
-    grid-template-columns: 32px minmax(0, 72px) minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 10px;
-    padding: 10px 12px;
-    border-radius: 8px;
-    margin-bottom: 6px;
-    border: 1px solid var(--gold-dim);
-    background: rgba(255,255,255,0.02);
-  }
-  .result-rank { font-size: 18px; font-weight: 700; color: var(--gold); text-align: center; }
-  .result-rank.rank1 { color: #ffd700; }
-  .result-rank.rank2 { color: #c0c0c0; }
-  .result-rank.rank3 { color: #cd7f32; }
-  .side-chip {
-    border: 1px solid var(--gold-dim);
-    border-radius: 999px;
-    padding: 3px 8px;
-    color: var(--text-dim);
-    font-size: 11px;
-    text-align: center;
-  }
-  .side-chip.ally { color: #9fd6ff; border-color: rgba(131,162,255,0.35); }
-  .side-chip.enemy { color: #ffb6b6; border-color: rgba(224,112,112,0.35); }
-  .result-name { color: #f0e0c0; font-size: 14px; font-weight: 700; margin-bottom: 2px; }
-  .result-skill { color: var(--blue); font-size: 11px; }
-  .result-memo { color: var(--text-dark); font-size: 11px; margin-top: 3px; }
-  .result-speeds { text-align: right; }
-  .result-speed { color: var(--gold); font-size: 16px; font-weight: 700; }
-  .result-diff { color: var(--text-dark); font-size: 10px; margin-top: 2px; }
-  .caution {
-    background: rgba(200,150,50,0.08);
-    border: 1px solid rgba(200,150,50,0.25);
-    border-radius: 8px;
-    padding: 10px 12px;
-    font-size: 11px;
-    color: #b09050;
-    line-height: 1.7;
-    margin-bottom: 14px;
-  }
-  .footer-note { font-size: 10px; color: var(--text-dark); line-height: 1.8; text-align: center; margin-top: 8px; }
-  .loading { text-align: center; padding: 20px; color: var(--text-dim); font-size: 13px; }
-
-  @media (max-width: 900px) {
-    .builder-grid,
-    .filter-grid,
-    .target-grid,
-    .draft-actions,
-    .team-grid,
-    .team-clear-actions,
-    .result-tools,
-    .preset-grid {
-      grid-template-columns: 1fr;
-    }
-    .rune-buttons { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-    .result-row { grid-template-columns: 30px 60px minmax(0, 1fr); }
-    .result-speeds { grid-column: 3; text-align: left; }
-  }
+/* On narrow screens the order is also the source order for keyboard navigation. */
+.mobile-calc{display:none}
+:where(.team-area,.builder,.result-area){scroll-margin-top:12px}
+:where(h2,summary,input,select,button):focus-visible{outline:3px solid #b68b37;outline-offset:2px}
+.settings summary:focus-visible{outline-offset:-3px}
+.preset-panel{grid-area:presets}
+.team-area{grid-area:teams}
+.builder{grid-area:builder}
+.result-area{grid-area:results}
+.results-note{font-size:.76rem;color:var(--muted);margin-bottom:8px}
+.settings-mark{border-radius:5px;padding:2px 4px;color:#755416;background:#f7ecd1;font-size:.65rem}
+.site-nav.bottom{text-align:center;margin-top:14px}
+.site-back{display:inline-flex;align-items:center;min-height:44px}
+.footer-note{text-align:center;font-size:.75rem;color:var(--muted);margin:8px 0 15px}
+.ad-slot{min-width:0;min-height:100px;margin:15px 0}
+.site-footer{border-radius:10px;overflow-wrap:anywhere}
+.site-footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 12px}
+.site-footer-links a{display:inline-flex;align-items:center;min-height:44px}
+.site-footer-note{margin-top:4px}
+.lineup-slot,.lineup-slot>div,.slot-details,.result-row,.result-row>div{min-width:0}
+.result-speed{white-space:normal}
+@media(min-width:900px){
+  .workspace{grid-template-areas:"builder teams" "builder results" "builder presets" "builder .";grid-template-rows:auto auto auto 1fr;reading-flow:grid-columns}
+  @media(min-height:820px){.builder:not(:has(details[open])){position:sticky;top:10px}}
+}
+@media(max-width:899px){
+  .builder .mobile-calc{display:block}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important}}
 </style>
   <link rel="stylesheet" href="/assets/site-footer.css">
   <!-- ga:head -->
@@ -458,22 +75,37 @@
   <!-- /ad:head -->
 </head>
 <body>
-<div class="container">
-  <nav class="site-nav" aria-label="サイト内ナビゲーション">
-    <a class="site-back" href="/">← サイトトップへ戻る</a>
-  </nav>
+<header class="hero"><div class="hero-inner"><nav><a class="site-back" href="/">← サイトトップへ戻る</a></nav><div class="brand"><img alt="ミレスト" src="/assets/miresto/miresto-icon-180.png"><div><h1>スピード・行動順計算ツール</h1><p>自軍と敵軍の編成を比べて、行動順を確認</p></div></div></div></header>
+<main class="shell"><div id="loadingMsg" class="card">キャラデータ読み込み中...</div><div id="mainContent" style="display:none"><div class="workspace">
+<section class="card team-area"><h2>編成</h2><div class="team-grid">
+      <section class="team-card ally-team">
+        <div class="team-title">
+          <span>自軍</span>
+          <span class="team-note" id="allyCount">0 / 5</span>
+        </div>
+        <div id="allyList"></div><button id="add-ally" class="add-team btn" type="button" onclick="focusBuilder('ally')">＋ 自軍へ追加</button>
+      </section>
 
-  <div class="header">
-    <div class="header-sub">MementoMori</div>
-    <h1>スピード・行動順計算ツール</h1>
-    <div class="header-line"></div>
-  </div>
+      <section class="team-card enemy-team">
+        <div class="team-title">
+          <span>敵軍</span>
+          <span class="team-note" id="enemyCount">0 / 5</span>
+        </div>
+        <div id="enemyList"></div><button id="add-enemy" class="add-team btn" type="button" onclick="focusBuilder('enemy')">＋ 敵軍へ追加</button>
+      </section>
+    </div>
 
-  <div id="loadingMsg" class="card loading">キャラデータ読み込み中...</div>
+    <details class="settings reset-teams"><summary>編成のクリア</summary><div class="team-clear-actions" aria-label="編成一斉クリア">
+      <button class="btn danger" type="button" onclick="clearTeam('ally')">自軍クリア</button>
+      <button class="btn danger" type="button" onclick="clearTeam('enemy')">敵軍クリア</button>
+      <button class="btn danger" type="button" onclick="clearAll()">全クリア</button>
+    </div></details>
 
-  <div id="mainContent" style="display:none">
-    <section class="card">
-      <div class="section-title">キャラ作成</div>
+    <button class="btn primary full" onclick="calcOrder()">⚡ 行動順を計算する</button>
+
+    </section>
+<section class="card builder" id="builder">
+      <h2 id="builderHeading" tabindex="-1">キャラを追加・編集</h2>
       <div class="builder-grid">
         <div>
           <div class="filter-grid">
@@ -496,16 +128,16 @@
             </div>
           </div>
 
-          <label for="characterSelect" style="margin-top:10px">STEP 1 キャラを選ぶ</label>
+          <label for="characterSelect" style="margin-top:10px">キャラクター</label>
           <select id="characterSelect" onchange="selectDraftCharacter(this.value)"></select>
 
           <div class="draft-summary" id="draftSummary"></div>
         </div>
 
         <div>
-          <label>STEP 2 ルーンを選ぶ</label>
+          <label>スピードルーン</label>
           <div class="rune-panel" id="draftRunes"></div>
-          <div class="quick-rune-actions">
+          <details class="settings"><summary>ルーンを一括調整</summary><div class="quick-rune-actions">
             <button class="btn" type="button" onclick="setDraftAllRunes(10)">全Lv10</button>
             <button class="btn" type="button" onclick="setDraftAllRunes(11)">全Lv11</button>
             <button class="btn" type="button" onclick="setDraftAllRunes(12)">全Lv12</button>
@@ -513,9 +145,9 @@
             <button class="btn" type="button" onclick="setDraftAllRunes(14)">全Lv14</button>
             <button class="btn" type="button" onclick="setDraftAllRunes(15)">全Lv15</button>
             <button class="btn" type="button" onclick="setDraftAllRunes(0)">なし</button>
-          </div>
+          </div></details>
 
-          <label for="draftManualSpeed">最終スピードを直接入力</label>
+          <details class="settings" id="draftSettings"><summary>詳細設定 <small>増加バフ・直接入力・メモ</small><span id="draftDetailMark" class="settings-mark" hidden>設定あり</span></summary><div class="details-inner"><label for="draftManualSpeed">最終スピードを直接入力</label>
           <input
             id="draftManualSpeed"
             class="manual-speed-input"
@@ -542,6 +174,7 @@
               <option value="custom">手入力</option>
             </select>
             <input
+              aria-label="スピード増加の手入力（%）"
               id="draftSpeedBuffCustom"
               class="buff-custom-input"
               type="number"
@@ -554,11 +187,11 @@
           </div>
 
           <label for="draftMemo">メモ</label>
-          <textarea id="draftMemo" placeholder="役割、注意点、調整メモ" oninput="updateDraftMemo(this.value)"></textarea>
+          <textarea id="draftMemo" placeholder="役割、注意点、調整メモ" oninput="updateDraftMemo(this.value)"></textarea></div></details>
 
           <div class="target-grid" style="margin-top:10px">
             <div>
-              <label>投入先</label>
+              <label>追加先</label>
               <div class="side-tabs" id="sideTabs"></div>
               <div class="next-target" id="nextTarget"></div>
             </div>
@@ -567,36 +200,10 @@
           <div class="draft-actions" id="draftActions" style="margin-top:10px"></div>
         </div>
       </div>
-    </section>
+    <button class="btn primary full mobile-calc" type="button" onclick="calcOrder()">⚡ 行動順を計算する</button></section>
+<section class="result-area card" id="results"><h2 id="resultsHeading" tabindex="-1">行動順</h2><p class="results-note">実際の行動順は乱数で前後する場合があります。</p><div id="resultArea"></div></section>
+<details class="card preset-panel settings"><summary>編成プリセット <small>保存・読み込み</small></summary><div class="details-inner">
 
-    <div class="team-grid">
-      <section class="card">
-        <div class="team-title">
-          <span>自軍</span>
-          <span class="team-note">最大5体</span>
-        </div>
-        <div id="allyList"></div>
-      </section>
-
-      <section class="card">
-        <div class="team-title">
-          <span>敵軍</span>
-          <span class="team-note">最大5体</span>
-        </div>
-        <div id="enemyList"></div>
-      </section>
-    </div>
-
-    <div class="team-clear-actions" aria-label="編成一斉クリア">
-      <button class="btn danger" type="button" onclick="clearTeam('ally')">自軍クリア</button>
-      <button class="btn danger" type="button" onclick="clearTeam('enemy')">敵軍クリア</button>
-      <button class="btn danger" type="button" onclick="clearAll()">全クリア</button>
-    </div>
-
-    <button class="btn primary full" onclick="calcOrder()">⚡ 行動順を計算する</button>
-
-    <section class="card preset-panel" aria-label="編成プリセット">
-      <div class="section-title">編成プリセット</div>
       <div class="preset-grid">
         <div>
           <label for="presetSelect">保存済みプリセット</label>
@@ -610,17 +217,13 @@
         <button class="btn danger" type="button" onclick="deletePreset()">削除</button>
       </div>
       <div class="preset-status" id="presetStatus">保存先はこのブラウザ内のみです。サーバーには送信しません。</div>
-    </section>
-
-    <div id="resultArea"></div>
-
-    <section class="card">
-      <div class="section-title">計算メモ</div>
+    </div></details>
+</div>
+<details class="card notes settings"><summary>計算について</summary><div class="details-inner">
       <p class="hint">スピード増加バフは、基礎スピードとスピードルーンを合計した値に倍率をかけて計算しています。</p>
       <p class="hint">実際の行動順には乱数が含まれるため、表示順と完全に一致しない場合があります。</p>
       <p class="hint">スピード減少デバフは、命中・弱体効果耐性・弱体効果無効などの影響を受けるため、現時点では自動計算には対応していません。</p>
-    </section>
-
+    </div></details>
     <nav class="site-nav bottom" aria-label="サイト内ナビゲーション">
       <a class="site-back" href="/">← サイトトップへ戻る</a>
     </nav>
@@ -655,7 +258,7 @@
       <p class="site-footer-note">ミレストのメメントモリ分析データ室 / 非公式ファンサイト</p>
     </footer>
   </div>
-</div>
+</main>
 
 <!-- スピードの計算式は js/speed-model.js に集約（party-builder.html と共有）。
      計算式をこのページに書き足さないこと。 -->
@@ -921,6 +524,7 @@ function setDraftAllRunes(level) {
 
 function updateDraftMemo(value) {
   draft.memo = value;
+  refreshDraftDetailMark();
 }
 
 function updateDraftManualSpeed(value) {
@@ -1119,7 +723,7 @@ function editEntry(side, slot) {
     editingKey: keyOf(side, slot),
   };
   renderAll();
-  document.getElementById('characterSelect').scrollIntoView({ behavior: 'smooth', block: 'center' });
+  focusSection('builderHeading');
 }
 
 function clearSlot(side, slot) {
@@ -1174,7 +778,13 @@ function renderCharacterOptions() {
   document.getElementById('characterSelect').innerHTML = `<option value="">-- キャラを選択 --</option>${current}${options}`;
 }
 
+function refreshDraftDetailMark() {
+  document.getElementById('draftDetailMark').hidden =
+    !draft.memo.trim() && !speedBuffRateValue(draft) && !usesManualSpeed(draft);
+}
+
 function renderDraftSummary() {
+  refreshDraftDetailMark();
   const character = getCharacter(draft.charaId);
   const speed = finalSpeed(draft);
   const manual = usesManualSpeed(draft);
@@ -1233,27 +843,35 @@ function renderManualSpeedInput() {
 }
 
 function renderDraftRunes() {
-  document.getElementById('draftRunes').innerHTML = [0, 1, 2].map((index) => `
-    <div class="rune-row">
+  const panel = document.getElementById('draftRunes');
+  if (panel.children.length) {
+    panel.querySelectorAll('select').forEach((select, index) => {
+      if (select.value !== String(draft.rune[index])) select.value = draft.rune[index];
+    });
+    return;
+  }
+  panel.innerHTML = [0, 1, 2].map((index) => `
+    <label class="rune-row">
       <span class="rune-label">ルーン${index + 1}</span>
-      <div class="rune-buttons">
-        ${RUNE_TABLE.map((rune) => `
-          <button
-            type="button"
-            class="rune-btn ${draft.rune[index] === rune.lv ? 'active' : ''}"
-            onclick="setDraftRune(${index}, ${rune.lv})"
-            title="${rune.label} (+${rune.speed})"
-          >${rune.label}</button>
-        `).join('')}
-      </div>
-    </div>
+      <select aria-label="ルーン${index + 1}" onchange="setDraftRune(${index}, Number(this.value))">
+        ${RUNE_TABLE.map((rune) => `<option value="${rune.lv}" ${draft.rune[index] === rune.lv ? 'selected' : ''}>${rune.label} (+${rune.speed})</option>`).join('')}
+      </select>
+    </label>
   `).join('');
 }
 
 function renderTargetControls() {
-  document.getElementById('sideTabs').innerHTML = SIDES.map((side) => `
-    <button type="button" class="pick-btn ${draft.side === side.id ? 'active' : ''}" onclick="setDraftSide('${side.id}')">${side.label}</button>
-  `).join('');
+  const sideTabs = document.getElementById('sideTabs');
+  if (!sideTabs.children.length) {
+    sideTabs.innerHTML = SIDES.map((side) => `
+      <button type="button" class="pick-btn" data-team="${side.id}" onclick="setDraftSide('${side.id}')">${side.label}</button>
+    `).join('');
+  }
+  sideTabs.querySelectorAll('button').forEach(button => {
+    const selected = button.dataset.team === draft.side;
+    button.classList.toggle('active', selected);
+    button.setAttribute('aria-pressed', selected);
+  });
 
   const source = draft.editingKey ? entries.find((entry) => entryKey(entry) === draft.editingKey) : null;
   const targetSlot = source && source.side === draft.side ? source.slot : firstEmptySlot(draft.side);
@@ -1266,7 +884,9 @@ function renderTargetControls() {
 
 function renderDraftActions() {
   const isEditing = Boolean(draft.editingKey);
-  document.getElementById('draftActions').innerHTML = `
+  const actions = document.getElementById('draftActions');
+  const focusedIndex = [...actions.children].indexOf(document.activeElement);
+  actions.innerHTML = `
     <button class="btn primary ${isEditing ? 'editing' : ''}" type="button" onclick="placeDraft()">
       ${isEditing ? '編集を完了する' : '次の空き枠へ入れる'}
     </button>
@@ -1274,6 +894,7 @@ function renderDraftActions() {
       ${isEditing ? '編集をやめる' : '作成中クリア'}
     </button>
   `;
+  if (focusedIndex >= 0) actions.children[focusedIndex]?.focus({ preventScroll: true });
 }
 
 function renderBuilder() {
@@ -1290,13 +911,18 @@ function renderBuilder() {
 
 function renderLineup() {
   SIDES.forEach((side) => {
-    document.getElementById(side.target).innerHTML = entries
+    const list = document.getElementById(side.target);
+    const openSlots = new Map([...list.querySelectorAll('.lineup-slot[data-slot] details')]
+      .filter(detail => detail.open).map(detail => [detail.closest('[data-slot]').dataset.slot, detail.closest('[data-slot]').dataset.character]));
+    const active = document.activeElement;
+    const focusId = list.contains(active) ? active.id : '';
+    list.innerHTML = entries
       .filter((entry) => entry.side === side.id)
       .map((entry) => {
         const character = getCharacter(entry.charaId);
         if (!character) {
           return `
-            <div class="lineup-slot">
+            <div class="lineup-slot empty">
               <span class="lineup-num">${entry.slot + 1}</span>
               <span class="lineup-empty">空き枠</span>
               <span></span>
@@ -1308,14 +934,15 @@ function renderLineup() {
         const buffRate = speedBuffRateValue(entry);
         const buffPreset = speedBuffPresetValue(entry);
         return `
-          <div class="lineup-slot">
+          <div class="lineup-slot occupied" data-slot="${entry.slot}" data-character="${escapeHtml(entry.charaId)}">
             <span class="lineup-num">${entry.slot + 1}</span>
             <div>
               <div class="lineup-name">${escapeHtml(character.name)}</div>
-              <div class="lineup-meta">
-                計算用SPD <span id="lineupSpeed-${entry.side}-${entry.slot}" class="lineup-speed ${manual ? 'manual' : ''}">${formatSpeed(finalSpeed(entry))}</span>
+              <div class="lineup-main-speed">
+                <small>計算用SPD</small> <span id="lineupSpeed-${entry.side}-${entry.slot}" class="lineup-speed ${manual ? 'manual' : ''}">${formatSpeed(finalSpeed(entry))}</span>
                 <span id="manualBadge-${entry.side}-${entry.slot}" class="manual-badge" style="${manual ? '' : 'display:none'}">直入力使用</span>
-                / 基礎SPD ${(character.speed || 0).toLocaleString()}
+              </div>
+              <details class="slot-details settings" ${openSlots.get(String(entry.slot)) === entry.charaId ? 'open' : ''}><summary>速度調整</summary><div class="details-inner"><div class="lineup-meta">基礎SPD ${(character.speed || 0).toLocaleString()}
                 / ルーン補正 +${runeSum(entry).toLocaleString()}
                 / ルーン込みSPD ${formatSpeed(runeIncluded)}
                 / スピード増加 <span id="lineupBuff-${entry.side}-${entry.slot}">${formatBuffRate(buffRate)}</span>
@@ -1369,16 +996,22 @@ function renderLineup() {
                   onchange="toggleEntryManualSpeed('${entry.side}', ${entry.slot}, this.checked)"
                 >
                 <span>直接入力値を採用する</span>
-              </label>
+              </label></div></details>
             </div>
             <div class="lineup-actions">
               <button class="btn" type="button" onclick="editEntry('${entry.side}', ${entry.slot})">編集</button>
-              <button class="btn danger" type="button" onclick="clearSlot('${entry.side}', ${entry.slot})">クリア</button>
+              <button id="clear-${entry.side}-${entry.slot}" class="btn danger" type="button" onclick="clearSlot('${entry.side}', ${entry.slot})">クリア</button>
             </div>
           </div>
         `;
       })
       .join('');
+    if (focusId) {
+      const target = document.getElementById(focusId) ||
+        (focusId.startsWith('clear-') ? document.getElementById(`add-${side.id}`) : null);
+      target?.focus({ preventScroll: true });
+    }
+    document.getElementById(side.id+'Count').textContent = entries.filter(e=>e.side===side.id && e.charaId).length + ' / 5';
   });
 }
 
@@ -1558,9 +1191,7 @@ function resultRow(row, index, rows, skillName) {
       </div>
       <div class="result-speeds">
         <div class="result-speed ${row.manualSpeed ? 'manual' : ''}">計算用SPD ${row.finalSpeed.toLocaleString()}</div>
-        <div class="result-diff">基礎SPD ${row.base.toLocaleString()} / ルーン補正 +${row.runeSum.toLocaleString()}</div>
-        <div class="result-diff">ルーン込みSPD ${row.runeIncludedSpeed.toLocaleString()} / スピード増加 ${formatBuffRate(row.speedBuffRate)}</div>
-        ${diff !== null ? `<div class="result-diff">↓ 差 ${diff.toLocaleString()}</div>` : ''}
+        ${diff !== null ? `<div class="result-gap">次との差 ${diff.toLocaleString()}</div>` : ''}
       </div>
     </div>
   `;
@@ -1573,6 +1204,8 @@ function calcOrder() {
     return;
   }
 
+  const secondOpen = document.getElementById('secondTurn')?.open;
+  const breakdownOpen = document.getElementById('speedBreakdown')?.open;
   const memoRows = rows.filter((row) => row.memo);
   const memoHtml = memoRows.length
     ? `<div class="memo-box"><strong>メモ</strong><br>${memoRows.map((row) => `${escapeHtml(row.sideLabel)} ${escapeHtml(row.name)}: ${escapeHtml(row.memo)}`).join('<br>')}</div>`
@@ -1581,19 +1214,37 @@ function calcOrder() {
   document.getElementById('resultArea').innerHTML = `
     <div class="result-tools">
       ${memoHtml}
-      <button class="btn danger" type="button" onclick="clearAll()">全クリア</button>
+      <button class="btn danger" type="button" onclick="clearAll(); if (!this.isConnected) focusSection('resultsHeading')">全クリア</button>
     </div>
     <div class="caution">⚠️ 実際の行動順にはゲーム内の乱数が含まれます。スピード差が小さい場合は逆転することがあります。</div>
     <div class="turn-section">
       <div class="turn-title">1ターン目　スキル1使用</div>
       ${rows.map((row, index) => resultRow(row, index, rows, row.skill1)).join('')}
     </div>
-    <div class="turn-section">
-      <div class="turn-title">2ターン目　スキル2使用</div>
+    <details class="turn-section settings" id="secondTurn" ${secondOpen ? 'open' : ''}><summary class="turn-title">2ターン目　スキル2使用</summary>
       ${rows.map((row, index) => resultRow(row, index, rows, row.skill2)).join('')}
-    </div>
+    </details>
+    <details class="settings all-speed-details" id="speedBreakdown" ${breakdownOpen ? 'open' : ''}><summary>全員のSPD内訳</summary><div class="details-inner">
+    ${rows.map(row => `<div class="breakdown-row"><strong>${escapeHtml(row.sideLabel)}　${escapeHtml(row.name)}</strong><div>基礎SPD ${row.base.toLocaleString()} / ルーン補正 +${row.runeSum.toLocaleString()}</div><div>ルーン込みSPD ${row.runeIncludedSpeed.toLocaleString()} / スピード増加 ${formatBuffRate(row.speedBuffRate)}</div></div>`).join('')}
+    </div></details>
   `;
-  document.getElementById('resultArea').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  focusSection('resultsHeading');
+}
+
+
+function focusSection(id) {
+  const heading = document.getElementById(id);
+  heading.focus({ preventScroll: true });
+  heading.scrollIntoView({ block: 'start', behavior: 'instant' });
+}
+
+function focusBuilder(side) {
+  if (draft.editingKey) {
+    alert('編集中のキャラを完了またはキャンセルしてから追加してください。');
+  } else {
+    setDraftSide(side);
+  }
+  focusSection('builderHeading');
 }
 
 loadData();
