@@ -19,186 +19,58 @@
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-evolution-calc.png">
   <meta name="twitter:card" content="summary_large_image">
   <style>
-    *, *::before, *::after { box-sizing: border-box; }
-    :root {
-      --gold:#c8aa64;
-      --gold-dim:rgba(200,170,100,.2);
-      --gold-bg:rgba(200,170,100,.1);
-      --bg:#0d0a14;
-      --bg2:#1a1025;
-      --card:rgba(255,255,255,.045);
-      --text:#e8d9c0;
-      --text-dim:#a08060;
-      --text-dark:#806850;
-      --green:#6ec97a;
-      --blue:#7fa7e8;
-      --red:#dc7777;
-      --border:rgba(200,170,100,.25);
-      --color-rarity-r:#c6ccd4;
-      --color-rarity-sr:#e39a46;
-      --color-rarity-ssr:#b985e8;
-      --color-group-same:#f3efe8;
-      --color-group-attr:#70d6c6;
-    }
-    body {
-      margin:0;
-      min-height:100vh;
-      padding:24px 16px 40px;
-      background:linear-gradient(135deg,var(--bg),var(--bg2) 50%,var(--bg));
-      color:var(--text);
-      font-family:"Yu Gothic","Hiragino Sans","Meiryo",system-ui,sans-serif;
-      letter-spacing:0;
-    }
-    button,input,select { font:inherit; }
-    .container { width:min(980px,100%); margin:0 auto; }
-    .site-nav { margin-bottom:18px; }
-    .site-nav.bottom { margin-top:20px; text-align:center; }
-    .site-back { color:var(--gold); font-size:13px; font-weight:700; text-decoration:none; }
-    .site-back:hover { text-decoration:underline; }
-    .header { text-align:center; margin-bottom:24px; }
-    .header-sub { margin-bottom:6px; color:var(--gold); font-size:11px; font-weight:700; letter-spacing:4px; text-transform:uppercase; }
-    .header h1 { margin:0; color:#f0e0c0; font-size:clamp(22px,4vw,32px); line-height:1.45; }
-    .header-line { width:48px; height:2px; margin:10px auto 0; background:linear-gradient(90deg,transparent,var(--gold),transparent); }
-    .card {
-      margin-bottom:18px;
-      padding:24px 20px;
-      border:1px solid var(--border);
-      border-radius:14px;
-      background:var(--card);
-      box-shadow:0 4px 24px rgba(0,0,0,.35),inset 0 1px rgba(200,170,100,.08);
-    }
-    .section-title { display:flex; align-items:center; gap:8px; margin:0 0 18px; color:var(--gold); font-size:12px; letter-spacing:2px; }
-    .section-title::after { content:""; height:1px; flex:1; background:var(--gold-dim); }
-    .form-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
-    .owned-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:12px; }
-    .owned-grid .wide-left { grid-column:1; }
-    .result-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; }
-    label,.field-label { display:block; color:var(--text-dim); font-size:12px; line-height:1.6; }
-    input,select {
-      width:100%;
-      margin-top:5px;
-      padding:10px 12px;
-      border:1px solid var(--gold-dim);
-      border-radius:8px;
-      outline:none;
-      background:rgba(255,255,255,.055);
-      color:#f0e0c0;
-    }
-    input:focus,select:focus { border-color:var(--gold); }
-    select option { background:#1a1025; }
-    .rarity-r { display:inline; color:var(--color-rarity-r); font-weight:700; }
-    .rarity-sr { display:inline; color:var(--color-rarity-sr); font-weight:700; }
-    .rarity-ssr { display:inline; color:var(--color-rarity-ssr); font-weight:700; }
-    .group-same { color:var(--color-group-same)!important; }
-    .group-attr { color:var(--color-group-attr)!important; }
-    .result-box {
-      min-height:112px;
-      padding:14px;
-      border:1px solid var(--gold-dim);
-      border-radius:10px;
-      background:rgba(255,255,255,.035);
-    }
-    .result-box > span { display:block; margin-bottom:5px; color:var(--text-dim); font-size:11px; }
-    .result-box .result-label { color:var(--gold); font-size:14px; font-weight:700; line-height:1.45; }
-    .result-box .result-label::before,
-    .breakdown-group h3::before {
-      content:"";
-      display:inline-block;
-      width:4px;
-      height:1em;
-      margin-right:7px;
-      border-radius:999px;
-      vertical-align:-.12em;
-      background:currentColor;
-    }
-    .result-box strong { display:block; color:#f0e0c0; font-size:24px; line-height:1.3; }
-    .result-box.confirmed { border-color:rgba(110,201,122,.35); background:rgba(110,201,122,.1); }
-    .result-box.confirmed strong { color:var(--green); }
-    .result-box.warning { border-color:rgba(220,119,119,.45); background:rgba(220,119,119,.1); }
-    .result-box.warning strong { color:#ffdada; }
-    .note { color:var(--text-dark); font-size:11px; line-height:1.8; }
-    .alert {
-      margin:12px 0 0;
-      padding:10px 12px;
-      border:1px solid var(--gold-dim);
-      border-radius:8px;
-      background:var(--gold-bg);
-      color:#f0d89a;
-      font-size:12px;
-      line-height:1.7;
-    }
-    .ok-message {
-      margin:14px 0 0;
-      padding:12px;
-      border:1px solid rgba(110,201,122,.35);
-      border-radius:8px;
-      background:rgba(110,201,122,.1);
-      color:#d9f4d8;
-      font-weight:700;
-    }
-    .breakdown {
-      display:grid;
-      gap:8px;
-      margin:14px 0 0;
-      padding:0;
-    }
-    .breakdown-group {
-      padding:12px 14px;
-      border:1px solid var(--gold-dim);
-      border-radius:10px;
-      background:rgba(255,255,255,.025);
-    }
-    .breakdown-group h3 {
-      margin:0 0 6px;
-      color:var(--gold);
-      font-size:13px;
-      letter-spacing:1px;
-    }
-    .breakdown-group ul {
-      margin:0;
-      padding:0;
-      list-style:none;
-    }
-    .breakdown li {
-      display:flex;
-      justify-content:space-between;
-      gap:12px;
-      padding:8px 0;
-      border-bottom:1px solid var(--gold-dim);
-      color:var(--text-dim);
-      font-size:13px;
-    }
-    .breakdown strong { color:#f0e0c0; }
-    .actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
-    .btn {
-      display:inline-flex;
-      align-items:center;
-      justify-content:center;
-      min-height:42px;
-      padding:10px 16px;
-      border:1px solid var(--gold);
-      border-radius:9px;
-      background:var(--gold);
-      color:#17101f;
-      font-weight:700;
-      text-decoration:none;
-      cursor:pointer;
-    }
-    .btn:hover { filter:brightness(1.08); }
-    .btn.secondary { background:var(--gold-bg); color:var(--gold); }
-    .updated { margin-top:10px; color:var(--text-dark); font-size:10px; text-align:right; }
-    [hidden] { display:none!important; }
-    @media (max-width:760px) {
-      .form-grid,.result-grid { grid-template-columns:1fr; }
-      .card { padding:20px 14px; }
-    }
-    @media (max-width:460px) {
-      body { padding-inline:10px; }
-      .owned-grid { gap:10px 8px; }
-      .owned-grid label { font-size:11px; }
-      .btn { width:100%; }
-    }
-  </style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color-scheme:light;--navy:#152d50;--navy-dark:#11243f;--ink:#192b43;--muted:#5c6d82;--line:#d6e0ec;--gold:#c19747;--paper:#fff;--good:#17664f;--warn:#91592b}
+body{margin:0;background:#f1f5f9;color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans JP","Hiragino Sans",Meiryo,sans-serif;font-size:14px;line-height:1.55}
+a{color:var(--navy)}button,input,select{font:inherit} button,input,select,summary,a{touch-action:manipulation}
+:focus-visible{outline:3px solid #a97b20;outline-offset:3px}
+.hero{background:linear-gradient(135deg,var(--navy-dark),#234267);color:#fff;border-bottom:4px solid var(--gold)}
+.hero-inner{max-width:1120px;padding:12px 18px 21px;margin:auto}.hero nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.hero nav a{display:inline-flex;align-items:center;min-height:44px;color:#f3f8ff;text-decoration:none;font-size:13px}
+.brand{display:flex;gap:12px;align-items:center;margin-top:7px}.brand img{width:48px;height:48px;border-radius:12px;flex:none}.brand h1{font-size:clamp(20px,3.6vw,28px);margin:0;line-height:1.3}.brand p{color:#d9e2ed;margin:4px 0 0;font-size:13px}
+.shell{max-width:1120px;margin:auto;padding:18px 18px 28px}.scope{display:flex;align-items:flex-start;gap:9px;background:#fff9ec;border:1px solid #e8d7ad;border-radius:10px;color:#735421;margin:0 0 15px;padding:10px 12px;font-size:12px}.scope strong{white-space:nowrap;color:#785422}
+.layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:16px;align-items:start}
+.stack{display:grid;gap:13px;min-width:0}.card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:0 3px 10px #142c5010;min-width:0}
+.section-title{font-size:17px;line-height:1.3;display:flex;align-items:center;gap:9px;margin:0 0 14px}.section-title:before{content:"";width:4px;height:20px;background:var(--gold);border-radius:5px}
+.form-grid{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);align-items:end;gap:7px}.form-grid .arrow{font-weight:bold;color:#8090a5;text-align:center;padding-bottom:10px}
+label{font-size:13px;font-weight:650;display:flex;flex-direction:column;gap:5px;min-width:0}.label-line{display:block}
+select,input[type=number]{width:100%;height:48px;border:1px solid #b9c8db;border-radius:8px;background:#fff;color:var(--ink);padding:9px 10px;font-size:16px;min-width:0}
+select{font-weight:750}input::placeholder{color:#8290a2}.owned-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.owned-grid .wide{grid-column:1/-1}.primary-owned{padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}.note{font-weight:400;color:var(--muted);font-size:12px;line-height:1.6}
+details.settings{background:#f7f9fc;border:1px solid var(--line);border-radius:9px;margin-top:12px;overflow:hidden}
+details summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px;min-height:46px;cursor:pointer;list-style:none;color:var(--navy);font-weight:700;font-size:13px}
+summary::-webkit-details-marker{display:none}summary:after{content:"⌄";font-size:17px;color:#52667d;flex:none}details[open] summary:after{content:"⌃"}
+.details-inner{padding:3px 12px 12px}.result-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.result-title .section-title{margin-bottom:0}
+.result-help{color:var(--muted);font-size:12px;margin:7px 0 13px}.result-grid{display:grid;gap:10px}
+.result-box{border:1px solid var(--line);border-radius:10px;padding:12px;background:#f8fafd;min-width:0}
+.result-box.warning{border-color:#e4cc9e;background:#fffaf0}.result-box.confirmed{border-color:#c5e0d4;background:#f3faf6}
+.result-label{display:block;font-size:13px;font-weight:750;color:var(--navy);margin-bottom:8px}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-variant-numeric:tabular-nums}
+.metric{min-width:0}.metric small{display:block;font-size:11px;font-weight:600;color:var(--muted);margin-bottom:3px}
+.metric strong{display:block;font-size:clamp(19px,3.9vw,25px);line-height:1.25;color:var(--navy);overflow-wrap:anywhere}
+.metric.short{padding-left:12px;border-left:1px solid var(--line)}.warning .metric.short strong{color:var(--warn)}.confirmed .metric.short strong{color:var(--good)}
+.result-sub{color:var(--muted);display:block;font-size:11px;margin-top:6px}.ok-message{color:var(--good);background:#e6f6ee;border-radius:8px;padding:10px;font-weight:700;margin:12px 0 0}
+.btn{display:flex;border-radius:9px;background:var(--navy);color:white;text-decoration:none;justify-content:center;align-items:center;min-height:46px;text-align:center;font-weight:700;padding:10px 14px;font-size:13px}
+.actions{margin-top:12px}.actions:has(a[hidden]){display:none}.breakdown-group{padding:9px 0}.breakdown-group+section{border-top:1px solid var(--line)}
+.breakdown-group h3{font-size:13px;color:var(--navy);margin:0 0 6px}.breakdown ul{margin:0;padding:0;list-style:none}.breakdown li{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:12px;padding:6px 0}.breakdown li strong{text-align:right;color:var(--navy);overflow-wrap:anywhere}
+.rarity-sr{color:#875325;font-weight:750}.rarity-ssr{color:#7154a5;font-weight:750}.rarity-r{color:#256783;font-weight:750}
+.notes .note{margin:0}.updated{color:var(--muted);font-size:11px;margin:12px 0 0}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:14px 12px}
+@media(max-width:730px){.layout{grid-template-columns:minmax(0,1fr);gap:13px}.shell{padding:13px 10px 24px}.hero-inner{padding:10px 13px 17px}.card{padding:14px}.brand img{width:42px;height:42px}.scope{font-size:11px}.scope strong{white-space:normal}.form-grid{grid-template-columns:1fr 16px 1fr}.result-help{margin:5px 0 11px}.result-box{padding:11px}.metric strong{font-size:22px}}
+.metric.short[data-shortage=yes] strong{color:var(--warn)}.metric.short[data-shortage=no] strong{color:var(--good)}
+.result-box.confirmed:has(.metric.short[data-shortage=yes]){border-color:#e4cc9e;background:#fffaf0}
+
+.hero a,.site-back,.site-footer-links a{min-height:44px;display:inline-flex;align-items:center}
+.hero a:focus-visible,.site-back:focus-visible,.site-footer-links a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.site-bottom{max-width:1140px;margin:auto;padding:0 14px 16px;text-align:center}
+.site-footer{border-radius:10px}
+.site-footer-links{display:flex;flex-wrap:wrap;gap:4px 12px;justify-content:center}
+.site-footer-note{margin:5px 0}
+.ad-slot{min-width:0;min-height:100px;margin:14px 0}
+.actions a{min-height:44px}
+#loadError{padding:10px;margin:10px 0;border:1px solid #e3c9b1;background:#fff6e9;border-radius:8px;color:#7c411d}
+#rOwnedSummary{overflow-wrap:anywhere}
+</style>
   <link rel="stylesheet" href="/assets/site-footer.css">
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -215,76 +87,25 @@
   <!-- /ad:head -->
 </head>
 <body>
-  <div class="container">
-    <nav class="site-nav" aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← サイトトップへ戻る</a></nav>
-    <header class="header">
-      <div class="header-sub">MementoMori</div>
-      <h1>進化必要枚数計算ツール</h1>
-      <div class="header-line"></div>
-    </header>
-
-    <main id="app">
-      <section class="card" aria-labelledby="inputTitle">
-        <h2 class="section-title" id="inputTitle">01 入力</h2>
-        <div class="form-grid">
-          <label>現在レアリティ
-            <select id="currentRarity"></select>
-          </label>
-          <label>目標レアリティ
-            <select id="targetRarity"></select>
-          </label>
-        </div>
-        <div class="owned-grid">
-          <label>所持: 同名<span class="rarity-sr">SR</span>キャラ
-            <input id="ownedSameChar" type="number" inputmode="numeric" min="0" step="1" placeholder="0">
-            <span class="note">育成対象本体を除いた枚数です。</span>
-          </label>
-          <label>所持: 同属性<span class="rarity-sr">SR+</span>素材
-            <input id="ownedSameAttrSrPlus" type="number" inputmode="numeric" min="0" step="1" placeholder="0">
-          </label>
-          <label>所持: <span class="rarity-r">R</span>キャラ(同属性)
-            <input id="ownedR" type="number" inputmode="numeric" min="0" step="1" placeholder="0">
-          </label>
-          <label>所持: <span class="rarity-r">R+</span>キャラ(同属性)
-            <input id="ownedRplus" type="number" inputmode="numeric" min="0" step="1" placeholder="0">
-          </label>
-          <label class="wide-left">所持: 同属性<span class="rarity-ssr">SSR+</span>素材
-            <input id="ownedSameAttrSsrPlus" type="number" inputmode="numeric" min="0" step="1" placeholder="0">
-          </label>
-        </div>
-        <p class="alert">通常4属性(藍・紅・翠・黄)専用です。天・冥属性は進化素材体系が異なるため、このツールの対象外です。</p>
-      </section>
-
-      <section class="card" aria-labelledby="resultTitle">
-        <h2 class="section-title" id="resultTitle">02 計算結果</h2>
-        <div class="result-grid">
-          <div class="result-box" id="sameCharBox">
-            <span class="result-label group-same">必要な同名<span class="rarity-sr">SR</span>キャラ</span>
-            <strong id="sameCharTotal">-</strong>
-            <span id="sameCharSub">-</span>
-          </div>
-          <div class="result-box" id="sameAttrBox">
-            <span class="result-label group-attr">必要な同属性素材</span>
-            <strong id="sameAttrTotal">-</strong>
-            <span id="sameAttrSub">-</span>
-          </div>
-          <div class="result-box" id="rBox">
-            <span class="result-label group-attr">同属性素材の<span class="rarity-r">R</span>換算</span>
-            <strong id="rTotal">-</strong>
-            <span id="rSub">-</span>
-          </div>
-        </div>
-        <div class="breakdown" id="breakdown"></div>
-        <p class="ok-message" id="okMessage" hidden>素材は足りています。</p>
-        <div class="actions">
-          <a class="btn" id="gachaLink" href="./gacha-calc.html?need=0" hidden>ガチャ計算ツールで必要ダイヤを見る</a>
-        </div>
-        <p class="note">※ 不足同名キャラは、残りステップで追加必要な同名SR枚数としてガチャ計算ツールへ渡します。<br>※ R換算は、R+素材1体=R3枚、同属性SR+素材1体=R18枚、同属性SSR+素材1体=R72枚として計算します。</p>
-        <p class="updated" id="updatedAt">進化テーブル更新日: -</p>
-      </section>
-    </main>
-
-    <nav class="site-nav bottom" aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← サイトトップへ戻る</a></nav>
+<header class="hero"><div class="hero-inner"><nav class="site-nav" aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← サイトトップへ戻る</a></nav><div class="brand"><img src="./assets/miresto/miresto-icon-180.png" alt="ミレスト"><div><h1>進化素材計算</h1><p>どの素材が、あとどれくらい必要？</p></div></div></div></header>
+<main class="shell" id="app"><p id="loadError" role="alert" hidden></p><p class="scope"><strong>通常4属性専用</strong><span>藍・紅・翠・黄の進化素材に対応。これ以外の属性は対象外です。</span></p>
+<div class="layout">
+<div class="stack"><section class="card" aria-labelledby="inputTitle"><h2 id="inputTitle" class="section-title">進化の目標</h2><div class="form-grid"><label>現在のレアリティ<select id="currentRarity"></select></label><span class="arrow" aria-hidden="true">→</span><label>目標レアリティ<select id="targetRarity"></select></label></div></section>
+<section class="card" aria-labelledby="ownedTitle"><h2 class="section-title" id="ownedTitle">手持ち素材</h2><div class="primary-owned"><label><span class="label-line">同名 <span class="rarity-sr">SR</span> キャラ（枚）</span><input id="ownedSameChar" type="number" inputmode="numeric" min="0" step="1" placeholder="0"><span class="note">育成対象本体を除く枚数</span></label></div>
+<div class="owned-grid"><label><span class="label-line">同属性 <span class="rarity-sr">SR+</span>（体）</span><input id="ownedSameAttrSrPlus" type="number" inputmode="numeric" min="0" step="1" placeholder="0"></label><label><span class="label-line">同属性 <span class="rarity-ssr">SSR+</span>（体）</span><input id="ownedSameAttrSsrPlus" type="number" inputmode="numeric" min="0" step="1" placeholder="0"></label></div>
+<details class="settings" id="rInputs"><summary><span>R・R+ 素材の手持ち <small id="rOwnedSummary" style="font-weight:400;color:#5c6d82"></small></span></summary><div class="details-inner"><div class="owned-grid"><label><span class="label-line">同属性 <span class="rarity-r">R</span>（枚）</span><input id="ownedR" type="number" inputmode="numeric" min="0" step="1" placeholder="0"></label><label><span class="label-line">同属性 <span class="rarity-r">R+</span>（体）</span><input id="ownedRplus" type="number" inputmode="numeric" min="0" step="1" placeholder="0"></label></div><p class="note">進化前の素材を持っている場合に入力</p></div></details>
+</section></div>
+<div class="stack"><section class="card" aria-labelledby="resultTitle"><div class="result-title"><h2 class="section-title" id="resultTitle">計算結果</h2></div><p class="result-help">手持ちを差し引いた不足数を自動計算します。</p><div class="result-grid">
+<div class="result-box" id="sameCharBox"><span class="result-label">同名 <span class="rarity-sr">SR</span> キャラ</span><div class="comparison" id="sameCharTotal">-</div><span class="result-sub" id="sameCharSub">-</span></div>
+<div class="result-box" id="sameAttrBox"><span class="result-label">同属性の進化済み素材</span><div class="comparison" id="sameAttrTotal">-</div><span class="result-sub" id="sameAttrSub">-</span></div>
+<div class="result-box" id="rBox"><span class="result-label">同属性素材の <span class="rarity-r">R</span> 換算</span><div class="comparison" id="rTotal">-</div><span class="result-sub" id="rSub">-</span></div>
+</div><p class="ok-message" id="okMessage" hidden>素材は足りています。</p>
+<div class="actions"><p class="note" id="gachaInputHelp">ガチャ計算では、現在・目標レアリティと「余り同名カード」（育成中の本体を除く手持ち枚数）を同じ条件で入力してください。</p><a class="btn" id="gachaLink" href="./gacha-calc.html?need=0" aria-describedby="gachaInputHelp" hidden>ガチャ計算を開く</a></div>
+<details class="settings" id="materialDetails"><summary>必要素材の詳しい内訳</summary><div class="details-inner breakdown" id="breakdown"></div></details>
+</section><details class="settings notes"><summary>計算条件・換算ルール</summary><div class="details-inner"><p class="note">R+素材1体=R3枚、同属性SR+素材1体=R18枚、同属性SSR+素材1体=R72枚として計算します。進化済み素材の不足数とR換算の不足数は同じ素材を別の単位で表示しています。</p><p class="updated" id="updatedAt">進化テーブル更新日: -</p></div></details>
+</div></div></main>
+<div class="site-bottom">
+<nav class="site-nav bottom" aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← サイトトップへ戻る</a></nav>
 
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
@@ -309,7 +130,7 @@
       </nav>
       <p class="site-footer-note">ミレストのメメントモリ分析データ室 / 非公式ファンサイト</p>
     </footer>
-  </div>
+</div>
 
   <script>
     const state = {
@@ -398,6 +219,10 @@
       `;
     }
 
+    function renderComparison(el, total, shortage, unit, shortageLabel) {
+      el.innerHTML = `<div class="metric"><small>必要</small><strong>${formatCount(total,unit)}</strong></div><div class="metric short" data-shortage="${shortage>0?"yes":"no"}"><small>${shortageLabel}</small><strong>${formatCount(shortage,unit)}</strong></div>`;
+    }
+
     function calculate() {
       if (!state.table) return;
 
@@ -410,6 +235,7 @@
       const ownedSameAttrSsrPlus = toCount(els.ownedSameAttrSsrPlus.value);
       const ownedRplus = toCount(els.ownedRplus.value);
       const ownedR = toCount(els.ownedR.value);
+      document.getElementById("rOwnedSummary").textContent = `R ${ownedR.toLocaleString("ja-JP")} / R+ ${ownedRplus.toLocaleString("ja-JP")}`;
 
       const sameCharFromSrPlus = totals.sameCharSRplus * conversion.sameCharSRplus_to_sameCharSR;
       const sameCharAdditional = totals.sameCharSR + sameCharFromSrPlus;
@@ -437,12 +263,12 @@
         creditR
       };
 
-      els.sameCharTotal.textContent = `${formatCount(sameCharAdditional, "枚")} / 不足 ${formatCount(sameCharShortage, "枚")}`;
+      renderComparison(els.sameCharTotal, sameCharAdditional, sameCharShortage, "枚", "不足");
       els.sameCharSub.textContent = `進化元含む総数: ${formatCount(sameCharIncludingBase, "枚")}`;
       els.sameCharSub.hidden = current !== "SR";
-      els.sameAttrTotal.textContent = `${formatCount(sameAttrMaterialTotal, "体")} / 進化済み不足 ${formatCount(sameAttrSrPlusShortage + sameAttrSsrPlusShortage, "体")}`;
+      renderComparison(els.sameAttrTotal, sameAttrMaterialTotal, sameAttrSrPlusShortage + sameAttrSsrPlusShortage, "体", "進化済み不足");
       els.sameAttrSub.innerHTML = `<span class="rarity-sr">SR+</span> ${formatCount(sameAttrSrPlusNeeded, "体")} / <span class="rarity-ssr">SSR+</span> ${formatCount(sameAttrSsrPlusNeeded, "体")}`;
-      els.rTotal.textContent = `${formatCount(rRequired, "枚")} / 不足 ${formatCount(rShortage, "枚")}`;
+      renderComparison(els.rTotal, rRequired, rShortage, "枚", "不足");
       els.rSub.textContent = `Rから育成する場合の換算値`;
 
       setBoxState(els.sameCharBox, sameCharShortage);
@@ -484,7 +310,9 @@
         els.updatedAt.textContent = `進化テーブル更新日: ${state.table.updatedAt || "-"}`;
         calculate();
       } catch (error) {
-        els.breakdown.innerHTML = `<li><span>エラー</span><strong>${error.message}</strong></li>`;
+        const warning = document.getElementById("loadError");
+        warning.hidden = false;
+        warning.textContent = error.message;
       }
     }
 
