@@ -256,6 +256,35 @@
         grid-template-columns: 1fr;
       }
     }
+    [data-attribute="藍"], [data-card-attribute="藍"] { --tone:#245caa; --wash:#e9f2ff; }
+    [data-attribute="紅"], [data-card-attribute="紅"] { --tone:#b03550; --wash:#ffedf1; }
+    [data-attribute="翠"], [data-card-attribute="翠"] { --tone:#08724e; --wash:#e1f6ed; }
+    [data-attribute="黄"], [data-card-attribute="黄"] { --tone:#856000; --wash:#fff4c2; }
+    [data-attribute="天"], [data-card-attribute="天"] { --tone:#48627a; --wash:#eef4f8; }
+    [data-attribute="冥"], [data-card-attribute="冥"] { --tone:#71429c; --wash:#f3ebff; }
+    [data-attribute="灯"], [data-card-attribute="灯"] { --tone:#ac4c18; --wash:#ffecda; }
+    header{padding:18px 14px 14px}
+    h1{font-size:28px;color:var(--navy)}
+    .eyebrow{letter-spacing:.15em;font-size:11px;margin-bottom:3px;color:#876121}
+    .top-nav .button{font-size:13px;padding:6px 10px;min-height:36px}
+    main{padding-top:16px}
+    .toolbar h2{font-size:16px;margin:0;color:var(--navy)}
+    #countText{font-size:13px}
+    .tabs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
+    .tab{font-size:15px;color:var(--tone,var(--navy));background:var(--wash,white);padding:5px;border-color:transparent}
+    .tab.active,.card .badge:first-child{background:var(--tone,var(--navy));color:white}
+    .tab.active{box-shadow:0 0 0 2px white,0 0 0 3px var(--tone,var(--navy))}
+    .card{position:relative;align-content:start;gap:7px;border-left:4px solid var(--tone);padding:13px 30px 14px 13px;background:linear-gradient(110deg,var(--wash),white 56%);box-shadow:0 3px 10px #142e5010;border-radius:12px}
+    .card h2{font-size:18px;color:var(--navy);margin-bottom:3px}
+    .card p{font-size:14px;line-height:1.55;margin:0;color:#47556a}
+    .badge-row{align-items:center;margin-right:-18px}
+    .badge{font-size:12px;min-height:23px;padding:3px 7px}
+    time{margin-left:auto;font-size:11px;color:#566276}
+    .card .button.primary{position:absolute;inset:0;background:transparent;border:0;font-size:0;height:100%;color:var(--tone);justify-content:end;padding:0 10px}
+    .card .button.primary:after{content:'›';font-size:24px}
+    .card:hover{border-color:var(--tone)}
+    @media(max-width:900px){.toolbar{display:block}.toolbar>div:first-child{display:flex;align-items:center;justify-content:space-between}.tabs{margin-top:10px}.grid{gap:10px}}
+    @media(max-width:620px){.tabs{grid-template-columns:repeat(4,1fr)}}
   </style>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -277,7 +306,6 @@
     <div class="inner">
       <p class="eyebrow">CHARACTER LIST</p>
       <h1>キャラ一覧</h1>
-      <p class="lead">属性、ガチャ状況、キャッチコピーからキャラ詳細へ進むための一覧です。</p>
       <nav class="top-nav" aria-label="メインナビ">
         <a class="button" href="/">トップ</a>
         <a class="button primary" href="../../compare-prototype.html">スキル比較DB</a>
@@ -289,7 +317,7 @@
   <main>
     <section class="toolbar">
       <div>
-        <h2>属性フィルター</h2>
+        <h2>初登場が新しい順</h2>
         <p id="countText">125件表示 / 全125キャラ</p>
       </div>
       <div class="tabs" id="attributeTabs">
@@ -304,1504 +332,1629 @@
       </div>
     </section>
     <section class="grid" id="characterGrid">
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>ソルティーナ</h2>
-              <p>多重バリアと睡眠・気絶で耐久する藍属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./soltina.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>アムレート</h2>
-              <p>対ソーサラー特効とHP1耐えで粘る藍属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./amleth.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>フェンリル</h2>
-              <p>CT短縮と弱体解除で味方を支える藍属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./fenrir.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>フローレンス</h2>
-              <p>クリティカル連撃で火力を伸ばす藍属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./florence.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>モーザ</h2>
-              <p>毒と不治で削る継続火力型の藍属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./moddey.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ソーニャ</h2>
-              <p>高HP・低HP対象を狙う単体特化の藍属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./sonya.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>シヴィ</h2>
-              <p>与ダメージ増加で味方アタッカーの火力を伸ばす藍属性ウォーリア。</p>
-            </div>
-            <a class="button primary" href="./sivi.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ステラ</h2>
-              <p>沈黙と高倍率シールドで耐える藍属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./stella.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>フェーネ</h2>
-              <p>妨害と浸食で削る支援型の藍属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./fenny.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>[聖夜の祈り]トロポン</h2>
-              <p>攻防吸収とバフ奪取を扱う冬イベントの藍属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./tropon_holy_night.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>サブリナ</h2>
-              <p>クリティカル連撃と行動阻害耐性を持つ紅属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./sabrina.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>アイビー</h2>
-              <p>直接攻撃と必中フィニッシュで硬い相手を抜く翠属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./ivy.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>ポプリ</h2>
-              <p>言霊スタックで後半火力を跳ね上げる黄のスナイパー</p>
-            </div>
-            <a class="button primary" href="./potpourri.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[夏の日の夢]アムレート</h2>
-              <p>ターン経過と追加攻撃で伸びる長期戦型ウォーリア</p>
-            </div>
-            <a class="button primary" href="./amleth_summer.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ギルウィアル</h2>
-              <p>沈黙と多重バリアで粘る妨害型ソーサラー</p>
-            </div>
-            <a class="button primary" href="./giluial.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>リズ</h2>
-              <p>クリ率バフ依存で火力を伸ばすコラボソーサラー</p>
-            </div>
-            <a class="button primary" href="./liselotte.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>エイル</h2>
-              <p>睡眠と行動阻害特効を軸に攻めるスナイパー</p>
-            </div>
-            <a class="button primary" href="./eir.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ミナシュマリ</h2>
-              <p>被弾回数で火力を伸ばす対スナイパー型ウォーリア</p>
-            </div>
-            <a class="button primary" href="./minasumari.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[小さな大冒険]ニーナ</h2>
-              <p>全体防御支援とシールドで守る夏イベントスナイパー</p>
-            </div>
-            <a class="button primary" href="./nina_summer.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>セルリア</h2>
-              <p>制限解除と高倍率シールドで耐えるスナイパー</p>
-            </div>
-            <a class="button primary" href="./serruria.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ユリーカ</h2>
-              <p>バッテン付与から高倍率攻撃へつなぐソーサラー</p>
-            </div>
-            <a class="button primary" href="./eureka.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[サーカスの団長]コルディ</h2>
-              <p>笑顔喝采で火力を伸ばす藍属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./cordie_ringmaster.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">復刻中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>[深き森の賢者]マーリン</h2>
-              <p>弱体解除数を火力条件に変える冬イベントソーサラー</p>
-            </div>
-            <a class="button primary" href="./merlyn_winter.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>エヴリン</h2>
-              <p>反照と大型シールドで支える藍属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./evelyn.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[在りし日の面影]フィアー</h2>
-              <p>結界と怠惰で味方を守る藍属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./fia_trace.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>ナターシャ</h2>
-              <p>気絶付与と腕力参照の直接攻撃を持つ天属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./natasha.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>フォルティナ</h2>
-              <p>全体シールドと再生で味方を守る天属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./fortina.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ケルベロス</h2>
-              <p>高いスピードと即時戦闘不能条件を持つ天属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./cerberus.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ルサールカ</h2>
-              <p>弱体対象への魔法火力と復帰支援を持つ天属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./rusalka.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>エルフリンデ</h2>
-              <p>味方バフと敵弱体数で火力上限が伸びる天属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./elfriede.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[カリタスの使徒]ロザリー</h2>
-              <p>記憶スタックと結界で支援する天属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./rosalie_caritas.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>アイネ</h2>
-              <p>タイプステータス参照のシールドを展開する天属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./aine.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>メリア</h2>
-              <p>成長因子で攻撃倍率を伸ばす天属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./meria.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>アイリーン</h2>
-              <p>防御減少とターン条件火力を持つ天属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./irene.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[錆鉄の空]A.A.</h2>
-              <p>沈黙無効と解除不可シールドで味方を守る天属性サポート</p>
-            </div>
-            <a class="button primary" href="./aa_rusted_sky.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ルミカ</h2>
-              <p>天音かなたさんコラボの天属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./lumika.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>リヴェリア</h2>
-              <p>砂塵スタックで被ダメージを伸ばす天属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./rivelia.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>ルナリンド</h2>
-              <p>沈黙と毒で妨害しながら味方物防を支える冥属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./lunalynn.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ヴァルリーデ</h2>
-              <p>被ダメージ減少の焔を伸ばして戦う冥属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./valriede.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>A.A.</h2>
-              <p>直接ダメージを持つ冥属性サブアタッカー</p>
-            </div>
-            <a class="button primary" href="./aa_dark.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>アームストロング</h2>
-              <p>高倍率連撃とクリティカル支援を持つ冥属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./armstrong.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>パラデア</h2>
-              <p>正義の魔女バフと多重バリアで攻防を支える冥属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./paladea.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>オフィーリア</h2>
-              <p>挑発とカウンタで相手を倒す冥属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./ophelia.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>カグヤ</h2>
-              <p>シールドとカウンタ変更で戦う冥属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./kaguya.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[花束の魔女]ナターシャ</h2>
-              <p>心に咲く花を消費して再発動する冥属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./natasha_bouquet.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ネブラ</h2>
-              <p>泡沫バフと弱体特効で支援する冥属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./nebra.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>カーミラ</h2>
-              <p>出血と脱力で削る冥属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./carmilla.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[魔法のキャンディ]ケルベロス</h2>
-              <p>優しい魔法と直接攻撃を持つ冥属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./cerberus_candy.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>レジーナ</h2>
-              <p>面影スタックで火力と耐久を伸ばす冥属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./regina.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>カトレア</h2>
-              <p>ターン経過で攻撃回数と火力が伸びる黄属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./cattleya.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>ミミ</h2>
-              <p>共鳴で敵同士にダメージを通す黄ウォーリア</p>
-            </div>
-            <a class="button primary" href="./mimi.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>トロポン</h2>
-              <p>HPドレインとバフ反転を持つ黄ソーサラー</p>
-            </div>
-            <a class="button primary" href="./tropon.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>ハトホル</h2>
-              <p>高倍率攻撃と弱体付与を扱う黄スナイパー</p>
-            </div>
-            <a class="button primary" href="./hathor.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>オリヴィエ</h2>
-              <p>味方全体の攻防を底上げする黄ウォーリア</p>
-            </div>
-            <a class="button primary" href="./olivia.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>プリマヴェーラ</h2>
-              <p>攻撃力とスピードを全体支援する黄スナイパー</p>
-            </div>
-            <a class="button primary" href="./primavera.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>カロル</h2>
-              <p>沈黙とバフ解除を扱う黄ソーサラー</p>
-            </div>
-            <a class="button primary" href="./karol.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ウィーラ</h2>
-              <p>全キャラ最速級のスピードで先手デバフを狙う黄属性ソーサラー。</p>
-            </div>
-            <a class="button primary" href="./wheeler.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>リシェス</h2>
-              <p>低スピード味方をシールドと防御で守る黄ウォーリア</p>
-            </div>
-            <a class="button primary" href="./rishess.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[墓守の夏休み]モーザ</h2>
-              <p>毒を軸に吸収と遮断を重ねる黄ソーサラー</p>
-            </div>
-            <a class="button primary" href="./moddey_summer.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[黒鎧の従者]アイリス</h2>
-              <p>結界とシールドで支える黄ウォーリア</p>
-            </div>
-            <a class="button primary" href="./iris_black.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>[聖夜の贈り物]アモール</h2>
-              <p>クリティカル支援と復活を持つ黄スナイパー</p>
-            </div>
-            <a class="button primary" href="./amour_holy_night.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>アサヒ</h2>
-              <p>風林火山のスタックで攻防を伸ばす黄スナイパー</p>
-            </div>
-            <a class="button primary" href="./asahi.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>タマ</h2>
-              <p>命中支援と黄属性向けシールドを持つ黄スナイパー</p>
-            </div>
-            <a class="button primary" href="./tama.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ルスティカ</h2>
-              <p>バフ数参照の支援とシールドを扱う黄ウォーリア</p>
-            </div>
-            <a class="button primary" href="./rustica.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ミフリ</h2>
-              <p>陽炎の灯と高倍率魔法を扱う黄ソーサラー</p>
-            </div>
-            <a class="button primary" href="./mifuri.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>モワノー</h2>
-              <p>脱力とバフコピーを扱う黄スナイパー</p>
-            </div>
-            <a class="button primary" href="./moineau.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[二人だけの宝物]フェンリル</h2>
-              <p>隠し味スタックと結界で支える黄ウォーリア</p>
-            </div>
-            <a class="button primary" href="./fenrir_treasure.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>メルラン</h2>
-              <p>妖精さんスタックで攻防を支援する黄ソーサラー</p>
-            </div>
-            <a class="button primary" href="./merlyn.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>トリクシー</h2>
-              <p>気絶と防御上昇を扱う黄ソーサラー</p>
-            </div>
-            <a class="button primary" href="./tricksy.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>フレイシア</h2>
-              <p>回復と被ダメージ減少で支える紅属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./freycia.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>アモール</h2>
-              <p>復活と低HP狙いの分岐火力を持つ紅属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./amour.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>リーン</h2>
-              <p>クリティカルで攻撃力を伸ばす紅属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./lean.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>ディアン</h2>
-              <p>再生と透明化でHPを管理し、防御無視の直接攻撃を通す紅属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./dian.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ベル</h2>
-              <p>HP50%未満からのシールドループで粘る紅属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./belle.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ソフィア</h2>
-              <p>HP割合が低い敵を狙い、多段攻撃で仕留める紅属性ウォーリア。</p>
-            </div>
-            <a class="button primary" href="./sophia.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>シフォン</h2>
-              <p>防御支援・回復・睡眠で味方を守る紅属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./chiffon.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>アーティ</h2>
-              <p>攻撃前デバフと遮断ループで魔法パーティを支える紅属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./artie.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[夏の残響]コルディ</h2>
-              <p>命中支援・攻撃力バフ・回復をまとめて担う紅属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./cordie_summer.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>プリシラ</h2>
-              <p>弱体解除・回復・再生で味方を立て直す紅属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./priscilla.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>マチルダ</h2>
-              <p>攻撃力・クリティカル率・命中率をまとめて支える紅属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./matilda.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>モルガナ</h2>
-              <p>紅染め編成で巨大シールドと自傷連撃を扱う紅属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./morgana.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[温かな記憶]ソルティーナ</h2>
-              <p>32ターンの攻撃力・命中率支援を先手で届ける紅属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./soltina_warm_memory.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>アルトリア</h2>
-              <p>爆速紅パでスピード支援と自傷高倍率連撃を担う紅属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./artoria.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[雪花の誓い]シズ</h2>
-              <p>防御力依存の攻撃力増加と高速自傷連撃で速攻紅パを支える紅属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./shizu_snow.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>ルシール</h2>
-              <p>紅属性全体へ解除不可のスピード支援を届ける速攻自傷紅パの中核ウォーリア</p>
-            </div>
-            <a class="button primary" href="./lucile.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>フラック</h2>
-              <p>開幕の笑顔の才能と回避・被回復量減少で速攻紅パを前へ押し出す紅属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./flack.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-28T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">復刻中（〜12/28 14:29）</span>
-            </div>
-            <div>
-              <h2>リーベ</h2>
-              <p>先制気絶と多重バリア、自傷トリガー攻撃支援で紅速攻を支える紅属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./liebe.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>アイシェ</h2>
-              <p>解析スタックで加速し、高HPの敵へ大火力を狙う紅属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./aishe.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>リリコット</h2>
-              <p>最大6個のバフ解除と2自傷供給で、黄属性耐久を崩す紅属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./lilicotte.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>マーリン</h2>
-              <p>弱体解除・火力支援・回復をまとめて担う翠属性サポーター</p>
-            </div>
-            <a class="button primary" href="./merlin.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>コルディ</h2>
-              <p>最速級の初動と防御貫通で敵を抜く翠属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./cordie.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>ニーナ</h2>
-              <p>バフ奪取と弱体押しつけで相手の強みを崩す翠属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./nina.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge ">恒常</span>
-            </div>
-            <div>
-              <h2>メルティーユ</h2>
-              <p>CT短縮と攻撃支援でコルディ軸を回す翠属性ソーサラー</p>
-            </div>
-            <a class="button primary" href="./mertillier.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ルーク</h2>
-              <p>クリティカルで被ダメージ増加を積む翠属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./luke.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>レア</h2>
-              <p>回避率減少と気絶で高攻撃力エースを止める翠のスナイパー</p>
-            </div>
-            <a class="button primary" href="./rea.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[涼風の軍神]サブリナ</h2>
-              <p>クリ耐性低下と連撃で翠パの火力を支える夏イベントウォーリア</p>
-            </div>
-            <a class="button primary" href="./sabrina_cool_breeze.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>フィアー</h2>
-              <p>隣接HP支援と被弾カウンターで耐久戦を作る翠属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./fia.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>クラウディア</h2>
-              <p>HPを削って火力を引き上げ、遮断と回復で踏みとどまる翠属性アタッカー</p>
-            </div>
-            <a class="button primary" href="./claudia.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ユニ</h2>
-              <p>4連続回復と最大HP増加で翠属性の耐久スタックを加速する支援役</p>
-            </div>
-            <a class="button primary" href="./yuni.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>アレクサンドラ</h2>
-              <p>7ターン目の守護騎士覚醒から10連撃と出血で仕留める翠属性アタッカー</p>
-            </div>
-            <a class="button primary" href="./alexandra.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>ミラ</h2>
-              <p>開幕HP増加と再生、遅延で翠属性の耐久戦を支える置き物サポーター</p>
-            </div>
-            <a class="button primary" href="./mira.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[聖夜の妖精]ルナリンド</h2>
-              <p>開幕多重バリアと脱力で耐え、7ターン目に覚醒する冬限定スナイパー</p>
-            </div>
-            <a class="button primary" href="./lunalynn_holy_night.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ティリー</h2>
-              <p>クリティカル耐性で初動を守り、多重バリア持ちを狙う玄人向けサポーター</p>
-            </div>
-            <a class="button primary" href="./tilly.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ポーラ</h2>
-              <p>回復連鎖で翠属性を強化し、7ターン目に覚醒する耐久アタッカー</p>
-            </div>
-            <a class="button primary" href="./paula.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>D.D.</h2>
-              <p>2ターン気絶と高耐久で7ターン覚醒を支える玄人向けコントローラー</p>
-            </div>
-            <a class="button primary" href="./dd.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ユルディズ</h2>
-              <p>狼と人の絆で味方と自身を強化するウォーリア</p>
-            </div>
-            <a class="button primary" href="./yurdiz.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">復刻中（〜12/21 14:29）</span>
-            </div>
-            <div>
-              <h2>[聖なる漆黒の輝く星]ステラ</h2>
-              <p>7ターン目以降に攻撃性能が上がる聖夜ステラ</p>
-            </div>
-            <a class="button primary" href="./stella_holy_dark_star.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>コベル</h2>
-              <p>回復回数条件と毒を扱う翠スナイパー</p>
-            </div>
-            <a class="button primary" href="./kobell.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>イディーネ</h2>
-              <p>再生とHP回復連動バフを扱う翠ソーサラー</p>
-            </div>
-            <a class="button primary" href="./idyne.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>グィネヴィア</h2>
-              <p>自傷を起点に攻撃力を伸ばす紅スナイパー</p>
-            </div>
-            <a class="button primary" href="./guinevere.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>シロ</h2>
-              <p>味方火力支援と9ターン目以降の強化を持つ黄スナイパー</p>
-            </div>
-            <a class="button primary" href="./shiloh.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>リリー</h2>
-              <p>気絶と残り香スタックで戦う天ソーサラー</p>
-            </div>
-            <a class="button primary" href="./lily.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[神呪の魔女]イリア</h2>
-              <p>献身と神呪解放で耐久から反撃へ移る冥ウォーリア</p>
-            </div>
-            <a class="button primary" href="./illya_gods_curse.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>エレイン</h2>
-              <p>霊痕で弱体解除と回復を支える冥スナイパー</p>
-            </div>
-            <a class="button primary" href="./elaine.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[湖畔の歌姫]プリマヴェーラ</h2>
-              <p>金縛りと弱体解除連動で火力を伸ばす夏イベントの藍スナイパー</p>
-            </div>
-            <a class="button primary" href="./primavera_summer.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[黄昏の誓い]フローレンス</h2>
-              <p>回復回数を重ね7ターン目以降に黄昏の誓いで火力化する翠ウォーリア</p>
-            </div>
-            <a class="button primary" href="./florence_twilight.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">藍</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>クーシー</h2>
-              <p>味方全体に藍特効の大型シールドを配り、敵の吸血も封じる藍属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./cusith.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">翠</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[黄金色の聖剣使い]アルトリア</h2>
-              <p>味方の回復回数を火力に変え、「聖剣の光」で魔法被弾を回復に変える翠属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./artoria_golden.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">天</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[黄昏の約束]フォルティナ</h2>
-              <p>速い味方の防御を底上げし、「献身」で味方の被ダメージを肩代わりする天属性スナイパー</p>
-            </div>
-            <a class="button primary" href="./fortina_twilight.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[聖槍の守護騎士]アレクサンドラ</h2>
-              <p>自傷ダメージを攻撃力に変え、結界で自身と味方を守る紅属性ウォーリア</p>
-            </div>
-            <a class="button primary" href="./alexandra_holylance.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">冥</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>[スペルビアの眷属]エルフリンデ</h2>
-              <p>与ダメージを高めるスタックを配り、10スタックで自身の攻撃を強化する</p>
-            </div>
-            <a class="button primary" href="./elfriede_superbia.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">黄</span>
-              <span class="badge waiting">復刻待ち</span>
-            </div>
-            <div>
-              <h2>ラミス</h2>
-              <p>シールドと「聖なる導き」で味方を支え、発動回数に応じて魔法攻撃を強化する。所属アルカナ「アルヘナの代償」は今後解放予定</p>
-            </div>
-            <a class="button primary" href="./lamis.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
-            <div class="badge-row">
-              <span class="badge">紅</span>
-              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-25T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">PU中（〜12/25 14:29）</span>
-            </div>
-            <div>
-              <h2>[冬麗の渡り鳥]ティリー</h2>
-              <p>自傷をシールドに変え、開幕から自身と隣接する味方を支える紅属性ソーサラー。</p>
-            </div>
-            <a class="button primary" href="./tilly_winter.html">詳細を見る</a>
-          </article>
-        
-          <article class="card">
+          <article class="card" data-card-attribute="翠">
             <div class="badge-row">
               <span class="badge">翠</span>
               <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-06T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">PU中（〜1/6 14:29）</span>
+              <time datetime="2026-12-14">初登場 2026.12.14</time>
             </div>
             <div>
               <h2>[冬暁の渡り鳥]ルスティカ</h2>
               <p>自己回復と耐久で戦い、7ターン目以降に物理攻撃が強くなる。</p>
             </div>
-            <a class="button primary" href="./rustica_winter.html">詳細を見る</a>
+            <a class="button primary" href="./rustica_winter.html" aria-label="[冬暁の渡り鳥]ルスティカの詳細">詳細を見る</a>
           </article>
         
-          <article class="card">
+          <article class="card" data-card-attribute="灯">
             <div class="badge-row">
               <span class="badge">灯</span>
               <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-28T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">PU中（〜1/28 14:29）</span>
+              <time datetime="2026-12-14">初登場 2026.12.14</time>
             </div>
             <div>
               <h2>[働く妖精]モニカ</h2>
               <p>開幕のスピード強化と味方の回復を持ち、ギルドバトル・グランドバトルで攻撃が強くなる。初登場は灯影ガチャ。</p>
             </div>
-            <a class="button primary" href="./monica_working_fairy.html">詳細を見る</a>
+            <a class="button primary" href="./monica_working_fairy.html" aria-label="[働く妖精]モニカの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-25T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">PU中（〜12/25 14:29）</span>
+              <time datetime="2026-11-30">初登場 2026.11.30</time>
+            </div>
+            <div>
+              <h2>[冬麗の渡り鳥]ティリー</h2>
+              <p>自傷をシールドに変え、開幕から自身と隣接する味方を支える紅属性ソーサラー。</p>
+            </div>
+            <a class="button primary" href="./tilly_winter.html" aria-label="[冬麗の渡り鳥]ティリーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-11-16">初登場 2026.11.16</time>
+            </div>
+            <div>
+              <h2>ラミス</h2>
+              <p>シールドと「聖なる導き」で味方を支え、発動回数に応じて魔法攻撃を強化する。所属アルカナ「アルヘナの代償」は今後解放予定</p>
+            </div>
+            <a class="button primary" href="./lamis.html" aria-label="ラミスの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-10-29">初登場 2026.10.29</time>
+            </div>
+            <div>
+              <h2>[スペルビアの眷属]エルフリンデ</h2>
+              <p>与ダメージを高めるスタックを配り、10スタックで自身の攻撃を強化する</p>
+            </div>
+            <a class="button primary" href="./elfriede_superbia.html" aria-label="[スペルビアの眷属]エルフリンデの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-10-15">初登場 2026.10.15</time>
+            </div>
+            <div>
+              <h2>[聖槍の守護騎士]アレクサンドラ</h2>
+              <p>自傷ダメージを攻撃力に変え、結界で自身と味方を守る紅属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./alexandra_holylance.html" aria-label="[聖槍の守護騎士]アレクサンドラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-09-30">初登場 2026.09.30</time>
+            </div>
+            <div>
+              <h2>[黄金色の聖剣使い]アルトリア</h2>
+              <p>味方の回復回数を火力に変え、「聖剣の光」で魔法被弾を回復に変える翠属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./artoria_golden.html" aria-label="[黄金色の聖剣使い]アルトリアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-09-15">初登場 2026.09.15</time>
+            </div>
+            <div>
+              <h2>クーシー</h2>
+              <p>味方全体に藍特効の大型シールドを配り、敵の吸血も封じる藍属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./cusith.html" aria-label="クーシーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-08-31">初登場 2026.08.31</time>
+            </div>
+            <div>
+              <h2>[黄昏の約束]フォルティナ</h2>
+              <p>速い味方の防御を底上げし、「献身」で味方の被ダメージを肩代わりする天属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./fortina_twilight.html" aria-label="[黄昏の約束]フォルティナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-08-13">初登場 2026.08.13</time>
+            </div>
+            <div>
+              <h2>[黄昏の誓い]フローレンス</h2>
+              <p>回復回数を重ね7ターン目以降に黄昏の誓いで火力化する翠ウォーリア</p>
+            </div>
+            <a class="button primary" href="./florence_twilight.html" aria-label="[黄昏の誓い]フローレンスの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-07-28">初登場 2026.07.28</time>
+            </div>
+            <div>
+              <h2>シロ</h2>
+              <p>味方火力支援と9ターン目以降の強化を持つ黄スナイパー</p>
+            </div>
+            <a class="button primary" href="./shiloh.html" aria-label="シロの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-07-15">初登場 2026.07.15</time>
+            </div>
+            <div>
+              <h2>[湖畔の歌姫]プリマヴェーラ</h2>
+              <p>金縛りと弱体解除連動で火力を伸ばす夏イベントの藍スナイパー</p>
+            </div>
+            <a class="button primary" href="./primavera_summer.html" aria-label="[湖畔の歌姫]プリマヴェーラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-06-30">初登場 2026.06.30</time>
+            </div>
+            <div>
+              <h2>エレイン</h2>
+              <p>霊痕で弱体解除と回復を支える冥スナイパー</p>
+            </div>
+            <a class="button primary" href="./elaine.html" aria-label="エレインの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-06-15">初登場 2026.06.15</time>
+            </div>
+            <div>
+              <h2>グィネヴィア</h2>
+              <p>自傷を起点に攻撃力を伸ばす紅スナイパー</p>
+            </div>
+            <a class="button primary" href="./guinevere.html" aria-label="グィネヴィアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-05-28">初登場 2026.05.28</time>
+            </div>
+            <div>
+              <h2>カトレア</h2>
+              <p>ターン経過で攻撃回数と火力が伸びる黄属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./cattleya.html" aria-label="カトレアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-05-14">初登場 2026.05.14</time>
+            </div>
+            <div>
+              <h2>イディーネ</h2>
+              <p>再生とHP回復連動バフを扱う翠ソーサラー</p>
+            </div>
+            <a class="button primary" href="./idyne.html" aria-label="イディーネの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-04-30">初登場 2026.04.30</time>
+            </div>
+            <div>
+              <h2>リリー</h2>
+              <p>気絶と残り香スタックで戦う天ソーサラー</p>
+            </div>
+            <a class="button primary" href="./lily.html" aria-label="リリーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-04-15">初登場 2026.04.15</time>
+            </div>
+            <div>
+              <h2>[在りし日の面影]フィアー</h2>
+              <p>結界と怠惰で味方を守る藍属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./fia_trace.html" aria-label="[在りし日の面影]フィアーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-03-31">初登場 2026.03.31</time>
+            </div>
+            <div>
+              <h2>トリクシー</h2>
+              <p>気絶と防御上昇を扱う黄ソーサラー</p>
+            </div>
+            <a class="button primary" href="./tricksy.html" aria-label="トリクシーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-03-16">初登場 2026.03.16</time>
+            </div>
+            <div>
+              <h2>リリコット</h2>
+              <p>最大6個のバフ解除と2自傷供給で、黄属性耐久を崩す紅属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./lilicotte.html" aria-label="リリコットの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-02-26">初登場 2026.02.26</time>
+            </div>
+            <div>
+              <h2>レジーナ</h2>
+              <p>面影スタックで火力と耐久を伸ばす冥属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./regina.html" aria-label="レジーナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-02-12">初登場 2026.02.12</time>
+            </div>
+            <div>
+              <h2>コベル</h2>
+              <p>回復回数条件と毒を扱う翠スナイパー</p>
+            </div>
+            <a class="button primary" href="./kobell.html" aria-label="コベルの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-01-29">初登場 2026.01.29</time>
+            </div>
+            <div>
+              <h2>メルラン</h2>
+              <p>妖精さんスタックで攻防を支援する黄ソーサラー</p>
+            </div>
+            <a class="button primary" href="./merlyn.html" aria-label="メルランの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2026-01-15">初登場 2026.01.15</time>
+            </div>
+            <div>
+              <h2>エヴリン</h2>
+              <p>反照と大型シールドで支える藍属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./evelyn.html" aria-label="エヴリンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-12-25">初登場 2025.12.25</time>
+            </div>
+            <div>
+              <h2>リヴェリア</h2>
+              <p>砂塵スタックで被ダメージを伸ばす天属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./rivelia.html" aria-label="リヴェリアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">復刻中（〜12/21 14:29）</span>
+              <time datetime="2025-12-11">初登場 2025.12.11</time>
+            </div>
+            <div>
+              <h2>[聖なる漆黒の輝く星]ステラ</h2>
+              <p>7ターン目以降に攻撃性能が上がる聖夜ステラ</p>
+            </div>
+            <a class="button primary" href="./stella_holy_dark_star.html" aria-label="[聖なる漆黒の輝く星]ステラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">復刻中（〜12/21 14:29）</span>
+              <time datetime="2025-11-27">初登場 2025.11.27</time>
+            </div>
+            <div>
+              <h2>[深き森の賢者]マーリン</h2>
+              <p>弱体解除数を火力条件に変える冬イベントソーサラー</p>
+            </div>
+            <a class="button primary" href="./merlyn_winter.html" aria-label="[深き森の賢者]マーリンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-11-13">初登場 2025.11.13</time>
+            </div>
+            <div>
+              <h2>アイシェ</h2>
+              <p>解析スタックで加速し、高HPの敵へ大火力を狙う紅属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./aishe.html" aria-label="アイシェの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-10-30">初登場 2025.10.30</time>
+            </div>
+            <div>
+              <h2>[魔法のキャンディ]ケルベロス</h2>
+              <p>優しい魔法と直接攻撃を持つ冥属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./cerberus_candy.html" aria-label="[魔法のキャンディ]ケルベロスの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-10-16">初登場 2025.10.16</time>
+            </div>
+            <div>
+              <h2>[二人だけの宝物]フェンリル</h2>
+              <p>隠し味スタックと結界で支える黄ウォーリア</p>
+            </div>
+            <a class="button primary" href="./fenrir_treasure.html" aria-label="[二人だけの宝物]フェンリルの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-28T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">復刻中（〜12/28 14:29）</span>
+              <time datetime="2025-09-30">初登場 2025.09.30</time>
+            </div>
+            <div>
+              <h2>リーベ</h2>
+              <p>先制気絶と多重バリア、自傷トリガー攻撃支援で紅速攻を支える紅属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./liebe.html" aria-label="リーベの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-09-16">初登場 2025.09.16</time>
+            </div>
+            <div>
+              <h2>ミフリ</h2>
+              <p>陽炎の灯と高倍率魔法を扱う黄ソーサラー</p>
+            </div>
+            <a class="button primary" href="./mifuri.html" aria-label="ミフリの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-08-28">初登場 2025.08.28</time>
+            </div>
+            <div>
+              <h2>カーミラ</h2>
+              <p>出血と脱力で削る冥属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./carmilla.html" aria-label="カーミラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-08-14">初登場 2025.08.14</time>
+            </div>
+            <div>
+              <h2>ユルディズ</h2>
+              <p>狼と人の絆で味方と自身を強化するウォーリア</p>
+            </div>
+            <a class="button primary" href="./yurdiz.html" aria-label="ユルディズの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-07-31">初登場 2025.07.31</time>
+            </div>
+            <div>
+              <h2>[サーカスの団長]コルディ</h2>
+              <p>笑顔喝采で火力を伸ばす藍属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./cordie_ringmaster.html" aria-label="[サーカスの団長]コルディの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-07-15">初登場 2025.07.15</time>
+            </div>
+            <div>
+              <h2>ネブラ</h2>
+              <p>泡沫バフと弱体特効で支援する冥属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./nebra.html" aria-label="ネブラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-06-30">初登場 2025.06.30</time>
+            </div>
+            <div>
+              <h2>ルミカ</h2>
+              <p>天音かなたさんコラボの天属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./lumika.html" aria-label="ルミカの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-06-16">初登場 2025.06.16</time>
+            </div>
+            <div>
+              <h2>フラック</h2>
+              <p>開幕の笑顔の才能と回避・被回復量減少で速攻紅パを前へ押し出す紅属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./flack.html" aria-label="フラックの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-05-30">初登場 2025.05.30</time>
+            </div>
+            <div>
+              <h2>モワノー</h2>
+              <p>脱力とバフコピーを扱う黄スナイパー</p>
+            </div>
+            <a class="button primary" href="./moineau.html" aria-label="モワノーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
+              <time datetime="2025-05-14">初登場 2025.05.14</time>
+            </div>
+            <div>
+              <h2>ルシール</h2>
+              <p>紅属性全体へ解除不可のスピード支援を届ける速攻自傷紅パの中核ウォーリア</p>
+            </div>
+            <a class="button primary" href="./lucile.html" aria-label="ルシールの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-04-30">初登場 2025.04.30</time>
+            </div>
+            <div>
+              <h2>[錆鉄の空]A.A.</h2>
+              <p>沈黙無効と解除不可シールドで味方を守る天属性サポート</p>
+            </div>
+            <a class="button primary" href="./aa_rusted_sky.html" aria-label="[錆鉄の空]A.A.の詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-04-15">初登場 2025.04.15</time>
+            </div>
+            <div>
+              <h2>D.D.</h2>
+              <p>2ターン気絶と高耐久で7ターン覚醒を支える玄人向けコントローラー</p>
+            </div>
+            <a class="button primary" href="./dd.html" aria-label="D.D.の詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
+              <time datetime="2025-03-31">初登場 2025.03.31</time>
+            </div>
+            <div>
+              <h2>ポプリ</h2>
+              <p>言霊スタックで後半火力を跳ね上げる黄のスナイパー</p>
+            </div>
+            <a class="button primary" href="./potpourri.html" aria-label="ポプリの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-03-17">初登場 2025.03.17</time>
+            </div>
+            <div>
+              <h2>ポーラ</h2>
+              <p>回復連鎖で翠属性を強化し、7ターン目に覚醒する耐久アタッカー</p>
+            </div>
+            <a class="button primary" href="./paula.html" aria-label="ポーラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-02-28">初登場 2025.02.28</time>
+            </div>
+            <div>
+              <h2>ルスティカ</h2>
+              <p>バフ数参照の支援とシールドを扱う黄ウォーリア</p>
+            </div>
+            <a class="button primary" href="./rustica.html" aria-label="ルスティカの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-02-14">初登場 2025.02.14</time>
+            </div>
+            <div>
+              <h2>[雪花の誓い]シズ</h2>
+              <p>防御力依存の攻撃力増加と高速自傷連撃で速攻紅パを支える紅属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./shizu_snow.html" aria-label="[雪花の誓い]シズの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-01-31">初登場 2025.01.31</time>
+            </div>
+            <div>
+              <h2>ティリー</h2>
+              <p>クリティカル耐性で初動を守り、多重バリア持ちを狙う玄人向けサポーター</p>
+            </div>
+            <a class="button primary" href="./tilly.html" aria-label="ティリーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2025-01-15">初登場 2025.01.15</time>
+            </div>
+            <div>
+              <h2>アルトリア</h2>
+              <p>爆速紅パでスピード支援と自傷高倍率連撃を担う紅属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./artoria.html" aria-label="アルトリアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-12-25">初登場 2024.12.25</time>
+            </div>
+            <div>
+              <h2>アイリーン</h2>
+              <p>防御減少とターン条件火力を持つ天属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./irene.html" aria-label="アイリーンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-12-13">初登場 2024.12.13</time>
+            </div>
+            <div>
+              <h2>[聖夜の妖精]ルナリンド</h2>
+              <p>開幕多重バリアと脱力で耐え、7ターン目に覚醒する冬限定スナイパー</p>
+            </div>
+            <a class="button primary" href="./lunalynn_holy_night.html" aria-label="[聖夜の妖精]ルナリンドの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-11-29">初登場 2024.11.29</time>
+            </div>
+            <div>
+              <h2>[温かな記憶]ソルティーナ</h2>
+              <p>32ターンの攻撃力・命中率支援を先手で届ける紅属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./soltina_warm_memory.html" aria-label="[温かな記憶]ソルティーナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-11-15">初登場 2024.11.15</time>
+            </div>
+            <div>
+              <h2>ユリーカ</h2>
+              <p>バッテン付与から高倍率攻撃へつなぐソーサラー</p>
+            </div>
+            <a class="button primary" href="./eureka.html" aria-label="ユリーカの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-10-31">初登場 2024.10.31</time>
+            </div>
+            <div>
+              <h2>[花束の魔女]ナターシャ</h2>
+              <p>心に咲く花を消費して再発動する冥属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./natasha_bouquet.html" aria-label="[花束の魔女]ナターシャの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
+              <time datetime="2024-10-18">初登場 2024.10.18</time>
+            </div>
+            <div>
+              <h2>メリア</h2>
+              <p>成長因子で攻撃倍率を伸ばす天属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./meria.html" aria-label="メリアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-09-30">初登場 2024.09.30</time>
+            </div>
+            <div>
+              <h2>タマ</h2>
+              <p>命中支援と黄属性向けシールドを持つ黄スナイパー</p>
+            </div>
+            <a class="button primary" href="./tama.html" aria-label="タマの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
+              <time datetime="2024-09-12">初登場 2024.09.12</time>
+            </div>
+            <div>
+              <h2>セルリア</h2>
+              <p>制限解除と高倍率シールドで耐えるスナイパー</p>
+            </div>
+            <a class="button primary" href="./serruria.html" aria-label="セルリアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-08-30">初登場 2024.08.30</time>
+            </div>
+            <div>
+              <h2>アイネ</h2>
+              <p>タイプステータス参照のシールドを展開する天属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./aine.html" aria-label="アイネの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
+              <time datetime="2024-08-16">初登場 2024.08.16</time>
+            </div>
+            <div>
+              <h2>ミラ</h2>
+              <p>開幕HP増加と再生、遅延で翠属性の耐久戦を支える置き物サポーター</p>
+            </div>
+            <a class="button primary" href="./mira.html" aria-label="ミラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-07-31">初登場 2024.07.31</time>
+            </div>
+            <div>
+              <h2>[夏の日の夢]アムレート</h2>
+              <p>ターン経過と追加攻撃で伸びる長期戦型ウォーリア</p>
+            </div>
+            <a class="button primary" href="./amleth_summer.html" aria-label="[夏の日の夢]アムレートの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-07-16">初登場 2024.07.16</time>
+            </div>
+            <div>
+              <h2>[小さな大冒険]ニーナ</h2>
+              <p>全体防御支援とシールドで守る夏イベントスナイパー</p>
+            </div>
+            <a class="button primary" href="./nina_summer.html" aria-label="[小さな大冒険]ニーナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
+              <time datetime="2024-06-28">初登場 2024.06.28</time>
+            </div>
+            <div>
+              <h2>カグヤ</h2>
+              <p>シールドとカウンタ変更で戦う冥属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./kaguya.html" aria-label="カグヤの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-06-14">初登場 2024.06.14</time>
+            </div>
+            <div>
+              <h2>ミナシュマリ</h2>
+              <p>被弾回数で火力を伸ばす対スナイパー型ウォーリア</p>
+            </div>
+            <a class="button primary" href="./minasumari.html" aria-label="ミナシュマリの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-05-31">初登場 2024.05.31</time>
+            </div>
+            <div>
+              <h2>アレクサンドラ</h2>
+              <p>7ターン目の守護騎士覚醒から10連撃と出血で仕留める翠属性アタッカー</p>
+            </div>
+            <a class="button primary" href="./alexandra.html" aria-label="アレクサンドラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-05-15">初登場 2024.05.15</time>
+            </div>
+            <div>
+              <h2>アサヒ</h2>
+              <p>風林火山のスタックで攻防を伸ばす黄スナイパー</p>
+            </div>
+            <a class="button primary" href="./asahi.html" aria-label="アサヒの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-04-26">初登場 2024.04.26</time>
+            </div>
+            <div>
+              <h2>[カリタスの使徒]ロザリー</h2>
+              <p>記憶スタックと結界で支援する天属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./rosalie_caritas.html" aria-label="[カリタスの使徒]ロザリーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-04-15">初登場 2024.04.15</time>
+            </div>
+            <div>
+              <h2>モルガナ</h2>
+              <p>紅染め編成で巨大シールドと自傷連撃を扱う紅属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./morgana.html" aria-label="モルガナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-03-29">初登場 2024.03.29</time>
+            </div>
+            <div>
+              <h2>エイル</h2>
+              <p>睡眠と行動阻害特効を軸に攻めるスナイパー</p>
+            </div>
+            <a class="button primary" href="./eir.html" aria-label="エイルの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-03-14">初登場 2024.03.14</time>
+            </div>
+            <div>
+              <h2>パラデア</h2>
+              <p>正義の魔女バフと多重バリアで攻防を支える冥属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./paladea.html" aria-label="パラデアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-02-29">初登場 2024.02.29</time>
+            </div>
+            <div>
+              <h2>ユニ</h2>
+              <p>4連続回復と最大HP増加で翠属性の耐久スタックを加速する支援役</p>
+            </div>
+            <a class="button primary" href="./yuni.html" aria-label="ユニの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-02-22">初登場 2024.02.22</time>
+            </div>
+            <div>
+              <h2>マチルダ</h2>
+              <p>攻撃力・クリティカル率・命中率をまとめて支える紅属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./matilda.html" aria-label="マチルダの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-02-15">初登場 2024.02.15</time>
+            </div>
+            <div>
+              <h2>リズ</h2>
+              <p>クリ率バフ依存で火力を伸ばすコラボソーサラー</p>
+            </div>
+            <a class="button primary" href="./liselotte.html" aria-label="リズの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-01-31">初登場 2024.01.31</time>
+            </div>
+            <div>
+              <h2>クラウディア</h2>
+              <p>HPを削って火力を引き上げ、遮断と回復で踏みとどまる翠属性アタッカー</p>
+            </div>
+            <a class="button primary" href="./claudia.html" aria-label="クラウディアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2024-01-15">初登場 2024.01.15</time>
+            </div>
+            <div>
+              <h2>ギルウィアル</h2>
+              <p>沈黙と多重バリアで粘る妨害型ソーサラー</p>
+            </div>
+            <a class="button primary" href="./giluial.html" aria-label="ギルウィアルの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-12-26">初登場 2023.12.26</time>
+            </div>
+            <div>
+              <h2>[黒鎧の従者]アイリス</h2>
+              <p>結界とシールドで支える黄ウォーリア</p>
+            </div>
+            <a class="button primary" href="./iris_black.html" aria-label="[黒鎧の従者]アイリスの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
+              <time datetime="2023-12-13">初登場 2023.12.13</time>
+            </div>
+            <div>
+              <h2>[聖夜の祈り]トロポン</h2>
+              <p>攻防吸収とバフ奪取を扱う冬イベントの藍属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./tropon_holy_night.html" aria-label="[聖夜の祈り]トロポンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge pickup" data-gacha-timeline="[{&quot;at&quot;:&quot;2026-12-21T14:30:00+09:00&quot;,&quot;text&quot;:&quot;復刻待ち&quot;,&quot;cls&quot;:&quot;badge waiting&quot;}]">星の導き開催中（〜12/21 14:29）</span>
+              <time datetime="2023-11-30">初登場 2023.11.30</time>
+            </div>
+            <div>
+              <h2>[聖夜の贈り物]アモール</h2>
+              <p>クリティカル支援と復活を持つ黄スナイパー</p>
+            </div>
+            <a class="button primary" href="./amour_holy_night.html" aria-label="[聖夜の贈り物]アモールの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-11-15">初登場 2023.11.15</time>
+            </div>
+            <div>
+              <h2>フェーネ</h2>
+              <p>妨害と浸食で削る支援型の藍属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./fenny.html" aria-label="フェーネの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-10-31">初登場 2023.10.31</time>
+            </div>
+            <div>
+              <h2>[神呪の魔女]イリア</h2>
+              <p>献身と神呪解放で耐久から反撃へ移る冥ウォーリア</p>
+            </div>
+            <a class="button primary" href="./illya_gods_curse.html" aria-label="[神呪の魔女]イリアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-10-18">初登場 2023.10.18</time>
+            </div>
+            <div>
+              <h2>エルフリンデ</h2>
+              <p>味方バフと敵弱体数で火力上限が伸びる天属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./elfriede.html" aria-label="エルフリンデの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-09-29">初登場 2023.09.29</time>
+            </div>
+            <div>
+              <h2>プリシラ</h2>
+              <p>弱体解除・回復・再生で味方を立て直す紅属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./priscilla.html" aria-label="プリシラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-09-15">初登場 2023.09.15</time>
+            </div>
+            <div>
+              <h2>ステラ</h2>
+              <p>沈黙と高倍率シールドで耐える藍属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./stella.html" aria-label="ステラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-08-31">初登場 2023.08.31</time>
+            </div>
+            <div>
+              <h2>アームストロング</h2>
+              <p>高倍率連撃とクリティカル支援を持つ冥属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./armstrong.html" aria-label="アームストロングの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-08-14">初登場 2023.08.14</time>
+            </div>
+            <div>
+              <h2>[夏の残響]コルディ</h2>
+              <p>命中支援・攻撃力バフ・回復をまとめて担う紅属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./cordie_summer.html" aria-label="[夏の残響]コルディの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-07-31">初登場 2023.07.31</time>
+            </div>
+            <div>
+              <h2>フィアー</h2>
+              <p>隣接HP支援と被弾カウンターで耐久戦を作る翠属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./fia.html" aria-label="フィアーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-07-13">初登場 2023.07.13</time>
+            </div>
+            <div>
+              <h2>[墓守の夏休み]モーザ</h2>
+              <p>毒を軸に吸収と遮断を重ねる黄ソーサラー</p>
+            </div>
+            <a class="button primary" href="./moddey_summer.html" aria-label="[墓守の夏休み]モーザの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-06-30">初登場 2023.06.30</time>
+            </div>
+            <div>
+              <h2>[涼風の軍神]サブリナ</h2>
+              <p>クリ耐性低下と連撃で翠パの火力を支える夏イベントウォーリア</p>
+            </div>
+            <a class="button primary" href="./sabrina_cool_breeze.html" aria-label="[涼風の軍神]サブリナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-06-14">初登場 2023.06.14</time>
+            </div>
+            <div>
+              <h2>リシェス</h2>
+              <p>低スピード味方をシールドと防御で守る黄ウォーリア</p>
+            </div>
+            <a class="button primary" href="./rishess.html" aria-label="リシェスの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-05-31">初登場 2023.05.31</time>
+            </div>
+            <div>
+              <h2>アーティ</h2>
+              <p>攻撃前デバフと遮断ループで魔法パーティを支える紅属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./artie.html" aria-label="アーティの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-05-15">初登場 2023.05.15</time>
+            </div>
+            <div>
+              <h2>シヴィ</h2>
+              <p>与ダメージ増加で味方アタッカーの火力を伸ばす藍属性ウォーリア。</p>
+            </div>
+            <a class="button primary" href="./sivi.html" aria-label="シヴィの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-04-28">初登場 2023.04.28</time>
+            </div>
+            <div>
+              <h2>ルサールカ</h2>
+              <p>弱体対象への魔法火力と復帰支援を持つ天属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./rusalka.html" aria-label="ルサールカの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-04-14">初登場 2023.04.14</time>
+            </div>
+            <div>
+              <h2>シフォン</h2>
+              <p>防御支援・回復・睡眠で味方を守る紅属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./chiffon.html" aria-label="シフォンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-03-31">初登場 2023.03.31</time>
+            </div>
+            <div>
+              <h2>レア</h2>
+              <p>回避率減少と気絶で高攻撃力エースを止める翠のスナイパー</p>
+            </div>
+            <a class="button primary" href="./rea.html" aria-label="レアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-03-16">初登場 2023.03.16</time>
+            </div>
+            <div>
+              <h2>ウィーラ</h2>
+              <p>全キャラ最速級のスピードで先手デバフを狙う黄属性ソーサラー。</p>
+            </div>
+            <a class="button primary" href="./wheeler.html" aria-label="ウィーラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-02-28">初登場 2023.02.28</time>
+            </div>
+            <div>
+              <h2>オフィーリア</h2>
+              <p>挑発とカウンタで相手を倒す冥属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./ophelia.html" aria-label="オフィーリアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-02-15">初登場 2023.02.15</time>
+            </div>
+            <div>
+              <h2>A.A.</h2>
+              <p>直接ダメージを持つ冥属性サブアタッカー</p>
+            </div>
+            <a class="button primary" href="./aa_dark.html" aria-label="A.A.の詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-01-31">初登場 2023.01.31</time>
+            </div>
+            <div>
+              <h2>ソフィア</h2>
+              <p>HP割合が低い敵を狙い、多段攻撃で仕留める紅属性ウォーリア。</p>
+            </div>
+            <a class="button primary" href="./sophia.html" aria-label="ソフィアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2023-01-17">初登場 2023.01.17</time>
+            </div>
+            <div>
+              <h2>ケルベロス</h2>
+              <p>高いスピードと即時戦闘不能条件を持つ天属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./cerberus.html" aria-label="ケルベロスの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2022-12-28">初登場 2022.12.28</time>
+            </div>
+            <div>
+              <h2>ソーニャ</h2>
+              <p>高HP・低HP対象を狙う単体特化の藍属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./sonya.html" aria-label="ソーニャの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2022-12-15">初登場 2022.12.15</time>
+            </div>
+            <div>
+              <h2>カロル</h2>
+              <p>沈黙とバフ解除を扱う黄ソーサラー</p>
+            </div>
+            <a class="button primary" href="./karol.html" aria-label="カロルの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2022-11-30">初登場 2022.11.30</time>
+            </div>
+            <div>
+              <h2>ルーク</h2>
+              <p>クリティカルで被ダメージ増加を積む翠属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./luke.html" aria-label="ルークの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2022-11-15">初登場 2022.11.15</time>
+            </div>
+            <div>
+              <h2>ヴァルリーデ</h2>
+              <p>被ダメージ減少の焔を伸ばして戦う冥属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./valriede.html" aria-label="ヴァルリーデの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2022-11-01">初登場 2022.11.01</time>
+            </div>
+            <div>
+              <h2>ベル</h2>
+              <p>HP50%未満からのシールドループで粘る紅属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./belle.html" aria-label="ベルの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge waiting">復刻待ち</span>
+              <time datetime="2022-10-21">初登場 2022.10.21</time>
+            </div>
+            <div>
+              <h2>フォルティナ</h2>
+              <p>全体シールドと再生で味方を守る天属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./fortina.html" aria-label="フォルティナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>ソルティーナ</h2>
+              <p>多重バリアと睡眠・気絶で耐久する藍属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./soltina.html" aria-label="ソルティーナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>アムレート</h2>
+              <p>対ソーサラー特効とHP1耐えで粘る藍属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./amleth.html" aria-label="アムレートの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>フェンリル</h2>
+              <p>CT短縮と弱体解除で味方を支える藍属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./fenrir.html" aria-label="フェンリルの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>フローレンス</h2>
+              <p>クリティカル連撃で火力を伸ばす藍属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./florence.html" aria-label="フローレンスの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="藍">
+            <div class="badge-row">
+              <span class="badge">藍</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>モーザ</h2>
+              <p>毒と不治で削る継続火力型の藍属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./moddey.html" aria-label="モーザの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>サブリナ</h2>
+              <p>クリティカル連撃と行動阻害耐性を持つ紅属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./sabrina.html" aria-label="サブリナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>アイビー</h2>
+              <p>直接攻撃と必中フィニッシュで硬い相手を抜く翠属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./ivy.html" aria-label="アイビーの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="天">
+            <div class="badge-row">
+              <span class="badge">天</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>ナターシャ</h2>
+              <p>気絶付与と腕力参照の直接攻撃を持つ天属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./natasha.html" aria-label="ナターシャの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="冥">
+            <div class="badge-row">
+              <span class="badge">冥</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>ルナリンド</h2>
+              <p>沈黙と毒で妨害しながら味方物防を支える冥属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./lunalynn.html" aria-label="ルナリンドの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>ミミ</h2>
+              <p>共鳴で敵同士にダメージを通す黄ウォーリア</p>
+            </div>
+            <a class="button primary" href="./mimi.html" aria-label="ミミの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>トロポン</h2>
+              <p>HPドレインとバフ反転を持つ黄ソーサラー</p>
+            </div>
+            <a class="button primary" href="./tropon.html" aria-label="トロポンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>ハトホル</h2>
+              <p>高倍率攻撃と弱体付与を扱う黄スナイパー</p>
+            </div>
+            <a class="button primary" href="./hathor.html" aria-label="ハトホルの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>オリヴィエ</h2>
+              <p>味方全体の攻防を底上げする黄ウォーリア</p>
+            </div>
+            <a class="button primary" href="./olivia.html" aria-label="オリヴィエの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="黄">
+            <div class="badge-row">
+              <span class="badge">黄</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>プリマヴェーラ</h2>
+              <p>攻撃力とスピードを全体支援する黄スナイパー</p>
+            </div>
+            <a class="button primary" href="./primavera.html" aria-label="プリマヴェーラの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>フレイシア</h2>
+              <p>回復と被ダメージ減少で支える紅属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./freycia.html" aria-label="フレイシアの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>アモール</h2>
+              <p>復活と低HP狙いの分岐火力を持つ紅属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./amour.html" aria-label="アモールの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>リーン</h2>
+              <p>クリティカルで攻撃力を伸ばす紅属性ウォーリア</p>
+            </div>
+            <a class="button primary" href="./lean.html" aria-label="リーンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="紅">
+            <div class="badge-row">
+              <span class="badge">紅</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>ディアン</h2>
+              <p>再生と透明化でHPを管理し、防御無視の直接攻撃を通す紅属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./dian.html" aria-label="ディアンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>マーリン</h2>
+              <p>弱体解除・火力支援・回復をまとめて担う翠属性サポーター</p>
+            </div>
+            <a class="button primary" href="./merlin.html" aria-label="マーリンの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>コルディ</h2>
+              <p>最速級の初動と防御貫通で敵を抜く翠属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./cordie.html" aria-label="コルディの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>ニーナ</h2>
+              <p>バフ奪取と弱体押しつけで相手の強みを崩す翠属性スナイパー</p>
+            </div>
+            <a class="button primary" href="./nina.html" aria-label="ニーナの詳細">詳細を見る</a>
+          </article>
+        
+          <article class="card" data-card-attribute="翠">
+            <div class="badge-row">
+              <span class="badge">翠</span>
+              <span class="badge ">恒常</span>
+              <time datetime="2022-10-18">初登場 2022.10.18</time>
+            </div>
+            <div>
+              <h2>メルティーユ</h2>
+              <p>CT短縮と攻撃支援でコルディ軸を回す翠属性ソーサラー</p>
+            </div>
+            <a class="button primary" href="./mertillier.html" aria-label="メルティーユの詳細">詳細を見る</a>
           </article>
         </section>
 
@@ -1819,7 +1972,7 @@
   </main>
 
   <script src="../../js/gacha-status.js?v=52dd812b"></script>
-  <script src="../../js/render-character-index.js?v=aaaaf911"></script>
+  <script src="../../js/render-character-index.js?v=91fe456a"></script>
   <script>
     const indexRenderer = window.MirestoRenderCharacterIndex;
     let characters = [];
@@ -1854,7 +2007,7 @@
       try {
         const data = await fetchJson("../../data/mementomori-skills.json");
         characters = data.characters || [];
-        if (!prerendered) render();
+        if (!prerendered || activeAttribute !== "all") render();
       } catch (error) {
         if (prerendered) {
           console.error(error);

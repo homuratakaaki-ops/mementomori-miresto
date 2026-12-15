@@ -171,10 +171,28 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
       .replace(/ data-gacha-timeline="[^"]*"/g, '')
       .replace(/\?v=[a-f0-9]{8}/g, '')
       .replace(/    \.badge\[data-gacha-timeline\]\[hidden\] \{ display: none; \}\n\n/g, '');
+    // 旧版のカードに一覧更新分だけを加え、順序・日付も含めて照合する。
+    function expectedIndex(html) {
+      const card = /<article class="card">[\s\S]*?<\/article>/g;
+      const original = html.match(card);
+      assert.equal(original.length, compatibilityData.characters.length);
+      const expected = compatibilityData.characters.map((c, i) => {
+        const date = (c.pickupHistory || []).find(h => h.kind === '初回実装' || (h.kind === 'PU' && h.round === 1))?.date || '';
+        const time = date ? '              <time datetime="' + date + '">初登場 ' + date.replaceAll('-', '.') + '</time>\n' : '              \n';
+        const markup = original[i]
+          .replace('<article class="card">', `<article class="card" data-card-attribute="${c.attribute}">`)
+          .replace('            </div>', time + '            </div>')
+          .replace(/(<a class="button [^>]+)>/, (_, link) => link + ` aria-label="${c.name}の詳細">`);
+        return { date, markup };
+      }).sort((a, b) => b.date.localeCompare(a.date));
+      let i = 0;
+      return html.replace(card, () => expected[i++].markup);
+    }
     const changed = [];
     // アルカナ一覧は旧版ビルドが生成しないページで、開催判定は verify-arcana-gacha.cjs が検証するため比較から外す
     for (const file of files.filter(f => f.endsWith('.html') && !f.startsWith('pages/arcana/'))) {
-      if (strip(read(file)) !== strip(fs.readFileSync(path.join(oldFixture, file), 'utf8'))) changed.push(file);
+      const oldHtml = fs.readFileSync(path.join(oldFixture, file), 'utf8');
+      if (strip(read(file)) !== strip(file === indexPath ? expectedIndex(oldHtml) : oldHtml)) changed.push(file);
     }
     console.log(`  表示文・その他の差 ${changed.length}ページ`);
     assert.deepEqual(changed, []);
