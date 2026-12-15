@@ -4,7 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="canonical" href="https://memento.musoudc.com/pages/guide/">
-  <title>このサイトでできること｜ミレストのメメントモリ攻略・分析DB</title>
+  <title>メメントモリ攻略・総合案内所｜ミレストの攻略・分析DB</title>
+  <meta name="description" content="メメントモリのキャラ比較、状態異常・特殊効果、ガチャ・進化・専用武器計算、編成・行動順、アルカナ検索を目的別に案内します。">
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
@@ -12,8 +13,8 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="このサイトでできること｜ミレストのメメントモリ攻略・分析DB">
-  <meta property="og:description" content="キャラ比較、育成判断、編成検討に使える攻略・分析サイトとしての使い方をまとめています。">
+  <meta property="og:title" content="メメントモリ攻略・総合案内所｜ミレストの攻略・分析DB">
+  <meta property="og:description" content="メメントモリのキャラ比較、状態異常・特殊効果、ガチャ・進化・専用武器計算、編成・行動順、アルカナ検索を目的別に案内します。">
   <meta property="og:url" content="https://memento.musoudc.com/pages/guide/">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -174,6 +175,89 @@
       margin-bottom: 0;
     }
 
+    .guide-section + .guide-section {
+      border-top: 1px solid var(--line);
+      margin-top: 24px;
+      padding-top: 24px;
+    }
+
+    .guide-section h2 {
+      margin: 0 0 10px;
+      font-size: clamp(19px, 3vw, 24px);
+      line-height: 1.4;
+      color: var(--navy);
+    }
+
+    .guide-section h3 {
+      margin: 16px 0 8px;
+      font-size: 16px;
+    }
+
+    .guide-links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .guide-links a {
+      display: grid;
+      gap: 2px;
+      min-height: 44px;
+      height: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      color: var(--navy);
+      text-decoration: none;
+      line-height: 1.5;
+    }
+
+    .guide-links a:hover {
+      border-color: var(--navy);
+    }
+
+    .guide-links strong {
+      text-decoration: underline;
+      text-underline-offset: .18em;
+    }
+
+    .guide-links span,
+    .guide-note {
+      color: var(--muted);
+      font-size: .9rem;
+    }
+
+    .guide-note {
+      margin-top: 12px;
+    }
+
+    @media (max-width: 600px) {
+      h1 {
+        font-size: clamp(24px, 7vw, 34px);
+        line-height: 1.2;
+      }
+
+      h1 span {
+        white-space: nowrap;
+      }
+
+      .guide-head {
+        flex-wrap: nowrap;
+      }
+
+      .document {
+        padding: 16px;
+      }
+
+      .guide-links {
+        grid-template-columns: 1fr;
+      }
+    }
+
     .footer-inner {
       display: grid;
       gap: 12px;
@@ -205,8 +289,8 @@
       <p class="eyebrow">GUIDE</p>
       <div class="guide-head">
         <div>
-          <h1>このサイトでできること</h1>
-          <p class="lead">キャラ比較、育成判断、編成検討に使える攻略・分析サイトとしての使い方をまとめます。</p>
+          <h1><span>メメントモリ攻略・</span><wbr><span>総合案内所</span></h1>
+          <p class="lead">キャラの性能を調べたい、育成に必要な素材を計算したい、編成や行動順を見直したい。ミレストの攻略・分析データベースでは、目的に合わせて攻略ガイドや計算ツールを利用できます。</p>
         </div>
         <picture>
           <source type="image/webp" srcset="../../assets/miresto/miresto-collecting-192.webp">
@@ -223,32 +307,87 @@
 
   <main>
     <article class="document">
-      <h2>このサイトでできること</h2>
-      <p>「ミレストのメメントモリ攻略・分析データベース」は、スマートフォンゲーム「メメントモリ」のキャラクター情報、スキル比較、育成判断、編成検討をしやすくするための非公式攻略・分析サイトです。</p>
-      <p>このサイトでは、単なるキャラ一覧だけではなく、スキル効果・専用武器効果・属性・役割・スピードなどを整理し、キャラクター同士を比較しやすくすることを目的としています。</p>
+      <section class="guide-section" aria-labelledby="purpose-1">
+        <h2 id="purpose-1">1. 初めての方・復帰した方</h2>
+        <p>まずは手持ちのキャラの性能や、育成に必要な素材を確認してみましょう。気になるキャラを見つけたら、詳細ページでスキルや専用武器の効果を調べられます。</p>
+        <ul class="guide-links" role="list">
+          <li><a href="/pages/characters/index.html"><strong>キャラ一覧</strong><span>キャラの属性・スキル・入手方法を確認。</span></a></li>
+          <li><a href="/evolution-calc.html"><strong>進化必要枚数計算ツール</strong><span>進化に必要な同名キャラや素材を計算。</span></a></li>
+        </ul>
+      </section>
 
-      <h2>キャラクター情報を確認できる</h2>
-      <p>キャラ一覧ページでは、各キャラクターの属性、武器種、スピード、入手方法などを確認できます。</p>
-      <p>各キャラの詳細ページでは、スキルの効果と条件を「いつ・誰に・何が起きる？」の形に分解して読めます。専用武器による倍率や対象の変化も同じ画面に並べてあり、数値と条件はゲーム内の説明文と照合しています。</p>
+      <section class="guide-section" aria-labelledby="purpose-2">
+        <h2 id="purpose-2">2. キャラの性能を調べたい・比較したい</h2>
+        <p>キャラごとのスキルの発動条件、対象、効果、専用武器による変化を調べられます。似た役割を持つキャラの違いを確認するときにも役立ちます。</p>
+        <ul class="guide-links" role="list">
+          <li><a href="/pages/characters/index.html"><strong>キャラ一覧</strong><span>気になるキャラの詳細ページへ。</span></a></li>
+          <li><a href="/compare-prototype.html"><strong>スキル比較DB</strong><span>複数キャラのスキルを見比べる。</span></a></li>
+        </ul>
+      </section>
 
-      <h2>スキル比較DBで性能を比べられる</h2>
-      <p>スキル比較DBでは、キャラクターごとのスキル効果を比較しやすくすることを目指しています。</p>
-      <p>同じ属性のキャラ同士、役割が近いキャラ同士、バフ・デバフ・回復・火力などの要素ごとに比較することで、「どのキャラを育てるべきか」「自分の編成に合うキャラは誰か」を考えやすくなります。</p>
+      <section class="guide-section" aria-labelledby="purpose-3">
+        <h2 id="purpose-3">3. 状態異常や特殊効果を調べたい</h2>
+        <p>戦闘中に発生する状態異常や特殊効果について、仕組み・発動条件・使えるキャラ・対策を調べられます。</p>
+        <ul class="guide-links" role="list">
+          <li><a href="/pages/status/index.html"><strong>状態異常・特殊効果ガイド</strong><span>効果別の解説一覧。</span></a></li>
+          <li><a href="/pages/status/countermeasures.html"><strong>状態異常対策キャラ検索</strong><span>無効・耐性・ターン短縮・解除を持つキャラを検索。</span></a></li>
+        </ul>
+        <h3>よく調べられている効果</h3>
+        <ul class="guide-links" role="list">
+          <li><a href="/pages/status/counter.html"><strong>カウンタ・カウンタ変更</strong><span>反撃ダメージの仕組みと発動条件。</span></a></li>
+          <li><a href="/pages/status/cooldown-reduction.html"><strong>スキルクールタイム減少</strong><span>CT減少・CTを0にする効果の違い。</span></a></li>
+          <li><a href="/pages/status/hp-drain.html"><strong>HPドレイン</strong><span>攻撃によるHP回復の仕組み。</span></a></li>
+        </ul>
+        <h3>こちらもおすすめ</h3>
+        <ul class="guide-links" role="list">
+          <li><a href="/pages/status/defense-ignore.html"><strong>防御効果無視</strong><span>多重バリアなどを無視する攻撃と条件。</span></a></li>
+        </ul>
+      </section>
 
-      <h2>編成や育成の判断材料にできる</h2>
-      <p>メメントモリでは、キャラ単体の強さだけでなく、属性ボーナス、スピード順、バフ・デバフの噛み合い、専用武器の有無などが重要になります。</p>
-      <p>このサイトでは、そうした要素を整理しながら、育成や編成を考えるための材料を増やしていきます。</p>
+      <section class="guide-section" aria-labelledby="purpose-4">
+        <h2 id="purpose-4">4. ガチャ・進化・専用武器の必要量を計算したい</h2>
+        <p>目標のレアリティや武器の育成段階に合わせて、必要なダイヤ・キャラ・素材を確認できます。</p>
+        <ul class="guide-links" role="list">
+          <li><a href="/gacha-calc.html"><strong>ガチャ計算ツール</strong><span>目標までの引き数・ダイヤの目安を計算。</span></a></li>
+          <li><a href="/gacha-simulator.html"><strong>ガチャシミュレーター</strong><span>抽選を試し、結果のばらつきを確認。</span></a></li>
+          <li><a href="/evolution-calc.html"><strong>進化必要枚数計算ツール</strong><span>同名キャラと同属性素材の必要数を計算。</span></a></li>
+          <li><a href="/dedicated-weapon-calc.html"><strong>魔水晶・専用武器育成管理ツール</strong><span>専用武器のパーツと必要魔水晶を計算。</span></a></li>
+        </ul>
+        <p class="guide-note">※計算対象はツールごとに異なります。灯属性・灯影ガチャの育成費用には、従来のガチャ・進化・専用武器の計算結果を適用しないでください。ガチャの計算やシミュレーションは実際の結果を保証するものではありません。</p>
+      </section>
 
-      <h2>状態異常や特殊効果の仕組みを調べられる</h2>
-      <p>状態異常・特殊効果ガイドでは、毒などの状態異常や、カウンタ・スタックなどの特殊効果について、キャラごとのスキル説明だけでは分かりにくい仕組みを、効果そのものの側からまとめています。発動のタイミングや条件、同じ効果を重ねたときの扱い、どのキャラがその効果を使うのかを確認できます。</p>
-      <p><a href="../status/index.html">状態異常・特殊効果ガイドを開く</a></p>
+      <section class="guide-section" aria-labelledby="purpose-5">
+        <h2 id="purpose-5">5. 編成や行動順を見直したい</h2>
+        <p>キャラを仮編成してスキルの組み合わせを比較したり、スピードを計算して行動順を確認したりできます。</p>
+        <ul class="guide-links" role="list">
+          <li><a href="/party-builder.html"><strong>編成と比較</strong><span>最大5枠のパーティーを仮組みし、候補キャラを比較。</span></a></li>
+          <li><a href="/speed-calc.html"><strong>スピード・行動順計算ツール</strong><span>スピードを計算し、行動順の目安を確認。</span></a></li>
+          <li><a href="/compare-prototype.html"><strong>スキル比較DB</strong><span>編成候補のスキルを詳しく比較。</span></a></li>
+        </ul>
+      </section>
 
-      <h2>計算ツールで必要量を出せる</h2>
-      <p>ガチャ計算ツールとガチャシミュレーターでは、目標レアリティまでに必要なダイヤや引き数を確率から計算できます。進化必要枚数ツールでは同名キャラと同属性素材の必要数、魔水晶・専用武器ツールでは必要な魔水晶とパーツの量、スピード計算ツールでは編成の行動順を確認できます。</p>
+      <section class="guide-section" aria-labelledby="purpose-6">
+        <h2 id="purpose-6">6. アルカナを調べたい</h2>
+        <p>アルカナの効果や必要な構成キャラを確認できます。育成するキャラを選んだり、次に狙うキャラを考えたりするときに活用できます。</p>
+        <ul class="guide-links" role="list">
+          <li><a href="/pages/arcana/index.html"><strong>アルカナ検索</strong><span>効果・構成キャラ・ガチャの開催状況を確認。</span></a></li>
+        </ul>
+      </section>
 
-      <h2>このサイトの方針</h2>
-      <p>当サイトは、公式情報をそのまま転載するのではなく、ゲーム内情報・実測データ・個人の検証をもとに、プレイヤーが判断しやすい形に整理することを重視しています。</p>
-      <p>情報はアップデートや仕様変更により変わる場合があります。必要に応じて修正・追記しながら、使いやすい攻略・分析データベースを目指します。</p>
+      <section class="guide-section" aria-labelledby="purpose-7">
+        <h2 id="purpose-7">7. 最新の追加キャラ・復刻・サイト更新を確認したい</h2>
+        <p>トップページでは、キャラの追加や復刻情報、攻略ガイド・ツールの更新内容を確認できます。</p>
+        <ul class="guide-links" role="list">
+          <li><a href="/"><strong>トップページ・更新情報</strong><span>当サイトの最新の掲載・更新情報へ。</span></a></li>
+          <li><a href="/pages/characters/index.html"><strong>キャラ一覧</strong><span>追加キャラの性能を確認。</span></a></li>
+          <li><a href="https://mememori-game.com/"><strong>メメントモリ公式サイト</strong><span>公式のお知らせを確認。</span></a></li>
+        </ul>
+      </section>
+
+      <section class="guide-section" aria-labelledby="purpose-8">
+        <h2 id="purpose-8">このサイトについて</h2>
+        <p>当サイトは「メメントモリ」の非公式攻略・分析サイトです。ゲーム内情報や検証をもとに、キャラ比較・育成・編成の判断に役立つ情報を整理しています。ゲームの仕様変更などにより掲載情報が変わる場合があります。最新のゲーム内説明や公式情報も併せてご確認ください。</p>
+      </section>
     </article>
 
     <!-- ad:bottom -->
