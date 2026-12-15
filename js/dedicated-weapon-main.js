@@ -179,6 +179,14 @@ function renderGachaPlan() {
   document.querySelector('#expectedArrivalDate').textContent = weeksNeeded > 0 ? formatDate(futureDateByWeeks(weeksNeeded)) : '到達済み';
   document.querySelector('#estimatedDiamonds').textContent = `${formatNumber(totalPaidPulls * GACHA.DIAMOND_PER_PULL)}個`;
 
+  const noPlan = !longTermPlan && shortage > 0;
+  document.querySelector('#noPlanWarning').hidden = !noPlan;
+  if (noPlan) {
+    document.querySelector('#weeksNeeded').textContent = '—';
+    document.querySelector('#expectedArrivalDate').textContent = '計画未設定';
+    document.querySelector('#estimatedDiamonds').textContent = '—';
+  }
+
   document.querySelector('#otherRewards').innerHTML = calcByproducts(remainingPulls, state.weeklyPullCount, state.pullsUntilGuaranteed)
     .map((item) => `<li><span>${escapeHTML(item.name)}</span><strong>${formatNumber(item.expected, 2)}${item.unit}</strong></li>`)
     .join('');
@@ -254,6 +262,7 @@ function bindWeaponEvents() {
     document.querySelector('#targetCrystals').value = targetCrystals;
     document.querySelector('#targetCrystalsNote').hidden = false;
     renderGachaPlan();
+    document.querySelector('#targetCrystals').focus();
   });
 }
 

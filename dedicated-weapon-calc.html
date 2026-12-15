@@ -18,47 +18,99 @@
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;700&family=Noto+Sans+JP:wght@400;500;700&display=swap');
-    *, *::before, *::after { box-sizing: border-box; }
-    :root { --gold:#c8aa64; --gold-dim:rgba(200,170,100,.2); --gold-bg:rgba(200,170,100,.1); --bg:#0d0a14; --bg2:#1a1025; --card:rgba(255,255,255,.045); --text:#e8d9c0; --text-dim:#a08060; --text-dark:#806850; --green:#6ec97a; --blue:#7fa7e8; --red:#dc7777; --border:rgba(200,170,100,.25); }
-    body { margin:0; background:linear-gradient(135deg,var(--bg),var(--bg2) 50%,var(--bg)); color:var(--text); font-family:'Noto Sans JP',sans-serif; min-height:100vh; padding:24px 16px 40px; }
-    button,input,select,textarea { font:inherit; }
-    .container { width:min(1080px,100%); margin:0 auto; }
-    .site-nav { margin-bottom:18px; } .site-nav.bottom { margin-top:20px; text-align:center; }
-    .site-back { color:var(--gold); font-size:13px; font-weight:700; text-decoration:none; } .site-back:hover { text-decoration:underline; }
-    .header { text-align:center; margin-bottom:28px; } .header-sub { font:11px 'Noto Serif JP',serif; letter-spacing:4px; color:var(--gold); text-transform:uppercase; margin-bottom:6px; }
-    .header h1 { margin:0; font:700 clamp(20px,4vw,30px)/1.45 'Noto Serif JP',serif; color:#f0e0c0; } .header-line { width:48px; height:2px; background:linear-gradient(90deg,transparent,var(--gold),transparent); margin:10px auto 0; }
-    .card { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 20px; margin-bottom:18px; box-shadow:0 4px 24px rgba(0,0,0,.35),inset 0 1px rgba(200,170,100,.08); }
-    .section-title { margin:0 0 18px; display:flex; align-items:center; gap:8px; color:var(--gold); font-size:12px; letter-spacing:2px; } .section-title::after { content:''; height:1px; flex:1; background:var(--gold-dim); }
-    .status-grid,.cost-summary,.plan-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
-    .status-item,.cost-summary>div,.plan-box { background:rgba(255,255,255,.035); border:1px solid var(--gold-dim); border-radius:10px; padding:14px; }
-    .status-item span,.cost-summary span,.plan-box span { display:block; color:var(--text-dim); font-size:11px; margin-bottom:5px; } .status-item strong,.cost-summary strong,.plan-box strong { color:#f0e0c0; font-size:18px; }
-    .balance { grid-column:span 2; background:var(--gold-bg); } .balance strong { color:var(--gold); font-size:36px; }
-    .form-grid { display:grid; gap:12px; } .form-grid.two { grid-template-columns:repeat(2,1fr); } .form-grid.three { grid-template-columns:repeat(3,1fr); } .form-grid.compact { margin-top:12px; }
-    label,.field-label { display:block; color:var(--text-dim); font-size:12px; }
-    input,select,textarea { width:100%; margin-top:5px; padding:10px 12px; color:#f0e0c0; background:rgba(255,255,255,.055); border:1px solid var(--gold-dim); border-radius:8px; outline:none; }
-    input:focus,select:focus,textarea:focus { border-color:var(--gold); } select option { background:#1a1025; }
-    input[type="checkbox"] { width:auto; accent-color:var(--gold); }
-    .toggle-label { display:flex; align-items:center; gap:8px; padding-top:12px; font-size:14px; color:var(--text); }
-    .toolbar { display:flex; gap:10px; align-items:end; flex-wrap:wrap; margin-bottom:14px; } .toolbar label { flex:1 1 220px; } .toolbar .narrow { flex:0 1 220px; }
-    .btn { border:1px solid var(--gold); border-radius:9px; padding:10px 16px; color:#17101f; background:var(--gold); font-weight:700; cursor:pointer; } .btn:hover { filter:brightness(1.08); }
-    .btn.secondary { color:var(--gold); background:var(--gold-bg); } .btn.danger { color:#ffdada; border-color:rgba(220,119,119,.6); background:rgba(220,119,119,.15); }
-    .btn-text { border:0; background:transparent; color:var(--gold); cursor:pointer; } .btn-text.danger { color:var(--red); }
-    .parts-control { display:flex; gap:6px; align-items:center; margin-top:5px; } .parts-control input { margin-top:0; min-width:0; } .btn-parts-add { flex:0 0 auto; border:1px solid var(--gold); border-radius:8px; padding:10px 11px; color:var(--gold); background:var(--gold-bg); font-weight:700; cursor:pointer; }
-    .cost-summary { margin-top:14px; } .cost-summary strong { color:var(--gold); }
-    .alert { margin:12px 0 0; border-radius:8px; padding:10px 12px; font-size:12px; line-height:1.7; } .alert.warning { color:#f0d89a; background:rgba(200,170,100,.1); border:1px solid var(--gold-dim); } .alert.error { color:#ffdada; background:rgba(220,119,119,.12); border:1px solid rgba(220,119,119,.35); }
-    .updated { margin:10px 0 0; color:var(--text-dark); font-size:10px; text-align:right; }
-    .plan-box.confirmed { border-color:rgba(110,201,122,.35); background:rgba(110,201,122,.1); } .plan-box.confirmed strong { color:var(--green); } .plan-box.expected { border-color:rgba(127,167,232,.35); background:rgba(127,167,232,.1); } .plan-box.expected strong { color:var(--blue); }
-    .value-label { display:inline-block!important; width:max-content; padding:2px 6px; border-radius:4px; color:#111!important; font-weight:700; } .confirmed .value-label { background:var(--green); } .expected .value-label { background:var(--blue); }
-    details { margin-top:14px; } summary { color:var(--gold); cursor:pointer; } .other-rewards { list-style:none; padding:0; margin:10px 0 0; } .other-rewards li { display:flex; justify-content:space-between; padding:7px 0; border-bottom:1px solid var(--gold-dim); }
-    .note { color:var(--text-dark); font-size:11px; line-height:1.7; }
-    .empty-state { color:var(--text-dark); text-align:center; padding:18px; } .data-actions { display:flex; flex-wrap:wrap; gap:10px; } .file-button input { display:none; }
-    .radio-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:5px; } .radio-card { display:inline-flex; align-items:center; gap:8px; border:1px solid var(--gold-dim); border-radius:10px; padding:10px 12px; color:var(--text); background:rgba(255,255,255,.035); cursor:pointer; } .radio-card input { width:auto; margin:0; }
-    .footer-note { margin-top:10px; color:var(--text-dark); font-size:10px; line-height:1.8; text-align:center; }
-    [hidden] { display:none!important; }
-    @media (max-width:760px) { .status-grid,.cost-summary,.plan-grid { grid-template-columns:repeat(2,1fr); } .form-grid.three { grid-template-columns:1fr; } .card { padding:20px 14px; } }
-    @media (max-width:460px) { body { padding-inline:10px; } .form-grid.two { grid-template-columns:1fr; } .balance { grid-column:span 2; } .toolbar .btn { width:100%; } }
-  </style>
+*{box-sizing:border-box} [hidden]{display:none!important}
+:root{color-scheme:light;--navy:#152d50;--navy-dark:#11243f;--ink:#192b43;--muted:#5c6d82;--line:#d6e0ec;--gold:#c19747;--paper:#fff;--good:#17664f;--warn:#91592b}
+body{margin:0;background:#f1f5f9;color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans JP","Hiragino Sans",Meiryo,sans-serif;font-size:14px;line-height:1.55}
+a{color:var(--navy)}button,input,select{font:inherit} button,input,select,summary,a{touch-action:manipulation}
+:focus-visible{outline:3px solid #a97b20;outline-offset:3px}
+.hero{background:linear-gradient(135deg,var(--navy-dark),#234267);color:#fff;border-bottom:4px solid var(--gold)}
+.hero-inner{max-width:1120px;padding:12px 18px 21px;margin:auto}.hero nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.hero nav a{display:inline-flex;align-items:center;min-height:44px;color:#f3f8ff;text-decoration:none;font-size:13px}
+.brand{display:flex;gap:12px;align-items:center;margin-top:7px}.brand img{width:48px;height:48px;border-radius:12px;flex:none}.brand h1{font-size:clamp(20px,3.6vw,28px);margin:0;line-height:1.3}.brand p{color:#d9e2ed;margin:4px 0 0;font-size:13px}
+.shell{max-width:1120px;margin:auto;padding:18px 18px 28px}.scope{display:flex;align-items:flex-start;gap:9px;background:#fff9ec;border:1px solid #e8d7ad;border-radius:10px;color:#735421;margin:0 0 15px;padding:10px 12px;font-size:12px}.scope strong{white-space:nowrap;color:#785422}
+.layout{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:16px;align-items:start}
+.stack{display:grid;gap:13px;min-width:0}.card{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px;box-shadow:0 3px 10px #142c5010;min-width:0}
+.section-title{font-size:17px;line-height:1.3;display:flex;align-items:center;gap:9px;margin:0 0 14px}.section-title:before{content:"";width:4px;height:20px;background:var(--gold);border-radius:5px}
+.form-grid{display:grid;grid-template-columns:minmax(0,1fr) 20px minmax(0,1fr);align-items:end;gap:7px}.form-grid .arrow{font-weight:bold;color:#8090a5;text-align:center;padding-bottom:10px}
+label{font-size:13px;font-weight:650;display:flex;flex-direction:column;gap:5px;min-width:0}.label-line{display:block}
+select,input[type=number]{width:100%;height:48px;border:1px solid #b9c8db;border-radius:8px;background:#fff;color:var(--ink);padding:9px 10px;font-size:16px;min-width:0}
+select{font-weight:750}input::placeholder{color:#8290a2}.owned-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+.owned-grid .wide{grid-column:1/-1}.primary-owned{padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:12px}.note{font-weight:400;color:var(--muted);font-size:12px;line-height:1.6}
+details.settings{background:#f7f9fc;border:1px solid var(--line);border-radius:9px;margin-top:12px;overflow:hidden}
+details summary{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px;min-height:46px;cursor:pointer;list-style:none;color:var(--navy);font-weight:700;font-size:13px}
+summary::-webkit-details-marker{display:none}summary:after{content:"⌄";font-size:17px;color:#52667d;flex:none}details[open] summary:after{content:"⌃"}
+.details-inner{padding:3px 12px 12px}.result-title{display:flex;align-items:center;justify-content:space-between;gap:8px}.result-title .section-title{margin-bottom:0}
+.result-help{color:var(--muted);font-size:12px;margin:7px 0 13px}.result-grid{display:grid;gap:10px}
+.result-box{border:1px solid var(--line);border-radius:10px;padding:12px;background:#f8fafd;min-width:0}
+.result-box.warning{border-color:#e4cc9e;background:#fffaf0}.result-box.confirmed{border-color:#c5e0d4;background:#f3faf6}
+.result-label{display:block;font-size:13px;font-weight:750;color:var(--navy);margin-bottom:8px}
+.comparison{display:grid;grid-template-columns:1fr 1fr;gap:8px;font-variant-numeric:tabular-nums}
+.metric{min-width:0}.metric small{display:block;font-size:11px;font-weight:600;color:var(--muted);margin-bottom:3px}
+.metric strong{display:block;font-size:clamp(19px,3.9vw,25px);line-height:1.25;color:var(--navy);overflow-wrap:anywhere}
+.metric.short{padding-left:12px;border-left:1px solid var(--line)}.warning .metric.short strong{color:var(--warn)}.confirmed .metric.short strong{color:var(--good)}
+.result-sub{color:var(--muted);display:block;font-size:11px;margin-top:6px}.ok-message{color:var(--good);background:#e6f6ee;border-radius:8px;padding:10px;font-weight:700;margin:12px 0 0}
+.btn{display:flex;border-radius:9px;background:var(--navy);color:white;text-decoration:none;justify-content:center;align-items:center;min-height:46px;text-align:center;font-weight:700;padding:10px 14px;font-size:13px}
+.actions{margin-top:12px}.actions:has(a[hidden]){display:none}.breakdown-group{padding:9px 0}.breakdown-group+section{border-top:1px solid var(--line)}
+.breakdown-group h3{font-size:13px;color:var(--navy);margin:0 0 6px}.breakdown ul{margin:0;padding:0;list-style:none}.breakdown li{display:flex;align-items:baseline;justify-content:space-between;gap:8px;font-size:12px;padding:6px 0}.breakdown li strong{text-align:right;color:var(--navy);overflow-wrap:anywhere}
+.rarity-sr{color:#875325;font-weight:750}.rarity-ssr{color:#7154a5;font-weight:750}.rarity-r{color:#256783;font-weight:750}
+.notes .note{margin:0}.updated{color:var(--muted);font-size:11px;margin:12px 0 0}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:14px 12px}
+@media(max-width:730px){.layout{grid-template-columns:minmax(0,1fr);gap:13px}.shell{padding:13px 10px 24px}.hero-inner{padding:10px 13px 17px}.card{padding:14px}.brand img{width:42px;height:42px}.scope{font-size:11px}.scope strong{white-space:normal}.form-grid{grid-template-columns:1fr 16px 1fr}.result-help{margin:5px 0 11px}.result-box{padding:11px}.metric strong{font-size:22px}}
+.metric.short[data-shortage=yes] strong{color:var(--warn)}.metric.short[data-shortage=no] strong{color:var(--good)}
+.result-box.confirmed:has(.metric.short[data-shortage=yes]){border-color:#e4cc9e;background:#fffaf0}
+.layout{grid-template-columns:minmax(0,1fr) minmax(0,1.14fr);gap:16px}
+.status-grid,.form-grid,.plan-grid,.cost-summary{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.balance,.wide,.field-label,.plan-target{grid-column:1/-1}
+.status-grid .balance{background:#f3f7fc;border:1px solid var(--line);border-radius:10px;padding:11px}
+.balance input{font-size:25px;font-weight:750;color:var(--navy)}
+.form-grid .arrow{display:none}.status-item{min-width:0}
+.status-item span{font-size:12px}.status-item strong{display:block;font-variant-numeric:tabular-nums;color:var(--navy);overflow-wrap:anywhere}
+.status-info{border:1px solid var(--line);border-radius:8px;background:#f6f8fb;padding:9px 11px}.status-info span{display:block;font-size:11px;color:var(--muted)}.status-info strong{font-size:15px}
+input[type=checkbox],input[type=radio]{accent-color:#24466e;flex:none;width:18px;height:18px;margin:0}
+.toggle-label{flex-direction:row;align-items:center;gap:8px;min-height:44px}
+.radio-row{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:7px}
+.radio-card{border:1px solid #c0d0df;border-radius:9px;padding:11px;display:flex;flex-direction:row;align-items:center;justify-content:center;min-height:48px}
+.radio-card:has(input:checked){border:2px solid #284466;background:#eaf2fa;padding:10px;color:var(--navy)}
+.parts-control{display:flex;gap:6px}.parts-control input{flex:1}
+button,.data-actions label.btn{cursor:pointer}.btn-parts-add{color:var(--navy);border:1px solid #b4c2d2;border-radius:8px;background:#f1f5f9;padding:9px 12px;font-weight:750;min-height:48px}
+button.btn{border:0}.btn.secondary{background:#edf2f9;border:1px solid #bacadb;color:var(--navy)}.btn.danger{background:#fff0f0;border:1px solid #e5b7b7;color:#a23232}
+.cost-summary{margin-top:12px}
+.cost-summary>div,.plan-box{border:1px solid var(--line);background:#f7f9fc;border-radius:9px;padding:11px;min-width:0}
+.cost-summary span,.plan-box span{display:block;font-size:12px;color:var(--muted);font-weight:550}
+.cost-summary strong,.plan-box strong{display:block;font-size:21px;line-height:1.35;margin-top:5px;color:var(--navy);font-weight:800;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.cost-summary .main-cost{grid-column:1/-1;background:#fff8e9;border:1px solid #e9d7ae}
+.cost-summary .main-cost strong{font-size:28px;color:#855c24}
+.cost-summary .range{grid-column:1/-1;background:#fff;padding:8px 3px;border:0;display:flex;gap:12px;align-items:center;justify-content:space-between}
+.cost-summary .range strong{font-size:16px;margin:0}
+.alert{padding:10px 11px;margin:10px 0 0;border-radius:8px;font-size:12px}
+.alert.warning{background:#fff6e1;border:1px solid #e6cda1;color:#77501e}
+.alert.error{background:#fff0ef;border:1px solid #edc0bc;color:#9f3935}
+.result-section{margin-top:15px}.result-section h3{font-size:14px;margin:0 0 8px;color:var(--navy)}
+.plan-grid .prominent{background:#f0f5fb;border-color:#bbcede}.plan-grid .prominent strong{font-size:25px}
+.plan-grid .arrival strong{font-size:17px}
+.plan-grid .expected{background:#f3f6fd;border-color:#c6d5ec}.plan-grid .confirmed{background:#f2faf5;border-color:#c3e0cf}.plan-grid .confirmed strong{color:var(--good)}
+.plan-grid .total-ev{grid-column:1/-1;background:#eef4fb;border-color:#becfe3}
+.value-label{display:inline-block!important;background:#e3f0e9;color:#17664f!important;padding:2px 6px;border-radius:4px;font-size:10px!important;margin-bottom:4px}
+.expected .value-label{background:#dce8fa;color:#2c527f!important}
+.other-rewards{list-style:none;margin:0;padding:0}.other-rewards li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid var(--line);padding:8px 0;font-size:12px}
+.data-actions{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}.data-actions .danger{grid-column:1/-1}
+.file-button{position:relative;overflow:hidden}.file-button input{position:absolute;opacity:0;inset:0;width:100%;height:100%;cursor:pointer}.file-button:focus-within{outline:3px solid #a97b20;outline-offset:3px}
+.note{margin:9px 0 0}.data-panel{margin-top:14px}.footer-note{color:var(--muted);font-size:11px;margin:12px 0}
+@media(max-width:730px){.layout{grid-template-columns:minmax(0,1fr)}.balance input{font-size:23px}.plan-grid .prominent strong{font-size:22px}.status-info strong{font-size:14px}}
+.form-grid{align-items:start}
+.jump-nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:14px}
+.jump-nav a{display:flex;justify-content:center;align-items:center;min-height:44px;border:1px solid var(--line);background:#fff;border-radius:8px;text-decoration:none;color:var(--navy);font-weight:700;font-size:13px;padding:7px}
+.jump-nav a:hover{background:#ecf2f8}
+
+.hero a,.site-back,.site-footer-links a{min-height:44px;display:inline-flex;align-items:center}
+.hero a:focus-visible,.site-back:focus-visible,.site-footer-links a:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.site-bottom{max-width:1150px;margin:auto;padding:0 14px 16px;text-align:center}
+.site-footer{border-radius:10px}
+.site-footer-links{display:flex;gap:4px 12px;flex-wrap:wrap;justify-content:center}
+.site-footer-note{margin:5px 0}
+.ad-slot{min-width:0;min-height:100px;margin:14px 0}
+#targetCrystals{scroll-margin-top:20px;scroll-margin-bottom:30px}
+#noPlanWarning{overflow-wrap:anywhere}
+</style>
   <link rel="stylesheet" href="/assets/site-footer.css">
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -75,67 +127,40 @@
   <!-- /ad:head -->
 </head>
 <body>
-  <div class="container">
-    <nav class="site-nav" aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← サイトトップへ戻る</a></nav>
-    <div class="header"><div class="header-sub">MementoMori</div><h1>魔水晶・専用武器育成管理ツール</h1><div class="header-line"></div></div>
-
-    <main id="app">
-      <section class="card" aria-labelledby="statusTitle">
-        <h2 class="section-title" id="statusTitle">01 現在の状況</h2>
-        <div class="status-grid">
-          <label class="status-item balance"><span>現在所持している魔水晶</span><input id="crystalInput" type="number" inputmode="numeric" min="0" step="1"></label>
-          <label class="status-item"><span>魔女の秘奥ガチャチケット</span><input id="gachaTicketCount" type="number" inputmode="numeric" min="0" step="1"></label>
-          <label class="status-item">今週のガチャ回数<input id="weeklyPullCount" type="number" inputmode="numeric" min="0" step="1"></label>
-          <label class="status-item toggle-label"><input id="usedTodayFree" type="checkbox">今日の無料分を使用済み</label>
-          <div class="status-item"><span>現在日時（JST）</span><strong id="currentJst">-</strong></div>
-          <div class="status-item"><span>次回リセット</span><strong id="nextReset">-</strong></div>
-          <div class="status-item"><span>リセットまで</span><strong id="untilReset">-</strong></div>
-          <div class="status-item"><span>次回リセットまでの無料分</span><strong id="remainingFree">-</strong></div>
-          <div class="status-item"><span>次の週間報酬まで</span><strong id="nextWeeklyReward">-</strong></div>
-          <label class="status-item">次の10回確定まで<select id="pullsUntilGuaranteed"><option value="10">あと10回</option><option value="9">あと9回</option><option value="8">あと8回</option><option value="7">あと7回</option><option value="6">あと6回</option><option value="5">あと5回</option><option value="4">あと4回</option><option value="3">あと3回</option><option value="2">あと2回</option><option value="1">あと1回（次で確定）</option></select></label>
-        </div>
-      </section>
-
-      <section class="card" aria-labelledby="weaponCostTitle">
-        <h2 class="section-title" id="weaponCostTitle">02 専用武器コスト計算</h2>
-        <div class="form-grid two">
-          <div class="field-label">現在の状態
-            <span class="radio-row">
-              <label class="radio-card" for="weaponStatusNone"><input id="weaponStatusNone" type="radio" name="weaponStatusChoice" value="none" checked>未所持</label>
-              <label class="radio-card" for="weaponStatusOwned"><input id="weaponStatusOwned" type="radio" name="weaponStatusChoice" value="owned">所持済み</label>
-            </span>
-          </div>
-          <label id="currentLevelWrap">現在のレベル<select id="currentWeaponLevel"></select></label>
-          <label>目標レベル<select id="targetWeaponLevel"></select></label>
-          <label>現在の所持パーツ<span class="parts-control"><input id="ownedWeaponParts" type="number" inputmode="numeric" min="0" step="10" value="0"><button class="btn-parts-add" id="addTenParts" type="button">+10</button></span></label>
-        </div>
-        <div class="cost-summary">
-          <div><span>強化範囲</span><strong id="weaponFromTo">未所持 → Lv180</strong></div>
-          <div class="confirmed"><span class="value-label">確定</span><span>必要パーツ合計</span><strong id="weaponTotalParts">-</strong></div>
-          <div class="confirmed"><span class="value-label">確定</span><span>必要魔水晶</span><strong id="weaponNeededCrystals">-</strong><button class="btn secondary" id="applyWeaponCrystals" type="button" style="margin-top:10px;width:100%">03へ反映</button></div>
-          <div class="confirmed"><span class="value-label">確定</span><span>強化後の余りパーツ</span><strong id="weaponRemainingParts">-</strong></div>
-        </div>
-        <p class="alert error" id="weaponCostError" hidden>Lv520超または未定義のコストを含むため計算できません。目標をLv520以下の有効な段階に設定してください。</p>
-        <p class="alert warning" id="weaponAwakeningWarning" hidden>Lv240以下からLv241以降へ進める場合は、別途ミカエル覚醒条件と生命樹の雫が必要です。このツールでは魔水晶コストのみ計算します。</p>
-      </section>
-
-      <section class="card" aria-labelledby="planTitle">
-        <h2 class="section-title" id="planTitle">03 今週のガチャ計画</h2>
-        <div class="form-grid three">
-          <label>現在の所持魔水晶数<input id="planCurrentCrystals" type="number" inputmode="numeric" min="0" step="1"></label>
-          <label>目標魔水晶数<input id="targetCrystals" type="number" inputmode="numeric" min="0" step="1"><span class="note" id="targetCrystalsNote" hidden>※ 02の計算結果から反映しました。手動で変更できます。</span></label>
-          <label>週あたり予定回数<select id="weeklyPlanPreset"><option value="15">15回</option><option value="25">25回</option><option value="35">35回</option><option value="custom">任意</option></select></label>
-          <label id="weeklyPlanCustomWrap">任意の週あたり予定回数<input id="weeklyPlanCustom" type="number" inputmode="numeric" min="0" step="1"></label>
-        </div>
-        <div class="plan-grid" style="margin-top:14px"><div class="plan-box"><span>目標まで残り</span><strong id="planRemainingPulls">0回</strong></div><div class="plan-box"><span>チケット使用見込み</span><strong id="planTicketPulls">0回</strong></div><div class="plan-box"><span>必要有料回数</span><strong id="planPaidPulls">0回</strong></div><div class="plan-box"><span>必要ダイヤ（今週概算）</span><strong id="planDiamonds">0個</strong></div><div class="plan-box confirmed"><span class="value-label">確定</span><span>確定枠・週間報酬</span><strong id="planGuaranteed">0個</strong></div><div class="plan-box expected"><span class="value-label">期待値</span><span>通常抽選</span><strong id="planExpected">0個</strong></div><div class="plan-box expected"><span class="value-label">期待値</span><span>合計</span><strong id="planExpectedTotal">0個</strong></div><div class="plan-box"><span>不足魔水晶数</span><strong id="shortageCrystals">0個</strong></div><div class="plan-box"><span>必要週数</span><strong id="weeksNeeded">0週</strong></div><div class="plan-box"><span>予想到達日</span><strong id="expectedArrivalDate">到達済み</strong></div><div class="plan-box"><span>必要ダイヤ（概算）</span><strong id="estimatedDiamonds">0個</strong></div></div>
-        <details><summary>その他報酬の期待値</summary><ul class="other-rewards" id="otherRewards"></ul></details>
-        <p class="note">※ 実際の獲得数は抽選結果によって前後します。表示値は平均的な期待値です。<br>※ 確定枠・週間報酬は必ず獲得できます。通常抽選分（約3〜4個/週）は抽選結果により前後するため、期待値ギリギリの場合は届かない可能性があります。<br>※ 必要ダイヤは概算です。無料ガチャの残り回数により前後します。</p>
-      </section>
-
-      <section class="card" aria-labelledby="dataTitle"><h2 class="section-title" id="dataTitle">04 データ管理</h2><div class="data-actions"><button class="btn secondary" id="exportData" type="button">バックアップを書き出す</button><label class="btn secondary file-button">バックアップを読み込む<input id="importData" type="file" accept="application/json,.json"></label><button class="btn danger" id="deleteData" type="button">全データを削除</button></div><p class="note">データはこの端末のブラウザ内に保存されます。端末変更やブラウザデータ削除に備えて、定期的にバックアップしてください。</p></section>
-    </main>
-
-    <nav class="site-nav bottom" aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← サイトトップへ戻る</a></nav>
+<header class="hero"><div class="hero-inner"><nav class="site-nav" aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← サイトトップへ戻る</a></nav><div class="brand"><img src="./assets/miresto/miresto-icon-180.png" alt="ミレスト"><div><h1>魔水晶・専用武器計算</h1><p>必要魔水晶から育成・ガチャ計画まで</p></div></div></div></header>
+<main id="app" class="shell"><p class="scope"><strong>Lv520まで対応</strong><span>魔水晶コストを計算します。覚醒条件・生命樹の雫は別途確認してください。</span></p>
+<nav class="jump-nav" aria-label="ページ内移動"><a href="#statusTitle">手持ち</a><a href="#weaponCostTitle">武器計算</a><a href="#planTitle">ガチャ計画</a></nav><div class="layout"><div class="stack">
+<section class="card" aria-labelledby="statusTitle"><h2 class="section-title" id="statusTitle">現在の手持ち・ガチャ状況</h2>
+<div class="status-grid"><label class="balance">所持魔水晶（個）<input id="crystalInput" type="number" inputmode="numeric" min="0" step="1"></label>
+<label>魔女の秘奥チケット（枚）<input id="gachaTicketCount" type="number" inputmode="numeric" min="0" step="1" ></label><label>今週のガチャ回数<input id="weeklyPullCount" type="number" inputmode="numeric" min="0" step="1" ></label>
+<label class="wide">次の10回確定まで<select id="pullsUntilGuaranteed"><option value="10">あと10回</option><option value="9">あと9回</option><option value="8">あと8回</option><option value="7">あと7回</option><option value="6">あと6回</option><option value="5">あと5回</option><option value="4">あと4回</option><option value="3">あと3回</option><option value="2">あと2回</option><option value="1">あと1回（次で確定）</option></select></label><label class="wide toggle-label"><input id="usedTodayFree" type="checkbox">今日の無料分を使用済み</label>
+<div class="status-info"><span>残り無料分</span><strong id="remainingFree">-</strong></div><div class="status-info"><span>次の週間報酬まで</span><strong id="nextWeeklyReward">-</strong></div>
+</div><details class="settings"><summary>日時・リセットまで</summary><div class="details-inner status-grid"><div class="status-info"><span>現在日時（JST）</span><strong id="currentJst">-</strong></div><div class="status-info"><span>次回リセット</span><strong id="nextReset">-</strong></div><div class="status-info wide"><span>リセットまで</span><strong id="untilReset">-</strong></div></div></details></section>
+<section class="card" aria-labelledby="weaponCostTitle"><h2 class="section-title" id="weaponCostTitle">専用武器コスト計算</h2>
+<div class="form-grid"><div class="field-label">現在の状態<div class="radio-row">
+<label class="radio-card" for="weaponStatusNone"><input id="weaponStatusNone" type="radio" name="weaponStatusChoice" value="none" checked>未所持</label>
+<label class="radio-card" for="weaponStatusOwned"><input id="weaponStatusOwned" type="radio" name="weaponStatusChoice" value="owned">所持済み</label></div></div>
+<label id="currentLevelWrap">現在のレベル<select id="currentWeaponLevel"></select></label><label>目標レベル<select id="targetWeaponLevel"></select></label>
+<label class="wide">現在の所持パーツ<div class="parts-control"><input id="ownedWeaponParts" type="number" inputmode="numeric" min="0" step="10" value="0"><button type="button" class="btn-parts-add" id="addTenParts">+10</button></div></label>
+</div><div class="cost-summary">
+<div class="range"><span>強化範囲</span><strong id="weaponFromTo">-</strong></div>
+<div class="main-cost confirmed"><span>必要魔水晶（確定）</span><strong id="weaponNeededCrystals">-</strong><button type="button" class="btn" id="applyWeaponCrystals" style="width:100%;margin-top:8px">この魔水晶数をガチャ計画へ反映</button></div>
+<div class="confirmed"><span>必要パーツ合計</span><strong id="weaponTotalParts">-</strong></div><div class="confirmed"><span>強化後の余りパーツ</span><strong id="weaponRemainingParts">-</strong></div></div>
+<p class="alert error" id="weaponCostError" hidden>Lv520超または未定義のコストを含むため計算できません。目標をLv520以下の有効な段階に設定してください。</p>
+<p class="alert warning" id="weaponAwakeningWarning" hidden>Lv240以下からLv241以降へ進める場合は、別途ミカエル覚醒条件と生命樹の雫が必要です。このツールでは魔水晶コストのみ計算します。</p></section>
+</div><div class="stack"><section class="card" aria-labelledby="planTitle"><h2 class="section-title" id="planTitle">魔女の秘奥ガチャ計画</h2>
+<div class="form-grid"><label>現在の所持魔水晶<input id="planCurrentCrystals" type="number" inputmode="numeric" min="0" step="1" ></label><label>目標魔水晶<input id="targetCrystals" type="number" inputmode="numeric" min="0" step="1"><span id="targetCrystalsNote" class="note" hidden>武器計算から反映しました。手動変更も可能。</span></label>
+<label>週あたり予定回数<select id="weeklyPlanPreset"><option value="15">15回</option><option value="25">25回</option><option value="35">35回</option><option value="custom">任意</option></select></label><label id="weeklyPlanCustomWrap">任意の週あたり予定回数<input id="weeklyPlanCustom" type="number" inputmode="numeric" min="0" step="1" ></label>
+</div>
+<div class="result-section"><h3>目標までの見込み</h3><div class="plan-grid"><div class="plan-box prominent"><span>不足魔水晶数</span><strong id="shortageCrystals">0</strong></div><div class="plan-box prominent"><span>必要週数（目安）</span><strong id="weeksNeeded">0</strong></div><div class="plan-box prominent"><span>必要ダイヤ（概算）</span><strong id="estimatedDiamonds">0</strong></div><div class="plan-box arrival"><span>予想到達日</span><strong id="expectedArrivalDate">0</strong></div></div>
+<p id="noPlanWarning" class="alert warning" role="status" hidden>魔水晶が不足しています。週あたりの予定回数と入手見込みを確認してください。</p></div>
+<div class="result-section"><h3>今週のガチャ計画</h3><div class="plan-grid"><div class="plan-box "><span>今週残りの予定回数</span><strong id="planRemainingPulls">0</strong></div><div class="plan-box "><span>チケット利用見込み</span><strong id="planTicketPulls">0</strong></div><div class="plan-box "><span>必要有料回数</span><strong id="planPaidPulls">0</strong></div><div class="plan-box "><span>必要ダイヤ（今週概算）</span><strong id="planDiamonds">0</strong></div></div></div>
+<div class="result-section"><h3>今週の魔水晶獲得見込み</h3><div class="plan-grid"><div class="plan-box confirmed"><span class="value-label">確定</span><span>確定枠・週間報酬</span><strong id="planGuaranteed">0</strong></div><div class="plan-box expected"><span class="value-label">期待値</span><span>通常抽選</span><strong id="planExpected">0</strong></div><div class="plan-box total-ev expected"><span class="value-label">期待値</span><span>合計</span><strong id="planExpectedTotal">0</strong></div></div><p class="note">実際の獲得数は抽選結果により前後します。通常抽選は保証されず、期待値ぎりぎりでは届かない可能性があります。必要ダイヤは無料分により変動する概算です。</p></div>
+<details class="settings"><summary>その他報酬の期待値</summary><div class="details-inner"><ul id="otherRewards" class="other-rewards"></ul></div></details>
+</section></div></div>
+<details class="settings data-panel"><summary>データ管理（保存・バックアップ）</summary><div class="details-inner"><div class="data-actions"><button id="exportData" type="button" class="btn secondary">バックアップを書き出す</button><label class="btn secondary file-button">バックアップを読み込む<input id="importData" type="file" accept="application/json,.json"></label><button id="deleteData" type="button" class="btn danger">全データを削除</button></div><p class="note">データはこの端末のブラウザ内に保存されます。端末変更やブラウザデータ削除に備えて、定期的にバックアップしてください。</p></div></details></main>
+<div class="site-bottom">
+<nav class="site-nav bottom" aria-label="サイト内ナビゲーション"><a class="site-back" href="/">← サイトトップへ戻る</a></nav>
     <div class="footer-note">※ Lv520超の専用武器コストは未確認のため計算対象外です。<br>※ Lv240以下からLv241以降へ進める場合は、ミカエル覚醒条件と生命樹の雫を別途確認してください。</div>
 
     <!-- ad:bottom -->
@@ -161,7 +186,7 @@
       </nav>
       <p class="site-footer-note">ミレストのメメントモリ分析データ室 / 非公式ファンサイト</p>
     </footer>
-  </div>
+</div>
   <script src="js/dedicated-weapon-costs.js"></script>
   <script src="js/dedicated-weapon-logic.js"></script>
   <script src="js/dedicated-weapon-storage.js"></script>
