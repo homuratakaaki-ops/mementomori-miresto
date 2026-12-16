@@ -71,7 +71,7 @@ check('E03 確認中の段階は一致しない', () => {
   assert.deepEqual(api.availableEffectKeys(fixture), []);
 });
 check('E06 LR+5のみの効果も一致・指定件数', () => {
-  assert.equal(rows({ effect: ['member_awakening_cap'] }).length, 96);
+  assert.equal(rows({ effect: ['member_awakening_cap'] }).length, 98);
   for (const [effect, id, count] of [['hp', 'A022', 16], ['debuff_accuracy', 'A035', 11], ['magical_defense', 'A035', 9]]) {
     const result = rows({ effect: [effect] });
     assert.equal(result.length, count, effect);
@@ -94,14 +94,21 @@ check('C01 読みで通常版と別衣装', () => {
     assert.ok(rows({ cn: 'ふぃあー' }).some(a => a.members.includes(c.id)));
   }
 });
+check('C04 冬の渡り鳥と冥エルフリンデの所属を逆引き', () => {
+  for (const character of ['rustica_winter', 'tilly_winter'])
+    assert.deepEqual(ids({ character }), ['A103']);
+  assert.deepEqual(ids({ character: 'elfriede_superbia' }), ['A101', 'A104']);
+  for (const character of ['elfriede', 'supp-r-003']) includes({ character }, 'A104');
+  excludes({ character: 'rustica' }, 'A103');
+});
 check('C02 1体に固定', () => assert.deepEqual(ids({ character: 'fia_trace' }), ['A092', 'A093']));
 check('C03 必要人数', () => {
   assert.equal(rows({ count: ['4'] }).length, 6);
-  assert.equal(rows({ count: ['2', '3'] }).length, 97);
+  assert.equal(rows({ count: ['2', '3'] }).length, 98);
 });
 check('G01 開催中', () => includes({ status: ['ongoing'] }, 'A101'));
 check('G02 全員恒常に未特定枠を含めない', () => {
-  for (const id of ['A100', 'A101']) excludes({ status: ['permanent'], scope: 'all' }, id);
+  for (const id of ['A100', 'A102']) excludes({ status: ['permanent'], scope: 'all' }, id);
 });
 check('G03 補完キャラの履歴未確認', () => {
   for (const id of ['A057', 'A069', 'A082']) includes({ status: ['history_unknown'], scope: 'all' }, id);

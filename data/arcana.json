@@ -1,7 +1,7 @@
 {
   "schema": "miresto_arcana_v1",
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-16",
   "note": "採用値だけを置く。原文・出典URL・取得日・画像IDは非公開の管理資料にあり、ここには置かない。",
   "arcana": [
     {
@@ -32874,8 +32874,8 @@
         },
         {
           "slot": 3,
-          "characterId": null,
-          "resolutionStatus": "unresolved"
+          "characterId": "elfriede_superbia",
+          "resolutionStatus": "resolved"
         }
       ],
       "stages": [
@@ -33239,7 +33239,8 @@
         "ev-game-UR-A101-01",
         "ev-official-cap-01",
         "ev-ref-agreed-01",
-        "ev-ref-stage-01"
+        "ev-ref-stage-01",
+        "ev-ref-1216-A101"
       ]
     },
     {
@@ -33304,8 +33305,8 @@
         },
         {
           "slot": 2,
-          "characterId": null,
-          "resolutionStatus": "unresolved"
+          "characterId": "rustica_winter",
+          "resolutionStatus": "resolved"
         }
       ],
       "stages": [
@@ -33313,10 +33314,10 @@
           "id": "A103:SR",
           "label": "SR",
           "condition": {
-            "kind": "other",
-            "rarity": null,
-            "displayText": "今後解放予定（ゲーム内のSR表示）",
-            "verification": "game_record"
+            "kind": "all_members_rarity",
+            "rarity": "SR",
+            "displayText": "構成キャラ全員SR",
+            "verification": "reference_single"
           },
           "effects": [
             {
@@ -33334,10 +33335,735 @@
               ]
             }
           ]
+        },
+        {
+          "id": "A103:UR",
+          "label": "UR",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "UR",
+            "displayText": "構成キャラ全員UR",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A103:UR:1",
+              "statKey": "debuff_resistance",
+              "target": "members",
+              "displayText": "弱体効果耐性 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:UR:2",
+              "statKey": "defense",
+              "target": "members",
+              "displayText": "防御力 +1.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.0
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A103:LR",
+          "label": "LR",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR",
+            "displayText": "構成キャラ全員LR",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A103:LR:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "reference_agreed",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:LR:2",
+              "statKey": "defense",
+              "target": "all",
+              "displayText": "防御力 +1.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.0
+              },
+              "verification": "reference_agreed",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A103:LR+5",
+          "label": "LR+5",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+5",
+            "displayText": "構成キャラ全員LR+5",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A103:LR+5:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:LR+5:2",
+              "statKey": "defense",
+              "target": "all",
+              "displayText": "防御力 +1.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.0
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:LR+5:3",
+              "statKey": "member_awakening_cap",
+              "target": "members",
+              "displayText": "アルカナキャラ進化上限 +1",
+              "value": {
+                "mode": "flat",
+                "amount": 1
+              },
+              "verification": "reference_agreed",
+              "evidenceIds": [
+                "ev-official-cap-01"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A103:LR+6",
+          "label": "LR+6",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+6",
+            "displayText": "構成キャラ全員LR+6",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A103:LR+6:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.6%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.6
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:LR+6:2",
+              "statKey": "defense",
+              "target": "all",
+              "displayText": "防御力 +1.1%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.1
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A103:LR+7",
+          "label": "LR+7",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+7",
+            "displayText": "構成キャラ全員LR+7",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A103:LR+7:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.7%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.7
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:LR+7:2",
+              "statKey": "defense",
+              "target": "all",
+              "displayText": "防御力 +1.2%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.2
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A103:LR+8",
+          "label": "LR+8",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+8",
+            "displayText": "構成キャラ全員LR+8",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A103:LR+8:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.8%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.8
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:LR+8:2",
+              "statKey": "defense",
+              "target": "all",
+              "displayText": "防御力 +1.3%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.3
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A103:LR+9",
+          "label": "LR+9",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+9",
+            "displayText": "構成キャラ全員LR+9",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A103:LR+9:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.9%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.9
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:LR+9:2",
+              "statKey": "defense",
+              "target": "all",
+              "displayText": "防御力 +1.4%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.4
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A103:LR+10",
+          "label": "LR+10",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+10",
+            "displayText": "構成キャラ全員LR+10",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A103:LR+10:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +2.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.0
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            },
+            {
+              "id": "A103:LR+10:2",
+              "statKey": "defense",
+              "target": "all",
+              "displayText": "防御力 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A103"
+              ]
+            }
+          ]
         }
       ],
       "evidenceIds": [
-        "ev-game-SR-A103-01"
+        "ev-game-SR-A103-01",
+        "ev-ref-1216-A103",
+        "ev-official-cap-01"
+      ]
+    },
+    {
+      "id": "A104",
+      "name": "ボーテスの贖罪",
+      "aliases": [],
+      "nameVerification": "reference_agreed",
+      "members": [
+        {
+          "slot": 1,
+          "characterId": "elfriede_superbia",
+          "resolutionStatus": "resolved"
+        },
+        {
+          "slot": 2,
+          "characterId": "elfriede",
+          "resolutionStatus": "resolved"
+        },
+        {
+          "slot": 3,
+          "characterId": "supp-r-003",
+          "resolutionStatus": "resolved"
+        }
+      ],
+      "stages": [
+        {
+          "id": "A104:SR",
+          "label": "SR",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "SR",
+            "displayText": "構成キャラ全員SR",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:SR:1",
+              "statKey": "debuff_resistance",
+              "target": "members",
+              "displayText": "弱体効果耐性 +1.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.0
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A104:UR",
+          "label": "UR",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "UR",
+            "displayText": "構成キャラ全員UR",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:UR:1",
+              "statKey": "debuff_resistance",
+              "target": "members",
+              "displayText": "弱体効果耐性 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:UR:2",
+              "statKey": "attack",
+              "target": "members",
+              "displayText": "攻撃力 +2.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.0
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A104:LR",
+          "label": "LR",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR",
+            "displayText": "構成キャラ全員LR",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:LR:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "reference_agreed",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:LR:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.0
+              },
+              "verification": "reference_agreed",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A104:LR+5",
+          "label": "LR+5",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+5",
+            "displayText": "構成キャラ全員LR+5",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:LR+5:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:LR+5:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.0
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:LR+5:3",
+              "statKey": "member_awakening_cap",
+              "target": "members",
+              "displayText": "アルカナキャラ進化上限 +1",
+              "value": {
+                "mode": "flat",
+                "amount": 1
+              },
+              "verification": "reference_agreed",
+              "evidenceIds": [
+                "ev-official-cap-01"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A104:LR+6",
+          "label": "LR+6",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+6",
+            "displayText": "構成キャラ全員LR+6",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:LR+6:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.6%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.6
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:LR+6:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.1%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.1
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A104:LR+7",
+          "label": "LR+7",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+7",
+            "displayText": "構成キャラ全員LR+7",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:LR+7:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.7%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.7
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:LR+7:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.2%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.2
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A104:LR+8",
+          "label": "LR+8",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+8",
+            "displayText": "構成キャラ全員LR+8",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:LR+8:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.8%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.8
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:LR+8:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.3%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.3
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A104:LR+9",
+          "label": "LR+9",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+9",
+            "displayText": "構成キャラ全員LR+9",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:LR+9:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +1.9%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.9
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:LR+9:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.4%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.4
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A104:LR+10",
+          "label": "LR+10",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+10",
+            "displayText": "構成キャラ全員LR+10",
+            "verification": "reference_single"
+          },
+          "effects": [
+            {
+              "id": "A104:LR+10:1",
+              "statKey": "debuff_resistance",
+              "target": "all",
+              "displayText": "弱体効果耐性 +2.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.0
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            },
+            {
+              "id": "A104:LR+10:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.5
+              },
+              "verification": "reference_single",
+              "evidenceIds": [
+                "ev-ref-1216-A104"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidenceIds": [
+        "ev-ref-1216-A104",
+        "ev-official-cap-01"
       ]
     }
   ],
@@ -34367,6 +35093,43 @@
       "sourceKind": "game_image_review_record",
       "covers": [
         "A103:SR"
+      ]
+    },
+    {
+      "id": "ev-ref-1216-A101",
+      "sourceKind": "third_party",
+      "covers": [
+        "A101:SR"
+      ]
+    },
+    {
+      "id": "ev-ref-1216-A103",
+      "sourceKind": "third_party",
+      "covers": [
+        "A103:SR",
+        "A103:UR",
+        "A103:LR",
+        "A103:LR+5",
+        "A103:LR+6",
+        "A103:LR+7",
+        "A103:LR+8",
+        "A103:LR+9",
+        "A103:LR+10"
+      ]
+    },
+    {
+      "id": "ev-ref-1216-A104",
+      "sourceKind": "third_party",
+      "covers": [
+        "A104:SR",
+        "A104:UR",
+        "A104:LR",
+        "A104:LR+5",
+        "A104:LR+6",
+        "A104:LR+7",
+        "A104:LR+8",
+        "A104:LR+9",
+        "A104:LR+10"
       ]
     }
   ]
