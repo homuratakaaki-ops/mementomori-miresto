@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,100 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n452953be0072" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<p>S2　ランダムな敵4人に不治を3ターン付与。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 10</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 2</button><button type="button" aria-pressed="false" data-filter="1">対策できる 8</button></div>
+<div class="sortHint">各効果の中で　<b>紅（同属性）</b> → 天 → その他</div>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>S2の弱体付与</b><small>2人</small></summary>
+<details class="person" id="pair-amour-2-liebe-2" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>リーベ<small>対象の弱体1個につき攻撃倍率が140ポイント増える</small></span></summary>
+<div class="sp-card"><strong class="sp-order">S2で弱体を付与 → 後続のS2</strong>
+<p><b>アモール S2</b>　敵4人に不治を3ターン付与。</p>
+<p><b>リーベ S2</b>　対象の弱体1個につき攻撃倍率が140ポイント増える。</p>
+<p class="sp-limit"><b>条件・注意</b>　同じターンに先にS2を使い、弱体を付けた敵を後続が攻撃する。対象が重ならない場合や無効・解除には注意。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./liebe.html#skill-2">リーベ S2　ペニーブラック</a></details>
+<a href="./liebe.html#pair-amour-2-liebe-2">リーベの相性へ →</a></div></details>
+<details class="person" id="pair-amour-2-elfriede-2" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>エルフリンデ<small>対象の弱体1個につき攻撃倍率が400ポイント増える</small></span></summary>
+<div class="sp-card"><strong class="sp-order">S2で弱体を付与 → 後続のS2</strong>
+<p><b>アモール S2</b>　敵4人に不治を3ターン付与。</p>
+<p><b>エルフリンデ S2</b>　対象の弱体1個につき攻撃倍率が400ポイント増える。</p>
+<p class="sp-limit"><b>条件・注意</b>　同じターンに先にS2を使い、弱体を付けた敵を後続が攻撃する。対象が重ならない場合や無効・解除には注意。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./elfriede.html#skill-2">エルフリンデ S2　裁きの魔光</a></details>
+<a href="./elfriede.html#pair-amour-2-elfriede-2">エルフリンデの相性へ →</a></div></details></details>
+<details class="family sp-g1" data-cat="1"><summary><i>対策できる</i><b>回復妨害</b><small>8人</small></summary>
+<details class="person" id="pair-amour-2-stella_holy_dark_star-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[聖なる漆黒の輝く星]ステラ<small>6ターン目まで攻撃前に自己回復</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
+<p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
+<p><b>[聖なる漆黒の輝く星]ステラ S1</b>　6ターン目まで攻撃前に自己回復。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./stella_holy_dark_star.html#skill-1">[聖なる漆黒の輝く星]ステラ S1　聖なる星の鼓動</a></details>
+<a href="./stella_holy_dark_star.html#pair-amour-2-stella_holy_dark_star-1">[聖なる漆黒の輝く星]ステラの相性へ →</a></div></details>
+<details class="person" id="pair-amour-2-rustica_winter-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[冬暁の渡り鳥]ルスティカ<small>6ターン目まで攻撃前に自己回復</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
+<p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
+<p><b>[冬暁の渡り鳥]ルスティカ S1</b>　6ターン目まで攻撃前に自己回復。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./rustica_winter.html#skill-1">[冬暁の渡り鳥]ルスティカ S1　灰雪を纏う乙鳥</a></details>
+<a href="./rustica_winter.html#pair-amour-2-rustica_winter-1">[冬暁の渡り鳥]ルスティカの相性へ →</a></div></details>
+<details class="person" id="pair-amour-2-aa_dark-2" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>A.A.<small>直接攻撃の総与ダメージに応じて自己回復</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
+<p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
+<p><b>A.A. S2</b>　直接攻撃の総与ダメージに応じて自己回復。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./aa_dark.html#skill-2">A.A. S2　リミッター解除</a></details>
+<a href="./aa_dark.html#pair-amour-2-aa_dark-2">A.A.の相性へ →</a></div></details>
+<details class="person" id="pair-amour-2-alexandra-4" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>アレクサンドラ<small>被撃後に生存すると自己回復</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
+<p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
+<p><b>アレクサンドラ S4</b>　被撃後に生存すると自己回復。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./alexandra.html#skill-4">アレクサンドラ S4　教皇の忠実なる騎士</a></details>
+<a href="./alexandra.html#pair-amour-2-alexandra-4">アレクサンドラの相性へ →</a></div></details>
+<details class="person" id="pair-amour-2-idyne-2" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>イディーネ<small>6ターン目まで自己回復を3回発動</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
+<p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
+<p><b>イディーネ S2</b>　6ターン目まで自己回復を3回発動。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./idyne.html#skill-2">イディーネ S2　フローソイデスの開花</a></details>
+<a href="./idyne.html#pair-amour-2-idyne-2">イディーネの相性へ →</a></div></details>
+<details class="person" id="pair-amour-2-fia-4" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>フィアー<small>被ダメージの20%を上限付きで自己回復</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
+<p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
+<p><b>フィアー S4</b>　被ダメージの20%を上限付きで自己回復。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./fia.html#skill-4">フィアー S4　遺された力</a></details>
+<a href="./fia.html#pair-amour-2-fia-4">フィアーの相性へ →</a></div></details>
+<details class="person" id="pair-amour-2-paula-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ポーラ<small>6ターン目まで攻撃前に自己回復</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
+<p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
+<p><b>ポーラ S1</b>　6ターン目まで攻撃前に自己回復。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./paula.html#skill-1">ポーラ S1　シャインバレット</a></details>
+<a href="./paula.html#pair-amour-2-paula-1">ポーラの相性へ →</a></div></details>
+<details class="person" id="pair-amour-2-yurdiz-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ユルディズ<small>攻撃前に自身のHPを回復</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
+<p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
+<p><b>ユルディズ S1</b>　攻撃前に自身のHPを回復。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">アモール S2　荊の抱擁</a><a href="./yurdiz.html#skill-1">ユルディズ S1　不屈の牙</a></details>
+<a href="./yurdiz.html#pair-amour-2-yurdiz-1">ユルディズの相性へ →</a></div></details></details>
+</div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+</section>
+
+<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">

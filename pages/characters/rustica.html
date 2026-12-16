@@ -59,9 +59,25 @@
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
 <p>味方のバフ数が、自身の被ダメージ減少の再付与や攻撃力強化に関わる。</p>
-<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 1</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 1</button></div>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 5</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 3</button><button type="button" aria-pressed="false" data-filter="2">苦手 2</button></div>
 <div class="sortHint">各効果の中で　<b>黄（同属性）</b> → 天 → その他</div>
-<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>バフ数条件</b><small>1人</small></summary>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>バフ数条件</b><small>3人</small></summary>
+<details class="person" id="pair-shiloh-4-rustica-4" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>シロ<small>行動開始時、自身と他の攻撃力上位2人に別々の防御力バフを3つ付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">バフを付与 → 個数や有無を判定</strong>
+<p><b>シロ S4</b>　行動開始時、自身と他の攻撃力上位2人に別々の防御力バフを3つ付与。</p>
+<p><b>ルスティカ S4</b>　行動終了時にバフ3個以上の味方がいれば守り人を再付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　判定時に必要な数が残っていること。本人のバフを参照する場合は付与先を本人に合わせる。複数効果で1個扱いのバフに注意。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./shiloh.html#skill-4">シロ S4　心からの笑顔</a><a href="#skill-4">ルスティカ S4　青い鳥の守り人</a></details>
+<a href="./shiloh.html#pair-shiloh-4-rustica-4">シロの相性へ →</a></div></details>
+<details class="person" id="pair-tama-3-rustica-4" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>タマ<small>ターン開始時、攻撃力トップにシールドとチビタマ人形3つを付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">バフを付与 → 個数や有無を判定</strong>
+<p><b>タマ S3</b>　ターン開始時、攻撃力トップにシールドとチビタマ人形3つを付与。</p>
+<p><b>ルスティカ S4</b>　行動終了時にバフ3個以上の味方がいれば守り人を再付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　判定時に必要な数が残っていること。本人のバフを参照する場合は付与先を本人に合わせる。複数効果で1個扱いのバフに注意。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./tama.html#skill-3">タマ S3　サイキョーの守り神</a><a href="#skill-4">ルスティカ S4　青い鳥の守り人</a></details>
+<a href="./tama.html#pair-tama-3-rustica-4">タマの相性へ →</a></div></details>
 <details class="person" id="pair-lumika-rustica" style="--attr:#405875;--bg:#edf2f9">
 <summary><b>天</b><span>ルミカ<small>開幕の強化3種・要検証</small></span></summary>
 <div class="sp-card"><h3>開幕の強化で「バフ3つ」を狙う</h3><strong class="sp-order">開幕に強化 → 通常ルスティカの行動終了時に判定</strong>
@@ -70,7 +86,23 @@
 <details><summary>根拠のスキルを見る</summary><a href="./lumika.html#skill-4">ルミカ S4　双花のレリーフ</a><a href="#skill-4">ルスティカ S4　青い鳥の守り人</a></details>
 <a href="./lumika.html#pair-lumika-rustica">ルミカの相性へ →</a></div></details></details>
 
-</div>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>シールド</b><small>2人</small></summary>
+<details class="person" id="pair-merlyn-2-rustica-3" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>メルラン<small>同じスキルの4回目以降は魔法防御力が最低の敵のシールドを無視</small></span></summary>
+<div class="sp-card"><strong class="sp-order">シールド付与後に攻撃</strong>
+<p><b>メルラン S2</b>　同じスキルの4回目以降は魔法防御力が最低の敵のシールドを無視。</p>
+<p><b>ルスティカ S3</b>　行動終了時に自身と他のバフ数最多の味方にシールドを付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　付与先にシールドが残っている間のみ有効。解除不可の効果は解除できない。無視した場合も後続の攻撃には残る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./merlyn.html#skill-2">メルラン S2　フォトンレイ</a><a href="#skill-3">ルスティカ S3　蒼金繕いのルベウス</a></details>
+<a href="./merlyn.html#pair-merlyn-2-rustica-3">メルランの相性へ →</a></div></details>
+<details class="person" id="pair-luke-2-rustica-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ルーク<small>ランダムな敵1人のシールドを解除し、シールドを無視して直接攻撃</small></span></summary>
+<div class="sp-card"><strong class="sp-order">シールド付与後に攻撃</strong>
+<p><b>ルーク S2</b>　ランダムな敵1人のシールドを解除し、シールドを無視して直接攻撃。</p>
+<p><b>ルスティカ S3</b>　行動終了時に自身と他のバフ数最多の味方にシールドを付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　付与先にシールドが残っている間のみ有効。解除不可の効果は解除できない。無視した場合も後続の攻撃には残る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./luke.html#skill-2">ルーク S2　ナイトプライド</a><a href="#skill-3">ルスティカ S3　蒼金繕いのルベウス</a></details>
+<a href="./luke.html#pair-luke-2-rustica-3">ルークの相性へ →</a></div></details></details></div>
 <a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
 <p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>

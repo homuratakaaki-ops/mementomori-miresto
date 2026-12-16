@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,52 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n2e145afbb978?app_launch=false" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<p>S1　敵の攻撃力トップにHP割合50%超の条件で出血を付与。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 4</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 1</button><button type="button" aria-pressed="false" data-filter="1">対策できる 3</button></div>
+<div class="sortHint">各効果の中で　<b>紅（同属性）</b> → 天 → その他</div>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>持続ダメージ</b><small>1人</small></summary>
+<details class="person" id="pair-natasha_bouquet-3-belle-1" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>[花束の魔女]ナターシャ<small>ターン開始時に敵の攻撃力上位3人へ劇化を付与し、受ける持続ダメージを増やす</small></span></summary>
+<div class="sp-card"><strong class="sp-order">劇化と持続ダメージの期間を重ねる</strong>
+<p><b>[花束の魔女]ナターシャ S3</b>　ターン開始時に敵の攻撃力上位3人へ劇化を付与し、受ける持続ダメージを増やす。</p>
+<p><b>ベル S1</b>　敵の攻撃力トップにHP割合50%超の条件で出血を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　劇化が付いた敵の行動開始時まで持続ダメージが残っていること。対象外の敵には影響しない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./natasha_bouquet.html#skill-3">[花束の魔女]ナターシャ S3　消えない過去</a><a href="#skill-1">ベル S1　バーストエンド</a></details>
+<a href="./natasha_bouquet.html#pair-natasha_bouquet-3-belle-1">[花束の魔女]ナターシャの相性へ →</a></div></details></details>
+<details class="family sp-g1" data-cat="1"><summary><i>対策できる</i><b>回避対策</b><small>3人</small></summary>
+<details class="person" id="pair-belle-2-dian-3" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>ディアン<small>開幕に自身と攻撃力トップの回避率を上げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回避率が上がった敵を攻撃</strong>
+<p><b>ベル S2</b>　HP割合が最低の敵に必中の魔法連撃。</p>
+<p><b>ディアン S3</b>　開幕に自身と攻撃力トップの回避率を上げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　回避率が高い敵と狙う相手が一致する場合に有効。回避率減少だけでは命中は確定しない。必中でもバリアは無視できない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">ベル S2　炎龍の逆鱗</a><a href="./dian.html#skill-3">ディアン S3　奉仕の精神</a></details>
+<a href="./dian.html#pair-belle-2-dian-3">ディアンの相性へ →</a></div></details>
+<details class="person" id="pair-belle-2-freycia-3" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>フレイシア<small>生存中、味方全体の回避率が15%上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回避率が上がった敵を攻撃</strong>
+<p><b>ベル S2</b>　HP割合が最低の敵に必中の魔法連撃。</p>
+<p><b>フレイシア S3</b>　生存中、味方全体の回避率が15%上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　回避率が高い敵と狙う相手が一致する場合に有効。回避率減少だけでは命中は確定しない。必中でもバリアは無視できない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">ベル S2　炎龍の逆鱗</a><a href="./freycia.html#skill-3">フレイシア S3　虹色の光風</a></details>
+<a href="./freycia.html#pair-belle-2-freycia-3">フレイシアの相性へ →</a></div></details>
+<details class="person" id="pair-belle-2-nina-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ニーナ<small>自身の回避率が30%上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">回避率が上がった敵を攻撃</strong>
+<p><b>ベル S2</b>　HP割合が最低の敵に必中の魔法連撃。</p>
+<p><b>ニーナ S3</b>　自身の回避率が30%上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　回避率が高い敵と狙う相手が一致する場合に有効。回避率減少だけでは命中は確定しない。必中でもバリアは無視できない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">ベル S2　炎龍の逆鱗</a><a href="./nina.html#skill-3">ニーナ S3　まだ歩けるよ</a></details>
+<a href="./nina.html#pair-belle-2-nina-3">ニーナの相性へ →</a></div></details></details>
+</div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+</section>
+
+<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">

@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,45 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<p>S1　攻撃前に敵4人の物理防御力を2ターン以上下げる。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 3</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 3</button></div>
+<div class="sortHint">各効果の中で　<b>黄（同属性）</b> → 天 → その他</div>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>物理防御力で狙う</b><small>1人</small></summary>
+<details class="person" id="pair-amleth_summer-1-cattleya-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>カトレア<small>物理防御力が最低の敵を選んで6〜12連撃</small></span></summary>
+<div class="sp-card"><strong class="sp-order">物理防御力を下げる → 攻撃対象を選択</strong>
+<p><b>[夏の日の夢]アムレート S1</b>　攻撃前に敵4人の物理防御力を2ターン以上下げる。</p>
+<p><b>カトレア S2</b>　物理防御力が最低の敵を選んで6〜12連撃。</p>
+<p class="sp-limit"><b>条件・注意</b>　物理防御力を下げた敵がS2の対象選択時に最低なら、連撃を集中できる。元の差やランダム対象次第で狙い先は変わる。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">[夏の日の夢]アムレート S1　ライサンダー</a><a href="./cattleya.html#skill-2">カトレア S2　トリア・メリステム</a></details>
+<a href="./cattleya.html#pair-amleth_summer-1-cattleya-2">カトレアの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>低HP時の保護</b><small>2人</small></summary>
+<details class="person" id="pair-fortina_twilight-4-amleth_summer-2" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>[黄昏の約束]フォルティナ<small>初ターンの行動開始から3ターン、味方のダメージを半分肩代わり</small></span></summary>
+<div class="sp-card"><strong class="sp-order">保護が有効な間に低HP条件を判定</strong>
+<p><b>[黄昏の約束]フォルティナ S4</b>　初ターンの行動開始から3ターン、味方のダメージを半分肩代わり。</p>
+<p><b>[夏の日の夢]アムレート S2</b>　HP50%以下で追加攻撃の発生率が100%になる。</p>
+<p class="sp-limit"><b>条件・注意</b>　HPを戻さずに被ダメージを抑え、低HP時の効果を維持しやすくする。先に保護するとHP条件まで下がらないこともある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./fortina_twilight.html#skill-4">[黄昏の約束]フォルティナ S4　黄昏の聖女</a><a href="#skill-2">[夏の日の夢]アムレート S2　星によりて幕は上がる</a></details>
+<a href="./fortina_twilight.html#pair-fortina_twilight-4-amleth_summer-2">[黄昏の約束]フォルティナの相性へ →</a></div></details>
+<details class="person" id="pair-irene-4-amleth_summer-2" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>アイリーン<small>ターン開始時、自身以外で最も遅い味方に結界を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">保護が有効な間に低HP条件を判定</strong>
+<p><b>アイリーン S4</b>　ターン開始時、自身以外で最も遅い味方に結界を付与。</p>
+<p><b>[夏の日の夢]アムレート S2</b>　HP50%以下で追加攻撃の発生率が100%になる。</p>
+<p class="sp-limit"><b>条件・注意</b>　HPを戻さずに被ダメージを抑え、低HP時の効果を維持しやすくする。先に保護するとHP条件まで下がらないこともある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./irene.html#skill-4">アイリーン S4　頑張る姿を応援するよ</a><a href="#skill-2">[夏の日の夢]アムレート S2　星によりて幕は上がる</a></details>
+<a href="./irene.html#pair-irene-4-amleth_summer-2">アイリーンの相性へ →</a></div></details></details>
+
+</div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+</section>
+
+<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">

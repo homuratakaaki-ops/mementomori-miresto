@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,112 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n0375046791aa" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<p>S4　開幕に自身へ3層を付与。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 9</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 3</button><button type="button" aria-pressed="false" data-filter="2">苦手 7</button></div>
+<div class="sortHint">各効果の中で　<b>藍（同属性）</b> → 天 → その他</div>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>行動阻害中の敵</b><small>1人</small></summary>
+<details class="person" id="pair-giluial-2-eir-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>エイル<small>行動阻害中の敵を最大5人まで必中で攻撃し、出血も付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">行動阻害を付与 → エイルのS2</strong>
+<p><b>ギルウィアル S2</b>　敵3人に40%の確率で沈黙を付与。</p>
+<p><b>エイル S2</b>　行動阻害中の敵を最大5人まで必中で攻撃し、出血も付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　エイルがS2を使う時点で行動阻害が残っていること。1ターンの効果は同じターンに先に付与する。行動阻害がなければ通常攻撃になる。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">ギルウィアル S2　スターダスト</a><a href="./eir.html#skill-2">エイル S2　銀の魔弾</a></details>
+<a href="./eir.html#pair-giluial-2-eir-2">エイルの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>敵のバフなし</b><small>1人</small></summary>
+<details class="person" id="pair-giluial-1-karol-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>カロル<small>解除前にバフがない敵の防御力を40%下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">バフを減らす → 残りの有無を判定</strong>
+<p><b>ギルウィアル S1</b>　攻撃力上位2人のバフを1つ解除。</p>
+<p><b>カロル S2</b>　解除前にバフがない敵の防御力を40%下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　後続の解除・奪取より前にバフが0個になっていること。解除不可のバフや再付与があると成立しない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">ギルウィアル S1　惑いの夕闇</a><a href="./karol.html#skill-2">カロル S2　喪失の鱗粉</a></details>
+<a href="./karol.html#pair-giluial-1-karol-2">カロルの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>味方への弱体付与</b><small>1人</small></summary>
+<details class="person" id="pair-fia_trace-2-giluial-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[在りし日の面影]フィアー<small>自身以外の攻撃力トップにも1ターン防御力減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">味方に弱体を付与 → 弱体中に攻撃</strong>
+<p><b>[在りし日の面影]フィアー S2</b>　自身以外の攻撃力トップにも1ターン防御力減少を付与。</p>
+<p><b>ギルウィアル S2</b>　自身が弱体中ならダメージが2倍になる。</p>
+<p class="sp-limit"><b>条件・注意</b>　ギルウィアルを付与役以外の攻撃力トップにし、同じターンに付与役の後でS2を使う。解除された場合は成立せず、防御力も下がるので注意。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./fia_trace.html#skill-2">[在りし日の面影]フィアー S2　ライフブルーム</a><a href="#skill-2">ギルウィアル S2　スターダスト</a></details>
+<a href="./fia_trace.html#pair-fia_trace-2-giluial-2">[在りし日の面影]フィアーの相性へ →</a></div></details></details>
+
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>多重バリア</b><small>5人</small></summary>
+<details class="person" id="pair-fia_trace-1-giluial-4" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[在りし日の面影]フィアー<small>多重バリアで無効化されるとその敵へ追加攻撃</small></span></summary>
+<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<p><b>[在りし日の面影]フィアー S1</b>　多重バリアで無効化されるとその敵へ追加攻撃。</p>
+<p><b>ギルウィアル S4</b>　開幕に自身へ3層を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　攻撃対象と多重バリアの付与先が重なる必要がある。無視は層の解除とは別で、追加攻撃も残りの層で防がれ得る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./fia_trace.html#skill-1">[在りし日の面影]フィアー S1　ブレイクウォード</a><a href="#skill-4">ギルウィアル S4　黄昏の魔女</a></details>
+<a href="./fia_trace.html#pair-fia_trace-1-giluial-4">[在りし日の面影]フィアーの相性へ →</a></div></details>
+<details class="person" id="pair-aa_rusted_sky-1-giluial-4" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>[錆鉄の空]A.A.<small>多重バリアで無効化されると同じ敵へ追加攻撃</small></span></summary>
+<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<p><b>[錆鉄の空]A.A. S1</b>　多重バリアで無効化されると同じ敵へ追加攻撃。</p>
+<p><b>ギルウィアル S4</b>　開幕に自身へ3層を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　攻撃対象と多重バリアの付与先が重なる必要がある。無視は層の解除とは別で、追加攻撃も残りの層で防がれ得る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./aa_rusted_sky.html#skill-1">[錆鉄の空]A.A. S1　ラスト・レクイエム</a><a href="#skill-4">ギルウィアル S4　黄昏の魔女</a></details>
+<a href="./aa_rusted_sky.html#pair-aa_rusted_sky-1-giluial-4">[錆鉄の空]A.A.の相性へ →</a></div></details>
+<details class="person" id="pair-lumika-1-giluial-4" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>ルミカ<small>ランダム攻撃が多重バリアを無視。専用Lv1でバリア中の敵に倍率上昇</small></span></summary>
+<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<p><b>ルミカ S1</b>　ランダム攻撃が多重バリアを無視。専用Lv1でバリア中の敵に倍率上昇。</p>
+<p><b>ギルウィアル S4</b>　開幕に自身へ3層を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　攻撃対象と多重バリアの付与先が重なる必要がある。無視は層の解除とは別で、追加攻撃も残りの層で防がれ得る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./lumika.html#skill-1">ルミカ S1　元気いっぱい!</a><a href="#skill-4">ギルウィアル S4　黄昏の魔女</a></details>
+<a href="./lumika.html#pair-lumika-1-giluial-4">ルミカの相性へ →</a></div></details>
+<details class="person" id="pair-cerberus_candy-2-giluial-4" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>[魔法のキャンディ]ケルベロス<small>そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加</small></span></summary>
+<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
+<p><b>ギルウィアル S4</b>　開幕に自身へ3層を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　攻撃対象と多重バリアの付与先が重なる必要がある。無視は層の解除とは別で、追加攻撃も残りの層で防がれ得る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./cerberus_candy.html#skill-2">[魔法のキャンディ]ケルベロス S2　ハデスの冥雷</a><a href="#skill-4">ギルウィアル S4　黄昏の魔女</a></details>
+<a href="./cerberus_candy.html#pair-cerberus_candy-2-giluial-4">[魔法のキャンディ]ケルベロスの相性へ →</a></div></details>
+<details class="person" id="pair-luke-2-giluial-4" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ルーク<small>ランダムな敵1人への直接攻撃が多重バリアを無視</small></span></summary>
+<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<p><b>ルーク S2</b>　ランダムな敵1人への直接攻撃が多重バリアを無視。</p>
+<p><b>ギルウィアル S4</b>　開幕に自身へ3層を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　攻撃対象と多重バリアの付与先が重なる必要がある。無視は層の解除とは別で、追加攻撃も残りの層で防がれ得る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./luke.html#skill-2">ルーク S2　ナイトプライド</a><a href="#skill-4">ギルウィアル S4　黄昏の魔女</a></details>
+<a href="./luke.html#pair-luke-2-giluial-4">ルークの相性へ →</a></div></details></details>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>行動阻害無効</b><small>2人</small></summary>
+<details class="person" id="pair-fortina-3-giluial-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>フォルティナ<small>ターン開始時に自身と他の強化前攻撃力トップへ行動阻害無効を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">無効を先に付与 → 行動阻害の判定</strong>
+<p><b>フォルティナ S3</b>　ターン開始時に自身と他の強化前攻撃力トップへ行動阻害無効を付与。</p>
+<p><b>ギルウィアル S1</b>　攻撃力上位2人のバフ解除後、HP50%以上なら確率で沈黙を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　無効が有効な対象への行動阻害を防ぐ。攻撃ダメージや同時に付く別の弱体までは防がない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./fortina.html#skill-3">フォルティナ S3　聖剣の守護</a><a href="#skill-1">ギルウィアル S1　惑いの夕闇</a></details>
+<a href="./fortina.html#pair-fortina-3-giluial-1">フォルティナの相性へ →</a></div></details>
+<details class="person" id="pair-cordie-4-giluial-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>コルディ<small>ターン開始時に自身へ弱体効果無効を3ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">無効を先に付与 → 行動阻害の判定</strong>
+<p><b>コルディ S4</b>　ターン開始時に自身へ弱体効果無効を3ターン付与。</p>
+<p><b>ギルウィアル S1</b>　攻撃力上位2人のバフ解除後、HP50%以上なら確率で沈黙を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　無効が有効な対象への行動阻害を防ぐ。攻撃ダメージや同時に付く別の弱体までは防がない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./cordie.html#skill-4">コルディ S4　硝煙に巻く</a><a href="#skill-1">ギルウィアル S1　惑いの夕闇</a></details>
+<a href="./cordie.html#pair-cordie-4-giluial-1">コルディの相性へ →</a></div></details></details>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>沈黙無効</b><small>1人</small></summary>
+<details class="person" id="pair-aa_rusted_sky-3-giluial-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>[錆鉄の空]A.A.<small>開幕に攻撃力上位3人へ沈黙無効を1ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">開幕に無効を付与 → 初ターンの沈黙</strong>
+<p><b>[錆鉄の空]A.A. S3</b>　開幕に攻撃力上位3人へ沈黙無効を1ターン付与。</p>
+<p><b>ギルウィアル S1</b>　攻撃力上位2人にHP条件付きで沈黙を狙う。</p>
+<p class="sp-limit"><b>条件・注意</b>　開幕の対象と沈黙の対象が一致したときだけ防げる。2ターン目以降の沈黙には間に合わない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./aa_rusted_sky.html#skill-3">[錆鉄の空]A.A. S3　天使の残光</a><a href="#skill-1">ギルウィアル S1　惑いの夕闇</a></details>
+<a href="./aa_rusted_sky.html#pair-aa_rusted_sky-3-giluial-1">[錆鉄の空]A.A.の相性へ →</a></div></details></details></div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+</section>
+
+<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">
