@@ -1,3 +1,4 @@
+import { interactions } from './skill-interactions.mjs';
 const L='lumika',K='luke',M='merlin',F='florence',W='rustica_winter',R='rustica',S='soltina',T='fortina';
 const intro={lumika:'S1で多重バリアを残したまま攻撃。S2は敵を倒せなければ最大3回再発動。',luke:'S2でシールドを解除。クリティカルが出た敵には、味方の攻撃も通しやすくする。',merlin:'隣の味方のクリティカル率を上げる。生存人数で効果が切り替わる。',florence:'S1はクリティカルのたびに攻撃が1回増える。通常4〜8回、専用Lv2から6〜10回。',rustica_winter:'S1の最後の攻撃後にクリティカル耐性率が上がる。専用Lv2から味方全体に広がる。',rustica:'味方のバフ数が、自身の被ダメージ減少の再付与や攻撃力強化に関わる。',fortina:'S1で味方全体に3ターンのシールドと再生を付与する。',soltina:'ターン開始時に自身へ多重バリア4層。最大HPの10%以上のダメージで1層消費。'};
 const E=[
@@ -61,22 +62,26 @@ ${n===7?orderCheck:''}
 <details><summary>根拠のスキルを見る</summary>${skill(a,i)}${skill(b,j)}</details>
 <a href="${href(y)}#${key}">${name(y)}の相性へ →</a>`}];
  });
- if(!rows.length)return '';
  rows.sort((a,b)=>priority.indexOf(a.n)-priority.indexOf(b.n));
- function add(y,n,effect,reason,when,desc){
-   if(rows.some(r=>r.y===y&&r.effect===effect))return;
-   const purpose=id===K?'腕力条件を満たさない攻撃でも、クリティカルを出して敵の被ダメージ増加を狙える。':'S1でクリティカルが出るたびに攻撃回数が1回増える。';
-   rows.push({g:0,y,effect,reason,key:'support-'+y+'-crit',
-     html:`<strong class="sp-order">${when}</strong><p>${desc}</p><p class="sp-limit">${purpose}</p>${skill(y,n)}`});
+ for(const {effect,counter,order,note,sources,targets} of interactions){
+   for(const [a,i,left] of sources)for(const [b,j,right] of targets){
+     if(a===b||(id!==a&&id!==b))continue;
+     const y=id===a?b:a, g=counter?(id===a?1:2):0;
+     // Prefer the hand-written card and its existing fragment on both pages.
+     if(rows.some(r=>r.y===y&&r.g===g&&r.effect===effect))continue;
+     const key='pair-'+a+'-'+i+'-'+b+'-'+j;
+     const reason=escape(id===a?right:left);
+     const summary='S'+(id===a?i:j)+'　'+escape(id===a?left:right)+'。';
+     rows.push({key,y,g,effect,reason,summary,html:`<strong class="sp-order">${escape(order)}</strong>
+<p><b>${name(a)} S${i}</b>　${escape(left)}。</p>
+<p><b>${name(b)} S${j}</b>　${escape(right)}。</p>
+<p class="sp-limit"><b>条件・注意</b>　${escape(note)}</p>
+<details><summary>根拠のスキルを見る</summary>${skill(a,i)}${skill(b,j)}</details>
+<a href="${href(y)}#${key}">${name(y)}の相性へ →</a>`});
+   }
  }
-if(['luke','florence'].includes(id)){
- add('tilly',1,crit,'攻撃力トップに＋10%','ティリー S1 → '+name(id),'攻撃力が最も高い味方の攻撃力とクリティカル率を4ターン強化。7ターン目以降の発動では＋40%。');
- add('matilda',3,crit,'攻撃力トップに＋10%','ターン開始時','自身と自分以外で攻撃力が最も高い味方を4ターン強化。発動後4回行動まで再発動しない。');
- add('armstrong',3,crit,'最速の味方に＋40%','ターン開始時','自身と自分以外で最も速い味方に2ターン付与。発動後4回行動まで再発動しない。');
- add('kaguya',1,crit,'味方全体に＋20%','カグヤ S1 → '+name(id),'2ターン、全員のクリティカル率とクリダメ強化を20%上げる。');
- add('shiloh',1,crit,'攻撃力上位2人に＋15%','シロ S1 → '+name(id),'攻撃前に4ターン付与。オートバトル・ボスバトル、または9ターン目以降なら＋30%。');
- add('amour_holy_night',1,crit,'最速の味方に＋30〜55%','アモール S1の攻撃後','自身以外で一番速い味方が対象。自身のクリティカル回数で増加量が変わる。');
-}
+ if(!rows.length)return '';
+ if(new Set(rows.map(r=>r.key)).size!==rows.length)throw Error('相性リンク重複 '+id);
  const rank=y=>character(y).attribute===c.attribute?0:character(y).attribute==='天'?1:2;
  const renderRow=({key,y,reason,html})=>{
    const attr=character(y).attribute;
@@ -98,7 +103,7 @@ ${subset.map(renderRow).join('\n')}</details>`;
  const faq=qa[id]?.map(([q,r])=>`<details><summary>${q}</summary><p>${r}</p></details>`).join('');
  return `<!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
-<p>${extra[id]||intro[id]}</p>
+<p>${extra[id]||intro[id]||rows[0].summary}</p>
 <div class="sp-tabs" hidden>${['すべて',...groups].map((v,i)=>{
  const count=new Set(rows.filter(r=>!i||r.g===i-1).map(r=>r.y)).size;
  return count?`<button type="button" aria-pressed="${!i}" data-filter="${i-1}">${v} ${count}</button>`:''}).join('')}</div>

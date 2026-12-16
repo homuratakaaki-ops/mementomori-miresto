@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,102 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<p>S3　開幕に自身の命中率を2ターン上げる。専用Lv2のギルド・グランドバトルでは両隣にも付与。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 10</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 10</button></div>
+<div class="sortHint">各効果の中で　<b>灯（同属性）</b> → 天 → その他</div>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>命中率増加の付帯</b><small>1人</small></summary>
+<details class="person" id="pair-monica_working_fairy-3-meria-2" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>メリア<small>最後の攻撃後、命中率増加中の味方がいれば成長因子を3つ獲得</small></span></summary>
+<div class="sp-card"><strong class="sp-order">命中率を上げる → メリアの連撃終了</strong>
+<p><b>[働く妖精]モニカ S3</b>　開幕に自身の命中率を2ターン上げる。専用Lv2のギルド・グランドバトルでは両隣にも付与。</p>
+<p><b>メリア S2</b>　最後の攻撃後、命中率増加中の味方がいれば成長因子を3つ獲得。</p>
+<p class="sp-limit"><b>条件・注意</b>　メリアの最後の攻撃後まで、味方に命中率増加が残っていること。弱体効果命中率は対象外。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-3">[働く妖精]モニカ S3　働く妖精</a><a href="./meria.html#skill-2">メリア S2　ヴァイオサージ</a></details>
+<a href="./meria.html#pair-monica_working_fairy-3-meria-2">メリアの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>アクティブ回復</b><small>6人</small></summary>
+<details class="person" id="pair-monica_working_fairy-2-artoria_golden-2" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[黄金色の聖剣使い]アルトリア<small>攻撃前に回復発動が合計15回以上なら倍率が上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>[黄金色の聖剣使い]アルトリア S2</b>　攻撃前に回復発動が合計15回以上なら倍率が上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./artoria_golden.html#skill-2">[黄金色の聖剣使い]アルトリア S2　シャスティフォル</a></details>
+<a href="./artoria_golden.html#pair-monica_working_fairy-2-artoria_golden-2">[黄金色の聖剣使い]アルトリアの相性へ →</a></div></details>
+<details class="person" id="pair-monica_working_fairy-2-florence_twilight-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[黄昏の誓い]フローレンス<small>回復発動で攻撃力とクリティカル率の強化を蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>[黄昏の誓い]フローレンス S3</b>　回復発動で攻撃力とクリティカル率の強化を蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./florence_twilight.html#skill-3">[黄昏の誓い]フローレンス S3　夕陽色の絆</a></details>
+<a href="./florence_twilight.html#pair-monica_working_fairy-2-florence_twilight-3">[黄昏の誓い]フローレンスの相性へ →</a></div></details>
+<details class="person" id="pair-monica_working_fairy-2-stella_holy_dark_star-4" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[聖なる漆黒の輝く星]ステラ<small>回復発動で攻撃力と物理防御力の強化を蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>[聖なる漆黒の輝く星]ステラ S4</b>　回復発動で攻撃力と物理防御力の強化を蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./stella_holy_dark_star.html#skill-4">[聖なる漆黒の輝く星]ステラ S4　聖なる漆黒の輝く星</a></details>
+<a href="./stella_holy_dark_star.html#pair-monica_working_fairy-2-stella_holy_dark_star-4">[聖なる漆黒の輝く星]ステラの相性へ →</a></div></details>
+<details class="person" id="pair-monica_working_fairy-2-idyne-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>イディーネ<small>回復発動で自身と他の攻撃力上位2人に旺花を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>イディーネ S3</b>　回復発動で自身と他の攻撃力上位2人に旺花を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./idyne.html#skill-3">イディーネ S3　命溢るるカンテラ</a></details>
+<a href="./idyne.html#pair-monica_working_fairy-2-idyne-3">イディーネの相性へ →</a></div></details>
+<details class="person" id="pair-monica_working_fairy-2-paula-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ポーラ<small>回復発動で翠属性の味方全体に攻撃力増加を蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>ポーラ S3</b>　回復発動で翠属性の味方全体に攻撃力増加を蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./paula.html#skill-3">ポーラ S3　決断する勇気</a></details>
+<a href="./paula.html#pair-monica_working_fairy-2-paula-3">ポーラの相性へ →</a></div></details>
+<details class="person" id="pair-monica_working_fairy-2-yurdiz-4" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ユルディズ<small>回復発動で狼と人の絆を蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>ユルディズ S4</b>　回復発動で狼と人の絆を蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./yurdiz.html#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
+<a href="./yurdiz.html#pair-monica_working_fairy-2-yurdiz-4">ユルディズの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>回復を受けた時</b><small>3人</small></summary>
+<details class="person" id="pair-monica_working_fairy-2-rustica_winter-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[冬暁の渡り鳥]ルスティカ<small>アクティブ回復を受けるとターン終了まで味方全体の防御力が上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">本人が回復を受ける → 効果を判定</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>[冬暁の渡り鳥]ルスティカ S3</b>　アクティブ回復を受けるとターン終了まで味方全体の防御力が上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復対象の選択条件を満たして本人が回復を受ける必要がある。満HP時の扱いは要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./rustica_winter.html#skill-3">[冬暁の渡り鳥]ルスティカ S3　冬に巡りし願い</a></details>
+<a href="./rustica_winter.html#pair-monica_working_fairy-2-rustica_winter-3">[冬暁の渡り鳥]ルスティカの相性へ →</a></div></details>
+<details class="person" id="pair-monica_working_fairy-2-valriede-3" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>ヴァルリーデ<small>アクティブ回復を受けた時のHP割合で攻撃力を再判定</small></span></summary>
+<div class="sp-card"><strong class="sp-order">本人が回復を受ける → 効果を判定</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>ヴァルリーデ S3</b>　アクティブ回復を受けた時のHP割合で攻撃力を再判定。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復対象の選択条件を満たして本人が回復を受ける必要がある。満HP時の扱いは要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./valriede.html#skill-3">ヴァルリーデ S3　闘志の焔</a></details>
+<a href="./valriede.html#pair-monica_working_fairy-2-valriede-3">ヴァルリーデの相性へ →</a></div></details>
+<details class="person" id="pair-monica_working_fairy-2-mira-2" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ミラ<small>アクティブ回復を受けた回数が6回以上なら倍率が上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">本人が回復を受ける → 効果を判定</strong>
+<p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
+<p><b>ミラ S2</b>　アクティブ回復を受けた回数が6回以上なら倍率が上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復対象の選択条件を満たして本人が回復を受ける必要がある。満HP時の扱いは要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="./mira.html#skill-2">ミラ S2　とっておきのおやつ</a></details>
+<a href="./mira.html#pair-monica_working_fairy-2-mira-2">ミラの相性へ →</a></div></details></details>
+
+</div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+</section>
+
+<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">

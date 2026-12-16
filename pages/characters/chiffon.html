@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,84 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n18f3cdcee288?app_launch=false" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<p>S1　味方全体に2ターンのシールドを付与。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 8</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 6</button><button type="button" aria-pressed="false" data-filter="2">苦手 2</button></div>
+<div class="sortHint">各効果の中で　<b>紅（同属性）</b> → 天 → その他</div>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>アクティブ回復</b><small>6人</small></summary>
+<details class="person" id="pair-chiffon-2-artoria_golden-2" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[黄金色の聖剣使い]アルトリア<small>攻撃前に回復発動が合計15回以上なら倍率が上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>シフォン S2</b>　ランダム対象のうち味方に当たると回復。</p>
+<p><b>[黄金色の聖剣使い]アルトリア S2</b>　攻撃前に回復発動が合計15回以上なら倍率が上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">シフォン S2　精霊の加護</a><a href="./artoria_golden.html#skill-2">[黄金色の聖剣使い]アルトリア S2　シャスティフォル</a></details>
+<a href="./artoria_golden.html#pair-chiffon-2-artoria_golden-2">[黄金色の聖剣使い]アルトリアの相性へ →</a></div></details>
+<details class="person" id="pair-chiffon-2-florence_twilight-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[黄昏の誓い]フローレンス<small>回復発動で攻撃力とクリティカル率の強化を蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>シフォン S2</b>　ランダム対象のうち味方に当たると回復。</p>
+<p><b>[黄昏の誓い]フローレンス S3</b>　回復発動で攻撃力とクリティカル率の強化を蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">シフォン S2　精霊の加護</a><a href="./florence_twilight.html#skill-3">[黄昏の誓い]フローレンス S3　夕陽色の絆</a></details>
+<a href="./florence_twilight.html#pair-chiffon-2-florence_twilight-3">[黄昏の誓い]フローレンスの相性へ →</a></div></details>
+<details class="person" id="pair-chiffon-2-stella_holy_dark_star-4" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[聖なる漆黒の輝く星]ステラ<small>回復発動で攻撃力と物理防御力の強化を蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>シフォン S2</b>　ランダム対象のうち味方に当たると回復。</p>
+<p><b>[聖なる漆黒の輝く星]ステラ S4</b>　回復発動で攻撃力と物理防御力の強化を蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">シフォン S2　精霊の加護</a><a href="./stella_holy_dark_star.html#skill-4">[聖なる漆黒の輝く星]ステラ S4　聖なる漆黒の輝く星</a></details>
+<a href="./stella_holy_dark_star.html#pair-chiffon-2-stella_holy_dark_star-4">[聖なる漆黒の輝く星]ステラの相性へ →</a></div></details>
+<details class="person" id="pair-chiffon-2-idyne-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>イディーネ<small>回復発動で自身と他の攻撃力上位2人に旺花を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>シフォン S2</b>　ランダム対象のうち味方に当たると回復。</p>
+<p><b>イディーネ S3</b>　回復発動で自身と他の攻撃力上位2人に旺花を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">シフォン S2　精霊の加護</a><a href="./idyne.html#skill-3">イディーネ S3　命溢るるカンテラ</a></details>
+<a href="./idyne.html#pair-chiffon-2-idyne-3">イディーネの相性へ →</a></div></details>
+<details class="person" id="pair-chiffon-2-paula-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ポーラ<small>回復発動で翠属性の味方全体に攻撃力増加を蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>シフォン S2</b>　ランダム対象のうち味方に当たると回復。</p>
+<p><b>ポーラ S3</b>　回復発動で翠属性の味方全体に攻撃力増加を蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">シフォン S2　精霊の加護</a><a href="./paula.html#skill-3">ポーラ S3　決断する勇気</a></details>
+<a href="./paula.html#pair-chiffon-2-paula-3">ポーラの相性へ →</a></div></details>
+<details class="person" id="pair-chiffon-2-yurdiz-4" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ユルディズ<small>回復発動で狼と人の絆を蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
+<p><b>シフォン S2</b>　ランダム対象のうち味方に当たると回復。</p>
+<p><b>ユルディズ S4</b>　回復発動で狼と人の絆を蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">シフォン S2　精霊の加護</a><a href="./yurdiz.html#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
+<a href="./yurdiz.html#pair-chiffon-2-yurdiz-4">ユルディズの相性へ →</a></div></details></details>
+
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>シールド</b><small>2人</small></summary>
+<details class="person" id="pair-merlyn-2-chiffon-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>メルラン<small>同じスキルの4回目以降は魔法防御力が最低の敵のシールドを無視</small></span></summary>
+<div class="sp-card"><strong class="sp-order">シールド付与後に攻撃</strong>
+<p><b>メルラン S2</b>　同じスキルの4回目以降は魔法防御力が最低の敵のシールドを無視。</p>
+<p><b>シフォン S1</b>　味方全体に2ターンのシールドを付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　付与先にシールドが残っている間のみ有効。解除不可の効果は解除できない。無視した場合も後続の攻撃には残る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./merlyn.html#skill-2">メルラン S2　フォトンレイ</a><a href="#skill-1">シフォン S1　わんわんおー！</a></details>
+<a href="./merlyn.html#pair-merlyn-2-chiffon-1">メルランの相性へ →</a></div></details>
+<details class="person" id="pair-luke-2-chiffon-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ルーク<small>ランダムな敵1人のシールドを解除し、シールドを無視して直接攻撃</small></span></summary>
+<div class="sp-card"><strong class="sp-order">シールド付与後に攻撃</strong>
+<p><b>ルーク S2</b>　ランダムな敵1人のシールドを解除し、シールドを無視して直接攻撃。</p>
+<p><b>シフォン S1</b>　味方全体に2ターンのシールドを付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　付与先にシールドが残っている間のみ有効。解除不可の効果は解除できない。無視した場合も後続の攻撃には残る。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./luke.html#skill-2">ルーク S2　ナイトプライド</a><a href="#skill-1">シフォン S1　わんわんおー！</a></details>
+<a href="./luke.html#pair-luke-2-chiffon-1">ルークの相性へ →</a></div></details></details></div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+</section>
+
+<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">

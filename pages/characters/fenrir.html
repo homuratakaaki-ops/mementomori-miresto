@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,70 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n4e6dab1a4e38?app_launch=false" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<p>S2　自身と両隣から弱体を2つずつ解除。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 6</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 6</button></div>
+<div class="sortHint">各効果の中で　<b>藍（同属性）</b> → 天 → その他</div>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>弱体解除数</b><small>2人</small></summary>
+<details class="person" id="pair-fenrir-2-primavera_summer-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[湖畔の歌姫]プリマヴェーラ<small>味方側のスキルによる弱体解除が合計10個以上で3連撃から5連撃に増加</small></span></summary>
+<div class="sp-card"><strong class="sp-order">弱体を解除 → 累計を判定</strong>
+<p><b>フェンリル S2</b>　自身と両隣から弱体を2つずつ解除。</p>
+<p><b>[湖畔の歌姫]プリマヴェーラ S2</b>　味方側のスキルによる弱体解除が合計10個以上で3連撃から5連撃に増加。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体が実際に解除された数で判定。累計が判定時点で条件に達している必要があり、無効化は解除に含めない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">フェンリル S2　アイシクルシャワー</a><a href="./primavera_summer.html#skill-2">[湖畔の歌姫]プリマヴェーラ S2　コトリ行進曲</a></details>
+<a href="./primavera_summer.html#pair-fenrir-2-primavera_summer-2">[湖畔の歌姫]プリマヴェーラの相性へ →</a></div></details>
+<details class="person" id="pair-fenrir-2-cusith-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>クーシー<small>味方側のスキルによる弱体解除が合計5個以上で倍率が上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">弱体を解除 → 累計を判定</strong>
+<p><b>フェンリル S2</b>　自身と両隣から弱体を2つずつ解除。</p>
+<p><b>クーシー S2</b>　味方側のスキルによる弱体解除が合計5個以上で倍率が上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体が実際に解除された数で判定。累計が判定時点で条件に達している必要があり、無効化は解除に含めない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">フェンリル S2　アイシクルシャワー</a><a href="./cusith.html#skill-2">クーシー S2　竜神の咆哮</a></details>
+<a href="./cusith.html#pair-fenrir-2-cusith-2">クーシーの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>再使用で強化</b><small>3人</small></summary>
+<details class="person" id="pair-fenrir-1-cattleya-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>カトレア<small>S2の使用回数で6連撃から9連撃、12連撃に増える</small></span></summary>
+<div class="sp-card"><strong class="sp-order">S2使用 → CT短縮 → S2再使用</strong>
+<p><b>フェンリル S1</b>　攻撃後、両隣の味方のCTを1短縮。</p>
+<p><b>カトレア S2</b>　S2の使用回数で6連撃から9連撃、12連撃に増える。</p>
+<p class="sp-limit"><b>条件・注意</b>　S2を使ってCTが残っている間に短縮する。初回の発動前には回数を稼げない。再使用まで戦闘が続く場合の組み合わせ。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">フェンリル S1　雪狼の牙</a><a href="./cattleya.html#skill-2">カトレア S2　トリア・メリステム</a></details>
+<a href="./cattleya.html#pair-fenrir-1-cattleya-2">カトレアの相性へ →</a></div></details>
+<details class="person" id="pair-fenrir-1-merlyn-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>メルラン<small>S2の3回目から倍率が上がり、4回目からシールドも無視</small></span></summary>
+<div class="sp-card"><strong class="sp-order">S2使用 → CT短縮 → S2再使用</strong>
+<p><b>フェンリル S1</b>　攻撃後、両隣の味方のCTを1短縮。</p>
+<p><b>メルラン S2</b>　S2の3回目から倍率が上がり、4回目からシールドも無視。</p>
+<p class="sp-limit"><b>条件・注意</b>　S2を使ってCTが残っている間に短縮する。初回の発動前には回数を稼げない。再使用まで戦闘が続く場合の組み合わせ。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">フェンリル S1　雪狼の牙</a><a href="./merlyn.html#skill-2">メルラン S2　フォトンレイ</a></details>
+<a href="./merlyn.html#pair-fenrir-1-merlyn-2">メルランの相性へ →</a></div></details>
+<details class="person" id="pair-fenrir-1-lamis-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>ラミス<small>S2の3回目と4回目で魔法連撃の倍率が上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">S2使用 → CT短縮 → S2再使用</strong>
+<p><b>フェンリル S1</b>　攻撃後、両隣の味方のCTを1短縮。</p>
+<p><b>ラミス S2</b>　S2の3回目と4回目で魔法連撃の倍率が上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　S2を使ってCTが残っている間に短縮する。初回の発動前には回数を稼げない。再使用まで戦闘が続く場合の組み合わせ。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">フェンリル S1　雪狼の牙</a><a href="./lamis.html#skill-2">ラミス S2　聖獣の息吹</a></details>
+<a href="./lamis.html#pair-fenrir-1-lamis-2">ラミスの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>言霊の蓄積</b><small>1人</small></summary>
+<details class="person" id="pair-fenrir-1-potpourri-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>ポプリ<small>S1で言霊を蓄積し、3スタック以上なら攻撃倍率が上がる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">S1使用 → CT短縮 → 言霊を追加</strong>
+<p><b>フェンリル S1</b>　攻撃後、両隣の味方のCTを1短縮。</p>
+<p><b>ポプリ S1</b>　S1で言霊を蓄積し、3スタック以上なら攻撃倍率が上がる。</p>
+<p class="sp-limit"><b>条件・注意</b>　S1を使った後、CTが残る間に短縮して次の言霊付与を早める。ポプリ以外の黄属性が2人以上なら1回で2スタック。長期戦向け。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">フェンリル S1　雪狼の牙</a><a href="./potpourri.html#skill-1">ポプリ S1　言ノ葉の風</a></details>
+<a href="./potpourri.html#pair-fenrir-1-potpourri-1">ポプリの相性へ →</a></div></details></details>
+
+</div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+</section>
+
+<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">
