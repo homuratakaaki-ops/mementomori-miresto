@@ -300,9 +300,9 @@ function verifyData(arcana, meta, expectFull) {
   const supplementalN = [...reverse].filter(([id]) => id.startsWith('supp-n-')).reduce((sum, [, ids]) => sum + ids.size, 0);
   if (expectFull) {
     for (const [code, label, actual, expected] of [
-      ['D01', 'アルカナ', rows.length, 103], ['D01', '枠', slots, 234], ['D01', '未特定', unresolved, 4], ['D01', '既知参照', known, 230],
-      ['D02', '所属キャラ', reverse.size, 134], ['D02', 'supp-n所属', supplementalN, 0],
-      ['D02', '2人', sizes[2], 81], ['D02', '3人', sizes[3], 16], ['D02', '4人', sizes[4], 6]
+      ['D01', 'アルカナ', rows.length, 104], ['D01', '枠', slots, 237], ['D01', '未特定', unresolved, 2], ['D01', '既知参照', known, 235],
+      ['D02', '所属キャラ', reverse.size, 136], ['D02', 'supp-n所属', supplementalN, 0],
+      ['D02', '2人', sizes[2], 81], ['D02', '3人', sizes[3], 17], ['D02', '4人', sizes[4], 6]
     ]) if (actual !== expected) fail(code, `全件モード: ${label}=${actual}, 期待=${expected}`);
     for (const id of Object.keys(GAME_RECORDS)) if (!stageIds.has(id)) fail('D05', `全件モード: ${id}が必要`);
   }
