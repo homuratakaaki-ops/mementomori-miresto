@@ -20,6 +20,7 @@
  *
  * data/*.json を変更したら必ず実行し、JSONとHTMLを同じコミットに含めること。
  */
+import { renderPairs } from "./skill-pairs.mjs";
 import { versioned } from "./asset-version.mjs";
 import { readFileSync, writeFileSync, existsSync, statSync } from "node:fs";
 import { createRequire } from "node:module";
@@ -140,7 +141,7 @@ function withMidAdSlot(skillListHtml, ads) {
  * JSが埋めていた箇所（roleMemo / characterMeta / skillList / notePanel）を
  * 生成時に埋めてある。
  */
-function characterPageHtml({ character, metaHtml, skillListHtml, description, ads, analytics, affiliation, weaponPassive }) {
+function characterPageHtml({ pairs, character, metaHtml, skillListHtml, description, ads, analytics, affiliation, weaponPassive }) {
   const notePanel = character.noteUrl
     ? `    <section class="note-panel" id="notePanel">
       <strong>評価・運用メモはnoteへ</strong><br>
@@ -173,7 +174,8 @@ function characterPageHtml({ character, metaHtml, skillListHtml, description, ad
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
-  <link rel="stylesheet" href="../../${versioned("assets/character-page.css")}">
+  <link rel="stylesheet" href="../../${versioned("assets/character-page.css")}">${pairs ? `
+<!-- pairs:assets --><link rel="stylesheet" href="../../${versioned("assets/skill-pairs.css")}"><script defer src="../../${versioned("js/skill-pairs.js")}"></script><!-- /pairs:assets -->` : ""}
   <script src="../../${versioned("js/gacha-status.js")}" defer></script>
   <script src="../../${versioned("js/render-character.js")}" defer></script>
   <script src="../../${versioned("js/character-page.js")}" defer></script>${metaHtml.includes(" data-gacha-timeline=") ? `\n  <script src="../../${versioned("js/gacha-switch.js")}" defer></script>` : ""}
@@ -194,7 +196,7 @@ ${affiliation.count ? `<!-- arcana:jump --><p class="arcana-jump"><a href="#arca
 
   <main>
 ${notePanel}
-    <section class="skill-list" id="skillList">${skillListHtml}</section>
+${pairs}    <section class="skill-list" id="skillList">${skillListHtml}</section>
 ${weaponPassive ? `    <!-- dedicated-weapon:passive -->
     <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
       <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：${renderer.escapeHtml(weaponPassive.name)}</h2>
@@ -789,6 +791,7 @@ function buildCharacterPages({ baseData, newsData, terms, ads, analytics, arcana
       ? skills.find(skill => skill.weaponPassive && /^専用武器：.+。$/.test(skill.compareMemo || ""))
       : null;
     const html = characterPageHtml({
+      pairs: renderPairs(character, baseData),
       weaponPassive: weaponSkill ? {
         name: weaponSkill.compareMemo.slice("専用武器：".length, -1),
         effects: weaponSkill.weaponPassive

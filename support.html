@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>汎用支援キャラ検索｜ミレストのメメントモリ分析データ室</title>
+<meta name="description" content="攻撃力・防御力・スピードなど、味方を強化する支援スキルを効果と属性から検索。対象や発動条件を確認できます。">
+<link rel="canonical" href="https://memento.musoudc.com/support.html">
+<style>
+*{box-sizing:border-box}body{background:#faf9f6;margin:0;color:#183552;font:15px/1.65 system-ui,sans-serif}main{max-width:840px;margin:auto;padding:20px 15px 52px}a{color:#17577f;text-decoration:none;font-weight:650}a:hover{text-decoration:underline}
+nav{display:flex;gap:20px;font-size:13px}h1{margin:16px 0 0;font-size:26px}p{margin:5px 0 16px;color:#485b70;font-size:14px}
+form[hidden]{display:none}form{padding:14px;border-radius:14px;border:1px solid #dae2eb;background:white;display:grid;grid-template-columns:1.5fr 1fr;gap:10px}
+label{font-size:13px;font-weight:bold}select,input,button{background:white;color:inherit;padding:10px;border-radius:8px;border:1px solid #bdd0dd;font-size:15px;min-width:0;width:100%}select,input{margin-top:4px}button{align-self:end;background:#153654;color:white;cursor:pointer}
+#list{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr))}#count{margin:16px 0 8px;font-weight:bold}
+#list a{background:white;border-radius:12px;border:1px solid #dde5eb;padding:13px;display:block;border-left:4px solid var(--color)}
+#list a[hidden]{display:none}b{color:var(--color)}small{display:block;color:#196550;margin:6px 0 2px}span{font-weight:400;font-size:14px;color:#32485e}footer{margin-top:22px;font-size:12px;color:#536578}
+</style>
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+</head>
+<body><main>
+<nav><a href="/">トップ</a><a href="./pages/characters/index.html">キャラ一覧</a></nav>
+<h1>汎用支援キャラ検索</h1>
+<p>味方の強化や敵のシールド解除を探せます。　掲載例から対象と発動条件を見比べられます。</p>
+<form hidden id="filters">
+<label>支援効果<select id="effect"><option value="">すべて</option><option>攻撃力</option><option>命中率</option><option>防御力</option><option>スピード</option><option>クリティカル率</option><option>シールド解除</option><option>シールド付与</option></select></label>
+<label>属性<select id="attr"><option value="">すべて</option><option>翠</option><option>紅</option><option>藍</option><option>黄</option><option>天</option><option>冥</option><option>灯</option></select></label>
+<label>キャラ名<input type="search" placeholder="例　マーリン" id="query"></label><button type="reset">条件をクリア</button>
+</form>
+<div id="count" role="status">掲載スキル</div>
+<div id="list">
+<a href="./pages/characters/monica_working_fairy.html#skill-3" style="--color:#a84414" data-attr="灯" data-effects="スピード 命中率" data-name="[働く妖精]モニカ"><b>灯　[働く妖精]モニカ　S3 ›</b><small>スピード・命中率</small><span>専用Lv2でギルドバトル・グランドバトル限定。開幕2ターン、自身と両隣を強化。</span></a>
+<a href="./pages/characters/rustica_winter.html#skill-3" style="--color:#076647" data-attr="翠" data-effects="防御力" data-name="[冬暁の渡り鳥]ルスティカ"><b>翠　[冬暁の渡り鳥]ルスティカ　S3 ›</b><small>防御力</small><span>アクティブスキルで回復を受けると、ターン終了まで味方全体の防御力を強化。</span></a>
+<a href="./pages/characters/tilly_winter.html#skill-4" style="--color:#b02b44" data-attr="紅" data-effects="シールド付与" data-name="[冬麗の渡り鳥]ティリー"><b>紅　[冬麗の渡り鳥]ティリー　S4 ›</b><small>シールド付与</small><span>専用Lv2で1ターン目の行動終了時に両隣も対象。自傷ダメージの合計を参照。</span></a>
+<a href="./pages/characters/tilly_winter.html#skill-3" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力 防御力 命中率" data-name="[冬麗の渡り鳥]ティリー"><b>紅　[冬麗の渡り鳥]ティリー　S3 ›</b><small>攻撃力・防御力・命中率</small><span>開幕に自身と両隣の味方を4ターン強化。解除不可。</span></a>
+<a href="./pages/characters/lamis.html#skill-4" style="--color:#805c00" data-attr="黄" data-effects="攻撃力 命中率" data-name="ラミス"><b>黄　ラミス　S4 ›</b><small>攻撃力・命中率</small><span>毎ターン自身と他の攻撃力トップに「聖なる導き」を付与。ソーサラーは付与数増加。</span></a>
+<a href="./pages/characters/lamis.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="ラミス"><b>黄　ラミス　S3 ›</b><small>シールド付与</small><span>ターン開始時、自身と他の攻撃力トップに付与。専用Lv2で他の上位2人に拡大。</span></a>
+<a href="./pages/characters/fortina_twilight.html#skill-3" style="--color:#415573" data-attr="天" data-effects="攻撃力 スピード" data-name="[黄昏の約束]フォルティナ"><b>天　[黄昏の約束]フォルティナ　S3 ›</b><small>攻撃力・スピード</small><span>開幕に編成が2属性以内なら全員のスピード増加。2ターン目に自身と他の攻撃力上位2人の攻撃力増加。</span></a>
+<a href="./pages/characters/fortina_twilight.html#skill-1" style="--color:#415573" data-attr="天" data-effects="防御力" data-name="[黄昏の約束]フォルティナ"><b>天　[黄昏の約束]フォルティナ　S1 ›</b><small>防御力</small><span>自身と自身より速い味方全員を3ターン強化。</span></a>
+<a href="./pages/characters/cusith.html#skill-4" style="--color:#255b99" data-attr="藍" data-effects="シールド付与" data-name="クーシー"><b>藍　クーシー　S4 ›</b><small>シールド付与</small><span>1ターン目開始時に味方全体へ6ターン付与。藍属性は量が増える。</span></a>
+<a href="./pages/characters/cusith.html#skill-3" style="--color:#255b99" data-attr="藍" data-effects="攻撃力" data-name="クーシー"><b>藍　クーシー　S3 ›</b><small>攻撃力</small><span>被撃後に生存し、弱体中の味方がいない場合、攻撃力上位2人を1ターン強化。</span></a>
+<a href="./pages/characters/elaine.html#skill-4" style="--color:#663894" data-attr="冥" data-effects="防御力" data-name="エレイン"><b>冥　エレイン　S4 ›</b><small>防御力</small><span>開幕に自身と他の攻撃力トップの防御力・魔法防御力などを6ターン強化。</span></a>
+<a href="./pages/characters/lily.html#skill-4" style="--color:#415573" data-attr="天" data-effects="攻撃力" data-name="リリー"><b>天　リリー　S4 ›</b><small>攻撃力</small><span>アクティブスキルで弱体を付与すると、自身と他の攻撃力上位2人に「残り香」を付与。</span></a>
+<a href="./pages/characters/shiloh.html#skill-4" style="--color:#805c00" data-attr="黄" data-effects="防御力" data-name="シロ"><b>黄　シロ　S4 ›</b><small>防御力</small><span>行動開始時、自身と他の攻撃力上位2人に防御力バフを3つ付与。</span></a>
+<a href="./pages/characters/shiloh.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="攻撃力" data-name="シロ"><b>黄　シロ　S3 ›</b><small>攻撃力</small><span>ターン開始時に攻撃力トップを4ターン強化。専用Lv2で上位2人に。</span></a>
+<a href="./pages/characters/shiloh.html#skill-1" style="--color:#805c00" data-attr="黄" data-effects="クリティカル率" data-name="シロ"><b>黄　シロ　S1 ›</b><small>クリティカル率</small><span>攻撃力上位2人に4ターン＋15%。オートバトル・ボスバトル、または9ターン目以降は＋30%。</span></a>
+<a href="./pages/characters/guinevere.html#skill-3" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力" data-name="グィネヴィア"><b>紅　グィネヴィア　S3 ›</b><small>攻撃力</small><span>自傷ダメージを受けるたび自身と他の攻撃力上位2人に＋6%。最大8回分。</span></a>
+<a href="./pages/characters/idyne.html#skill-3" style="--color:#076647" data-attr="翠" data-effects="攻撃力" data-name="イディーネ"><b>翠　イディーネ　S3 ›</b><small>攻撃力</small><span>アクティブスキルで回復が発動すると自身と他の攻撃力上位2人に「旺花」を付与。</span></a>
+<a href="./pages/characters/yurdiz.html#skill-4" style="--color:#076647" data-attr="翠" data-effects="攻撃力 命中率" data-name="ユルディズ"><b>翠　ユルディズ　S4 ›</b><small>攻撃力・命中率</small><span>アクティブスキルで回復が発動すると自身と他の攻撃力トップに付与。最大10回分。</span></a>
+<a href="./pages/characters/yurdiz.html#skill-3" style="--color:#076647" data-attr="翠" data-effects="防御力" data-name="ユルディズ"><b>翠　ユルディズ　S3 ›</b><small>防御力</small><span>開幕に自身と他の攻撃力トップの防御力・物理防御力などを強化。</span></a>
+<a href="./pages/characters/dd.html#skill-2" style="--color:#076647" data-attr="翠" data-effects="攻撃力" data-name="D.D."><b>翠　D.D.　S2 ›</b><small>攻撃力</small><span>7ターン目以降、攻撃前に攻撃力上位2人を5ターン強化。</span></a>
+<a href="./pages/characters/paula.html#skill-3" style="--color:#076647" data-attr="翠" data-effects="攻撃力" data-name="ポーラ"><b>翠　ポーラ　S3 ›</b><small>攻撃力</small><span>自身か味方のアクティブスキルで回復が発動するたび翠属性の味方全体に＋5%。</span></a>
+<a href="./pages/characters/tilly.html#skill-1" style="--color:#076647" data-attr="翠" data-effects="攻撃力 クリティカル率" data-name="ティリー"><b>翠　ティリー　S1 ›</b><small>攻撃力・クリティカル率</small><span>攻撃力トップに4ターン＋10%。7ターン目以降の発動なら＋40%。</span></a>
+<a href="./pages/characters/luke.html#skill-2" style="--color:#076647" data-attr="翠" data-effects="シールド解除" data-name="ルーク"><b>翠　ルーク　S2 ›</b><small>シールド解除</small><span>ランダムな敵1体のシールドを全解除。後続の味方が同じ敵を攻撃するときに有効。</span></a>
+<a href="./pages/characters/mertillier.html#skill-2" style="--color:#076647" data-attr="翠" data-effects="攻撃力 防御力" data-name="メルティーユ"><b>翠　メルティーユ　S2 ›</b><small>攻撃力・防御力</small><span>攻撃力トップのCTを短縮して攻撃力を強化。専用Lv3で防御力も増加。</span></a>
+<a href="./pages/characters/merlin.html#skill-3" style="--color:#076647" data-attr="翠" data-effects="防御力 クリティカル率" data-name="マーリン"><b>翠　マーリン　S3 ›</b><small>防御力・クリティカル率</small><span>ターン開始時、自身と隣接する味方が対象。味方生存3人以上でクリティカル率、2人以下で防御力＋40%。</span></a>
+<a href="./pages/characters/merlin.html#skill-1" style="--color:#076647" data-attr="翠" data-effects="攻撃力" data-name="マーリン"><b>翠　マーリン　S1 ›</b><small>攻撃力</small><span>攻撃力トップの味方に弱体効果がない場合、攻撃力を2ターン40%増加。</span></a>
+<a href="./pages/characters/lilicotte.html#skill-3" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力 防御力" data-name="リリコット"><b>紅　リリコット　S3 ›</b><small>攻撃力・防御力</small><span>敵のバフを解除したとき、自身と攻撃力トップの味方を2ターン強化。</span></a>
+<a href="./pages/characters/liebe.html#skill-4" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力" data-name="リーベ"><b>紅　リーベ　S4 ›</b><small>攻撃力</small><span>自身か味方が自傷ダメージを受けるたび味方全体に＋5%。最大5回分。</span></a>
+<a href="./pages/characters/liebe.html#skill-3" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力" data-name="リーベ"><b>紅　リーベ　S3 ›</b><small>攻撃力</small><span>行動開始時、自身と他の攻撃力トップを強化。弱体中の敵が多いほど効果が上がる。</span></a>
+<a href="./pages/characters/flack.html#skill-4" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力" data-name="フラック"><b>紅　フラック　S4 ›</b><small>攻撃力</small><span>1ターン目の行動開始時、自身と他の攻撃力上位2人を2ターン強化。</span></a>
+<a href="./pages/characters/lucile.html#skill-3" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力 スピード" data-name="ルシール"><b>紅　ルシール　S3 ›</b><small>攻撃力・スピード</small><span>開幕に味方全体の攻撃力を強化。紅属性はスピードも増加。</span></a>
+<a href="./pages/characters/artoria.html#skill-4" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力 スピード" data-name="アルトリア"><b>紅　アルトリア　S4 ›</b><small>攻撃力・スピード</small><span>開幕に他の最も遅い味方の攻撃力を強化。専用Lv2で対象が紅属性ならスピードも増加。</span></a>
+<a href="./pages/characters/soltina_warm_memory.html#skill-1" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力 命中率" data-name="[温かな記憶]ソルティーナ"><b>紅　[温かな記憶]ソルティーナ　S1 ›</b><small>攻撃力・命中率</small><span>攻撃力トップを4ターン強化。紅・翠属性なら32ターンに延長。</span></a>
+<a href="./pages/characters/matilda.html#skill-3" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力 命中率 クリティカル率" data-name="マチルダ"><b>紅　マチルダ　S3 ›</b><small>攻撃力・命中率・クリティカル率</small><span>ターン開始時、自身と自身以外の攻撃力トップに4ターン、攻撃力・クリティカル率＋10%、命中率＋20%。</span></a>
+<a href="./pages/characters/matilda.html#skill-1" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力 命中率 クリティカル率" data-name="マチルダ"><b>紅　マチルダ　S1 ›</b><small>攻撃力・命中率・クリティカル率</small><span>自身と他の攻撃力トップを1ターン強化。S3のバフがあると置き換えて4ターンに。</span></a>
+<a href="./pages/characters/cordie_summer.html#skill-3" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力" data-name="[夏の残響]コルディ"><b>紅　[夏の残響]コルディ　S3 ›</b><small>攻撃力</small><span>ターン開始時に攻撃力トップを2ターン強化。専用Lv2で上位2人に。</span></a>
+<a href="./pages/characters/cordie_summer.html#skill-1" style="--color:#b02b44" data-attr="紅" data-effects="命中率" data-name="[夏の残響]コルディ"><b>紅　[夏の残響]コルディ　S1 ›</b><small>命中率</small><span>攻撃前に攻撃力上位2人の命中率と回避率を4ターン強化。</span></a>
+<a href="./pages/characters/chiffon.html#skill-3" style="--color:#b02b44" data-attr="紅" data-effects="シールド付与" data-name="シフォン"><b>紅　シフォン　S3 ›</b><small>シールド付与</small><span>1ターン目開始時、自身以外の攻撃力トップに1ターン付与。</span></a>
+<a href="./pages/characters/chiffon.html#skill-1" style="--color:#b02b44" data-attr="紅" data-effects="攻撃力 防御力 シールド付与" data-name="シフォン"><b>紅　シフォン　S1 ›</b><small>攻撃力・防御力・シールド付与</small><span>味方全体の攻撃力と防御力を4ターン強化し、シールドを2ターン付与。</span></a>
+<a href="./pages/characters/freycia.html#skill-2" style="--color:#b02b44" data-attr="紅" data-effects="防御力" data-name="フレイシア"><b>紅　フレイシア　S2 ›</b><small>防御力</small><span>HP割合が低い味方3人を回復。HP割合15%以下の対象は防御力も2ターン増加。</span></a>
+<a href="./pages/characters/tricksy.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="トリクシー"><b>黄　トリクシー　S3 ›</b><small>シールド付与</small><span>弱体効果無効か行動阻害無効を持つ敵がいると、1ターン目に味方全体に付与。</span></a>
+<a href="./pages/characters/fenrir_treasure.html#skill-2" style="--color:#805c00" data-attr="黄" data-effects="攻撃力" data-name="[二人だけの宝物]フェンリル"><b>黄　[二人だけの宝物]フェンリル　S2 ›</b><small>攻撃力</small><span>最後の攻撃後、自身以外の攻撃力トップに「隠し味」を付与。1つにつき＋6%。</span></a>
+<a href="./pages/characters/fenrir_treasure.html#skill-1" style="--color:#805c00" data-attr="黄" data-effects="攻撃力" data-name="[二人だけの宝物]フェンリル"><b>黄　[二人だけの宝物]フェンリル　S1 ›</b><small>攻撃力</small><span>自身以外の攻撃力トップに「隠し味」を付与。7ターン目以降は3つ付与。</span></a>
+<a href="./pages/characters/mifuri.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="攻撃力" data-name="ミフリ"><b>黄　ミフリ　S3 ›</b><small>攻撃力</small><span>行動開始時、自身と他の攻撃力トップに「陽炎の灯」を付与。1つにつき＋5%。</span></a>
+<a href="./pages/characters/mifuri.html#skill-1" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="ミフリ"><b>黄　ミフリ　S1 ›</b><small>シールド付与</small><span>最初の2回だけ味方全体に4ターン付与。黄属性は量が増える。</span></a>
+<a href="./pages/characters/rustica.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="ルスティカ"><b>黄　ルスティカ　S3 ›</b><small>シールド付与</small><span>行動終了時、自身と他のバフ数最多の味方に8ターン付与。</span></a>
+<a href="./pages/characters/rustica.html#skill-2" style="--color:#805c00" data-attr="黄" data-effects="攻撃力" data-name="ルスティカ"><b>黄　ルスティカ　S2 ›</b><small>攻撃力</small><span>バフ数が最も多い味方の攻撃力を4ターン30%増加。</span></a>
+<a href="./pages/characters/tama.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="タマ"><b>黄　タマ　S3 ›</b><small>シールド付与</small><span>ターン開始時に攻撃力トップに8ターン付与。黄属性は量が増える。</span></a>
+<a href="./pages/characters/tama.html#skill-1" style="--color:#805c00" data-attr="黄" data-effects="命中率" data-name="タマ"><b>黄　タマ　S1 ›</b><small>命中率</small><span>攻撃力トップを4ターン強化。3回目以降は増加量が80%に。</span></a>
+<a href="./pages/characters/amour_holy_night.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="攻撃力" data-name="[聖夜の贈り物]アモール"><b>黄　[聖夜の贈り物]アモール　S3 ›</b><small>攻撃力</small><span>復活時、攻撃力上位2人を3ターン強化し、スキルCTも短縮。</span></a>
+<a href="./pages/characters/amour_holy_night.html#skill-1" style="--color:#805c00" data-attr="黄" data-effects="クリティカル率" data-name="[聖夜の贈り物]アモール"><b>黄　[聖夜の贈り物]アモール　S1 ›</b><small>クリティカル率</small><span>攻撃後、自身以外で最速の味方に2ターン＋30〜55%。</span></a>
+<a href="./pages/characters/rishess.html#skill-4" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="リシェス"><b>黄　リシェス　S4 ›</b><small>シールド付与</small><span>味方が攻撃を受けてHP50%以下になったときに1ターン付与。</span></a>
+<a href="./pages/characters/rishess.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="防御力" data-name="リシェス"><b>黄　リシェス　S3 ›</b><small>防御力</small><span>自身と他の最も遅い味方の防御力を強化。</span></a>
+<a href="./pages/characters/rishess.html#skill-1" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="リシェス"><b>黄　リシェス　S1 ›</b><small>シールド付与</small><span>自身と他の最も遅い味方に3ターン付与。</span></a>
+<a href="./pages/characters/karol.html#skill-4" style="--color:#805c00" data-attr="黄" data-effects="防御力" data-name="カロル"><b>黄　カロル　S4 ›</b><small>防御力</small><span>開幕に味方全体の防御力＋25%。自身は＋120%。</span></a>
+<a href="./pages/characters/primavera.html#skill-3" style="--color:#805c00" data-attr="黄" data-effects="攻撃力 スピード" data-name="プリマヴェーラ"><b>黄　プリマヴェーラ　S3 ›</b><small>攻撃力・スピード</small><span>味方全体を強化。開幕時に自身以外の味方が多いほど効果が上がる。</span></a>
+<a href="./pages/characters/olivia.html#skill-2" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="オリヴィエ"><b>黄　オリヴィエ　S2 ›</b><small>シールド付与</small><span>味方全体に総与ダメージの40%分を付与。</span></a>
+<a href="./pages/characters/olivia.html#skill-1" style="--color:#805c00" data-attr="黄" data-effects="攻撃力 防御力" data-name="オリヴィエ"><b>黄　オリヴィエ　S1 ›</b><small>攻撃力・防御力</small><span>味方全体を2ターン強化。オリヴィエの攻撃力・防御力を基準に増加。</span></a>
+<a href="./pages/characters/mimi.html#skill-2" style="--color:#805c00" data-attr="黄" data-effects="シールド付与" data-name="ミミ"><b>黄　ミミ　S2 ›</b><small>シールド付与</small><span>専用Lv2で自身とHP割合が最低の味方に、総与ダメージに応じて付与。</span></a>
+<a href="./pages/characters/regina.html#skill-3" style="--color:#663894" data-attr="冥" data-effects="攻撃力" data-name="レジーナ"><b>冥　レジーナ　S3 ›</b><small>攻撃力</small><span>ターン開始時に「面影」を1消費し、攻撃力上位2人を1ターン強化。</span></a>
+<a href="./pages/characters/cerberus_candy.html#skill-4" style="--color:#663894" data-attr="冥" data-effects="攻撃力 スピード" data-name="[魔法のキャンディ]ケルベロス"><b>冥　[魔法のキャンディ]ケルベロス　S4 ›</b><small>攻撃力・スピード</small><span>開幕に両隣の味方の攻撃力とスピード＋10%。</span></a>
+<a href="./pages/characters/nebra.html#skill-1" style="--color:#663894" data-attr="冥" data-effects="攻撃力 命中率" data-name="ネブラ"><b>冥　ネブラ　S1 ›</b><small>攻撃力・命中率</small><span>攻撃力トップを4ターン強化。専用Lv1で上位3人に拡大。</span></a>
+<a href="./pages/characters/natasha_bouquet.html#skill-3" style="--color:#663894" data-attr="冥" data-effects="攻撃力" data-name="[花束の魔女]ナターシャ"><b>冥　[花束の魔女]ナターシャ　S3 ›</b><small>攻撃力</small><span>開幕に味方全体の攻撃力と最大HP＋10%。</span></a>
+<a href="./pages/characters/kaguya.html#skill-1" style="--color:#663894" data-attr="冥" data-effects="クリティカル率" data-name="カグヤ"><b>冥　カグヤ　S1 ›</b><small>クリティカル率</small><span>味方全体に2ターン、クリティカル率とクリダメ強化＋20%。</span></a>
+<a href="./pages/characters/armstrong.html#skill-3" style="--color:#663894" data-attr="冥" data-effects="クリティカル率" data-name="アームストロング"><b>冥　アームストロング　S3 ›</b><small>クリティカル率</small><span>ターン開始時、自身と自身以外の最速の味方に2ターン＋40%。</span></a>
+<a href="./pages/characters/rivelia.html#skill-3" style="--color:#415573" data-attr="天" data-effects="攻撃力" data-name="リヴェリア"><b>天　リヴェリア　S3 ›</b><small>攻撃力</small><span>開幕に攻撃力が最も高い味方を4ターン強化。増加量は対象の強化前の防御力に依存。</span></a>
+<a href="./pages/characters/lumika.html#skill-4" style="--color:#415573" data-attr="天" data-effects="攻撃力" data-name="ルミカ"><b>天　ルミカ　S4 ›</b><small>攻撃力</small><span>専用Lv2・同属性3人以上で、開幕に自身以外の攻撃力上位2人にも攻撃力＋30%。</span></a>
+<a href="./pages/characters/aa_rusted_sky.html#skill-3" style="--color:#415573" data-attr="天" data-effects="シールド付与" data-name="[錆鉄の空]A.A."><b>天　[錆鉄の空]A.A.　S3 ›</b><small>シールド付与</small><span>1・11・21・31ターン目に攻撃力トップへ付与。同属性3人以上なら上位3人へ。</span></a>
+<a href="./pages/characters/meria.html#skill-4" style="--color:#415573" data-attr="天" data-effects="スピード" data-name="メリア"><b>天　メリア　S4 ›</b><small>スピード</small><span>専用Lv2で開幕に同属性の生存者が3人以上なら味方全体のスピード＋10%。</span></a>
+<a href="./pages/characters/aine.html#skill-3" style="--color:#415573" data-attr="天" data-effects="シールド付与" data-name="アイネ"><b>天　アイネ　S3 ›</b><small>シールド付与</small><span>ターン開始時に味方全体へ付与。「悪魔の誘い」が減るほど厚くなる。</span></a>
+<a href="./pages/characters/fortina.html#skill-1" style="--color:#415573" data-attr="天" data-effects="シールド付与" data-name="フォルティナ"><b>天　フォルティナ　S1 ›</b><small>シールド付与</small><span>味方全体に3ターンのシールドと再生を付与。</span></a>
+<a href="./pages/characters/fia_trace.html#skill-2" style="--color:#255b99" data-attr="藍" data-effects="攻撃力" data-name="[在りし日の面影]フィアー"><b>藍　[在りし日の面影]フィアー　S2 ›</b><small>攻撃力</small><span>自身と他の攻撃力トップの防御力を5%下げ、攻撃力を1ターン30%増加。</span></a>
+<a href="./pages/characters/evelyn.html#skill-3" style="--color:#255b99" data-attr="藍" data-effects="シールド付与" data-name="エヴリン"><b>藍　エヴリン　S3 ›</b><small>シールド付与</small><span>1ターン目開始時、自身と他の攻撃力トップに6ターン付与。藍属性は量が増える。</span></a>
+<a href="./pages/characters/evelyn.html#skill-1" style="--color:#255b99" data-attr="藍" data-effects="攻撃力 命中率" data-name="エヴリン"><b>藍　エヴリン　S1 ›</b><small>攻撃力・命中率</small><span>攻撃力が最も高い味方に4ターン、攻撃力と命中率＋25%。</span></a>
+<a href="./pages/characters/merlyn_winter.html#skill-3" style="--color:#255b99" data-attr="藍" data-effects="攻撃力" data-name="[深き森の賢者]マーリン"><b>藍　[深き森の賢者]マーリン　S3 ›</b><small>攻撃力</small><span>アクティブスキルで弱体を受け、味方の弱体合計が5個以上なら藍属性の攻撃力トップを強化。</span></a>
+<a href="./pages/characters/eureka.html#skill-4" style="--color:#255b99" data-attr="藍" data-effects="攻撃力 シールド付与" data-name="ユリーカ"><b>藍　ユリーカ　S4 ›</b><small>攻撃力・シールド付与</small><span>自身の戦闘不能時、他の攻撃力トップにシールド。藍属性なら攻撃力も増加。</span></a>
+<a href="./pages/characters/serruria.html#skill-3" style="--color:#255b99" data-attr="藍" data-effects="命中率" data-name="セルリア"><b>藍　セルリア　S3 ›</b><small>命中率</small><span>敵に自身のバフを解除されたとき、味方全体に6ターン、命中率＋30%。</span></a>
+<a href="./pages/characters/nina_summer.html#skill-4" style="--color:#255b99" data-attr="藍" data-effects="攻撃力 シールド付与" data-name="[小さな大冒険]ニーナ"><b>藍　[小さな大冒険]ニーナ　S4 ›</b><small>攻撃力・シールド付与</small><span>1ターン目開始時と味方の戦闘不能時、自身と他の攻撃力トップに付与。</span></a>
+<a href="./pages/characters/nina_summer.html#skill-3" style="--color:#255b99" data-attr="藍" data-effects="攻撃力" data-name="[小さな大冒険]ニーナ"><b>藍　[小さな大冒険]ニーナ　S3 ›</b><small>攻撃力</small><span>アクティブスキルで行動阻害を受けると、自身と他の攻撃力上位2人を強化。</span></a>
+<a href="./pages/characters/nina_summer.html#skill-1" style="--color:#255b99" data-attr="藍" data-effects="防御力" data-name="[小さな大冒険]ニーナ"><b>藍　[小さな大冒険]ニーナ　S1 ›</b><small>防御力</small><span>味方全体を2ターン強化。クリティカル回数で上昇量が増える。</span></a>
+<a href="./pages/characters/sivi.html#skill-3" style="--color:#255b99" data-attr="藍" data-effects="防御力" data-name="シヴィ"><b>藍　シヴィ　S3 ›</b><small>防御力</small><span>自身と両隣の味方の防御力と物理防御力を強化。</span></a>
+<a href="./pages/characters/sonya.html#skill-4" style="--color:#255b99" data-attr="藍" data-effects="攻撃力" data-name="ソーニャ"><b>藍　ソーニャ　S4 ›</b><small>攻撃力</small><span>開幕に味方全体の攻撃力と最大HPを強化。生存人数に応じて上昇。</span></a>
+</div>
+<footer>最終スキルレベルを基準にしています。カードを押すと、専用武器の変化を含むスキル詳細が開きます。<br>ミレストのメメントモリ分析データ室 ／ 非公式ファンサイト</footer>
+</main>
+<script>
+const form=document.getElementById('filters'),cards=[...document.querySelectorAll('#list a')];
+function refresh(){
+ const effect=form.querySelector('#effect').value,attr=form.querySelector('#attr').value;
+ const q=form.querySelector('#query').value.trim().normalize('NFKC').toLowerCase();
+ const found=new Set();
+ for(const a of cards){
+   const d=a.dataset;
+   a.hidden=!!((effect&&!d.effects.split(' ').includes(effect))||(attr&&d.attr!==attr)||!d.name.normalize('NFKC').toLowerCase().includes(q));
+   if(!a.hidden)found.add(d.name);
+ }
+ document.getElementById('count').textContent=found.size?found.size+'人の支援候補':'該当なし。条件を減らしてみてください。';
+}
+form.hidden=false;
+form.oninput=refresh;
+form.onreset=()=>setTimeout(refresh,0);
+form.onsubmit=e=>e.preventDefault();
+addEventListener('pageshow',refresh);
+refresh();
+</script></body></html>

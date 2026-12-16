@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=2156ff35"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,33 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n79c29726cc37" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillList">スキル一覧へ ↓</a></div>
+<p>隣の味方のクリティカル率を上げる。生存人数で効果が切り替わる。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 2</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 2</button></div>
+<div class="sortHint">各効果の中で　<b>翠（同属性）</b> → 天 → その他</div>
+<div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>クリティカル率増加</b><small>2人</small></summary>
+<details class="person" id="pair-merlin-luke" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ルーク<small>クリティカルで被ダメ増加</small></span></summary>
+<div class="sp-card"><h3>確定クリティカルの対象外を補う</h3><strong class="sp-order">ターン開始時｜マーリンの先行は不要</strong>
+<p>マーリンがルークのクリティカル率を40%上げると、腕力条件を満たさない相手にも被ダメージ増加を付けやすくなる。</p><p class="sp-limit"><b>条件・注意</b>　ターン開始時に味方3人以上生存し、2人が隣接。ルークS1で腕力が相手を上回る部分はもともと確定。</p>
+
+<details><summary>根拠のスキルを見る</summary><a href="#skill-3">マーリン S3　お弟子さん募集中！</a><a href="./luke.html#skill-3">ルーク S3　君ガ為ノ剣</a></details>
+<a href="./luke.html#pair-merlin-luke">ルークの相性へ →</a></div></details>
+<details class="person" id="pair-merlin-florence" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>フローレンス<small>クリティカルで連撃</small></span></summary>
+<div class="sp-card"><h3>クリティカルから連撃を伸ばす</h3><strong class="sp-order">ターン開始時｜マーリンの先行は不要</strong>
+<p>毎ターン開始時にマーリンが隣のフローレンスのクリティカル率を40%上げる。S1はクリティカルのたびに攻撃回数が1回増える。</p><p class="sp-limit"><b>条件・注意</b>　隣に配置し、味方3人以上が生存。2人以下では防御力増加に変わる。マーリンの行動を待つ必要はない。</p>
+
+<details><summary>根拠のスキルを見る</summary><a href="#skill-3">マーリン S3　お弟子さん募集中！</a><a href="./florence.html#skill-1">フローレンス S1　紅天光槍</a></details>
+<a href="./florence.html#pair-merlin-florence">フローレンスの相性へ →</a></div></details></details>
+
+</div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+
+</section><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">

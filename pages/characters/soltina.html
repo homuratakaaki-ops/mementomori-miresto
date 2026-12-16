@@ -19,6 +19,7 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=2156ff35"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=09ff2177" defer></script>
   <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
@@ -55,6 +56,33 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/nc5e94c9db338?app_launch=false" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+<!-- pairs:start --><section class="sp" id="matchups">
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillList">スキル一覧へ ↓</a></div>
+<p>ターン開始時に自身へ多重バリア4層。最大HPの10%以上のダメージで1層消費。</p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 2</button><button type="button" aria-pressed="false" data-filter="2">苦手 2</button></div>
+<div class="sortHint">各効果の中で　<b>藍（同属性）</b> → 天 → その他</div>
+<div class="sp-grid">
+
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>多重バリア</b><small>2人</small></summary>
+<details class="person" id="pair-lumika-soltina" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>ルミカ<small>S1で多重バリア無視</small></span></summary>
+<div class="sp-card"><h3>4層の多重バリアを残したまま攻撃</h3><strong class="sp-order">ターン開始時のバリア → ルミカ S1</strong>
+<p>ソルティーナに当たった分は、ルミカのS1が多重バリアを無視する。専用Lv1なら付帯中の相手への倍率が580%から870%に上がる。</p><p class="sp-limit"><b>条件・注意</b>　ランダム3回。倒せなければ後続にはバリアが残る。S2には無視効果がない。</p>
+
+<details><summary>根拠のスキルを見る</summary><a href="./lumika.html#skill-1">ルミカ S1　元気いっぱい!</a><a href="#skill-4">ソルティーナ S4　姉妹の絆</a></details>
+<a href="./lumika.html#pair-lumika-soltina">ルミカの相性へ →</a></div></details>
+<details class="person" id="pair-luke-soltina" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ルーク<small>S2で多重バリア無視</small></span></summary>
+<div class="sp-card"><h3>シールドがなくても多重バリアを無視</h3><strong class="sp-order">多重バリアが残っている間にルーク S2</strong>
+<p>ルークS2の直接攻撃は、ソルティーナの多重バリアを消費せずに通る。</p><p class="sp-limit"><b>条件・注意</b>　対象はランダム1体。S1の直接攻撃には同じ無視効果がない。</p>
+
+<details><summary>根拠のスキルを見る</summary><a href="./luke.html#skill-2">ルーク S2　ナイトプライド</a><a href="#skill-4">ソルティーナ S4　姉妹の絆</a></details>
+<a href="./luke.html#pair-luke-soltina">ルークの相性へ →</a></div></details></details></div>
+<a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
+<p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
+<div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
+
+</section><!-- pairs:end -->
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <header class="skill-head">
