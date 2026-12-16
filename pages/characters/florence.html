@@ -59,7 +59,8 @@
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
 <p>S1はクリティカルのたびに攻撃が1回増える。通常4〜8回、専用Lv2から6〜10回。</p>
-<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 14</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 9</button><button type="button" aria-pressed="false" data-filter="2">苦手 5</button></div>
+<p class="sp-stack"><strong>スタック</strong>　S3 ターン開始ごとにクリティカル率＋6%。最大15。S1の追加攻撃の回数とは別に数える。 <a href="../status/stack.html">仕組みを見る</a></p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 17</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 10</button><button type="button" aria-pressed="false" data-filter="2">苦手 7</button></div>
 <div class="sortHint">各効果の中で　<b>藍（同属性）</b> → 天 → その他</div>
 <div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>クリティカル率増加</b><small>7人</small></summary>
 <details class="person" id="pair-amour_holy_night-1-florence-1" style="--attr:#785600;--bg:#fff0b9">
@@ -143,6 +144,15 @@
 <p class="sp-limit"><b>条件・注意</b>　実際にクリティカルが発生した回数が重要。パラデアの次の攻撃までに蓄積したい。</p>
 <details><summary>根拠のスキルを見る</summary><a href="#skill-1">フローレンス S1　紅天光槍</a><a href="./paladea.html#skill-3">パラデア S3　正義の魔女</a></details>
 <a href="./paladea.html#pair-florence-1-paladea-3">パラデアの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>クリティカル回数と面影</b><small>1人</small></summary>
+<details class="person" id="pair-stack-florence-1-regina-3" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>レジーナ<small>3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮</small></span></summary>
+<div class="sp-card"><strong class="sp-order">2ターン目までにクリティカルを稼ぐ</strong>
+<p><b>フローレンス S1</b>　クリティカルで攻撃回数が増える。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　確定条件や攻撃回数に左右される。面影を増やす効果ではなく、消費してCTを短縮する条件を助ける。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">フローレンス S1　紅天光槍</a><a href="./regina.html#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./regina.html#pair-stack-florence-1-regina-3">レジーナの相性へ →</a></div></details></details>
 
 <details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>クリティカル耐性</b><small>5人</small></summary>
 <details class="person" id="pair-aine-3-florence-1" style="--attr:#405875;--bg:#edf2f9">
@@ -186,7 +196,24 @@
 <p>ルークは自身に4ターン、隣接する味方1体に3ターン、クリティカル耐性率を60%付与。守られた相手へのクリティカルが減れば、追加攻撃の機会も減る。</p><p class="sp-limit"><b>条件・注意</b>　バトル開始時に発動。守れるのは2人。フローレンスの基本攻撃回数は減らない。</p>
 
 <details><summary>根拠のスキルを見る</summary><a href="./luke.html#skill-4">ルーク S4　誇り高き騎士</a><a href="#skill-1">フローレンス S1　紅天光槍</a></details>
-<a href="./luke.html#pair-luke-florence">ルークの相性へ →</a></div></details></details></div>
+<a href="./luke.html#pair-luke-florence">ルークの相性へ →</a></div></details></details>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>連撃に反応するスタック</b><small>2人</small></summary>
+<details class="person" id="pair-stack-elfriede_superbia-4-florence-1" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>[スペルビアの眷属]エルフリンデ<small>攻撃者に贖罪の天使を付与。自身の次の被撃時に攻撃者の蓄積分だけ遮断量が増える。攻撃者の行動終了で解除</small></span></summary>
+<div class="sp-card"><strong class="sp-order">攻撃を受けて生存 → 攻撃者に弱体を付与</strong>
+<p><b>[スペルビアの眷属]エルフリンデ S4</b>　攻撃者に贖罪の天使を付与。自身の次の被撃時に攻撃者の蓄積分だけ遮断量が増える。攻撃者の行動終了で解除。</p>
+<p><b>フローレンス S1</b>　クリティカルごとに攻撃回数が増える。</p>
+<p class="sp-limit"><b>条件・注意</b>　ランダム攻撃は対象が分散する。同じ相手への命中数や弱体無効で結果が変わる。連撃中の加算回数と気絶の割り込みは未検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./elfriede_superbia.html#skill-4">[スペルビアの眷属]エルフリンデ S4　元聖槍教会最高指導者</a><a href="#skill-1">フローレンス S1　紅天光槍</a></details>
+<a href="./elfriede_superbia.html#pair-stack-elfriede_superbia-4-florence-1">[スペルビアの眷属]エルフリンデの相性へ →</a></div></details>
+<details class="person" id="pair-stack-nebra-3-florence-1" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>ネブラ<small>2ターン目まで、攻撃を受けて生き残ると攻撃者に泡沫＋1。5で気絶を狙う</small></span></summary>
+<div class="sp-card"><strong class="sp-order">攻撃を受けて生存 → 攻撃者に弱体を付与</strong>
+<p><b>ネブラ S3</b>　2ターン目まで、攻撃を受けて生き残ると攻撃者に泡沫＋1。5で気絶を狙う。</p>
+<p><b>フローレンス S1</b>　クリティカルごとに攻撃回数が増える。</p>
+<p class="sp-limit"><b>条件・注意</b>　ランダム攻撃は対象が分散する。同じ相手への命中数や弱体無効で結果が変わる。連撃中の加算回数と気絶の割り込みは未検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./nebra.html#skill-3">ネブラ S3　泡沫の魔女</a><a href="#skill-1">フローレンス S1　紅天光槍</a></details>
+<a href="./nebra.html#pair-stack-nebra-3-florence-1">ネブラの相性へ →</a></div></details></details></div>
 <a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
 <p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>

@@ -59,7 +59,8 @@
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
 <p>S3　1ターン目に自身と他の攻撃力トップへ解除不可のシールドを付与。</p>
-<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 3</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 1</button><button type="button" aria-pressed="false" data-filter="2">苦手 2</button></div>
+<p class="sp-stack"><strong>スタック</strong>　S2は敵味方に反照を付与。S4では自身がアクティブで弱体を受けると敵3人に反照を付与する。上限は各2。 <a href="../status/stack.html">仕組みを見る</a></p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 73</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 3</button><button type="button" aria-pressed="false" data-filter="1">対策できる 68</button><button type="button" aria-pressed="false" data-filter="2">苦手 8</button></div>
 <div class="sortHint">各効果の中で　<b>藍（同属性）</b> → 天 → その他</div>
 <div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>命中率増加の付帯</b><small>1人</small></summary>
 <details class="person" id="pair-evelyn-1-meria-2" style="--attr:#405875;--bg:#edf2f9">
@@ -70,7 +71,569 @@
 <p class="sp-limit"><b>条件・注意</b>　メリアの最後の攻撃後まで、味方に命中率増加が残っていること。弱体効果命中率は対象外。</p>
 <details><summary>根拠のスキルを見る</summary><a href="#skill-1">エヴリン S1　証の銀貨</a><a href="./meria.html#skill-2">メリア S2　ヴァイオサージ</a></details>
 <a href="./meria.html#pair-evelyn-1-meria-2">メリアの相性へ →</a></div></details></details>
-
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>残り香のスタック</b><small>1人</small></summary>
+<details class="person" id="pair-stack-evelyn-2-lily-4" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>リリー<small>自身と他の攻撃力上位2人に残り香を付与。1スタックで攻撃力＋2%、最大20</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで弱体付与 → 弱体中の敵を数える</strong>
+<p><b>エヴリン S2</b>　敵5人と自身以外の味方に反照を付与。</p>
+<p><b>リリー S4</b>　自身と他の攻撃力上位2人に残り香を付与。1スタックで攻撃力＋2%、最大20。</p>
+<p class="sp-limit"><b>条件・注意</b>　1回の判定で弱体中の敵が3人なら＋3。弱体の個数や攻撃回数では数えない。無効や解除で人数が減る。S2の前に20を狙う。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-2">エヴリン S2　色褪せない悔恨</a><a href="./lily.html#skill-4">リリー S4　後悔の残り香</a></details>
+<a href="./lily.html#pair-stack-evelyn-2-lily-4">リリーの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>聖なる導きのスタック</b><small>1人</small></summary>
+<details class="person" id="pair-stack-lamis-4-evelyn-0" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>ラミス<small>自身と他の攻撃力トップに毎ターン聖なる導きを付与。最大12</small></span></summary>
+<div class="sp-card"><strong class="sp-order">ターン開始 → 対象ごとにタイプを判定</strong>
+<p><b>ラミス S4</b>　自身と他の攻撃力トップに毎ターン聖なる導きを付与。最大12。</p>
+<p><b>エヴリン 属性・タイプ</b>　ソーサラーなので選ばれると1回に2スタック。攻撃力と命中率が各10ポイント上昇。</p>
+<p class="sp-limit"><b>条件・注意</b>　ラミス以外の攻撃力トップに配置。ソーサラーでも対象外なら受け取れない。毎回選ばれれば6回で上限。S3のシールドとは対象条件が異なる。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./lamis.html#skill-4">ラミス S4　信徒の心得</a><a href="#characterMeta">エヴリン　属性・タイプ</a></details>
+<a href="./lamis.html#pair-stack-lamis-4-evelyn-0">ラミスの相性へ →</a></div></details></details>
+<details class="family sp-g1" data-cat="1"><summary><i>対策できる</i><b>弱体を受けてスタック獲得</b><small>68人</small></summary>
+<details class="person" id="pair-stack-evelyn-4-nina_summer-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[小さな大冒険]ニーナ<small>70%の確率で被ダメージ増加を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[小さな大冒険]ニーナ S2</b>　70%の確率で被ダメージ増加を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./nina_summer.html#skill-2">[小さな大冒険]ニーナ S2　あっちいけー!!</a></details>
+<a href="./nina_summer.html#pair-stack-evelyn-4-nina_summer-2">[小さな大冒険]ニーナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-tropon_holy_night-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[聖夜の祈り]トロポン<small>20%の確率で気絶を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[聖夜の祈り]トロポン S2</b>　20%の確率で気絶を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./tropon_holy_night.html#skill-2">[聖夜の祈り]トロポン S2　イリュージョン！</a></details>
+<a href="./tropon_holy_night.html#pair-stack-evelyn-4-tropon_holy_night-2">[聖夜の祈り]トロポンの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-amleth-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>アムレート<small>被ダメージを2ターン増加</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>アムレート S1</b>　被ダメージを2ターン増加。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./amleth.html#skill-1">アムレート S1　クリスタルブレイカー</a></details>
+<a href="./amleth.html#pair-stack-evelyn-4-amleth-1">アムレートの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-eir-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>エイル<small>70%の確率で睡眠とクリティカル耐性減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>エイル S1</b>　70%の確率で睡眠とクリティカル耐性減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./eir.html#skill-1">エイル S1　狩猟用麻酔弾</a></details>
+<a href="./eir.html#pair-stack-evelyn-4-eir-1">エイルの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-giluial-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>ギルウィアル<small>40%の確率で沈黙を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ギルウィアル S2</b>　40%の確率で沈黙を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./giluial.html#skill-2">ギルウィアル S2　スターダスト</a></details>
+<a href="./giluial.html#pair-stack-evelyn-4-giluial-2">ギルウィアルの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-cusith-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>クーシー<small>攻撃後に敵5人と自身以外の味方のHPドレインを下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>クーシー S1</b>　攻撃後に敵5人と自身以外の味方のHPドレインを下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./cusith.html#skill-1">クーシー S1　チック・アタック</a></details>
+<a href="./cusith.html#pair-stack-evelyn-4-cusith-1">クーシーの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-stella-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>ステラ<small>20%の確率で沈黙を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ステラ S1</b>　20%の確率で沈黙を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./stella.html#skill-1">ステラ S1　カオス・スペル</a></details>
+<a href="./stella.html#pair-stack-evelyn-4-stella-1">ステラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-soltina-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>ソルティーナ<small>クリティカル時に睡眠とクリティカル耐性率減少を付与。被撃で解除</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ソルティーナ S1</b>　クリティカル時に睡眠とクリティカル耐性率減少を付与。被撃で解除。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./soltina.html#skill-1">ソルティーナ S1　スノウドリーム</a></details>
+<a href="./soltina.html#pair-stack-evelyn-4-soltina-1">ソルティーナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-fenny-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>フェーネ<small>ランダムな敵5人に70%の確率でバフ無効を含む弱体を4ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>フェーネ S1</b>　ランダムな敵5人に70%の確率でバフ無効を含む弱体を4ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./fenny.html#skill-1">フェーネ S1　ジャミング砲弾</a></details>
+<a href="./fenny.html#pair-stack-evelyn-4-fenny-1">フェーネの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-minasumari-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>ミナシュマリ<small>スナイパー以外に70%の確率でスピード減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ミナシュマリ S1</b>　スナイパー以外に70%の確率でスピード減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./minasumari.html#skill-1">ミナシュマリ S1　山猫狩り</a></details>
+<a href="./minasumari.html#pair-stack-evelyn-4-minasumari-1">ミナシュマリの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-moddey-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>モーザ<small>ランダムな敵4人に毒を2ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>モーザ S1</b>　ランダムな敵4人に毒を2ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./moddey.html#skill-1">モーザ S1　レストインピース</a></details>
+<a href="./moddey.html#pair-stack-evelyn-4-moddey-1">モーザの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-eureka-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>ユリーカ<small>70%の確率で与ダメージを下げるバッテンを付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ユリーカ S1</b>　70%の確率で与ダメージを下げるバッテンを付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./eureka.html#skill-1">ユリーカ S1　キャロットマジック</a></details>
+<a href="./eureka.html#pair-stack-evelyn-4-eureka-1">ユリーカの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-liselotte-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>リズ<small>攻撃ごとに50%の確率で気絶を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>リズ S2</b>　攻撃ごとに50%の確率で気絶を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./liselotte.html#skill-2">リズ S2　スプリングウォーター</a></details>
+<a href="./liselotte.html#pair-stack-evelyn-4-liselotte-2">リズの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-rosalie_caritas-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>[カリタスの使徒]ロザリー<small>ランダムな敵4人に70%の確率で被ダメージ増加を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[カリタスの使徒]ロザリー S1</b>　ランダムな敵4人に70%の確率で被ダメージ増加を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./rosalie_caritas.html#skill-1">[カリタスの使徒]ロザリー S1　フラジャイル</a></details>
+<a href="./rosalie_caritas.html#pair-stack-evelyn-4-rosalie_caritas-1">[カリタスの使徒]ロザリーの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-aine-2" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>アイネ<small>敵2人に防御力減少を2ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>アイネ S2</b>　敵2人に防御力減少を2ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./aine.html#skill-2">アイネ S2　永遠の調べ</a></details>
+<a href="./aine.html#pair-stack-evelyn-4-aine-2">アイネの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-irene-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>アイリーン<small>ランダムな敵4人の防御力を4ターン下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>アイリーン S1</b>　ランダムな敵4人の防御力を4ターン下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./irene.html#skill-1">アイリーン S1　アンティークショット</a></details>
+<a href="./irene.html#pair-stack-evelyn-4-irene-1">アイリーンの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-cerberus-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>ケルベロス<small>自身より腕力が低い相手の物理防御力を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ケルベロス S1</b>　自身より腕力が低い相手の物理防御力を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./cerberus.html#skill-1">ケルベロス S1　雷啼の爪</a></details>
+<a href="./cerberus.html#pair-stack-evelyn-4-cerberus-1">ケルベロスの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-natasha-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>ナターシャ<small>自身より腕力が低い敵に50%の確率で気絶を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ナターシャ S1</b>　自身より腕力が低い敵に50%の確率で気絶を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./natasha.html#skill-1">ナターシャ S1　花葬</a></details>
+<a href="./natasha.html#pair-stack-evelyn-4-natasha-1">ナターシャの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-rivelia-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>リヴェリア<small>攻撃前に70%の確率で砂塵を2ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>リヴェリア S1</b>　攻撃前に70%の確率で砂塵を2ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./rivelia.html#skill-1">リヴェリア S1　砂塵の猛攻</a></details>
+<a href="./rivelia.html#pair-stack-evelyn-4-rivelia-1">リヴェリアの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-lily-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>リリー<small>攻撃力上位2人に70%の確率で気絶を付与。専用Lv1で3人に拡大</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>リリー S1</b>　攻撃力上位2人に70%の確率で気絶を付与。専用Lv1で3人に拡大。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./lily.html#skill-1">リリー S1　ファントムダスト</a></details>
+<a href="./lily.html#pair-stack-evelyn-4-lily-1">リリーの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-rusalka-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>ルサールカ<small>50%の確率で与ダメージ減少を付与。自身より魔力が低い相手には100%</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ルサールカ S1</b>　50%の確率で与ダメージ減少を付与。自身より魔力が低い相手には100%。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./rusalka.html#skill-1">ルサールカ S1　キキーモラの腐り雨</a></details>
+<a href="./rusalka.html#pair-stack-evelyn-4-rusalka-1">ルサールカの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-soltina_warm_memory-2" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>[温かな記憶]ソルティーナ<small>攻撃ごとに40%の確率で気絶を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[温かな記憶]ソルティーナ S2</b>　攻撃ごとに40%の確率で気絶を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./soltina_warm_memory.html#skill-2">[温かな記憶]ソルティーナ S2　アイシクル</a></details>
+<a href="./soltina_warm_memory.html#pair-stack-evelyn-4-soltina_warm_memory-2">[温かな記憶]ソルティーナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-amleth_summer-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>[夏の日の夢]アムレート<small>攻撃前に物理防御力を2ターン下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[夏の日の夢]アムレート S1</b>　攻撃前に物理防御力を2ターン下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./amleth_summer.html#skill-1">[夏の日の夢]アムレート S1　ライサンダー</a></details>
+<a href="./amleth_summer.html#pair-stack-evelyn-4-amleth_summer-1">[夏の日の夢]アムレートの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-natasha_bouquet-2" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>[花束の魔女]ナターシャ<small>攻撃力上位3人に毒を2ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[花束の魔女]ナターシャ S2</b>　攻撃力上位3人に毒を2ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./natasha_bouquet.html#skill-2">[花束の魔女]ナターシャ S2　花束をあなたに</a></details>
+<a href="./natasha_bouquet.html#pair-stack-evelyn-4-natasha_bouquet-2">[花束の魔女]ナターシャの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-iris_black-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>[黒鎧の従者]アイリス<small>70%の確率で攻撃力減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[黒鎧の従者]アイリス S1</b>　70%の確率で攻撃力減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./iris_black.html#skill-1">[黒鎧の従者]アイリス S1　フェイタルクラッシュ</a></details>
+<a href="./iris_black.html#pair-stack-evelyn-4-iris_black-1">[黒鎧の従者]アイリスの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-stella_holy_dark_star-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[聖なる漆黒の輝く星]ステラ<small>攻撃前に被ダメージ増加と魔法防御力減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[聖なる漆黒の輝く星]ステラ S1</b>　攻撃前に被ダメージ増加と魔法防御力減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./stella_holy_dark_star.html#skill-1">[聖なる漆黒の輝く星]ステラ S1　聖なる星の鼓動</a></details>
+<a href="./stella_holy_dark_star.html#pair-stack-evelyn-4-stella_holy_dark_star-1">[聖なる漆黒の輝く星]ステラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-alexandra_holylance-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>[聖槍の守護騎士]アレクサンドラ<small>攻撃前に70%の確率で被ダメージ増加を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[聖槍の守護騎士]アレクサンドラ S1</b>　攻撃前に70%の確率で被ダメージ増加を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./alexandra_holylance.html#skill-1">[聖槍の守護騎士]アレクサンドラ S1　ガーディアンクロス</a></details>
+<a href="./alexandra_holylance.html#pair-stack-evelyn-4-alexandra_holylance-1">[聖槍の守護騎士]アレクサンドラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-lunalynn_holy_night-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[聖夜の妖精]ルナリンド<small>70%の確率で脱力を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[聖夜の妖精]ルナリンド S1</b>　70%の確率で脱力を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./lunalynn_holy_night.html#skill-1">[聖夜の妖精]ルナリンド S1　ダイヤモンドダスト</a></details>
+<a href="./lunalynn_holy_night.html#pair-stack-evelyn-4-lunalynn_holy_night-1">[聖夜の妖精]ルナリンドの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-shizu_snow-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>[雪花の誓い]シズ<small>70%の確率でスピード減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[雪花の誓い]シズ S1</b>　70%の確率でスピード減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./shizu_snow.html#skill-1">[雪花の誓い]シズ S1　一閃・白羽衣</a></details>
+<a href="./shizu_snow.html#pair-stack-evelyn-4-shizu_snow-1">[雪花の誓い]シズの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-tilly_winter-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>[冬麗の渡り鳥]ティリー<small>敵3人の防御力を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[冬麗の渡り鳥]ティリー S1</b>　敵3人の防御力を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./tilly_winter.html#skill-1">[冬麗の渡り鳥]ティリー S1　蒼光のカヴェア</a></details>
+<a href="./tilly_winter.html#pair-stack-evelyn-4-tilly_winter-1">[冬麗の渡り鳥]ティリーの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-moddey_summer-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>[墓守の夏休み]モーザ<small>ランダムな敵3人に毒を4ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[墓守の夏休み]モーザ S1</b>　ランダムな敵3人に毒を4ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./moddey_summer.html#skill-1">[墓守の夏休み]モーザ S1　レストインパラダイス</a></details>
+<a href="./moddey_summer.html#pair-stack-evelyn-4-moddey_summer-1">[墓守の夏休み]モーザの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-sabrina_cool_breeze-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[涼風の軍神]サブリナ<small>攻撃前にクリティカル耐性率を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>[涼風の軍神]サブリナ S1</b>　攻撃前にクリティカル耐性率を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./sabrina_cool_breeze.html#skill-1">[涼風の軍神]サブリナ S1　蒼穹のテンペスト</a></details>
+<a href="./sabrina_cool_breeze.html#pair-stack-evelyn-4-sabrina_cool_breeze-1">[涼風の軍神]サブリナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-dd-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>D.D.<small>敵3人に確率でクリティカル率減少、攻撃力トップに確率で気絶を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>D.D. S1</b>　敵3人に確率でクリティカル率減少、攻撃力トップに確率で気絶を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./dd.html#skill-1">D.D. S1　ラスト・リーヴァー</a></details>
+<a href="./dd.html#pair-stack-evelyn-4-dd-1">D.D.の相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-artie-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>アーティ<small>ランダムな敵5人に魔法防御力減少と被ダメージ増加を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>アーティ S1</b>　ランダムな敵5人に魔法防御力減少と被ダメージ増加を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./artie.html#skill-1">アーティ S1　徹底抗戦！</a></details>
+<a href="./artie.html#pair-stack-evelyn-4-artie-1">アーティの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-amour-2" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>アモール<small>敵4人に不治を3ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>アモール S2</b>　敵4人に不治を3ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./amour.html#skill-2">アモール S2　荊の抱擁</a></details>
+<a href="./amour.html#pair-stack-evelyn-4-amour-2">アモールの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-artoria-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>アルトリア<small>翠属性の相手に攻撃ごとに70%の確率で気絶を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>アルトリア S1</b>　翠属性の相手に攻撃ごとに70%の確率で気絶を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./artoria.html#skill-1">アルトリア S1　コールブランド</a></details>
+<a href="./artoria.html#pair-stack-evelyn-4-artoria-1">アルトリアの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-alexandra-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>アレクサンドラ<small>70%の確率で出血を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>アレクサンドラ S1</b>　70%の確率で出血を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./alexandra.html#skill-1">アレクサンドラ S1　ナイト・ブレイク</a></details>
+<a href="./alexandra.html#pair-stack-evelyn-4-alexandra-1">アレクサンドラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-wheeler-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>ウィーラ<small>スピード減少を5ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ウィーラ S2</b>　スピード減少を5ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./wheeler.html#skill-2">ウィーラ S2　アンダイン</a></details>
+<a href="./wheeler.html#pair-stack-evelyn-4-wheeler-2">ウィーラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-elaine-1" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>エレイン<small>70%の確率で弱体効果命中率減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>エレイン S1</b>　70%の確率で弱体効果命中率減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./elaine.html#skill-1">エレイン S1　ソウルウィスパー</a></details>
+<a href="./elaine.html#pair-stack-evelyn-4-elaine-1">エレインの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-ophelia-2" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>オフィーリア<small>攻撃力を3ターン下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>オフィーリア S2</b>　攻撃力を3ターン下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./ophelia.html#skill-2">オフィーリア S2　クリスタルタイド</a></details>
+<a href="./ophelia.html#pair-stack-evelyn-4-ophelia-2">オフィーリアの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-carmilla-1" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>カーミラ<small>ランダムな敵5人に出血を2ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>カーミラ S1</b>　ランダムな敵5人に出血を2ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./carmilla.html#skill-1">カーミラ S1　スウィートバイト</a></details>
+<a href="./carmilla.html#pair-stack-evelyn-4-carmilla-1">カーミラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-karol-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>カロル<small>20%の確率で沈黙を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>カロル S1</b>　20%の確率で沈黙を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./karol.html#skill-1">カロル S1　忘却の翅</a></details>
+<a href="./karol.html#pair-stack-evelyn-4-karol-1">カロルの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-guinevere-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>グィネヴィア<small>攻撃前に70%の確率で被ダメージ増加を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>グィネヴィア S1</b>　攻撃前に70%の確率で被ダメージ増加を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./guinevere.html#skill-1">グィネヴィア S1　ハートフェルト</a></details>
+<a href="./guinevere.html#pair-stack-evelyn-4-guinevere-1">グィネヴィアの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-claudia-2" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>クラウディア<small>自身のHPが50%未満で攻撃力トップの敵に回避率減少と気絶を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>クラウディア S2</b>　自身のHPが50%未満で攻撃力トップの敵に回避率減少と気絶を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./claudia.html#skill-2">クラウディア S2　秘剣・双龍斬!!</a></details>
+<a href="./claudia.html#pair-stack-evelyn-4-claudia-2">クラウディアの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-kobell-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>コベル<small>70%の確率で脱力を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>コベル S1</b>　70%の確率で脱力を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./kobell.html#skill-1">コベル S1　朧氷面鏡</a></details>
+<a href="./kobell.html#pair-stack-evelyn-4-kobell-1">コベルの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-sabrina-2" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>サブリナ<small>30%の確率でスピード減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>サブリナ S2</b>　30%の確率でスピード減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./sabrina.html#skill-2">サブリナ S2　群青の乱舞</a></details>
+<a href="./sabrina.html#pair-stack-evelyn-4-sabrina-2">サブリナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-chiffon-2" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>シフォン<small>敵に当たった場合に睡眠とクリティカル耐性率減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>シフォン S2</b>　敵に当たった場合に睡眠とクリティカル耐性率減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./chiffon.html#skill-2">シフォン S2　精霊の加護</a></details>
+<a href="./chiffon.html#pair-stack-evelyn-4-chiffon-2">シフォンの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-tama-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>タマ<small>攻撃前に防御力と物理防御力を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>タマ S2</b>　攻撃前に防御力と物理防御力を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./tama.html#skill-2">タマ S2　狐火乱舞</a></details>
+<a href="./tama.html#pair-stack-evelyn-4-tama-2">タマの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-dian-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>ディアン<small>出血を3ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ディアン S1</b>　出血を3ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./dian.html#skill-1">ディアン S1　貫通弾</a></details>
+<a href="./dian.html#pair-stack-evelyn-4-dian-1">ディアンの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-tricksy-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>トリクシー<small>70%の確率でスピード減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>トリクシー S1</b>　70%の確率でスピード減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./tricksy.html#skill-1">トリクシー S1　レイジーロック</a></details>
+<a href="./tricksy.html#pair-stack-evelyn-4-tricksy-1">トリクシーの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-nina-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ニーナ<small>バフがない相手の弱体効果命中率を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ニーナ S1</b>　バフがない相手の弱体効果命中率を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./nina.html#skill-1">ニーナ S1　迷子哀哭</a></details>
+<a href="./nina.html#pair-stack-evelyn-4-nina-1">ニーナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-hathor-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>ハトホル<small>50%の確率で攻撃力減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ハトホル S1</b>　50%の確率で攻撃力減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./hathor.html#skill-1">ハトホル S1　胡蝶の舞</a></details>
+<a href="./hathor.html#pair-stack-evelyn-4-hathor-1">ハトホルの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-paladea-1" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>パラデア<small>攻撃前に70%の確率でクリティカル耐性率を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>パラデア S1</b>　攻撃前に70%の確率でクリティカル耐性率を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./paladea.html#skill-1">パラデア S1　黒き正義の炎</a></details>
+<a href="./paladea.html#pair-stack-evelyn-4-paladea-1">パラデアの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-flack-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>フラック<small>攻撃前に敵3人の回避率と被回復量を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>フラック S1</b>　攻撃前に敵3人の回避率と被回復量を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./flack.html#skill-1">フラック S1　トリック＆シュート</a></details>
+<a href="./flack.html#pair-stack-evelyn-4-flack-1">フラックの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-primavera-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>プリマヴェーラ<small>クリティカル時にバフ無効と防御力減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>プリマヴェーラ S2</b>　クリティカル時にバフ無効と防御力減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./primavera.html#skill-2">プリマヴェーラ S2　レ・ロズ・ブル</a></details>
+<a href="./primavera.html#pair-stack-evelyn-4-primavera-2">プリマヴェーラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-belle-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>ベル<small>HP割合が50%を超える敵に出血を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ベル S1</b>　HP割合が50%を超える敵に出血を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./belle.html#skill-1">ベル S1　バーストエンド</a></details>
+<a href="./belle.html#pair-stack-evelyn-4-belle-1">ベルの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-merlyn-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>メルラン<small>攻撃前に魔法防御力減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>メルラン S1</b>　攻撃前に魔法防御力減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./merlyn.html#skill-1">メルラン S1　ディソシエーション</a></details>
+<a href="./merlyn.html#pair-stack-evelyn-4-merlyn-1">メルランの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-morgana-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>モルガナ<small>攻撃ごとに50%の確率で被回復量減少を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>モルガナ S1</b>　攻撃ごとに50%の確率で被回復量減少を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./morgana.html#skill-1">モルガナ S1　プラハーン</a></details>
+<a href="./morgana.html#pair-stack-evelyn-4-morgana-1">モルガナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-moineau-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>モワノー<small>攻撃前に物理防御力を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>モワノー S1</b>　攻撃前に物理防御力を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./moineau.html#skill-1">モワノー S1　宵闇の羽刃</a></details>
+<a href="./moineau.html#pair-stack-evelyn-4-moineau-1">モワノーの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-yurdiz-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ユルディズ<small>70%の確率でバフ無効を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ユルディズ S1</b>　70%の確率でバフ無効を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./yurdiz.html#skill-1">ユルディズ S1　不屈の牙</a></details>
+<a href="./yurdiz.html#pair-stack-evelyn-4-yurdiz-1">ユルディズの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-lamis-1" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>ラミス<small>攻撃前に魔法防御力、攻撃後に弱体効果命中率を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ラミス S1</b>　攻撃前に魔法防御力、攻撃後に弱体効果命中率を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./lamis.html#skill-1">ラミス S1　シャルヌール</a></details>
+<a href="./lamis.html#pair-stack-evelyn-4-lamis-1">ラミスの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-liebe-1" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>リーベ<small>攻撃前に防御力と物理防御力を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>リーベ S1</b>　攻撃前に防御力と物理防御力を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./liebe.html#skill-1">リーベ S1　シーリングスタンプ</a></details>
+<a href="./liebe.html#pair-stack-evelyn-4-liebe-1">リーベの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-rishess-2" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>リシェス<small>55%の確率で沈黙を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>リシェス S2</b>　55%の確率で沈黙を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./rishess.html#skill-2">リシェス S2　突撃！とけねこ隊長</a></details>
+<a href="./rishess.html#pair-stack-evelyn-4-rishess-2">リシェスの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-lilicotte-2" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>リリコット<small>70%の確率で沈黙を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>リリコット S2</b>　70%の確率で沈黙を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./lilicotte.html#skill-2">リリコット S2　願い託す花傘</a></details>
+<a href="./lilicotte.html#pair-stack-evelyn-4-lilicotte-2">リリコットの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-luke-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ルーク<small>腕力トップの敵の攻撃力を1ターン下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ルーク S1</b>　腕力トップの敵の攻撃力を1ターン下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./luke.html#skill-1">ルーク S1　光導の一閃</a></details>
+<a href="./luke.html#pair-stack-evelyn-4-luke-1">ルークの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-lunalynn-2" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>ルナリンド<small>自身より魔力が低い対象に毒を3ターン付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>ルナリンド S2</b>　自身より魔力が低い対象に毒を3ターン付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./lunalynn.html#skill-2">ルナリンド S2　ディスペアード</a></details>
+<a href="./lunalynn.html#pair-stack-evelyn-4-lunalynn-2">ルナリンドの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-rea-1" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>レア<small>攻撃力トップの敵の回避率を下げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>レア S1</b>　攻撃力トップの敵の回避率を下げる。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./rea.html#skill-1">レア S1　黙れ黙れ黙れぇっ！</a></details>
+<a href="./rea.html#pair-stack-evelyn-4-rea-1">レアの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-regina-1" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>レジーナ<small>攻撃前に対象の被ダメージを4ターン増加</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>レジーナ S1</b>　攻撃前に対象の被ダメージを4ターン増加。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-4">エヴリン S4　反照の理</a><a href="./regina.html#skill-1">レジーナ S1　アヴィドの旋風</a></details>
+<a href="./regina.html#pair-stack-evelyn-4-regina-1">レジーナの相性へ →</a></div></details></details>
 <details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>シールド</b><small>2人</small></summary>
 <details class="person" id="pair-merlyn-2-evelyn-3" style="--attr:#785600;--bg:#fff0b9">
 <summary><b>黄</b><span>メルラン<small>同じスキルの4回目以降は魔法防御力が最低の敵のシールドを無視</small></span></summary>
@@ -87,7 +650,58 @@
 <p><b>エヴリン S3</b>　1ターン目に自身と他の攻撃力トップへ解除不可のシールドを付与。</p>
 <p class="sp-limit"><b>条件・注意</b>　付与先にシールドが残っている間のみ有効。解除不可の効果は解除できない。無視した場合も後続の攻撃には残る。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./luke.html#skill-2">ルーク S2　ナイトプライド</a><a href="#skill-3">エヴリン S3　孤独な星二つ</a></details>
-<a href="./luke.html#pair-luke-2-evelyn-3">ルークの相性へ →</a></div></details></details></div>
+<a href="./luke.html#pair-luke-2-evelyn-3">ルークの相性へ →</a></div></details></details>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>弱体を受けてスタック獲得</b><small>3人</small></summary>
+<details class="person" id="pair-stack-cordie_ringmaster-3-evelyn-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[サーカスの団長]コルディ<small>自身が弱体を受けると笑顔喝采＋1、行動阻害なら＋5</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>[サーカスの団長]コルディ S3</b>　自身が弱体を受けると笑顔喝采＋1、行動阻害なら＋5。</p>
+<p><b>エヴリン S2</b>　敵5人と自身以外の味方に反照を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./cordie_ringmaster.html#skill-3">[サーカスの団長]コルディ S3　みんなの笑顔のために</a><a href="#skill-2">エヴリン S2　色褪せない悔恨</a></details>
+<a href="./cordie_ringmaster.html#pair-stack-cordie_ringmaster-3-evelyn-2">[サーカスの団長]コルディの相性へ →</a></div></details>
+<details class="person" id="pair-stack-primavera_summer-3-evelyn-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[湖畔の歌姫]プリマヴェーラ<small>自身が弱体を受けると至高の旋律＋1、行動阻害なら＋5</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>[湖畔の歌姫]プリマヴェーラ S3</b>　自身が弱体を受けると至高の旋律＋1、行動阻害なら＋5。</p>
+<p><b>エヴリン S2</b>　敵5人と自身以外の味方に反照を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./primavera_summer.html#skill-3">[湖畔の歌姫]プリマヴェーラ S3　奇跡の歌姫</a><a href="#skill-2">エヴリン S2　色褪せない悔恨</a></details>
+<a href="./primavera_summer.html#pair-stack-primavera_summer-3-evelyn-2">[湖畔の歌姫]プリマヴェーラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-fia_trace-4-evelyn-2" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[在りし日の面影]フィアー<small>自身か味方が弱体を受けると敵5人に怠惰を2スタック付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>[在りし日の面影]フィアー S4</b>　自身か味方が弱体を受けると敵5人に怠惰を2スタック付与。</p>
+<p><b>エヴリン S2</b>　敵5人と自身以外の味方に反照を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./fia_trace.html#skill-4">[在りし日の面影]フィアー S4　カウンターウィザー</a><a href="#skill-2">エヴリン S2　色褪せない悔恨</a></details>
+<a href="./fia_trace.html#pair-stack-fia_trace-4-evelyn-2">[在りし日の面影]フィアーの相性へ →</a></div></details></details>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>記憶のスタック</b><small>1人</small></summary>
+<details class="person" id="pair-stack-rosalie_caritas-3-evelyn-2" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>[カリタスの使徒]ロザリー<small>記憶が15スタックに達するとS2が変化</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで味方側が弱体を受ける → 記憶を蓄積</strong>
+<p><b>[カリタスの使徒]ロザリー S3</b>　記憶が15スタックに達するとS2が変化。</p>
+<p><b>エヴリン S2</b>　敵5人と自身以外の味方に反照を付与。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体そのものは防げない。無効時は発動せず、複数人への同時付与で増える数は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./rosalie_caritas.html#skill-3">[カリタスの使徒]ロザリー S3　愛の使徒</a><a href="#skill-2">エヴリン S2　色褪せない悔恨</a></details>
+<a href="./rosalie_caritas.html#pair-stack-rosalie_caritas-3-evelyn-2">[カリタスの使徒]ロザリーの相性へ →</a></div></details></details>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>弱体スタックの予防</b><small>2人</small></summary>
+<details class="person" id="pair-stack-cerberus-3-evelyn-2" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>ケルベロス<small>2ターン目開始時に自身に弱体がなければ3ターンの弱体効果無効を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">弱体効果無効 → 新規付与を防ぐ</strong>
+<p><b>ケルベロス S3</b>　2ターン目開始時に自身に弱体がなければ3ターンの弱体効果無効を付与。</p>
+<p><b>エヴリン S2</b>　敵味方に反照を付与して攻撃する。</p>
+<p class="sp-limit"><b>条件・注意</b>　本人だけが対象。既にあるスタックは減らせない。付与後の増減と新規付与は別判定で、他の味方は守れない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./cerberus.html#skill-3">ケルベロス S3　魔法の言葉</a><a href="#skill-2">エヴリン S2　色褪せない悔恨</a></details>
+<a href="./cerberus.html#pair-stack-cerberus-3-evelyn-2">ケルベロスの相性へ →</a></div></details>
+<details class="person" id="pair-stack-cordie-4-evelyn-2" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>コルディ<small>ターン開始時に自身へ3ターンの弱体効果無効を付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">弱体効果無効 → 新規付与を防ぐ</strong>
+<p><b>コルディ S4</b>　ターン開始時に自身へ3ターンの弱体効果無効を付与。</p>
+<p><b>エヴリン S2</b>　敵味方に反照を付与して攻撃する。</p>
+<p class="sp-limit"><b>条件・注意</b>　本人だけが対象。既にあるスタックは減らせない。付与後の増減と新規付与は別判定で、他の味方は守れない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./cordie.html#skill-4">コルディ S4　硝煙に巻く</a><a href="#skill-2">エヴリン S2　色褪せない悔恨</a></details>
+<a href="./cordie.html#pair-stack-cordie-4-evelyn-2">コルディの相性へ →</a></div></details></details></div>
 <a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
 <p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
