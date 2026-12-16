@@ -155,7 +155,11 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
     });
     assert.equal(result.status, 0, '旧ロジックの現行データビルド失敗\n' + result.stdout + result.stderr);
     build(at);
-    const strip = html => html.replace(/\r\n/g, '\n')
+    // 相性ブロックの外にある開催情報は旧版と全文比較する。
+    const strip = html => html
+      .replace(/<!-- pairs:assets -->.*?<!-- \/pairs:assets -->\n/g, '')
+      .replace(/<!-- pairs:start -->[\s\S]*?<!-- pairs:end -->\n/g, '')
+      .replace(/\r\n/g, '\n')
       // 2026-11-07承認：星の導きの種別明記は開催時刻判定と無関係。新テストで表示を別検査する。
       .replace(/(\d+回目)（星の導き）/g, '$1')
       // 所属アルカナ欄とジャンプは旧ビルドが生成しないため、開催判定の比較から外す。

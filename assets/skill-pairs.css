@@ -1,0 +1,52 @@
+.sp{color:#193555;font-size:15px;line-height:1.65;margin:0 0 26px}
+.sp h2,.sp h3,.sp p{margin:0}
+.sp h2{font-size:19px}.sp h3{font-size:16px;line-height:1.55;margin:7px 0}
+.sp p{font-size:14px;color:#394e65;margin:8px 0}
+.sp a,.sp summary{color:#195580;font-weight:700;text-decoration:none;cursor:pointer;font-size:14px;padding:6px 0}
+.sp a:hover{text-decoration:underline}
+.sp .sp-row,.sp-tabs:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.sp-tabs{margin:12px 0}
+.sp-tabs button{flex:auto;border:1px solid #d4dce4;border-radius:9px;background:white;font-family:inherit;font-size:13px;font-weight:bold;color:#213a54;min-height:42px;padding:5px;cursor:pointer}
+.sp-tabs button[aria-pressed=true]{background:#143758;color:white}
+.sp-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));align-items:start;gap:12px}
+.sp-card,.sp-qa{border-radius:13px;background:white;border:1px solid #dce4eb;padding:12px 15px;box-shadow:0 4px 12px #12355408;scroll-margin-top:14px}
+.sp-card{--tone:#076b55;--wash:#e6f6ef;border-top:3px solid var(--tone)}
+.sp-g1{--tone:#215a95;--wash:#eaf3ff}.sp-g2{--tone:#a14235;--wash:#fff0ea}
+.sp-card:target{outline:2px solid #bb8b39}
+.sp-card span,.sp-order{font-weight:bold;font-size:13px;color:var(--tone)}
+.sp-card span{background:var(--wash);padding:3px 8px;border-radius:6px}
+.sp-card .sp-row a{font-size:16px}
+.sp .sp-limit,.sp .sp-answer{padding:9px;border-radius:8px;background:#f3f6f9;font-size:13px}
+.sp .sp-foot{font-size:12px;color:#59697a}
+.sp details a,.sp label{display:block}.sp label{font-size:13px;margin-top:5px}
+.sp select{font:inherit;padding:8px;width:100%;background:white;border:1px solid #bdcad5;border-radius:6px}
+.sp-qa{margin:14px 0}.sp-qa details{border-top:1px solid #edf0f5;padding:4px 0}
+
+@media(max-width:550px){body:has(.sp) .page-header{padding:14px 16px}body:has(.sp) .eyebrow{display:none}body:has(.sp) h1{font-size:27px}.sp .sp-row>a{font-size:13px}.sp-card .sp-row>a{font-size:16px}}
+
+.sp .sp-grid{display:block}.sortHint{font-size:12px;color:#52667d;margin:9px 0}
+.sp .family{background:white;border:1px solid #dce3eb;border-radius:12px;margin:8px 0;overflow:hidden}
+.sp .family>summary,.sp .person>summary{list-style:none;display:flex;align-items:center;gap:9px;padding:13px 12px;color:#193450;cursor:pointer}
+.sp .family>summary::-webkit-details-marker,.sp .person>summary::-webkit-details-marker{display:none}
+.family>summary i{font:700 11px/1.65 sans-serif;font-style:normal;background:var(--wash);color:var(--tone);padding:3px 6px;border-radius:6px;white-space:nowrap}
+.family>summary small{font-size:12px;white-space:nowrap;color:#52667d;margin-left:auto}
+.family>summary:after,.person>summary:after{content:'';width:7px;height:7px;border-right:2px solid #668099;border-bottom:2px solid #668099;transform:rotate(-45deg);flex:none;margin-right:4px}
+.family[open]>summary:after,.person[open]>summary:after{transform:rotate(45deg)}
+.sp .person{border-top:1px solid #e4eaf0;scroll-margin-top:12px}
+.sp .person>summary{padding:10px 14px;background:linear-gradient(100deg,var(--bg),white 75%);border-left:4px solid var(--attr)}
+.sp .person>summary b{border-radius:8px;padding:4px 8px;background:var(--attr);color:white}
+.sp .person>summary span{color:var(--attr);font-size:15px;margin-right:auto}
+.sp .person>summary small{display:block;color:#41546b;font-size:13px;font-weight:500}
+.sp .person .sp-card{border:none;box-shadow:none;padding:12px 16px}
+.sp .person .sp-card h3{margin-top:0}
+.sp .family>summary b{font-size:14px}
+.sp .person[open]>summary{background:var(--bg)}
+@media(min-width:650px){.sp .person>summary span{display:flex;gap:24px;align-items:center}.sp .family>summary b{font-size:16px}}
+@media(max-width:355px){.sp .family>summary{padding:12px 6px;gap:5px}.sp .family>summary b{font-size:13px}}
+.family.sp-g0{--tone:#076b55;--wash:#e6f6ef}
+
+.sp .person:target{outline:2px solid #b58b39;outline-offset:-2px}
+.sp .family[hidden]{display:none}
+.sp .person .sp-card>a{display:block;padding:10px 0}
+.sp .family>summary i{font-style:normal}
+.sp a.sp-support{display:block;margin-top:12px;padding:11px 12px;border:1px solid #cbdbe6;border-radius:10px;background:#f1f6fa;font-size:13px}
