@@ -60,7 +60,8 @@
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
 <p>S1　味方全体のクリティカル率を2ターン20%上げる。</p>
-<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 19</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 19</button></div>
+
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 23</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 23</button></div>
 <div class="sortHint">各効果の中で　<b>冥（同属性）</b> → 天 → その他</div>
 <div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>クリティカル率増加</b><small>11人</small></summary>
 <details class="person" id="pair-kaguya-1-lunalynn-1" style="--attr:#6a3c92;--bg:#f2e7fc">
@@ -216,6 +217,49 @@
 <p class="sp-limit"><b>条件・注意</b>　対象が弱体中か判定する前に付与する。単体の条件なら同じ敵を狙う。無効・解除・持続切れに注意。複数の効果が1個の弱体として扱われることもある。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./moddey.html#skill-1">モーザ S1　レストインピース</a><a href="#skill-2">カグヤ S2　胡蝶之夢</a></details>
 <a href="./moddey.html#pair-moddey-1-kaguya-2">モーザの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>聖なる導きのスタック</b><small>1人</small></summary>
+<details class="person" id="pair-stack-lamis-4-kaguya-0" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>ラミス<small>自身と他の攻撃力トップに毎ターン聖なる導きを付与。最大12</small></span></summary>
+<div class="sp-card"><strong class="sp-order">ターン開始 → 対象ごとにタイプを判定</strong>
+<p><b>ラミス S4</b>　自身と他の攻撃力トップに毎ターン聖なる導きを付与。最大12。</p>
+<p><b>カグヤ 属性・タイプ</b>　ソーサラーなので選ばれると1回に2スタック。攻撃力と命中率が各10ポイント上昇。</p>
+<p class="sp-limit"><b>条件・注意</b>　ラミス以外の攻撃力トップに配置。ソーサラーでも対象外なら受け取れない。毎回選ばれれば6回で上限。S3のシールドとは対象条件が異なる。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./lamis.html#skill-4">ラミス S4　信徒の心得</a><a href="#characterMeta">カグヤ　属性・タイプ</a></details>
+<a href="./lamis.html#pair-stack-lamis-4-kaguya-0">ラミスの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>防御スタック</b><small>1人</small></summary>
+<details class="person" id="pair-stack-kaguya-1-elfriede-3" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>エルフリンデ<small>アクティブでバフを受けると防御系の強化が＋4スタック。開幕4、最大10</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで全員を強化 → 防御の蓄積</strong>
+<p><b>カグヤ S1</b>　全員のクリティカル率とクリダメ強化を上げる。</p>
+<p><b>エルフリンデ S3</b>　アクティブでバフを受けると防御系の強化が＋4スタック。開幕4、最大10。</p>
+<p class="sp-limit"><b>条件・注意</b>　本人が実際にバフを受けること。複数の強化を同時に受けても、効果数だけ加算されるとは限らない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">カグヤ S1　鏡花水月</a><a href="./elfriede.html#skill-3">エルフリンデ S3　教皇の祝福</a></details>
+<a href="./elfriede.html#pair-stack-kaguya-1-elfriede-3">エルフリンデの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>クリティカルとスタック</b><small>3人</small></summary>
+<details class="person" id="pair-stack-kaguya-1-paladea-3" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>パラデア<small>味方側のクリティカルで最大20スタックまで蓄積</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>カグヤ S1</b>　味方全体のクリティカル率を2ターン20%上げる。</p>
+<p><b>パラデア S3</b>　味方側のクリティカルで最大20スタックまで蓄積。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">カグヤ S1　鏡花水月</a><a href="./paladea.html#skill-3">パラデア S3　正義の魔女</a></details>
+<a href="./paladea.html#pair-stack-kaguya-1-paladea-3">パラデアの相性へ →</a></div></details>
+<details class="person" id="pair-stack-kaguya-1-regina-3" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>レジーナ<small>3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>カグヤ S1</b>　味方全体のクリティカル率を2ターン20%上げる。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">カグヤ S1　鏡花水月</a><a href="./regina.html#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./regina.html#pair-stack-kaguya-1-regina-3">レジーナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-kaguya-1-belle-3" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>ベル<small>通常攻撃でクリティカルが出ると攻撃力増加を1スタック獲得</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>カグヤ S1</b>　味方全体のクリティカル率を2ターン20%上げる。</p>
+<p><b>ベル S3</b>　通常攻撃でクリティカルが出ると攻撃力増加を1スタック獲得。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">カグヤ S1　鏡花水月</a><a href="./belle.html#skill-3">ベル S3　気炎万丈</a></details>
+<a href="./belle.html#pair-stack-kaguya-1-belle-3">ベルの相性へ →</a></div></details></details>
 
 </div>
 <a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>

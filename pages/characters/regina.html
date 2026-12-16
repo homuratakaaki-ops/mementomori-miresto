@@ -59,7 +59,8 @@
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
 <p>S1　攻撃前に対象の被ダメージを4ターン増加。</p>
-<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 12</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 12</button></div>
+<p class="sp-stack"><strong>スタック</strong>　S3 面影は開幕10から消費。3ターン目開始までに味方側がクリティカルを計5回出すと、4つ消費して攻撃力トップの味方のCTを2短縮。 <a href="../status/stack.html">仕組みを見る</a></p>
+<div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 32</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 23</button><button type="button" aria-pressed="false" data-filter="2">苦手 10</button></div>
 <div class="sortHint">各効果の中で　<b>冥（同属性）</b> → 天 → その他</div>
 <div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>弱体効果の付帯</b><small>12人</small></summary>
 <details class="person" id="pair-regina-1-illya_gods_curse-2" style="--attr:#6a3c92;--bg:#f2e7fc">
@@ -158,8 +159,197 @@
 <p class="sp-limit"><b>条件・注意</b>　対象が弱体中か判定する前に付与する。単体の条件なら同じ敵を狙う。無効・解除・持続切れに注意。複数の効果が1個の弱体として扱われることもある。</p>
 <details><summary>根拠のスキルを見る</summary><a href="#skill-1">レジーナ S1　アヴィドの旋風</a><a href="./lucile.html#skill-1">ルシール S1　レス・ノワエ</a></details>
 <a href="./lucile.html#pair-regina-1-lucile-1">ルシールの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>残り香のスタック</b><small>1人</small></summary>
+<details class="person" id="pair-stack-regina-1-lily-4" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>リリー<small>自身と他の攻撃力上位2人に残り香を付与。1スタックで攻撃力＋2%、最大20</small></span></summary>
+<div class="sp-card"><strong class="sp-order">アクティブで弱体付与 → 弱体中の敵を数える</strong>
+<p><b>レジーナ S1</b>　攻撃前に対象の被ダメージを4ターン増加。</p>
+<p><b>リリー S4</b>　自身と他の攻撃力上位2人に残り香を付与。1スタックで攻撃力＋2%、最大20。</p>
+<p class="sp-limit"><b>条件・注意</b>　1回の判定で弱体中の敵が3人なら＋3。弱体の個数や攻撃回数では数えない。無効や解除で人数が減る。S2の前に20を狙う。</p>
+<details><summary>根拠のスキルを見る</summary><a href="#skill-1">レジーナ S1　アヴィドの旋風</a><a href="./lily.html#skill-4">リリー S4　後悔の残り香</a></details>
+<a href="./lily.html#pair-stack-regina-1-lily-4">リリーの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>クリティカルとスタック</b><small>7人</small></summary>
+<details class="person" id="pair-stack-armstrong-3-regina-3" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>アームストロング<small>ターン開始時、自身以外で最速の味方のクリティカル率を2ターン40%上げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>アームストロング S3</b>　ターン開始時、自身以外で最速の味方のクリティカル率を2ターン40%上げる。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./armstrong.html#skill-3">アームストロング S3　パラ・ベラム</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./armstrong.html#pair-stack-armstrong-3-regina-3">アームストロングの相性へ →</a></div></details>
+<details class="person" id="pair-stack-kaguya-1-regina-3" style="--attr:#6a3c92;--bg:#f2e7fc">
+<summary><b>冥</b><span>カグヤ<small>味方全体のクリティカル率を2ターン20%上げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>カグヤ S1</b>　味方全体のクリティカル率を2ターン20%上げる。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./kaguya.html#skill-1">カグヤ S1　鏡花水月</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./kaguya.html#pair-stack-kaguya-1-regina-3">カグヤの相性へ →</a></div></details>
+<details class="person" id="pair-stack-amour_holy_night-1-regina-3" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>[聖夜の贈り物]アモール<small>攻撃後、自身以外で最速の味方のクリティカル率を30〜55%上げる。専用Lv1で上位3人へ拡大</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>[聖夜の贈り物]アモール S1</b>　攻撃後、自身以外で最速の味方のクリティカル率を30〜55%上げる。専用Lv1で上位3人へ拡大。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./amour_holy_night.html#skill-1">[聖夜の贈り物]アモール S1　聖なる夜の贈り物</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./amour_holy_night.html#pair-stack-amour_holy_night-1-regina-3">[聖夜の贈り物]アモールの相性へ →</a></div></details>
+<details class="person" id="pair-stack-shiloh-1-regina-3" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>シロ<small>攻撃前に攻撃力上位2人のクリティカル率を4ターン15%上げる。オート・ボス戦か9ターン目以降は30%</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>シロ S1</b>　攻撃前に攻撃力上位2人のクリティカル率を4ターン15%上げる。オート・ボス戦か9ターン目以降は30%。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./shiloh.html#skill-1">シロ S1　お手伝いするねっ!</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./shiloh.html#pair-stack-shiloh-1-regina-3">シロの相性へ →</a></div></details>
+<details class="person" id="pair-stack-tilly-1-regina-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ティリー<small>攻撃力トップのクリティカル率を4ターン10%上げる。7ターン目以降の発動で40%</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>ティリー S1</b>　攻撃力トップのクリティカル率を4ターン10%上げる。7ターン目以降の発動で40%。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./tilly.html#skill-1">ティリー S1　蒼金の祝福</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./tilly.html#pair-stack-tilly-1-regina-3">ティリーの相性へ →</a></div></details>
+<details class="person" id="pair-stack-merlin-3-regina-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>マーリン<small>ターン開始時、生存3人以上なら両隣のクリティカル率を40%上げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>マーリン S3</b>　ターン開始時、生存3人以上なら両隣のクリティカル率を40%上げる。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./merlin.html#skill-3">マーリン S3　お弟子さん募集中！</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./merlin.html#pair-stack-merlin-3-regina-3">マーリンの相性へ →</a></div></details>
+<details class="person" id="pair-stack-matilda-3-regina-3" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>マチルダ<small>ターン開始時、自身以外の攻撃力トップのクリティカル率を4ターン10%上げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">強化中にクリティカルを狙う</strong>
+<p><b>マチルダ S3</b>　ターン開始時、自身以外の攻撃力トップのクリティカル率を4ターン10%上げる。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　対象選択と持続時間に注意。付与だけでは条件を満たさない。ベルは通常攻撃時まで強化が残る必要がある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./matilda.html#skill-3">マチルダ S3　マチルダ厳選バナナ</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./matilda.html#pair-stack-matilda-3-regina-3">マチルダの相性へ →</a></div></details></details>
+<details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>クリティカル回数と面影</b><small>5人</small></summary>
+<details class="person" id="pair-stack-cordie-2-regina-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>コルディ<small>弱体効果中の敵に必ずクリティカル</small></span></summary>
+<div class="sp-card"><strong class="sp-order">2ターン目までにクリティカルを稼ぐ</strong>
+<p><b>コルディ S2</b>　弱体効果中の敵に必ずクリティカル。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　確定条件や攻撃回数に左右される。面影を増やす効果ではなく、消費してCTを短縮する条件を助ける。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./cordie.html#skill-2">コルディ S2　ファニングショット</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./cordie.html#pair-stack-cordie-2-regina-3">コルディの相性へ →</a></div></details>
+<details class="person" id="pair-stack-sabrina-1-regina-3" style="--attr:#a32645;--bg:#ffe8ed">
+<summary><b>紅</b><span>サブリナ<small>連撃で一度クリティカルが出ると残りも確定</small></span></summary>
+<div class="sp-card"><strong class="sp-order">2ターン目までにクリティカルを稼ぐ</strong>
+<p><b>サブリナ S1</b>　連撃で一度クリティカルが出ると残りも確定。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　確定条件や攻撃回数に左右される。面影を増やす効果ではなく、消費してCTを短縮する条件を助ける。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./sabrina.html#skill-1">サブリナ S1　蒼穹の輪舞</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./sabrina.html#pair-stack-sabrina-1-regina-3">サブリナの相性へ →</a></div></details>
+<details class="person" id="pair-stack-sonya-1-regina-3" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>ソーニャ<small>現在HPトップの敵のHPが60%以上なら必ずクリティカル</small></span></summary>
+<div class="sp-card"><strong class="sp-order">2ターン目までにクリティカルを稼ぐ</strong>
+<p><b>ソーニャ S1</b>　現在HPトップの敵のHPが60%以上なら必ずクリティカル。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　確定条件や攻撃回数に左右される。面影を増やす効果ではなく、消費してCTを短縮する条件を助ける。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./sonya.html#skill-1">ソーニャ S1　アックスボンバー</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./sonya.html#pair-stack-sonya-1-regina-3">ソーニャの相性へ →</a></div></details>
+<details class="person" id="pair-stack-florence-1-regina-3" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>フローレンス<small>クリティカルで攻撃回数が増える</small></span></summary>
+<div class="sp-card"><strong class="sp-order">2ターン目までにクリティカルを稼ぐ</strong>
+<p><b>フローレンス S1</b>　クリティカルで攻撃回数が増える。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　確定条件や攻撃回数に左右される。面影を増やす効果ではなく、消費してCTを短縮する条件を助ける。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./florence.html#skill-1">フローレンス S1　紅天光槍</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./florence.html#pair-stack-florence-1-regina-3">フローレンスの相性へ →</a></div></details>
+<details class="person" id="pair-stack-luke-1-regina-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ルーク<small>自身より腕力が低い敵に必ずクリティカル</small></span></summary>
+<div class="sp-card"><strong class="sp-order">2ターン目までにクリティカルを稼ぐ</strong>
+<p><b>ルーク S1</b>　自身より腕力が低い敵に必ずクリティカル。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　確定条件や攻撃回数に左右される。面影を増やす効果ではなく、消費してCTを短縮する条件を助ける。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./luke.html#skill-1">ルーク S1　光導の一閃</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./luke.html#pair-stack-luke-1-regina-3">ルークの相性へ →</a></div></details></details>
 
-</div>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>クリティカルによる蓄積・消費の対策</b><small>5人</small></summary>
+<details class="person" id="pair-stack-aine-3-regina-3" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>アイネ<small>ターン開始時に全員へ付与するシールド中はクリティカル耐性率＋60%</small></span></summary>
+<div class="sp-card"><strong class="sp-order">耐性を上げてクリティカルの機会を減らす</strong>
+<p><b>アイネ S3</b>　ターン開始時に全員へ付与するシールド中はクリティカル耐性率＋60%。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　耐性が有効な対象への攻撃に限る。確定クリティカルは防げず、既に蓄積した分も消えない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./aine.html#skill-3">アイネ S3　夢の旋律</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./aine.html#pair-stack-aine-3-regina-3">アイネの相性へ →</a></div></details>
+<details class="person" id="pair-stack-rustica_winter-1-regina-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>[冬暁の渡り鳥]ルスティカ<small>攻撃後に自身のクリティカル耐性を上げる。専用Lv2で全員が対象</small></span></summary>
+<div class="sp-card"><strong class="sp-order">耐性を上げてクリティカルの機会を減らす</strong>
+<p><b>[冬暁の渡り鳥]ルスティカ S1</b>　攻撃後に自身のクリティカル耐性を上げる。専用Lv2で全員が対象。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　耐性が有効な対象への攻撃に限る。確定クリティカルは防げず、既に蓄積した分も消えない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./rustica_winter.html#skill-1">[冬暁の渡り鳥]ルスティカ S1　灰雪を纏う乙鳥</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./rustica_winter.html#pair-stack-rustica_winter-1-regina-3">[冬暁の渡り鳥]ルスティカの相性へ →</a></div></details>
+<details class="person" id="pair-stack-fenrir_treasure-4-regina-3" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>[二人だけの宝物]フェンリル<small>開幕1ターン、味方全体のクリティカル耐性を上げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">耐性を上げてクリティカルの機会を減らす</strong>
+<p><b>[二人だけの宝物]フェンリル S4</b>　開幕1ターン、味方全体のクリティカル耐性を上げる。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　耐性が有効な対象への攻撃に限る。確定クリティカルは防げず、既に蓄積した分も消えない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./fenrir_treasure.html#skill-4">[二人だけの宝物]フェンリル S4　愛情たっぷり</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./fenrir_treasure.html#pair-stack-fenrir_treasure-4-regina-3">[二人だけの宝物]フェンリルの相性へ →</a></div></details>
+<details class="person" id="pair-stack-potpourri-3-regina-3" style="--attr:#785600;--bg:#fff0b9">
+<summary><b>黄</b><span>ポプリ<small>ターン開始時に自身のクリティカル耐性を4ターン上げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">耐性を上げてクリティカルの機会を減らす</strong>
+<p><b>ポプリ S3</b>　ターン開始時に自身のクリティカル耐性を4ターン上げる。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　耐性が有効な対象への攻撃に限る。確定クリティカルは防げず、既に蓄積した分も消えない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./potpourri.html#skill-3">ポプリ S3　先生の教え</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./potpourri.html#pair-stack-potpourri-3-regina-3">ポプリの相性へ →</a></div></details>
+<details class="person" id="pair-stack-luke-4-regina-3" style="--attr:#086643;--bg:#dcf5e9">
+<summary><b>翠</b><span>ルーク<small>開幕に自身と隣の味方1人のクリティカル耐性を上げる</small></span></summary>
+<div class="sp-card"><strong class="sp-order">耐性を上げてクリティカルの機会を減らす</strong>
+<p><b>ルーク S4</b>　開幕に自身と隣の味方1人のクリティカル耐性を上げる。</p>
+<p><b>レジーナ S3</b>　3ターン目開始までに味方側のクリティカルが計5回以上で面影を4消費しCT短縮。</p>
+<p class="sp-limit"><b>条件・注意</b>　耐性が有効な対象への攻撃に限る。確定クリティカルは防げず、既に蓄積した分も消えない。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./luke.html#skill-4">ルーク S4　誇り高き騎士</a><a href="#skill-3">レジーナ S3　愛おしい面影</a></details>
+<a href="./luke.html#pair-stack-luke-4-regina-3">ルークの相性へ →</a></div></details></details>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>弱体を受けてスタック獲得</b><small>4人</small></summary>
+<details class="person" id="pair-stack-cordie_ringmaster-3-regina-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[サーカスの団長]コルディ<small>自身が弱体を受けると笑顔喝采＋1、行動阻害なら＋5</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>[サーカスの団長]コルディ S3</b>　自身が弱体を受けると笑顔喝采＋1、行動阻害なら＋5。</p>
+<p><b>レジーナ S1</b>　攻撃前に対象の被ダメージを4ターン増加。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./cordie_ringmaster.html#skill-3">[サーカスの団長]コルディ S3　みんなの笑顔のために</a><a href="#skill-1">レジーナ S1　アヴィドの旋風</a></details>
+<a href="./cordie_ringmaster.html#pair-stack-cordie_ringmaster-3-regina-1">[サーカスの団長]コルディの相性へ →</a></div></details>
+<details class="person" id="pair-stack-primavera_summer-3-regina-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[湖畔の歌姫]プリマヴェーラ<small>自身が弱体を受けると至高の旋律＋1、行動阻害なら＋5</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>[湖畔の歌姫]プリマヴェーラ S3</b>　自身が弱体を受けると至高の旋律＋1、行動阻害なら＋5。</p>
+<p><b>レジーナ S1</b>　攻撃前に対象の被ダメージを4ターン増加。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./primavera_summer.html#skill-3">[湖畔の歌姫]プリマヴェーラ S3　奇跡の歌姫</a><a href="#skill-1">レジーナ S1　アヴィドの旋風</a></details>
+<a href="./primavera_summer.html#pair-stack-primavera_summer-3-regina-1">[湖畔の歌姫]プリマヴェーラの相性へ →</a></div></details>
+<details class="person" id="pair-stack-fia_trace-4-regina-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>[在りし日の面影]フィアー<small>自身か味方が弱体を受けると敵5人に怠惰を2スタック付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>[在りし日の面影]フィアー S4</b>　自身か味方が弱体を受けると敵5人に怠惰を2スタック付与。</p>
+<p><b>レジーナ S1</b>　攻撃前に対象の被ダメージを4ターン増加。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./fia_trace.html#skill-4">[在りし日の面影]フィアー S4　カウンターウィザー</a><a href="#skill-1">レジーナ S1　アヴィドの旋風</a></details>
+<a href="./fia_trace.html#pair-stack-fia_trace-4-regina-1">[在りし日の面影]フィアーの相性へ →</a></div></details>
+<details class="person" id="pair-stack-evelyn-4-regina-1" style="--attr:#1f559a;--bg:#e3efff">
+<summary><b>藍</b><span>エヴリン<small>自身が弱体を受けると敵3人に反照を1スタック付与</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで弱体を受ける → 反応</strong>
+<p><b>エヴリン S4</b>　自身が弱体を受けると敵3人に反照を1スタック付与。</p>
+<p><b>レジーナ S1</b>　攻撃前に対象の被ダメージを4ターン増加。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体を無効化すると発動しない。相手の攻撃や弱体を防ぐ効果ではなく、付与された時に反応する。行動阻害を受けると次の行動を逃す場合もある。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./evelyn.html#skill-4">エヴリン S4　反照の理</a><a href="#skill-1">レジーナ S1　アヴィドの旋風</a></details>
+<a href="./evelyn.html#pair-stack-evelyn-4-regina-1">エヴリンの相性へ →</a></div></details></details>
+<details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>記憶のスタック</b><small>1人</small></summary>
+<details class="person" id="pair-stack-rosalie_caritas-3-regina-1" style="--attr:#405875;--bg:#edf2f9">
+<summary><b>天</b><span>[カリタスの使徒]ロザリー<small>記憶が15スタックに達するとS2が変化</small></span></summary>
+<div class="sp-card"><strong class="sp-order">相手のアクティブで味方側が弱体を受ける → 記憶を蓄積</strong>
+<p><b>[カリタスの使徒]ロザリー S3</b>　記憶が15スタックに達するとS2が変化。</p>
+<p><b>レジーナ S1</b>　攻撃前に対象の被ダメージを4ターン増加。</p>
+<p class="sp-limit"><b>条件・注意</b>　弱体そのものは防げない。無効時は発動せず、複数人への同時付与で増える数は要検証。</p>
+<details><summary>根拠のスキルを見る</summary><a href="./rosalie_caritas.html#skill-3">[カリタスの使徒]ロザリー S3　愛の使徒</a><a href="#skill-1">レジーナ S1　アヴィドの旋風</a></details>
+<a href="./rosalie_caritas.html#pair-stack-rosalie_caritas-3-regina-1">[カリタスの使徒]ロザリーの相性へ →</a></div></details></details></div>
 <a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
 <p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>

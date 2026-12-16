@@ -1,3 +1,4 @@
+import { stackTips, stackPairs } from './stack-pairs.mjs';
 import { interactions } from './skill-interactions.mjs';
 const L='lumika',K='luke',M='merlin',F='florence',W='rustica_winter',R='rustica',S='soltina',T='fortina';
 const intro={lumika:'S1で多重バリアを残したまま攻撃。S2は敵を倒せなければ最大3回再発動。',luke:'S2でシールドを解除。クリティカルが出た敵には、味方の攻撃も通しやすくする。',merlin:'隣の味方のクリティカル率を上げる。生存人数で効果が切り替わる。',florence:'S1はクリティカルのたびに攻撃が1回増える。通常4〜8回、専用Lv2から6〜10回。',rustica_winter:'S1の最後の攻撃後にクリティカル耐性率が上がる。専用Lv2から味方全体に広がる。',rustica:'味方のバフ数が、自身の被ダメージ減少の再付与や攻撃力強化に関わる。',fortina:'S1で味方全体に3ターンのシールドと再生を付与する。',soltina:'ターン開始時に自身へ多重バリア4層。最大HPの10%以上のダメージで1層消費。'};
@@ -48,7 +49,7 @@ export function renderPairs(c, data) {
  const escape=v=>String(v).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
  const name=k=>escape(character(k).name);
  const href=k=>'./'+data.characters.find(z=>z.id===k).pageSlug+'.html';
- const skill=(k,i)=>`<a href="${k===id?'':href(k)}#skill-${i}">${name(k)} S${i}　${escape(data.skills.find(z=>z.characterId===k&&z.number===i).name)}</a>`;
+ const skill=(k,i)=>i===0?`<a href="${k===id?'':href(k)}#characterMeta">${name(k)}　属性・タイプ</a>`:`<a href="${k===id?'':href(k)}#skill-${i}">${name(k)} S${i}　${escape(data.skills.find(z=>z.characterId===k&&z.number===i).name)}</a>`;
  const groups=['相乗効果','対策できる','苦手'];
  const rows=E.flatMap(([a,i,b,j,t,h,p,q],n)=>{
   if(id!==a&&id!==b)return [];
@@ -63,18 +64,18 @@ ${n===7?orderCheck:''}
 <a href="${href(y)}#${key}">${name(y)}の相性へ →</a>`}];
  });
  rows.sort((a,b)=>priority.indexOf(a.n)-priority.indexOf(b.n));
- for(const {effect,counter,order,note,sources,targets} of interactions){
+ for(const {effect,counter,order,note,sources,targets,stack} of [...interactions,...stackPairs(data,interactions)]){
    for(const [a,i,left] of sources)for(const [b,j,right] of targets){
      if(a===b||(id!==a&&id!==b))continue;
      const y=id===a?b:a, g=counter?(id===a?1:2):0;
      // Prefer the hand-written card and its existing fragment on both pages.
      if(rows.some(r=>r.y===y&&r.g===g&&r.effect===effect))continue;
-     const key='pair-'+a+'-'+i+'-'+b+'-'+j;
+     const key=(stack?'pair-stack-':'pair-')+a+'-'+i+'-'+b+'-'+j;
      const reason=escape(id===a?right:left);
      const summary='S'+(id===a?i:j)+'　'+escape(id===a?left:right)+'。';
      rows.push({key,y,g,effect,reason,summary,html:`<strong class="sp-order">${escape(order)}</strong>
-<p><b>${name(a)} S${i}</b>　${escape(left)}。</p>
-<p><b>${name(b)} S${j}</b>　${escape(right)}。</p>
+<p><b>${name(a)} ${i?'S'+i:'属性・タイプ'}</b>　${escape(left)}。</p>
+<p><b>${name(b)} ${j?'S'+j:'属性・タイプ'}</b>　${escape(right)}。</p>
 <p class="sp-limit"><b>条件・注意</b>　${escape(note)}</p>
 <details><summary>根拠のスキルを見る</summary>${skill(a,i)}${skill(b,j)}</details>
 <a href="${href(y)}#${key}">${name(y)}の相性へ →</a>`});
@@ -104,6 +105,7 @@ ${subset.map(renderRow).join('\n')}</details>`;
  return `<!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
 <p>${extra[id]||intro[id]||rows[0].summary}</p>
+${stackTips[id]?`<p class="sp-stack"><strong>スタック</strong>　${escape(stackTips[id])} <a href="../status/stack.html">仕組みを見る</a></p>`:''}
 <div class="sp-tabs" hidden>${['すべて',...groups].map((v,i)=>{
  const count=new Set(rows.filter(r=>!i||r.g===i-1).map(r=>r.y)).size;
  return count?`<button type="button" aria-pressed="${!i}" data-filter="${i-1}">${v} ${count}</button>`:''}).join('')}</div>
