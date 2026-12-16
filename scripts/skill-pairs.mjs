@@ -97,7 +97,7 @@ ${subset.map(renderRow).join('\n')}</details>`;
  }).join('\n');
  const faq=qa[id]?.map(([q,r])=>`<details><summary>${q}</summary><p>${r}</p></details>`).join('');
  return `<!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillList">スキル一覧へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
 <p>${extra[id]||intro[id]}</p>
 <div class="sp-tabs" hidden>${['すべて',...groups].map((v,i)=>{
  const count=new Set(rows.filter(r=>!i||r.g===i-1).map(r=>r.y)).size;
@@ -107,6 +107,7 @@ ${subset.map(renderRow).join('\n')}</details>`;
 <a class="sp-support" href="../../support.html">汎用支援を探す　攻撃力・防御力・速度など ›</a>
 <p class="sp-foot">掲載例のみ。スキルは最終レベルが基準です。専用武器の条件は個別に記載。実戦での効果は未検証です。</p>
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
-${faq?`<div class="sp-qa"><h3>気になる疑問</h3>${faq}</div>`:''}
-</section><!-- pairs:end -->\n`;
+</section>
+${faq?`<section class="sp sp-block" aria-labelledby="skillFaq"><h2 id="skillFaq">気になる疑問</h2><div class="sp-qa">${faq}</div></section>`:''}
+<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->\n`;
 }

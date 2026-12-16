@@ -50,3 +50,13 @@
 .sp .person .sp-card>a{display:block;padding:10px 0}
 .sp .family>summary i{font-style:normal}
 .sp a.sp-support{display:block;margin-top:12px;padding:11px 12px;border:1px solid #cbdbe6;border-radius:10px;background:#f1f6fa;font-size:13px}
+.sp.sp-block{margin:28px 0 0;scroll-margin-top:14px}
+.sp-block h2{font-size:19px;line-height:1.45;font-weight:750;letter-spacing:.035em}
+.sp-block:not(.sp-guide){background:white;border-radius:12px;border:1px solid #8abbb0;overflow:hidden}
+.sp-block #skillFaq{padding:10px 14px;background:#e5f4ee;color:#186354}
+.sp-block .sp-qa{margin:0;padding:4px 14px;border:0;box-shadow:none}
+.sp-qa details:first-child{border-top:0}
+.sp-qa summary{line-height:1.6;padding:8px 0}
+.sp.sp-guide{margin:32px 0 14px;background:#193f63;border-radius:10px;padding:12px 15px}
+.sp-guide h2{color:white}
+.sp-guide p{font-size:13px;margin:3px 0 0;color:#e4eff9}
