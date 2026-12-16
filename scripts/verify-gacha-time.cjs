@@ -156,7 +156,21 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
     assert.equal(result.status, 0, '旧ロジックの現行データビルド失敗\n' + result.stdout + result.stderr);
     build(at);
     // 相性ブロックの外にある開催情報は旧版と全文比較する。
+    // 旧版にない特殊仕様リンクは遷移先と掲載スキルを独立に検査する。
+    const links = [];
+    for (const c of compatibilityData.characters) {
+      const slug = c.pageSlug || c.id;
+      for (const card of read('pages/characters/' + slug + '.html').split('<article class="skill-card" id="skill-').slice(1)) {
+        for (const [, key] of card.matchAll(/href="\.\.\/mechanics\.html#([^"]+)"/g)) {
+          assert.equal(key, slug + '-' + card.split('"')[0]);
+          assert.ok(read('pages/mechanics.html').includes('<section id="' + key + '">'));
+          links.push(key);
+        }
+      }
+    }
+    assert.deepEqual(links.sort(), ['cordie-4', 'florence-1', 'merlin-3', 'merlin-4', 'rustica_winter-1', 'soltina-4']);
     const strip = html => html
+      .replace(/<div class="summary">[^<>]*(?:<br>)?<a href="\.\.\/mechanics\.html#[\w-]+">[^<>]+<\/a><\/div>/g, '')
       .replace(/<!-- pairs:assets -->.*?<!-- \/pairs:assets -->\n/g, '')
       .replace(/<!-- pairs:start -->[\s\S]*?<!-- pairs:end -->\n/g, '')
       .replace(/\r\n/g, '\n')
@@ -196,7 +210,14 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
     // アルカナ一覧は旧版ビルドが生成しないページで、開催判定は verify-arcana-gacha.cjs が検証するため比較から外す
     for (const file of files.filter(f => f.endsWith('.html') && !f.startsWith('pages/arcana/'))) {
       const oldHtml = fs.readFileSync(path.join(oldFixture, file), 'utf8');
-      if (strip(read(file)) !== strip(file === indexPath ? expectedIndex(oldHtml) : oldHtml)) changed.push(file);
+      let current = read(file);
+      // マーリンは補足で本文が700字を超える。S3直前の正規広告枠のみを旧版と揃える。
+      if (file === 'pages/characters/merlin.html' && !oldHtml.includes('<!-- ad:mid -->')) {
+        const slot = require('../js/render-ad-slot.js').renderAdMidSlot(require('../data/site-config.json').ads, '      ') + '\n';
+        const marker = '      <article class="skill-card" id="skill-3">';
+        current = current.replace(slot + marker, marker);
+      }
+      if (strip(current) !== strip(file === indexPath ? expectedIndex(oldHtml) : oldHtml)) changed.push(file);
     }
     console.log(`  表示文・その他の差 ${changed.length}ページ`);
     assert.deepEqual(changed, []);
