@@ -514,6 +514,41 @@
    * options.anchor を立てると id="skill-N" を付ける（状態異常ガイドからの直リンク先）。
    * 同じスキル番号のカードが1ページに複数並ぶ「編成と比較」では付けない（idを重複させない）。
    */
+  const mechanicsLinks = {
+    "soltina-4": [
+        "",
+        "多重バリアはいつ減る？"
+    ],
+    "cordie-4": [
+        "Lv61〜220は行動阻害無効。Lv221から弱体効果無効に変わります。",
+        "無効と解除の違い"
+    ],
+    "merlin-3": [
+        "Lv41〜200は隣の1人が対象。Lv201から両隣に届きます。",
+        "隣の味方を固定するには？"
+    ],
+    "merlin-4": [
+        "Lv61〜220の再生は自身と隣の1人。両隣に届くのはLv221からです。",
+        "再生も両隣に届くのはいつ？"
+    ],
+    "rustica_winter-1": [
+        "",
+        "初手のクリティカルを防げる？"
+    ],
+    "florence-1": [
+        "",
+        "専用武器Lv3で変わる攻撃は？"
+    ]
+};
+
+  function renderMechanicsLink(skill) {
+    const key = skill.characterId + "-" + skill.number;
+    const entry = mechanicsLinks[key];
+    if (!entry) return "";
+    const [note, title] = entry;
+    return `<div class="summary">${note ? escapeHtml(note) + "<br>" : ""}<a href="../mechanics.html#${escapeHtml(key)}">特殊仕様・検証 ｜ ${escapeHtml(title)} →</a></div>`;
+  }
+
   function renderSkillCard(skill, terms, options) {
     const ct = skill.ct === null || skill.ct === undefined ? "" : skill.ct;
     const anchor = options && options.anchor ? ` id="skill-${escapeHtml(skill.number)}"` : "";
@@ -530,7 +565,7 @@
           ${skill.plainSummary ? `<p class="summary">${escapeHtml(skill.plainSummary)}</p>` : ""}
         </header>
         <div class="skill-body">
-          ${renderSteps(skill, terms)}
+          ${anchor ? renderMechanicsLink(skill) : ""}${renderSteps(skill, terms)}
           ${hasFlow(skill) ? "" : renderDataRows(skill)}
           ${renderSynergyNotes(skill)}
           ${renderVerifications(skill)}
