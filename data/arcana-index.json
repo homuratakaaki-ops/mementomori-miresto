@@ -16001,7 +16001,7 @@
       "attribute": "冥",
       "pageSlug": "aa_dark",
       "availability": "星の導き",
-      "pickupCount": 8,
+      "pickupCount": 9,
       "pickupHistory": [
         {
           "date": "2023-02-15",
@@ -16013,6 +16013,13 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ]
     },
@@ -16434,7 +16441,7 @@
       "attribute": "天",
       "pageSlug": "cerberus",
       "availability": "星の導き",
-      "pickupCount": 8,
+      "pickupCount": 9,
       "pickupHistory": [
         {
           "date": "2023-01-17",
@@ -16446,6 +16453,13 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ]
     },
@@ -18159,7 +18173,7 @@
       "attribute": "翠",
       "pageSlug": "rea",
       "availability": "星の導き",
-      "pickupCount": 8,
+      "pickupCount": 9,
       "pickupHistory": [
         {
           "date": "2023-03-31",
@@ -18171,6 +18185,13 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ]
     },
@@ -18228,7 +18249,7 @@
       "attribute": "天",
       "pageSlug": "rivelia",
       "availability": "PU・運命",
-      "pickupCount": 2,
+      "pickupCount": 3,
       "pickupHistory": [
         {
           "date": "2025-12-25",
@@ -18240,6 +18261,13 @@
           "endDate": "2026-06-30",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true
         }
       ]
     },
@@ -18465,7 +18493,7 @@
       "attribute": "藍",
       "pageSlug": "sivi",
       "availability": "星の導き",
-      "pickupCount": 7,
+      "pickupCount": 8,
       "pickupHistory": [
         {
           "date": "2023-05-15",
@@ -18477,6 +18505,13 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 7
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 8,
+          "announced": true
         }
       ]
     },
@@ -18568,7 +18603,7 @@
       "attribute": "紅",
       "pageSlug": "sophia",
       "availability": "星の導き",
-      "pickupCount": 8,
+      "pickupCount": 9,
       "pickupHistory": [
         {
           "date": "2023-01-31",
@@ -18580,6 +18615,13 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ]
     },
@@ -18944,7 +18986,7 @@
       "attribute": "黄",
       "pageSlug": "wheeler",
       "availability": "星の導き",
-      "pickupCount": 8,
+      "pickupCount": 9,
       "pickupHistory": [
         {
           "date": "2023-03-16",
@@ -18956,6 +18998,13 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ]
     },

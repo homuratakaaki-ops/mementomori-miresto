@@ -657,6 +657,31 @@
       "kind": "サイト更新",
       "text": "キャラの相性欄にスタックの増え方と対策を追加しました。リリーの「残り香」を増やせる仲間などを確認できます。",
       "url": "pages/characters/lily.html#matchups"
+    },
+    {
+      "id": "2026-12-19-rivelia-rerun-announcement",
+      "date": "2026-12-19",
+      "kind": "復刻",
+      "characterId": "rivelia",
+      "announcement": true,
+      "url": "pages/characters/rivelia.html",
+      "text": "［砂塵の魔女］リヴェリアの復刻予告。12/21 14:30開始予定。ピックアップガチャ・期間限定運命キャラリスト追加・魔女の贈り物。終了日時は未発表。"
+    },
+    {
+      "id": "2026-12-19-guidance-announcement",
+      "date": "2026-12-19",
+      "kind": "星の導き",
+      "characterIds": [
+        "cerberus",
+        "aa_dark",
+        "sivi",
+        "sophia",
+        "rea",
+        "wheeler"
+      ],
+      "announcement": true,
+      "url": "pages/characters/index.html",
+      "text": "星の導きガチャ予告。12/21 14:30開始予定。［雷啼の魔女］ケルベロス、［錆鉄の魔女］A.A.、シヴィ、ソフィア、レア、ウィーラ。終了日時は未発表。"
     }
   ]
 }

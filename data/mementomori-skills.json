@@ -199,9 +199,16 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 7
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 8,
+          "announced": true
         }
       ],
-      "pickupCount": 7
+      "pickupCount": 8
     },
     {
       "id": "stella",
@@ -916,9 +923,16 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ],
-      "pickupCount": 8
+      "pickupCount": 9
     },
     {
       "id": "rusalka",
@@ -1232,9 +1246,16 @@
           "endDate": "2026-06-30",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true
         }
       ],
-      "pickupCount": 2
+      "pickupCount": 3
     },
     {
       "id": "lunalynn",
@@ -1331,9 +1352,16 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ],
-      "pickupCount": 8
+      "pickupCount": 9
     },
     {
       "id": "armstrong",
@@ -1883,9 +1911,16 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ],
-      "pickupCount": 8
+      "pickupCount": 9
     },
     {
       "id": "rishess",
@@ -2481,9 +2516,16 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ],
-      "pickupCount": 8
+      "pickupCount": 9
     },
     {
       "id": "chiffon",
@@ -3142,9 +3184,16 @@
           "endDate": "2026-06-23",
           "kind": "星の導き",
           "round": 8
+        },
+        {
+          "date": "2026-12-21",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 9,
+          "announced": true
         }
       ],
-      "pickupCount": 8
+      "pickupCount": 9
     },
     {
       "id": "sabrina_cool_breeze",
