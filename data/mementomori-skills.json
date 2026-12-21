@@ -205,7 +205,10 @@
           "startTime": "14:30",
           "kind": "星の導き",
           "round": 8,
-          "announced": true
+          "announced": true,
+          "endDate": "2027-01-14",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン（非公式攻略サイト）「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-12-21 JST確認）。公式の終了告知は未確認。"
         }
       ],
       "pickupCount": 8
@@ -929,7 +932,10 @@
           "startTime": "14:30",
           "kind": "星の導き",
           "round": 9,
-          "announced": true
+          "announced": true,
+          "endDate": "2027-01-14",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン（非公式攻略サイト）「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-12-21 JST確認）。公式の終了告知は未確認。"
         }
       ],
       "pickupCount": 9
@@ -1252,7 +1258,10 @@
           "startTime": "14:30",
           "kind": "復刻",
           "round": 3,
-          "announced": true
+          "announced": true,
+          "endDate": "2027-01-06",
+          "endTime": "14:29",
+          "endTimeSource": "メメントモリ公式Xの復刻ピックアップ開催告知 https://x.com/mementomori_boi/status/2134884075211202922 （公式投稿の転載本文を2026-12-21 JST確認）。"
         }
       ],
       "pickupCount": 3
@@ -1358,7 +1367,10 @@
           "startTime": "14:30",
           "kind": "星の導き",
           "round": 9,
-          "announced": true
+          "announced": true,
+          "endDate": "2027-01-14",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン（非公式攻略サイト）「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-12-21 JST確認）。公式の終了告知は未確認。"
         }
       ],
       "pickupCount": 9
@@ -1917,7 +1929,10 @@
           "startTime": "14:30",
           "kind": "星の導き",
           "round": 9,
-          "announced": true
+          "announced": true,
+          "endDate": "2027-01-14",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン（非公式攻略サイト）「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-12-21 JST確認）。公式の終了告知は未確認。"
         }
       ],
       "pickupCount": 9
@@ -2522,7 +2537,10 @@
           "startTime": "14:30",
           "kind": "星の導き",
           "round": 9,
-          "announced": true
+          "announced": true,
+          "endDate": "2027-01-14",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン（非公式攻略サイト）「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-12-21 JST確認）。公式の終了告知は未確認。"
         }
       ],
       "pickupCount": 9
@@ -3190,7 +3208,10 @@
           "startTime": "14:30",
           "kind": "星の導き",
           "round": 9,
-          "announced": true
+          "announced": true,
+          "endDate": "2027-01-14",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン（非公式攻略サイト）「星の導きガチャ キャラリスト更新」 https://gameline.jp/mementomori/ （2026-12-21 JST確認）。公式の終了告知は未確認。"
         }
       ],
       "pickupCount": 9
