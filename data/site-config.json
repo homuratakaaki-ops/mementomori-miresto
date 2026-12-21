@@ -11,6 +11,9 @@
       "slot": "9192142429",
       "slotName": "メメントモリ本文広告",
       "enabled": true
+    },
+    "experiments": {
+      "ab01": { "enabled": false, "page": "gacha-calc.html", "slotA": "", "slotB": "" }
     }
   },
   "analytics": {

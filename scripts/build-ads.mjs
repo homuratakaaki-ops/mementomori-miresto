@@ -86,19 +86,23 @@ function replaceRegion(html, open, close, replacement) {
  * 本文の目印が無いページには、head の読み込みタグも入れない
  * （枠の無いページで広告スクリプトだけ読み込まないため）。
  */
-function applyToPage(html, ads) {
+function applyToPage(relPath, html, ads) {
   const off = /<body[^>]*\bdata-ads\s*=\s*"off"/.test(html);
   const effective = off ? null : ads;
+  const experiment = relPath === ad.AB_PAGE && ad.abReady(effective);
+  if (relPath === ad.AB_PAGE) {
+    html = replaceRegion(html, ad.AB_MARK, ad.AB_END, (pad) => ad.renderAbRegion(effective, pad)).html;
+  }
 
   // 本文中枠（長いページだけ）。目印が無いページは何も変わらない。
   const mid = replaceRegion(html, ad.MID_MARK, ad.MID_END, (indent) => ad.renderAdMidSlot(effective, indent));
   html = mid.html;
 
-  const slot = replaceRegion(html, ad.SLOT_MARK, ad.SLOT_END, (indent) => ad.renderAdSlot(effective, indent));
+  const slot = replaceRegion(html, ad.SLOT_MARK, ad.SLOT_END, (indent) => experiment ? ad.renderAbBottom(effective, indent) : ad.renderAdSlot(effective, indent));
   if (!slot.found) return { html, hasSlot: false };
 
   let output = slot.html;
-  const head = replaceRegion(output, ad.HEAD_MARK, ad.HEAD_END, (indent) => ad.renderAdHead(effective, indent));
+  const head = replaceRegion(output, ad.HEAD_MARK, ad.HEAD_END, (indent) => ad.renderAdHead(effective, indent, experiment));
   if (head.found) {
     output = head.html;
   } else {
@@ -109,7 +113,7 @@ function applyToPage(html, ads) {
     const found = output.slice(lineStart, closeAt);
     // </head> が行頭のページでも、中身は2スペース下げて周りに合わせる。
     const indent = /^[ \t]+$/.test(found) ? found : "  ";
-    output = output.slice(0, lineStart) + ad.renderAdHead(effective, indent) + "\n" + output.slice(lineStart);
+    output = output.slice(0, lineStart) + ad.renderAdHead(effective, indent, experiment) + "\n" + output.slice(lineStart);
   }
   return { html: output, hasSlot: true, off };
 }
@@ -191,6 +195,11 @@ function countOf(html, needle) {
 
 /** 設定そのものの点検（ページを見る前に1回）。 */
 function validateConfig(ads, errors) {
+  const ab = ad.abConfig(ads);
+  if (ab && (ab.page !== ad.AB_PAGE || typeof ab.enabled !== "boolean" ||
+    ((ab.enabled || ab.slotA || ab.slotB) && !ad.validAbSlots(ads)))) {
+    errors.push("AB01: 対象ページ・有効設定・既存外の別々の広告ユニット2件を確認してください");
+  }
   const inContent = ads.inContent;
   if (!inContent) return;
   if (inContent.enabled && !inContent.slot) {
@@ -240,6 +249,31 @@ function validateMid(relPath, html, errors) {
   return { kind, hasMid: true };
 }
 
+function validateAbSource(path, html, ads, errors) {
+  const marks = countOf(html, ad.AB_MARK);
+  const ends = countOf(html, ad.AB_END);
+  if (!marks && !ends && !(ad.abConfig(ads) && path === ad.AB_PAGE)) return;
+  if (path !== ad.AB_PAGE || marks !== 1 || ends !== 1 || html.includes(ad.MID_MARK)) {
+    errors.push(`${path}: AB01の目印はガチャ計算に1組だけ（本文中枠との併用なし）`);
+    return;
+  }
+  const at = html.indexOf(ad.AB_MARK);
+  const end = html.indexOf(ad.AB_END);
+  const start = html.indexOf('<div class="workspace">');
+  let depth = 0;
+  let workspaceEnd = -1;
+  if (start >= 0) {
+    for (const tag of html.slice(start, at).matchAll(/<\/?div\b[^>]*>/gi)) {
+      depth += tag[0][1] === "/" ? -1 : 1;
+      if (!depth) { workspaceEnd = start + tag.index + tag[0].length; break; }
+    }
+  }
+  const valid = workspaceEnd >= 0 && !html.slice(workspaceEnd, at).trim() &&
+    end > at && /^\s*<details class="note-panel">/.test(html.slice(end + ad.AB_END.length)) &&
+    html.indexOf(ad.SLOT_MARK) > end;
+  if (!valid) errors.push(`${path}: AB01はworkspace外の直後、注意事項の直前に置くこと`);
+}
+
 function validatePage(relPath, html, ads, errors) {
   const insCount = countOf(html, 'class="adsbygoogle"');
   const scriptCount = countOf(html, ad.SCRIPT_SRC);
@@ -260,7 +294,8 @@ function validatePage(relPath, html, ads, errors) {
     return { relPath, ins: insCount, script: scriptCount, shown: false, midShown: false, midKind: mid.kind, off, hasSlot };
   }
 
-  const expected = midShown ? 2 : 1;
+  const experiment = relPath === ad.AB_PAGE && ad.abReady(ads);
+  const expected = experiment ? 0 : midShown ? 2 : 1;
   if (insCount !== expected) {
     errors.push(midShown
       ? `${relPath}: 本文中枠のあるページは枠2つ（本文中＋下部）にすること（今は ${insCount} 個）`
@@ -286,11 +321,16 @@ function validatePage(relPath, html, ads, errors) {
   if (CLICKABLE.has(before)) errors.push(`${relPath}: 枠のすぐ上が ${before}（ボタン・リンクと密着させない）`);
   if (CLICKABLE.has(after)) errors.push(`${relPath}: 枠のすぐ下が ${after}（ボタン・リンクと密着させない）`);
 
-  if (!html.includes(`data-ad-client="${ads.client}"`)) {
+  if (!experiment && !html.includes(`data-ad-client="${ads.client}"`)) {
     errors.push(`${relPath}: クライアントIDが data/site-config.json と違う`);
   }
   const bottomRegion = html.slice(slotAt, html.indexOf(ad.SLOT_END));
-  if (!bottomRegion.includes(`data-ad-slot="${ads.slot}"`)) {
+  if (experiment) {
+    if (countOf(html, 'id="ab01-result"') !== 1 || countOf(html, 'id="ab01-bottom"') !== 1 ||
+      !bottomRegion.includes("function mountAb01(") || !html.includes("function assignAb01(")) {
+      errors.push(`${relPath}: AB01の描画・割付が1組ずつ必要です`);
+    }
+  } else if (!bottomRegion.includes(`data-ad-slot="${ads.slot}"`)) {
     errors.push(`${relPath}: スロットIDが data/site-config.json と違う`);
   }
   if (midShown) {
@@ -335,7 +375,8 @@ export function buildAds(options) {
     const relPath = relative(ROOT, path).split(sep).join("/");
     const original = readFileSync(path, "utf8");
 
-    const applied = applyToPage(original, ads);
+    validateAbSource(relPath, original, ads, errors);
+    const applied = applyToPage(relPath, original, ads);
     if (applied.missingHead) errors.push(`${relPath}: </head> が見つからず読み込みタグを入れられない`);
     if (applied.html !== original && writeIfChanged(path, applied.html)) written.push(relPath);
 
@@ -349,7 +390,9 @@ export function buildAds(options) {
   const slotPages = new Set();
   for (const path of files) {
     const relPath = relative(ROOT, path).split(sep).join("/");
-    if (readFileSync(path, "utf8").includes('class="adsbygoogle"')) slotPages.add(relPath);
+    const html = readFileSync(path, "utf8");
+    if (html.includes('class="adsbygoogle"') ||
+      (relPath === ad.AB_PAGE && ad.abReady(ads) && html.includes('id="ab01-bottom"'))) slotPages.add(relPath);
   }
   if (ad.adsReady(ads)) {
     for (const relPath of EXPECTED_AD_PAGES) {

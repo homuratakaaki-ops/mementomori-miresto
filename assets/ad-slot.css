@@ -17,6 +17,12 @@
   min-height: 280px;
 }
 
+/* AB01: 選択した位置だけに余白と高さを確保。通常の下部枠は変更しない。 */
+.ab01-bottom { display: none; }
+.ab01-result { display: none; }
+html[data-ab01="a"] .ab01-bottom, html[data-ab01="b"] .ab01-result { display: block; }
+html[data-ab01="b"] .ab01-result { margin: 40px auto; }
+
 /* 本文中枠。本文の途中なので上下とも40px。min-height は下部枠と同じ（下の指定を共用）。 */
 .ad-slot--mid {
   margin: 40px auto;
