@@ -46,10 +46,11 @@ async function main() {
   const generated = read("on", pagePath);
   const headSyntax = generated.match(/<script>(\(function assignAb01[\s\S]+?<\/script>)/)?.[1].replace(/<\/script>$/, "");
   assert(headSyntax, "generated allocator");
+  const zone = timeZone => ({ DateTimeFormat: () => ({ resolvedOptions: () => ({ timeZone }) }) });
   const counts = { a: 0, b: 0 };
   for (let i=0; i<1000; i++) {
     const m = new Map();
-    const win = { mirestoAb01Consent: () => true, Math: {random: () => i/1000},
+    const win = { Intl: zone("Asia/Tokyo"), Math: {random: () => i/1000},
       localStorage: {getItem:k=>m.get(k), setItem:(k,v)=>m.set(k,v)} };
     const doc = {documentElement:{dataset:{}}};
     vm.runInNewContext(headSyntax,{window:win,document:doc});
@@ -57,11 +58,14 @@ async function main() {
     assert.deepEqual([...m.keys()],["miresto-ad-ab01"]);
   }
   assert.deepEqual(counts,{a:500,b:500});
-  for (const consent of [undefined, () => false, () => {throw new Error("unavailable");}]) {
-    const win = {mirestoAb01Consent:consent, get localStorage(){throw new Error("must not touch");}};
+  for (const Intl of [zone("Europe/Berlin"), zone("Asia/Seoul"), zone("UTC"), zone(undefined),
+    undefined, { DateTimeFormat() { throw new Error("unavailable"); } }]) {
+    let touched = false;
+    const win = { Intl, get localStorage(){ touched = true; throw new Error("must not touch"); } };
     const doc = {documentElement:{dataset:{}}};
     vm.runInNewContext(headSyntax,{window:win,document:doc});
     assert.deepEqual(doc.documentElement.dataset,{});
+    assert.equal(touched,false,"ineligible browsers must not access experiment storage");
   }
 
   result(build("on"));
@@ -115,9 +119,10 @@ async function main() {
 
       for (const [mode, random, expected, container, arm] of [
         ["off",.75,ads.slot,"",""], ["a",.25,mockA,"ab01-bottom","a"], ["b",.75,mockB,"ab01-result","b"],
-        ["blocked",.75,ads.slot,"ab01-bottom",""], ["no-consent",.25,ads.slot,"ab01-bottom",""],
+        ["blocked",.75,ads.slot,"ab01-bottom",""], ["non-jst",.25,ads.slot,"ab01-bottom",""],
       ]) {
-        const context = await browser.newContext({viewport:{width,height:850},serviceWorkers:"block"});
+        const context = await browser.newContext({viewport:{width,height:850},serviceWorkers:"block",
+          timezoneId: mode === "non-jst" ? "Europe/Berlin" : "Asia/Tokyo"});
         await context.route("**/*", route => {
           const url = route.request().url();
           if (url.startsWith(on + "/") || url.startsWith(off + "/")) return route.continue();
@@ -126,7 +131,6 @@ async function main() {
         });
         await context.addInitScript(({mode,random}) => {
           window.adsbygoogle = [];
-          window.mirestoAb01Consent = () => mode !== "no-consent";
           Math.random = () => random;
           if (mode === "blocked") Object.defineProperty(window,"localStorage",{get(){throw new Error("blocked");}});
           window.abRead = () => (window.dataLayer || []).filter(x => x[0] === "event").map(x => [x[1],x[2].arm]);
@@ -148,6 +152,11 @@ async function main() {
           assert.equal(await page.locator("ins.adsbygoogle").getAttribute("data-ad-slot"),expected);
           if (container) assert.equal(await page.locator(`#${container} > ins`).count(),1);
           assert.equal(await page.evaluate(() => window.adsbygoogle.length),1);
+          assert.equal(await page.evaluate(() => Intl.DateTimeFormat().resolvedOptions().timeZone),
+            mode === "non-jst" ? "Europe/Berlin" : "Asia/Tokyo");
+          if (mode !== "blocked") {
+            assert.equal(await page.evaluate(() => localStorage.getItem("miresto-ad-ab01")),arm || null);
+          }
           assert.equal(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth),true);
           assert.deepEqual(await page.evaluate(() => window.abRead()),arm ? [["ab01_view",arm]] : []);
         };

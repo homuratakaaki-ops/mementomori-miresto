@@ -75,11 +75,11 @@
     return Boolean(adsReady(ads) && abConfig(ads)?.enabled === true && validAbSlots(ads));
   }
 
-  // Generated into the head only when configured. No consent API is presumed:
-  // production activation requires a verified synchronous integration that explicitly grants both purposes.
+  // Eligibility is a browser time zone, not a location or consent signal.
+  // Decide before accessing storage and before the first paint.
   function assignAb01(w, doc) {
     try {
-      if (typeof w.mirestoAb01Consent !== "function" || w.mirestoAb01Consent() !== true) return;
+      if (w.Intl.DateTimeFormat().resolvedOptions().timeZone !== "Asia/Tokyo") return;
       const key = "miresto-ad-ab01";
       const store = w.localStorage;
       let arm = store.getItem(key);
@@ -89,7 +89,7 @@
         if (store.getItem(key) !== arm) return;
       }
       doc.documentElement.dataset.ab01 = arm;
-    } catch (_) { /* Consent/storage unavailable: keep the current slot and no experiment events. */ }
+    } catch (_) { /* Time zone/storage unavailable: keep the current slot and no experiment events. */ }
   }
 
   function mountAb01(w, doc, config) {
