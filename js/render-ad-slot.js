@@ -38,6 +38,9 @@
   const SLOT_END = "<!-- /ad:bottom -->";
   const MID_MARK = "<!-- ad:mid -->";
   const MID_END = "<!-- /ad:mid -->";
+  const AB_MARK = "<!-- ad:ab01 -->";
+  const AB_END = "<!-- /ad:ab01 -->";
+  const AB_PAGE = "gacha-calc.html";
 
   const SCRIPT_SRC = "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js";
   const STYLE_HREF = "/assets/ad-slot.css";
@@ -56,6 +59,92 @@
     return Boolean(adsReady(ads) && inContent && inContent.enabled && inContent.slot);
   }
 
+  function abConfig(ads) {
+    return ads?.experiments?.ab01;
+  }
+
+  function validAbSlots(ads) {
+    const e = abConfig(ads);
+    if (!e || e.page !== AB_PAGE) return false;
+    const [a, b] = [e.slotA, e.slotB];
+    const reserved = [String(ads.slot), String(ads.inContent?.slot)];
+    return [a, b].every(slot => typeof slot === "string" && /^\d{10}$/.test(slot) && !reserved.includes(slot)) && a !== b;
+  }
+
+  function abReady(ads) {
+    return Boolean(adsReady(ads) && abConfig(ads)?.enabled === true && validAbSlots(ads));
+  }
+
+  // Eligibility is a browser time zone, not a location or consent signal.
+  // Decide before accessing storage and before the first paint.
+  function assignAb01(w, doc) {
+    try {
+      if (w.Intl.DateTimeFormat().resolvedOptions().timeZone !== "Asia/Tokyo") return;
+      const key = "miresto-ad-ab01";
+      const store = w.localStorage;
+      let arm = store.getItem(key);
+      if (arm !== "a" && arm !== "b") {
+        arm = w.Math.random() < 0.5 ? "a" : "b";
+        store.setItem(key, arm);
+        if (store.getItem(key) !== arm) return;
+      }
+      doc.documentElement.dataset.ab01 = arm;
+    } catch (_) { /* Time zone/storage unavailable: keep the current slot and no experiment events. */ }
+  }
+
+  function mountAb01(w, doc, config) {
+    const bottom = doc.getElementById("ab01-bottom");
+    const result = doc.getElementById("ab01-result");
+    if (!bottom || bottom.dataset.mounted) return;
+    const arm = doc.documentElement.dataset.ab01;
+    const assigned = arm === "a" || (arm === "b" && result);
+    const target = assigned && arm === "b" ? result : bottom;
+    if (!assigned) {
+      delete doc.documentElement.dataset.ab01;
+      bottom.classList.remove("ab01-bottom");
+    }
+    bottom.dataset.mounted = "true";
+    const ins = doc.createElement("ins");
+    ins.className = "adsbygoogle";
+    ins.setAttribute("style", "display:block");
+    ins.setAttribute("data-ad-client", config.client);
+    ins.setAttribute("data-ad-slot", assigned ? config[arm] : config.fallback);
+    ins.setAttribute("data-ad-format", "auto");
+    ins.setAttribute("data-full-width-responsive", "true");
+    target.appendChild(ins);
+    try { (w.adsbygoogle = w.adsbygoogle || []).push({}); } catch (_) { return; }
+    if (!assigned || typeof w.gtag !== "function") return;
+    const emit = (event) => {
+      try { w.gtag("event", event, { arm }); } catch (_) { /* Ads and calculator remain usable. */ }
+    };
+    emit("ab01_view");
+    const used = new Set();
+    // Count the first use per function per page view, not retries/repeated clicks.
+    doc.addEventListener("click", (event) => {
+      const button = event.target?.closest?.("#btnCopy, #btnSave");
+      if (!button || used.has(button.id)) return;
+      used.add(button.id);
+      emit(button.id === "btnCopy" ? "ab01_copy" : "ab01_save");
+    });
+  }
+
+  function renderAbRegion(ads, pad) {
+    return [pad + AB_MARK,
+      ...(abReady(ads) ? [pad + '<aside id="ab01-result" class="ad-slot ab01-result" aria-label="広告"></aside>'] : []),
+      pad + AB_END].join("\n");
+  }
+
+  function renderAbBottom(ads, pad) {
+    const { slotA: a, slotB: b } = abConfig(ads);
+    const config = JSON.stringify({ client: ads.client, fallback: ads.slot, a, b }).replace(/</g, "\\u003c");
+    return [
+      pad + SLOT_MARK,
+      pad + '<aside id="ab01-bottom" class="ad-slot ab01-bottom" aria-label="広告"></aside>',
+      pad + `<script>(${mountAb01.toString()})(window,document,${config});</script>`,
+      pad + SLOT_END
+    ].join("\n");
+  }
+
   function escapeAttr(value) {
     return String(value ?? "").replace(/[&<>"']/g, (char) => ({
       "&": "&amp;",
@@ -70,11 +159,12 @@
    * head に入れる読み込みタグとスタイル。
    * 読み込みタグは1ページ1回だけ（二重に置くと初期化が二重になる）。
    */
-  function renderAdHead(ads, indent) {
+  function renderAdHead(ads, indent, experiment = false) {
     const pad = indent === undefined ? "  " : indent;
     if (!adsReady(ads)) return `${pad}${HEAD_MARK}\n${pad}${HEAD_END}`;
     return [
       `${pad}${HEAD_MARK}`,
+      ...(experiment && abReady(ads) ? [`${pad}<script>(${assignAb01.toString()})(window,document);</script>`] : []),
       `${pad}<script async src="${SCRIPT_SRC}?client=${escapeAttr(ads.client)}" crossorigin="anonymous"></script>`,
       `${pad}<link rel="stylesheet" href="${STYLE_HREF}">`,
       `${pad}${HEAD_END}`
@@ -136,6 +226,8 @@
     MID_END,
     SCRIPT_SRC,
     STYLE_HREF,
+    AB_MARK, AB_END, AB_PAGE, abConfig, validAbSlots, abReady,
+    renderAbRegion, renderAbBottom,
     adsReady,
     midAdsReady,
     renderAdHead,
