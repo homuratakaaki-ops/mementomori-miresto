@@ -710,6 +710,13 @@
       "kind": "サイト更新",
       "text": "特殊効果ガイド「バフコピー」を公開。モワノーのコピー条件、奪取との違い、注意点を整理。",
       "url": "pages/status/buff-copy.html"
+    },
+    {
+      "id": "2026-12-23-buff-removal-steal-guide",
+      "date": "2026-12-23",
+      "kind": "サイト更新",
+      "text": "特殊効果ガイド「バフ解除・奪取」を公開。解除と奪取の仕組み、キャラ別の条件・個数と対策を整理。",
+      "url": "pages/status/buff-removal-steal.html"
     }
   ]
 }

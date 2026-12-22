@@ -133,6 +133,7 @@
   {"name":"バフ無効","url":"pages/status/buff-block.html","type":"ガイド","terms":["バフ無効は、対象が新しいバフを獲得できなくなる弱体効果です。バフ解除との違いと例外、使えるキャラを整理します。"]},
   {"name":"バフコピー","url":"pages/status/buff-copy.html","type":"ガイド","terms":["バフコピーの仕組み、モワノーS3の条件、奪取・解除との違いと注意点。"]},
   {"name":"バフカバー","url":"pages/status/buff-cover.html","type":"ガイド","terms":["敵のバフ解除・奪取で、ほかのバフより優先して対象になるバフ。ポプリS4の付与条件・持続・再発動制限と注意点を整理します。"]},
+  {"name":"バフ解除・奪取","url":"pages/status/buff-removal-steal.html","type":"ガイド","terms":["バフ解除・奪取の違い、キャラごとの解除数・発動条件・対策。"]},
   {"name":"スキルクールタイム減少","url":"pages/status/cooldown-reduction.html","type":"ガイド","terms":["CTをその場で減らす仕組み。直接減少10件とCT0化7件の対象・条件を比較します。","CT","クールタイム"]},
   {"name":"カウンタ・カウンタ変更","url":"pages/status/counter.html","type":"ガイド","terms":["カウンタは、敵の攻撃を受けたときに相手へダメージを返す仕組みです。通常カウンタは実際に受けたダメージが基準、カウンタ変更はキャラ固有の計算で反撃します。","カウンター","反撃"]},
   {"name":"弱体効果コピー","url":"pages/status/debuff-copy.html","type":"ガイド","terms":["弱体効果コピーと解除して付与する効果の違い、発動条件と対策。"]},

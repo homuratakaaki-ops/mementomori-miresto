@@ -161,6 +161,14 @@
     "バフコピー": {
       "text": "対象が持つバフと同じ効果を自分にも付ける仕組み。コピー元のバフは残り、献身や解除不可のバフはコピー対象外です。",
       "guideUrl": "/pages/status/buff-copy.html"
+    },
+    "バフ解除": {
+      "text": "敵についている解除可能なバフを取り除く働き。弱体効果命中率・耐性率も関係し、100%表記でも成功は確定しない。",
+      "guideUrl": "/pages/status/buff-removal-steal.html"
+    },
+    "奪取": {
+      "text": "敵のバフを解除する判定と、そのバフと同じ効果を自分が獲得する判定を行う働き。敵の解除側には弱体効果命中率・耐性率も関わる。",
+      "guideUrl": "/pages/status/buff-removal-steal.html"
     }
   }
 }
