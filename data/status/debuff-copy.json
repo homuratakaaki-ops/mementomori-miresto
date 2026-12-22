@@ -5,20 +5,10 @@
   "name": "弱体効果コピー",
   "label": "特殊効果ガイド",
   "term": "弱体効果コピー",
-  "visibility": "unlisted",
+  "visibility": "listed",
   "lastCrossCheck": "2026-12-22",
   "description": "メメントモリの弱体効果コピーと解除して付与する効果の違い、ニーナとトロポンの発動条件、対策を整理します。",
   "summary": "弱体効果コピーと解除して付与する効果の違い、発動条件と対策。",
-  "related": [
-    {
-      "skillId": "nina-s2",
-      "reason": "自分の弱体を解除して、その効果を攻撃対象に付与するスキル。"
-    },
-    {
-      "skillId": "tropon-s4",
-      "reason": "非クリティカル被弾時に自分の弱体を解除して攻撃者へ付与するスキル。"
-    }
-  ],
   "sections": [
     {
       "id": "oneline",
@@ -305,5 +295,8 @@
       }
     ]
   },
-  "crossCheckNote": "当サイト掲載キャラのスキル説明を確認しています。"
+  "crossCheckNote": "当サイト掲載キャラのスキル説明を確認しています。",
+  "additionalTerms": [
+    "弱体効果を返す"
+  ]
 }
