@@ -138,6 +138,7 @@
   {"name":"防御効果無視","url":"pages/status/defense-ignore.html","type":"ガイド","terms":["防御効果を無視する攻撃の種類と条件、解除との違い。"]},
   {"name":"遅延","url":"pages/status/delay.html","type":"ガイド","terms":["遅延は、スキルのクールタイムが戻る速度を遅くして、次のアクティブスキル発動を遅らせる弱体効果です。沈黙との違いと注意点、使えるキャラを整理します。"]},
   {"name":"浸食","url":"pages/status/erosion.html","type":"ガイド","terms":["浸食は、付与したスキルの総与ダメージに応じて、毎ターン行動開始時にダメージを与える持続ダメージです。計算の基準や重ね掛けの扱いも整理します。"]},
+  {"name":"必ず命中・必ずクリティカルヒット","url":"pages/status/hit-critical.html","type":"ガイド","terms":["必ず命中と必ずクリティカルヒットの違いと、キャラ別の発動条件・適用範囲。"]},
   {"name":"HPドレイン","url":"pages/status/hp-drain.html","type":"ガイド","terms":["攻撃でHPを回復する仕組みと、増加・減少の対象や条件、個別回復・不治との違い。"]},
   {"name":"不死身・HP1で耐える","url":"pages/status/immortality.html","type":"ガイド","terms":["致命的なダメージをHP1で耐える仕組み。最初の発動処理と不死身バフを分け、回数・持続・再発動条件を比較します。"]},
   {"name":"不治","url":"pages/status/incurable.html","type":"ガイド","terms":["不治は、対象のHP回復を止める弱体効果です。止まる回復の種類と、使えるキャラ・付与条件を整理します。"]},
