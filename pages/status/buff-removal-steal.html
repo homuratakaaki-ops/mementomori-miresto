@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>バフ解除・奪取｜特殊効果ガイド | ミレストのメメントモリ分析データ室</title>
+  <meta name="description" content="メメントモリのバフ解除・奪取の仕組み、キャラ別の条件・対象・個数・専用武器と対策を整理します。">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://memento.musoudc.com/pages/status/buff-removal-steal.html">
+  <!-- OGP。画像は共通のものを使う（ガイドごとの画像生成は未対応） -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="バフ解除・奪取｜特殊効果ガイド | ミレストのメメントモリ分析データ室">
+  <meta property="og:description" content="メメントモリのバフ解除・奪取の仕組み、キャラ別の条件・対象・個数・専用武器と対策を整理します。">
+  <meta property="og:url" content="https://memento.musoudc.com/pages/status/buff-removal-steal.html">
+  <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
+  <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+  <link rel="stylesheet" href="../../assets/status-guide.css?v=71746d66">
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head>
+<body data-status-guide="buff-removal-steal" data-prerendered>
+  <header class="page-header">
+    <div class="header-inner">
+      <a class="top-link" href="/">トップ</a>
+      <a class="top-link" href="./index.html">状態異常・特殊効果ガイドの一覧へ</a>
+      <p class="eyebrow">STATUS GUIDE</p>
+      <h1>バフ解除・奪取｜特殊効果ガイド</h1>
+      <div class="guide-meta">
+        <span class="tag">最終横断確認 2026-12-22</span>
+      </div>
+      <p class="guide-meta-note">最終横断確認：2026-12-22。</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="guide-list">
+      <section class="guide-card" id="oneline" aria-labelledby="oneline-title">
+        <div class="guide-card-head">
+          <h2 id="oneline-title">ひとことで</h2>
+        </div>
+        <div class="guide-card-body">
+          <p><strong>バフ解除は敵の強化を取り除き、奪取は敵の強化を取り除く処理に加えて自分にも同じ効果を付ける仕組みです。</strong></p>
+          <p>敵の攻撃力増加やシールドなど、すでに付いている強化を崩すときに役立ちます。ただし、解除できる効果や成功率、対象はスキルによって異なります。</p>
+          <div class="guide-figure-mobile is-only" data-figure-series>
+            <div class="guide-series-track" tabindex="0" role="region" aria-label="図解3枚。横にスクロールして次の図へ">
+              <figure class="guide-figure-panel" aria-label="1 / 3">
+                <a href="../../assets/status/buff-removal-steal-guide-m1.jpg?v=6377cc92" aria-label="図1を拡大して開く（3枚中1枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/buff-removal-steal-guide-m1.webp?v=411b4b28">
+                    <img src="../../assets/status/buff-removal-steal-guide-m1.jpg?v=6377cc92" width="1122" height="1402" alt="バフ解除・奪取 1/3。バフ解除は成功すると敵のバフが消え、自分は獲得しない。奪取では解除と獲得を判定する。バフコピーは元に残り自分も獲得。敵のバフ解除には弱体効果命中率・耐性率が関わり、100%表記でも解除は確定しない。" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+              <figure class="guide-figure-panel" aria-label="2 / 3">
+                <a href="../../assets/status/buff-removal-steal-guide-m2.jpg?v=75682122" aria-label="図2を拡大して開く（3枚中2枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/buff-removal-steal-guide-m2.webp?v=fa8a22f9">
+                    <img src="../../assets/status/buff-removal-steal-guide-m2.jpg?v=75682122" width="1122" height="1402" alt="バフ解除・奪取 2/3。カロルS2は魔法攻撃前にランダムな敵5体のバフを各同時2つ解除、弱体効果命中判定1回。リリコットS1・S2は自傷2回後・物理攻撃前、バフ最多の敵1体に70%で2つ、原則1つずつ判定。S1専用Lv1は自身以外の紅属性味方3体以上で6つ。成功保証なし。" loading="lazy" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+              <figure class="guide-figure-panel" aria-label="3 / 3">
+                <a href="../../assets/status/buff-removal-steal-guide-m3.jpg?v=842dc773" aria-label="図3を拡大して開く（3枚中3枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/buff-removal-steal-guide-m3.webp?v=977833f1">
+                    <img src="../../assets/status/buff-removal-steal-guide-m3.jpg?v=842dc773" width="1122" height="1402" alt="バフ解除・奪取 3/3。解除不可は対象外、バフカバー優先。ルークS2はシールドのみ全解除、防御効果無視とは別。獲得時の効果量で固定。残りターン、スタック数、バフ無効との個別の挙動は未確認。" loading="lazy" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+            </div>
+            <div class="guide-slides-controls guide-series-controls" hidden>
+              <button type="button" data-series-prev aria-label="前の図へ">‹</button>
+              <span class="guide-slides-dots">
+                <button type="button" data-series-dot="0" aria-label="1枚目へ" aria-current="true"></button>
+                <button type="button" data-series-dot="1" aria-label="2枚目へ"></button>
+                <button type="button" data-series-dot="2" aria-label="3枚目へ"></button>
+              </span>
+              <span class="guide-series-count" aria-live="polite">1 / 3</span>
+              <button type="button" data-series-next aria-label="次の図へ">›</button>
+            </div>
+            <p class="guide-figure-note"><span class="is-narrow">横にスワイプで次の図へ。図をタップすると拡大して開きます。</span><span class="is-wide">‹ › で次の図へ。図をクリックすると拡大して開きます。</span></p>
+          </div>
+        </div>
+      </section>
+      <section class="guide-card" id="mechanism" aria-labelledby="mechanism-title">
+        <div class="guide-card-head">
+          <h2 id="mechanism-title">仕組み</h2>
+        </div>
+        <div class="guide-card-body">
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">効果</th>
+                  <th scope="col">敵のバフ</th>
+                  <th scope="col">自分のバフ</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">バフ解除</th>
+                  <td data-label="敵のバフ">解除が成功すると消える</td>
+                  <td data-label="自分のバフ">獲得しない</td>
+                </tr>
+                <tr>
+                  <th scope="row">奪取</th>
+                  <td data-label="敵のバフ">解除の判定がある</td>
+                  <td data-label="自分のバフ">同じ効果の獲得を判定</td>
+                </tr>
+                <tr>
+                  <th scope="row">バフコピー</th>
+                  <td data-label="敵のバフ">コピー元に残る</td>
+                  <td data-label="自分のバフ">同じ効果を獲得</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>敵のバフを取り除くときは、スキルに確率の指定があればその確率に加え、弱体効果命中率・弱体効果耐性率も関わります。たとえスキル上100%でも、敵バフ解除が必ず成功するとは限りません。</p>
+          <p>奪取ではスキル固有の確率が解除側と獲得側の両方に関わり、敵から取り除く処理には命中・耐性の判定が加わります。解除できなかったからといって、自己への獲得も必ず失敗すると決めつけないようにしましょう。獲得側がバフ無効を受けている場合を含め、個別の最終結果は未確認です。</p>
+          <p>また、攻撃前の解除なら、その後の攻撃で敵の解除可能な防御バフを崩した状態を狙えます。攻撃時・攻撃後の条件を持つキャラもいるため、解除の順番にも注目しましょう。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="rules" aria-labelledby="rules-title">
+        <div class="guide-card-head">
+          <h2 id="rules-title">重複・上書きなどの固有ルール</h2>
+        </div>
+        <div class="guide-card-body">
+          <h3 class="guide-sub">複数のバフがある場合</h3>
+          <p>対象選択（どの敵を狙うか）と、バフ選択（どの強化を消すか）は別です。候補のバフが処理できる数を超えていると、通常はランダムに選ばれます。敵が攻撃力増加・防御力増加・解除可能なシールドを持っていても、1つ解除するスキルでシールドだけを確実に選べるわけではありません。</p>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">解除の種類</th>
+                  <th scope="col">判定の違い</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">通常の複数解除</th>
+                  <td data-label="判定の違い">原則として各効果を個別に判定する。2つの解除を試みても全部成功するとは限らない</td>
+                </tr>
+                <tr>
+                  <th scope="row">同時2つ解除（命中判定1回の明記あり）</th>
+                  <td data-label="判定の違い">カロルS2、リヴェリアS2、［涼風の軍神］サブリナS2、パラデアS2の該当部分。2つを別々に命中判定するタイプとは異なる</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>バフカバーが存在する場合は、通常のランダム選択より優先されます。複数のバフカバーがある場合、どれが対象になるかはランダムです。</p>
+          <h3 class="guide-sub">対象外・別の効果</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">効果</th>
+                  <th scope="col">取り扱い</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">解除不可のバフ</th>
+                  <td data-label="取り扱い">通常の解除・奪取・コピー・ターン増減の対象外</td>
+                </tr>
+                <tr>
+                  <th scope="row">献身</th>
+                  <td data-label="取り扱い">奪取・バフコピーの対象外。通常のバフ解除で消せるかは確認できていない</td>
+                </tr>
+                <tr>
+                  <th scope="row">共鳴</th>
+                  <td data-label="取り扱い">奪取の対象外。弱体効果なので、敵のバフを消すスキルでも消えない</td>
+                </tr>
+                <tr>
+                  <th scope="row">通常攻撃強化</th>
+                  <td data-label="取り扱い">解除・奪取・コピーの影響を受けない</td>
+                </tr>
+                <tr>
+                  <th scope="row">HP1で耐える</th>
+                  <td data-label="取り扱い">解除・奪取・コピーの影響を受けない。不死身というバフとは別の処理</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>解除不可の表示が付いた効果は、一般のバフ個数にも数えません。一方、特定の作用を参照する条件では数えられる場合があります。</p>
+          <h3 class="guide-sub">奪取後の効果量・持続</h3>
+          <p>奪取で獲得したバフは、獲得時の効果量が基準です。元の付与者の変化に応じて後からその値が増減するわけではありません。すでに同じバフが付いている場合は通常の重複・上書きルールも関係するため、同じ効果が常に2つ分になるとは限りません。</p>
+          <p>一般の解除はその場で取り除く処理です。解除されたスタック効果はスタック数も0になりますが、スタック減少やターン短縮は別の処理です。奪取時の残りターンやスタック数の引き継ぎ、同一効果の判定基準、解除失敗時の獲得側の挙動は、個々のスキルで確認できていない点があります。</p>
+        </div>
+      </section>
+      <!-- ad:mid -->
+      <aside class="ad-slot ad-slot--mid" aria-label="広告">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6389066329814944"
+             data-ad-slot="9192142429"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+      <!-- /ad:mid -->
+      <section class="guide-card" id="givers" aria-labelledby="givers-title">
+        <div class="guide-card-head">
+          <h2 id="givers-title">付与・使用するキャラ</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>当サイト掲載キャラを対象に、キャラLv240・専用武器なしを基準として比較します。「確率の指定なし」はスキル説明に個別確率が示されていないことを意味し、成功率100%という意味ではありません。各個数は対象1体あたりの解除数です。</p>
+          <h3 class="guide-sub">汎用バフ解除</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">キャラ・スキル</th>
+                  <th scope="col">タイミング・条件</th>
+                  <th scope="col">解除対象</th>
+                  <th scope="col">個数・スキル上の確率</th>
+                  <th scope="col">関連する専用武器差分</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="../characters/giluial.html#skill-1">ギルウィアル S1</a></th>
+                  <td data-label="タイミング・条件">スキル発動時、特別な解除条件なし</td>
+                  <td data-label="解除対象">攻撃力上位の敵2体</td>
+                  <td data-label="個数・スキル上の確率">1つ／指定なし</td>
+                  <td data-label="関連する専用武器差分">解除の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/karol.html#skill-2">カロル S2</a></th>
+                  <td data-label="タイミング・条件">魔法攻撃前</td>
+                  <td data-label="解除対象">ランダムな敵5体</td>
+                  <td data-label="個数・スキル上の確率">同時2つ／指定なし・命中判定1回</td>
+                  <td data-label="関連する専用武器差分">S2の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/merlin.html#skill-2">マーリン S2</a></th>
+                  <td data-label="タイミング・条件">魔法攻撃前</td>
+                  <td data-label="解除対象">HP割合が高い敵3体</td>
+                  <td data-label="個数・スキル上の確率">1つ／指定なし</td>
+                  <td data-label="関連する専用武器差分">S2の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/moddey.html#skill-1">モーザ S1</a></th>
+                  <td data-label="タイミング・条件">魔法攻撃でクリティカルヒットしたとき</td>
+                  <td data-label="解除対象">ランダムな敵4体のうち条件を満たす対象</td>
+                  <td data-label="個数・スキル上の確率">1つ／指定なし</td>
+                  <td data-label="関連する専用武器差分">解除の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/belle.html#skill-1">ベル S1</a></th>
+                  <td data-label="タイミング・条件">対象のHP割合50%以下。50%超は出血の分岐</td>
+                  <td data-label="解除対象">攻撃力が最も高い敵</td>
+                  <td data-label="個数・スキル上の確率">1つ／指定なし</td>
+                  <td data-label="関連する専用武器差分">Lv2で攻撃4→5回。解除個数・条件は変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/lilicotte.html#skill-1">リリコット S1</a></th>
+                  <td data-label="タイミング・条件">自傷2回後、物理攻撃前</td>
+                  <td data-label="解除対象">バフ個数が最も多い敵1体</td>
+                  <td data-label="個数・スキル上の確率">2つ／70%</td>
+                  <td data-label="関連する専用武器差分">Lv1：自身を除く紅属性味方3体以上の編成で6つに</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/lilicotte.html#skill-2">リリコット S2</a></th>
+                  <td data-label="タイミング・条件">自傷2回後、物理攻撃前</td>
+                  <td data-label="解除対象">バフ個数が最も多い敵1体</td>
+                  <td data-label="個数・スキル上の確率">2つ／70%</td>
+                  <td data-label="関連する専用武器差分">解除の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/dian.html#skill-4">ディアン S4</a></th>
+                  <td data-label="タイミング・条件">自身の被攻撃でHP40%未満、味方生存2体以上で強化。強化された通常攻撃時</td>
+                  <td data-label="解除対象">ランダムな敵2体</td>
+                  <td data-label="個数・スキル上の確率">1つ／100%</td>
+                  <td data-label="関連する専用武器差分">S4の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/sabrina_cool_breeze.html#skill-2">［涼風の軍神］サブリナ S2</a></th>
+                  <td data-label="タイミング・条件">最初の連撃でクリティカル4回以上、追加攻撃前。連撃対象が全滅していると不発</td>
+                  <td data-label="解除対象">連撃対象のうちHP割合が最も低い敵</td>
+                  <td data-label="個数・スキル上の確率">同時2つ／指定なし・命中判定1回</td>
+                  <td data-label="関連する専用武器差分">Lv2：最初の連撃5→7回</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/rivelia.html#skill-2">リヴェリア S2</a></th>
+                  <td data-label="タイミング・条件">物理攻撃前、対象が砂塵4スタック</td>
+                  <td data-label="解除対象">ランダムな5回攻撃の対象</td>
+                  <td data-label="個数・スキル上の確率">同時2つ／指定なし・命中判定1回</td>
+                  <td data-label="関連する専用武器差分">解除の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/illya_gods_curse.html#skill-1">［神呪の魔女］イリア S1</a></th>
+                  <td data-label="タイミング・条件">連撃で敵を倒せなかった場合、追加攻撃の前</td>
+                  <td data-label="解除対象">正面の敵</td>
+                  <td data-label="個数・スキル上の確率">1つ／指定なし</td>
+                  <td data-label="関連する専用武器差分">解除の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/paladea.html#skill-2">パラデア S2</a></th>
+                  <td data-label="タイミング・条件">攻撃前、自身の正義の魔女によるクリティカル率増加が20スタック以上でブラックバレットに変化した場合のみ</td>
+                  <td data-label="解除対象">ブラックバレットのランダムな4回攻撃の対象</td>
+                  <td data-label="個数・スキル上の確率">同時2つ／指定なし・命中判定1回</td>
+                  <td data-label="関連する専用武器差分">解除の変更なし</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>ディアンは、強化された通常攻撃を行うときに敵のバフを解除します。強化はバトル中1回発動し、毎ターン開始時または味方が戦闘不能になったときに味方生存1体以下なら終了します。</p>
+          <p>リリコットの6つ解除はS1の専用Lv1だけの条件です。S2の攻撃対象が3体でも解除対象はバフ最多の敵1体です。まとめて判定するという記載はないため、公式の原則どおり1つずつ判定する扱いです。サブリナの専用Lv2はクリティカル4回の条件自体を変えるものではありません。</p>
+          <h3 class="guide-sub">奪取・解除して獲得するキャラ</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">キャラ・スキル</th>
+                  <th scope="col">発動条件</th>
+                  <th scope="col">対象・個数</th>
+                  <th scope="col">スキル上の確率</th>
+                  <th scope="col">関連する専用武器差分</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="../characters/nina.html#skill-1">ニーナ S1</a></th>
+                  <td data-label="発動条件">物理攻撃前、対象にバフがある</td>
+                  <td data-label="対象・個数">ランダムな敵5体から各1つ奪取</td>
+                  <td data-label="スキル上の確率">80%</td>
+                  <td data-label="関連する専用武器差分">Lv1：100%</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/tropon_holy_night.html#skill-3">［聖夜の祈り］トロポン S3</a></th>
+                  <td data-label="発動条件">自身が攻撃したとき</td>
+                  <td data-label="対象・個数">攻撃対象から1つ奪取</td>
+                  <td data-label="スキル上の確率">30%</td>
+                  <td data-label="関連する専用武器差分">S3の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/tropon.html#skill-4">トロポン S4</a></th>
+                  <td data-label="発動条件">クリティカルヒットを受けたとき</td>
+                  <td data-label="対象・個数">攻撃者のバフ1つを解除し、成功した場合に同じ効果を自分に付与</td>
+                  <td data-label="スキル上の確率">100%</td>
+                  <td data-label="関連する専用武器差分">S4の変更なし</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>トロポンS4は、解除に成功した場合に同じ効果を自分に付けます。スキル説明に『奪取』と書かれているニーナS1・［聖夜の祈り］トロポンS3とは分けています。クリティカル以外の攻撃を受けたときは、自分の弱体効果を敵へ返す別の処理になります。</p>
+          <p>ニーナは専用Lv1で奪取の記載確率が100%になりますが、敵バフ解除の成否には命中・耐性の判定も関わります。バフがない対象への弱体効果命中率減少は奪取とは別の効果です。</p>
+          <h3 class="guide-sub">特定のバフだけを解除するキャラ</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">キャラ・スキル</th>
+                  <th scope="col">条件・解除対象</th>
+                  <th scope="col">個数</th>
+                  <th scope="col">関連する専用武器差分</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="../characters/luke.html#skill-2">ルーク S2</a></th>
+                  <td data-label="条件・解除対象">直接攻撃前、ランダムな敵1体のシールド</td>
+                  <td data-label="個数">シールドすべて（他のバフは対象外）</td>
+                  <td data-label="関連する専用武器差分">S2の変更なし</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>後続の直接攻撃はダメージ無効・シールド・多重バリアの影響を受けずにダメージを与える効果も持ちます。防御効果無視は効果を取り除くこととは異なります。シールドが解除前からなかった場合だけ直接攻撃が1.5倍になるため、解除によってシールドがなくなった場合とは区別してください。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="users" aria-labelledby="users-title">
+        <div class="guide-card-head">
+          <h2 id="users-title">参照・利用・強化するキャラ</h2>
+        </div>
+        <div class="guide-card-body">
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">キャラ・スキル</th>
+                  <th scope="col">発動条件・利用できる効果</th>
+                  <th scope="col">関連する専用武器差分</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="../characters/lilicotte.html#skill-3">リリコット S3</a></th>
+                  <td data-label="発動条件・利用できる効果">自身が敵のバフを解除したとき、自身と自身以外で攻撃力最高の味方に2ターン、攻撃力・防御力をリリコットの各値の20%分増加（対象が紅属性の場合は50%分）。解除不可</td>
+                  <td data-label="関連する専用武器差分">S3の変更なし</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/serruria.html#skill-3">セルリア S3</a></th>
+                  <td data-label="発動条件・利用できる効果">自身のバフが敵から解除されたとき、味方全体の命中率30%増加（6ターン）と自身に制限解除（攻撃力30%増加、解除不可）</td>
+                  <td data-label="関連する専用武器差分">Lv2：味方全体の命中率50%</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/tropon_holy_night.html#skill-2">［聖夜の祈り］トロポン S2</a></th>
+                  <td data-label="発動条件・利用できる効果">S2で敵を倒せなかった場合に自身の全バフを1ターン延長。同じ攻撃時にS3で得たバフも対象</td>
+                  <td data-label="関連する専用武器差分">S2の変更なし</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>リリコットは解除によって味方も強化するタイプ、セルリアは解除された側で効果が発動するタイプです。単に解除の試みを行っただけで条件を満たすとは断定しません。聖夜トロポンは奪取で取得した強化を延長できることがスキル説明に明記されています。</p>
+          <p>弱体効果命中率を増やしたり、敵の弱体効果耐性率を下げたりすることも、敵側の解除判定を支える手段です。ただし、スキル固有の発動条件や確率そのものが変わるわけではありません。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="countermeasures" aria-labelledby="countermeasures-title">
+        <div class="guide-card-head">
+          <h2 id="countermeasures-title">防ぐ・対策する方法</h2>
+        </div>
+        <div class="guide-card-body">
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">対策</th>
+                  <th scope="col">考え方</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">バフカバー</th>
+                  <td data-label="考え方">通常の解除・奪取で優先的に対象にされる。他のバフの保護になるが、複数解除まで完全には防げない。ターン・スタック減少には優先効果がない</td>
+                </tr>
+                <tr>
+                  <th scope="row">解除不可のバフ</th>
+                  <td data-label="考え方">通常の解除・奪取では失われない。スキル固有の終了や戦闘不能は別</td>
+                </tr>
+                <tr>
+                  <th scope="row">弱体効果耐性率・敵の弱体効果命中率減少</th>
+                  <td data-label="考え方">敵側の解除判定に関係する。すべての解除や自己への獲得部分を無効化するとは限らない</td>
+                </tr>
+                <tr>
+                  <th scope="row">発動条件を崩す</th>
+                  <td data-label="考え方">クリティカル耐性率や対象のHP条件、砂塵、ブラックバレットのスタック条件など、対象スキルの条件に合った対策を選ぶ</td>
+                </tr>
+                <tr>
+                  <th scope="row">バフ付与と解除の行動順</th>
+                  <td data-label="考え方">敵が解除する前後のどちらで重要なバフを付けるかを考える。バフの再付与があっても次の解除を完全に防ぐわけではない</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>バフ無効は敵が新しく強化を獲得することを防ぐ効果です。奪取時の獲得部分に対する個別挙動は未確認であり、自分の既存バフを守る効果とは区別します。対策の候補は<a href="./countermeasures.html">状態異常対策キャラ検索</a>で確認できます。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="relationships" aria-labelledby="relationships-title">
+        <div class="guide-card-head">
+          <h2 id="relationships-title">関連する特殊効果</h2>
+        </div>
+        <div class="guide-card-body">
+          <ul class="guide-bullets">
+            <li><a href="./buff-copy.html">バフコピー</a>：元のバフを残したまま同じ効果を得る。</li>
+            <li><a href="./buff-cover.html">バフカバー</a>：解除・奪取からほかのバフを守る優先対象。</li>
+            <li><a href="./buff-block.html">バフ無効</a>：新たなバフ獲得を妨げる。すでに付いたバフは消さない。</li>
+            <li><a href="./debuff-removal.html">弱体効果解除</a>：弱体を取り除く。敵バフ解除とは別。</li>
+            <li><a href="./debuff-copy.html">弱体効果コピー</a>：自分が受けた弱体と同じ効果を敵へ付ける。</li>
+            <li><a href="./turn-duration.html">バフ・弱体効果のターン増減</a>：残りターンを操作する処理。即時解除と区別する。</li>
+            <li><a href="./defense-ignore.html">防御効果無視</a>：攻撃時に指定された防御効果の影響を受けない。解除とは違う。</li>
+            <li><a href="./normal-attack-enhancement.html">通常攻撃強化</a>：解除・奪取の影響を受けない。</li>
+            <li><a href="./absorption.html">吸収</a>：敵のステータス減少分を自身に付与する効果。</li>
+          </ul>
+        </div>
+      </section>
+      <section class="guide-card" id="sources" aria-labelledby="sources-title">
+        <div class="guide-card-head">
+          <h2 id="sources-title">出典</h2>
+        </div>
+        <div class="guide-card-body">
+          <p class="guide-source">出典：メメントモリ公式FAQ「バフ・弱体効果」／メメントモリ公式FAQ「バフの種類」／メメントモリ公式FAQ「その他の効果」／メメントモリ公式FAQ「弱体効果の種類」</p>
+          <ul class="guide-bullets guide-source">
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46412673040921" target="_blank" rel="noopener">メメントモリ公式FAQ「バフ・弱体効果」</a></li>
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46412799595545" target="_blank" rel="noopener">メメントモリ公式FAQ「バフの種類」</a></li>
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46414238259097" target="_blank" rel="noopener">メメントモリ公式FAQ「その他の効果」</a></li>
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46414059026841" target="_blank" rel="noopener">メメントモリ公式FAQ「弱体効果の種類」</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <!-- ad:bottom -->
+    <aside class="ad-slot" aria-label="広告">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6389066329814944"
+           data-ad-slot="6111654373"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+    <!-- /ad:bottom -->
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>ミレストのメメントモリ分析データ室 / 非公式ファンサイト</span>
+      <nav class="footer-links" aria-label="サイト内のページ">
+        <a href="/">トップ</a>
+        <a href="../characters/index.html">キャラ一覧</a>
+        <a href="/pages/guide/">このサイトでできること</a>
+        <a href="/privacy.html">プライバシーポリシー</a>
+        <a href="/disclaimer.html">免責事項</a>
+        <a href="/about.html">このサイトについて</a>
+        <a href="/contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../../js/figure-series.js?v=8b71cecf" defer></script>
+</body>
+</html>
