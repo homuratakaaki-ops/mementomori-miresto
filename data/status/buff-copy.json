@@ -5,7 +5,7 @@
   "name": "バフコピー",
   "label": "特殊効果ガイド",
   "term": "バフコピー",
-  "visibility": "unlisted",
+  "visibility": "listed",
   "lastCrossCheck": "2026-12-22",
   "description": "メメントモリのバフコピーと奪取・解除の違い、モワノーS3の発動条件、コピー対象外や対策を整理します。",
   "summary": "バフコピーの仕組み、モワノーS3の条件、奪取・解除との違いと注意点。",
@@ -362,10 +362,6 @@
   },
   "crossCheckNote": "当サイト掲載キャラのスキル説明を確認しています。",
   "related": [
-    {
-      "skillId": "moineau-s3",
-      "reason": "純コピーの使用者。flowのバフを全コピーを根拠に掲載する。"
-    },
     {
       "skillId": "nina-s1",
       "reason": "奪取または解除成功時取得との比較用参照。純コピーには数えない。"
