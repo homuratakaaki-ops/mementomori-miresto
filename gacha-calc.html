@@ -86,6 +86,20 @@ select,input[type=number]{border:1px solid #c5d0df;border-radius:8px;color:var(-
   </script>
   <!-- /ga:head -->
   <!-- ad:head -->
+  <script>(function assignAb01(w, doc) {
+    try {
+      if (w.Intl.DateTimeFormat().resolvedOptions().timeZone !== "Asia/Tokyo") return;
+      const key = "miresto-ad-ab01";
+      const store = w.localStorage;
+      let arm = store.getItem(key);
+      if (arm !== "a" && arm !== "b") {
+        arm = w.Math.random() < 0.5 ? "a" : "b";
+        store.setItem(key, arm);
+        if (store.getItem(key) !== arm) return;
+      }
+      doc.documentElement.dataset.ab01 = arm;
+    } catch (_) { /* Time zone/storage unavailable: keep the current slot and no experiment events. */ }
+  })(window,document);</script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="/assets/ad-slot.css">
   <!-- /ad:head -->
@@ -132,6 +146,7 @@ select,input[type=number]{border:1px solid #c5d0df;border-radius:8px;color:var(-
 <section class="results-panel" aria-label="計算結果"><div id="copyResult" class="copy-hero"></div><div id="step3ResultArea"></div></section>
 </div>
 <!-- ad:ab01 -->
+<aside id="ab01-result" class="ad-slot ab01-result" aria-label="広告"></aside>
 <!-- /ad:ab01 -->
 <details class="note-panel"><summary>計算条件・注意事項</summary>
 <p>平均は通常確率と天井（ピックアップ100回・運命／星の導き70回）で計算します。実際の抽選は平均どおりになるとは限りません。</p>
@@ -140,15 +155,42 @@ select,input[type=number]{border:1px solid #c5d0df;border-radius:8px;color:var(-
 <nav class="site-nav bottom" aria-label="サイト内ナビゲーション"><a class="site-back bottom-back" href="/">← サイトトップへ戻る</a></nav>
 </main>
   <!-- ad:bottom -->
-  <aside class="ad-slot" aria-label="広告">
-    <ins class="adsbygoogle"
-         style="display:block"
-         data-ad-client="ca-pub-6389066329814944"
-         data-ad-slot="6111654373"
-         data-ad-format="auto"
-         data-full-width-responsive="true"></ins>
-    <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-  </aside>
+  <aside id="ab01-bottom" class="ad-slot ab01-bottom" aria-label="広告"></aside>
+  <script>(function mountAb01(w, doc, config) {
+    const bottom = doc.getElementById("ab01-bottom");
+    const result = doc.getElementById("ab01-result");
+    if (!bottom || bottom.dataset.mounted) return;
+    const arm = doc.documentElement.dataset.ab01;
+    const assigned = arm === "a" || (arm === "b" && result);
+    const target = assigned && arm === "b" ? result : bottom;
+    if (!assigned) {
+      delete doc.documentElement.dataset.ab01;
+      bottom.classList.remove("ab01-bottom");
+    }
+    bottom.dataset.mounted = "true";
+    const ins = doc.createElement("ins");
+    ins.className = "adsbygoogle";
+    ins.setAttribute("style", "display:block");
+    ins.setAttribute("data-ad-client", config.client);
+    ins.setAttribute("data-ad-slot", assigned ? config[arm] : config.fallback);
+    ins.setAttribute("data-ad-format", "auto");
+    ins.setAttribute("data-full-width-responsive", "true");
+    target.appendChild(ins);
+    try { (w.adsbygoogle = w.adsbygoogle || []).push({}); } catch (_) { return; }
+    if (!assigned || typeof w.gtag !== "function") return;
+    const emit = (event) => {
+      try { w.gtag("event", event, { arm }); } catch (_) { /* Ads and calculator remain usable. */ }
+    };
+    emit("ab01_view");
+    const used = new Set();
+    // Count the first use per function per page view, not retries/repeated clicks.
+    doc.addEventListener("click", (event) => {
+      const button = event.target?.closest?.("#btnCopy, #btnSave");
+      if (!button || used.has(button.id)) return;
+      used.add(button.id);
+      emit(button.id === "btnCopy" ? "ab01_copy" : "ab01_save");
+    });
+  })(window,document,{"client":"ca-pub-6389066329814944","fallback":"6111654373","a":"9566137746","b":"8824415065"});</script>
   <!-- /ad:bottom -->
 <footer class="site-footer">
     <nav class="site-footer-links" aria-label="サイト内のページ">

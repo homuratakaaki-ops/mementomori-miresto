@@ -13,7 +13,7 @@
       "enabled": true
     },
     "experiments": {
-      "ab01": { "enabled": false, "page": "gacha-calc.html", "slotA": "", "slotB": "" }
+      "ab01": { "enabled": true, "page": "gacha-calc.html", "slotA": "9566137746", "slotB": "8824415065" }
     }
   },
   "analytics": {
