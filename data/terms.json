@@ -167,7 +167,7 @@
       "guideUrl": "/pages/status/buff-removal-steal.html"
     },
     "奪取": {
-      "text": "敵のバフ解除と同じ効果を自分に獲得する判定を行う働き。敵の解除側には弱体効果命中率・耐性率も関わる。",
+      "text": "敵のバフを解除する判定と、そのバフと同じ効果を自分が獲得する判定を行う働き。敵の解除側には弱体効果命中率・耐性率も関わる。",
       "guideUrl": "/pages/status/buff-removal-steal.html"
     }
   }
