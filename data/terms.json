@@ -181,6 +181,18 @@
     "献身": {
       "text": "自身以外の味方が攻撃で受けるダメージの一部を自分が肩代わりするバフ。",
       "guideUrl": "/pages/status/devotion.html"
+    },
+    "多重バリア": {
+      "text": "発動条件を満たすダメージを受けるたびに1層を消費し、そのダメージを無効化するバフ。発動下限や層数はスキルによって異なる。",
+      "guideUrl": "/pages/status/barrier-shield.html"
+    },
+    "シールド": {
+      "text": "一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。",
+      "guideUrl": "/pages/status/barrier-shield.html"
+    },
+    "ダメージ無効": {
+      "text": "効果が有効な間、対象となるダメージを無効化するバフ。多重バリアやシールドとは異なり、層や耐久量を消費しない。自傷や個別の無視効果には注意。",
+      "guideUrl": "/pages/status/barrier-shield.html"
     }
   }
 }
