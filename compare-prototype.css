@@ -107,33 +107,6 @@ main {
   padding: 18px clamp(12px, 3vw, 32px) 36px;
 }
 
-.ad-strip {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  margin: 0 auto 16px;
-  padding: 10px 14px;
-  max-width: 1500px;
-  min-height: 58px;
-  border: 1px dashed #c4af82;
-  border-radius: 8px;
-  background: #fffdf7;
-  color: var(--muted);
-}
-
-.ad-strip span {
-  flex: 0 0 auto;
-  padding: 6px 10px;
-  border-radius: 4px;
-  background: #f0e4cc;
-  color: #70511b;
-  font-weight: 700;
-}
-
-.ad-strip p {
-  margin: 0;
-}
-
 .mode-tabs {
   display: flex;
   gap: 8px;
@@ -772,11 +745,6 @@ dd {
 
   .summary-panel {
     grid-template-columns: 1fr;
-  }
-
-  .ad-strip {
-    align-items: flex-start;
-    flex-direction: column;
   }
 
   .segmented {
