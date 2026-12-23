@@ -724,6 +724,13 @@
       "kind": "サイト更新",
       "text": "特殊効果ガイド「弱体効果無効・行動阻害無効」を公開。防げる範囲、キャラ別の付与条件・持続と対策を整理。",
       "url": "pages/status/debuff-immunity.html"
+    },
+    {
+      "id": "2026-12-23-devotion-guide",
+      "date": "2026-12-23",
+      "kind": "サイト更新",
+      "text": "特殊効果ガイド「献身」を公開。ダメージの肩代わりの仕組み、キャラ別の発動条件・持続と対策を整理。",
+      "url": "pages/status/devotion.html"
     }
   ]
 }

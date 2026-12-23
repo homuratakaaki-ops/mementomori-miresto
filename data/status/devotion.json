@@ -5,7 +5,7 @@
   "name": "献身",
   "label": "特殊効果ガイド",
   "term": "献身",
-  "visibility": "unlisted",
+  "visibility": "listed",
   "lastCrossCheck": "2026-12-23",
   "description": "メメントモリの献身の仕組み、肩代わりするダメージ、キャラ別の発動条件・持続と対策を整理します。",
   "summary": "献身の肩代わりの仕組み、イリア・フォルティナの性能と防御効果との関係。",

@@ -141,6 +141,7 @@
   {"name":"弱体効果解除","url":"pages/status/debuff-removal.html","type":"ガイド","terms":["弱体効果解除は、すでに付いている弱体を取り除く効果です。誰の弱体を、いくつ、いつ解除できるかと、専用武器による違いを整理します。"]},
   {"name":"防御効果無視","url":"pages/status/defense-ignore.html","type":"ガイド","terms":["防御効果を無視する攻撃の種類と条件、解除との違い。"]},
   {"name":"遅延","url":"pages/status/delay.html","type":"ガイド","terms":["遅延は、スキルのクールタイムが戻る速度を遅くして、次のアクティブスキル発動を遅らせる弱体効果です。沈黙との違いと注意点、使えるキャラを整理します。"]},
+  {"name":"献身","url":"pages/status/devotion.html","type":"ガイド","terms":["献身の肩代わりの仕組み、イリア・フォルティナの性能と防御効果との関係。"]},
   {"name":"浸食","url":"pages/status/erosion.html","type":"ガイド","terms":["浸食は、付与したスキルの総与ダメージに応じて、毎ターン行動開始時にダメージを与える持続ダメージです。計算の基準や重ね掛けの扱いも整理します。"]},
   {"name":"必ず命中・必ずクリティカルヒット","url":"pages/status/hit-critical.html","type":"ガイド","terms":["必ず命中と必ずクリティカルヒットの違いと、キャラ別の発動条件・適用範囲。"]},
   {"name":"HPドレイン","url":"pages/status/hp-drain.html","type":"ガイド","terms":["攻撃でHPを回復する仕組みと、増加・減少の対象や条件、個別回復・不治との違い。"]},

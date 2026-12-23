@@ -177,6 +177,10 @@
     "行動阻害無効": {
       "text": "行動阻害（気絶・睡眠・混乱・沈黙・金縛り）を含む新たな弱体効果を防ぐバフ。すでに付いている弱体は消えない。",
       "guideUrl": "/pages/status/debuff-immunity.html"
+    },
+    "献身": {
+      "text": "自身以外の味方が攻撃で受けるダメージの一部を自分が肩代わりするバフ。",
+      "guideUrl": "/pages/status/devotion.html"
     }
   }
 }
