@@ -724,6 +724,14 @@
       "kind": "サイト更新",
       "text": "特殊効果ガイド「弱体効果無効・行動阻害無効」を公開。防げる範囲、キャラ別の付与条件・持続と対策を整理。",
       "url": "pages/status/debuff-immunity.html"
+    },
+    {
+      "id": "2026-12-23-enuma-elish-announcement",
+      "date": "2026-12-23",
+      "kind": "新キャラ",
+      "announcement": true,
+      "text": "12/25 新キャラ予告：［双哭の魔女］エヌマ＆エリシュが登場予定。ホリデーキャンペーン第2弾も開催予定（公式X発表）。",
+      "sourceUrl": "https://x.com/mementomori_boi/status/2135571512958824554"
     }
   ]
 }
