@@ -717,6 +717,13 @@
       "kind": "サイト更新",
       "text": "特殊効果ガイド「バフ解除・奪取」を公開。解除と奪取の仕組み、キャラ別の条件・個数と対策を整理。",
       "url": "pages/status/buff-removal-steal.html"
+    },
+    {
+      "id": "2026-12-23-debuff-immunity-guide",
+      "date": "2026-12-23",
+      "kind": "サイト更新",
+      "text": "特殊効果ガイド「弱体効果無効・行動阻害無効」を公開。防げる範囲、キャラ別の付与条件・持続と対策を整理。",
+      "url": "pages/status/debuff-immunity.html"
     }
   ]
 }
