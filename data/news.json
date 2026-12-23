@@ -726,6 +726,14 @@
       "url": "pages/status/debuff-immunity.html"
     },
     {
+      "id": "2026-12-23-enuma-elish-announcement",
+      "date": "2026-12-23",
+      "kind": "新キャラ",
+      "announcement": true,
+      "text": "12/25 新キャラ予告：［双哭の魔女］エヌマ＆エリシュが登場予定。ホリデーキャンペーン第2弾も開催予定（公式X発表）。",
+      "sourceUrl": "https://x.com/mementomori_boi/status/2135571512958824554"
+    },
+    {
       "id": "2026-12-23-devotion-guide",
       "date": "2026-12-23",
       "kind": "サイト更新",
