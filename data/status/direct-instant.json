@@ -8,7 +8,7 @@
   "additionalTerms": [
     "即時戦闘不能"
   ],
-  "visibility": "unlisted",
+  "visibility": "listed",
   "lastCrossCheck": "2026-12-23",
   "description": "メメントモリの直接攻撃・即時戦闘不能の違い、キャラ別の参照値・発動条件・対策を整理します。",
   "summary": "直接攻撃の計算と即時戦闘不能の発動条件、キャラ別の比較・対策。",
