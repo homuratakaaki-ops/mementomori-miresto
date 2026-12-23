@@ -169,6 +169,14 @@
     "奪取": {
       "text": "敵のバフを解除する判定と、そのバフと同じ効果を自分が獲得する判定を行う働き。敵の解除側には弱体効果命中率・耐性率も関わる。",
       "guideUrl": "/pages/status/buff-removal-steal.html"
+    },
+    "弱体効果無効": {
+      "text": "新たな弱体効果を広く防ぐバフ。解除不可の弱体効果は対象外で、すでに付いている弱体は消えない。",
+      "guideUrl": "/pages/status/debuff-immunity.html"
+    },
+    "行動阻害無効": {
+      "text": "行動阻害（気絶・睡眠・混乱・沈黙・金縛り）を含む新たな弱体効果を防ぐバフ。すでに付いている弱体は消えない。",
+      "guideUrl": "/pages/status/debuff-immunity.html"
     }
   }
 }

@@ -137,6 +137,7 @@
   {"name":"スキルクールタイム減少","url":"pages/status/cooldown-reduction.html","type":"ガイド","terms":["CTをその場で減らす仕組み。直接減少10件とCT0化7件の対象・条件を比較します。","CT","クールタイム"]},
   {"name":"カウンタ・カウンタ変更","url":"pages/status/counter.html","type":"ガイド","terms":["カウンタは、敵の攻撃を受けたときに相手へダメージを返す仕組みです。通常カウンタは実際に受けたダメージが基準、カウンタ変更はキャラ固有の計算で反撃します。","カウンター","反撃"]},
   {"name":"弱体効果コピー","url":"pages/status/debuff-copy.html","type":"ガイド","terms":["弱体効果コピーと解除して付与する効果の違い、発動条件と対策。"]},
+  {"name":"弱体効果無効・行動阻害無効","url":"pages/status/debuff-immunity.html","type":"ガイド","terms":["弱体効果無効と行動阻害無効の違い、付与役・参照役・個別無効と対策。"]},
   {"name":"弱体効果解除","url":"pages/status/debuff-removal.html","type":"ガイド","terms":["弱体効果解除は、すでに付いている弱体を取り除く効果です。誰の弱体を、いくつ、いつ解除できるかと、専用武器による違いを整理します。"]},
   {"name":"防御効果無視","url":"pages/status/defense-ignore.html","type":"ガイド","terms":["防御効果を無視する攻撃の種類と条件、解除との違い。"]},
   {"name":"遅延","url":"pages/status/delay.html","type":"ガイド","terms":["遅延は、スキルのクールタイムが戻る速度を遅くして、次のアクティブスキル発動を遅らせる弱体効果です。沈黙との違いと注意点、使えるキャラを整理します。"]},
