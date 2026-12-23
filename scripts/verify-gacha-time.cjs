@@ -211,8 +211,8 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
     for (const file of files.filter(f => f.endsWith('.html') && !f.startsWith('pages/arcana/'))) {
       const oldHtml = fs.readFileSync(path.join(oldFixture, file), 'utf8');
       let current = read(file);
-      // マーリンは補足で本文が700字を超える。S3直前の正規広告枠のみを旧版と揃える。
-      if (file === 'pages/characters/merlin.html' && !oldHtml.includes('<!-- ad:mid -->')) {
+      // 本文中枠の判定は旧版と違う（verify-character-mid-ad.mjs で検証）。S3直前の正規広告枠のみを旧版と揃える。
+      if (file.startsWith('pages/characters/') && !oldHtml.includes('<!-- ad:mid -->')) {
         const slot = require('../js/render-ad-slot.js').renderAdMidSlot(require('../data/site-config.json').ads, '      ') + '\n';
         const marker = '      <article class="skill-card" id="skill-3">';
         current = current.replace(slot + marker, marker);
