@@ -508,9 +508,11 @@
 - **例外：長いキャラ詳細と長い状態異常ガイドだけ、本文中に1枠を足す（最大2枠）。**
   （2026-10-23 夢爽承認・シオン設計。判定の数値は計測に基づく初期値）
   - キャラ詳細（`pages/characters/*.html`、一覧と `veela.html` を除く）：
-    `#skillList` から `<details>`（折りたたみ）を除いた本文が**700字以上**（タグと空白を除く）かつ
+    `#skillList` の、開く前から画面に見えている本文が**700字以上**（タグと空白を除く）かつ
     スキルカード4枚以上 → `article#skill-2` と `article#skill-3` の間。
-    判定と差し込みは `scripts/build-character-pages.mjs` の `withMidAdSlot`。
+    閉じた `<details>`（折りたたみ）は見出し（`summary`）だけを数え、中身とその中の入れ子は数えない。
+    `<details open>` は最初から見えているので中身も数える。
+    判定と差し込みは `scripts/character-mid-ad.mjs` の `withMidAdSlot`、検証は `node scripts/verify-character-mid-ad.mjs`。
   - 状態異常ガイド（`pages/status/*.html`、`index.html` と `countermeasures.html` を除く）：
     カード本文の合計が**1,500字以上** → 最初のキャラ一覧カード（id が `givers` / `users` / `characters`）の直前。
     キャラ一覧カードが無い・直前が先頭カード・直前のカードに `button` / `input` / `select` / `textarea` がある回は入れない。
