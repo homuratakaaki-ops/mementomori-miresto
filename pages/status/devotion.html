@@ -1,0 +1,400 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>献身｜特殊効果ガイド | ミレストのメメントモリ分析データ室</title>
+  <meta name="description" content="メメントモリの献身の仕組み、肩代わりするダメージ、キャラ別の発動条件・持続と対策を整理します。">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://memento.musoudc.com/pages/status/devotion.html">
+  <!-- OGP。画像は共通のものを使う（ガイドごとの画像生成は未対応） -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="献身｜特殊効果ガイド | ミレストのメメントモリ分析データ室">
+  <meta property="og:description" content="メメントモリの献身の仕組み、肩代わりするダメージ、キャラ別の発動条件・持続と対策を整理します。">
+  <meta property="og:url" content="https://memento.musoudc.com/pages/status/devotion.html">
+  <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
+  <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+  <link rel="stylesheet" href="../../assets/status-guide.css?v=71746d66">
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head>
+<body data-status-guide="devotion" data-prerendered>
+  <header class="page-header">
+    <div class="header-inner">
+      <a class="top-link" href="/">トップ</a>
+      <a class="top-link" href="./index.html">状態異常・特殊効果ガイドの一覧へ</a>
+      <p class="eyebrow">STATUS GUIDE</p>
+      <h1>献身｜特殊効果ガイド</h1>
+      <div class="guide-meta">
+        <span class="tag">最終横断確認 2026-12-23</span>
+      </div>
+      <p class="guide-meta-note">最終横断確認：2026-12-23。</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="guide-list">
+      <section class="guide-card" id="oneline" aria-labelledby="oneline-title">
+        <div class="guide-card-head">
+          <h2 id="oneline-title">ひとことで</h2>
+        </div>
+        <div class="guide-card-body">
+          <p><strong>献身は、味方が攻撃で受けるダメージの一部を自分が肩代わりするバフです。</strong></p>
+          <p>味方を守る代わりに献身役へダメージが集まります。肩代わりの割合だけでなく、いつから・いつまで守れるか、自分が受けるダメージをどう防ぐかが重要です。</p>
+          <div class="guide-figure-mobile is-only" data-figure-series>
+            <div class="guide-series-track" tabindex="0" role="region" aria-label="図解3枚。横にスクロールして次の図へ">
+              <figure class="guide-figure-panel" aria-label="1 / 3">
+                <a href="../../assets/status/devotion-guide-m1.jpg?v=7a4e448f" aria-label="図1を拡大して開く（3枚中1枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/devotion-guide-m1.webp?v=48e4a0ea">
+                    <img src="../../assets/status/devotion-guide-m1.jpg?v=7a4e448f" width="1122" height="1402" alt="献身の基本のしくみ 1/3。味方が10,000ダメージを受ける場合、肩代わり20%なら味方8,000・献身役2,000。残りHPを超えた分も含めて計算する。実際のHP減少量とは別。毒・出血・自傷ダメージは対象外。" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+              <figure class="guide-figure-panel" aria-label="2 / 3">
+                <a href="../../assets/status/devotion-guide-m2.jpg?v=4e9abc0d" aria-label="図2を拡大して開く（3枚中2枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/devotion-guide-m2.webp?v=7a47eded">
+                    <img src="../../assets/status/devotion-guide-m2.jpg?v=4e9abc0d" width="1122" height="1402" alt="献身を使う2キャラ 2/3。Lv240・専用武器なし。神呪イリアS3：バトル開始時、自分以外の味方の20%を肩代わり。本人を含む被攻撃10回以上、または自身以外の生存味方0体で献身解除、神呪解放8ターン。黄昏フォルティナS4：1ターン目の自身の行動開始時、自分以外の味方の50%を肩代わり、3ターン。自身が攻撃されたとき65%遮断。どちらも解除不可。" loading="lazy" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+              <figure class="guide-figure-panel" aria-label="3 / 3">
+                <a href="../../assets/status/devotion-guide-m3.jpg?v=fad04b74" aria-label="図3を拡大して開く（3枚中3枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/devotion-guide-m3.webp?v=124a43d6">
+                    <img src="../../assets/status/devotion-guide-m3.jpg?v=fad04b74" width="1122" height="1402" alt="献身と防御効果の関係 3/3。公式の説明：同じキャラに献身と共鳴が同時に発生すると合算して1回のダメージ。結界・遮断で軽減。検証情報：味方のバリア・シールドで防いだ後、残ったダメージから肩代わり。複数の味方への同時攻撃では肩代わり分は合計して1回。コピー・奪取は対象外、解除不可の献身は通常解除・ターン増減の対象外。複数の献身役の処理は未確認。" loading="lazy" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+            </div>
+            <div class="guide-slides-controls guide-series-controls" hidden>
+              <button type="button" data-series-prev aria-label="前の図へ">‹</button>
+              <span class="guide-slides-dots">
+                <button type="button" data-series-dot="0" aria-label="1枚目へ" aria-current="true"></button>
+                <button type="button" data-series-dot="1" aria-label="2枚目へ"></button>
+                <button type="button" data-series-dot="2" aria-label="3枚目へ"></button>
+              </span>
+              <span class="guide-series-count" aria-live="polite">1 / 3</span>
+              <button type="button" data-series-next aria-label="次の図へ">›</button>
+            </div>
+            <p class="guide-figure-note"><span class="is-narrow">横にスワイプで次の図へ。図をタップすると拡大して開きます。</span><span class="is-wide">‹ › で次の図へ。図をクリックすると拡大して開きます。</span></p>
+          </div>
+        </div>
+      </section>
+      <section class="guide-card" id="mechanism" aria-labelledby="mechanism-title">
+        <div class="guide-card-head">
+          <h2 id="mechanism-title">仕組み</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>献身が付いているキャラが、対象の味方の攻撃ダメージを一部引き受けます。挑発のように攻撃先を変えるのではなく、ダメージの受け先を分ける効果です。</p>
+          <p>例えば、他の防御効果がなく、肩代わり割合20%で味方が10,000ダメージの攻撃を受けるとします。</p>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">肩代わりする前</th>
+                  <th scope="col">味方側</th>
+                  <th scope="col">献身役側</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">10,000</th>
+                  <td data-label="味方側">8,000</td>
+                  <td data-label="献身役側">2,000</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>これはHPの上限処理などを行う前の、単純化した例です。味方の残りHPが1,000しかなくても、献身の計算では1,000を上限にしません。この例なら、献身役の引受分は2,000です。実際のHP減少量は防御効果などによって変わります。</p>
+          <p>献身が肩代わりするのは攻撃によるダメージです。毒・出血などの持続ダメージや自傷ダメージを引き受ける効果ではありません。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="rules" aria-labelledby="rules-title">
+        <div class="guide-card-head">
+          <h2 id="rules-title">重複・上書きなどの固有ルール</h2>
+        </div>
+        <div class="guide-card-body">
+          <h3 class="guide-sub">共鳴との関係</h3>
+          <p>同じキャラに献身由来と共鳴由来のダメージが同時に生じた場合は、両方をまとめて1回のダメージとして数えます。別々のタイミングで発生したダメージや、本人への直接の攻撃までまとめるという意味ではありません。</p>
+          <p>複数の献身役がいる場合の配分・計算順は未確認です。20%と50%を単純に足して70%になるとは限りません。</p>
+          <h3 class="guide-sub">防御効果との関係</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">効果</th>
+                  <th scope="col">献身との関係</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">結界・遮断</th>
+                  <td data-label="献身との関係">肩代わりで生じたダメージも軽減対象。複数の結界や結界と遮断が同時に働く場合は、最終ダメージが最も小さくなる1効果が有効</td>
+                </tr>
+                <tr>
+                  <th scope="row">ダメージ無効・多重バリア・シールド</th>
+                  <td data-label="献身との関係">ダメージを防ぐための別の効果。通常のダメージ処理では遮断が先。ダメージ無効と重なるとバリアやシールドを消費せず、バリアとシールドではバリアが先</td>
+                </tr>
+                <tr>
+                  <th scope="row">カウンタ・カウンタ変更</th>
+                  <td data-label="献身との関係">献身によるダメージだけでは発動しない</td>
+                </tr>
+                <tr>
+                  <th scope="row">HPドレイン</th>
+                  <td data-label="献身との関係">献身によるダメージでは回復しない</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>公式の説明では、結界・遮断で軽減したあとに献身の処理が行われます。つまり、守られる味方に結界や遮断があれば、献身役が引き受けるダメージも小さくなります。カウンタダメージでは、遮断とダメージ無効・多重バリア・シールドの順番が通常と異なります。</p>
+          <p><strong>検証情報（公式の説明ではありません）</strong>：ワーズさんの検証記事では、味方のバリアやシールドで防いだあとに残ったダメージから献身の分が決まり、シールドで0になれば献身のダメージも0になると説明されています。また、複数の味方が同時に攻撃された場合、肩代わりする分は合計して1回のダメージになり、献身役の多重バリア1層で防げるとされています。献身役自身も攻撃されていれば、バリアは2層消費します。</p>
+          <h3 class="guide-sub">解除・コピー・奪取</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">操作</th>
+                  <th scope="col">献身に対する扱い</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">バフコピー・奪取</th>
+                  <td data-label="献身に対する扱い">献身は対象外</td>
+                </tr>
+                <tr>
+                  <th scope="row">バフ解除・効果ターン増減</th>
+                  <td data-label="献身に対する扱い">解除不可の献身には効かない</td>
+                </tr>
+                <tr>
+                  <th scope="row">スキル固有の解除</th>
+                  <td data-label="献身に対する扱い">スキル自身に解除条件がある場合は別</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>解除不可でも、指定の持続が終わったり、スキル自身の条件で解除されたりします。</p>
+        </div>
+      </section>
+      <!-- ad:mid -->
+      <aside class="ad-slot ad-slot--mid" aria-label="広告">
+        <ins class="adsbygoogle"
+             style="display:block"
+             data-ad-client="ca-pub-6389066329814944"
+             data-ad-slot="9192142429"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+      </aside>
+      <!-- /ad:mid -->
+      <section class="guide-card" id="givers" aria-labelledby="givers-title">
+        <div class="guide-card-head">
+          <h2 id="givers-title">付与・使用するキャラ</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>当サイト掲載キャラを対象に整理しています。以下はキャラLv240以上・専用武器なしの性能です。</p>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">キャラ・スキル</th>
+                  <th scope="col">肩代わり</th>
+                  <th scope="col">発動・持続</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="../characters/illya_gods_curse.html#skill-3">［神呪の魔女］イリア S3</a></th>
+                  <td data-label="肩代わり">自分以外の味方の20%</td>
+                  <td data-label="発動・持続">バトル開始時。固有の解除条件まで（ターン指定なし）</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/fortina_twilight.html#skill-4">［黄昏の約束］フォルティナ S4</a></th>
+                  <td data-label="肩代わり">自分以外の味方の50%</td>
+                  <td data-label="発動・持続">1ターン目の自身の行動開始時から3ターン</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>どちらも自分に解除不可の献身を付与します。</p>
+          <h3 class="guide-sub">［神呪の魔女］イリア S3「神呪の加護」</h3>
+          <p>イリアを含めた味方の被攻撃回数が合計10回以上になったとき、またはイリア以外の生存味方がいなくなったとき、自分で付けた献身を解除し、解除不可の神呪解放へ切り替えます。Lv240では神呪解放が8ターン持続します。</p>
+          <p>同時に複数の味方が攻撃された場合、その人数分を被攻撃回数に加えます。発動は1バトルにつき1回で、ギルドバトル・グランドバトルの連戦では各バトルにつき1回です。</p>
+          <p>献身の20%と神呪解放の持続は別の数値です。8ターンは献身そのものの持続ではありません。</p>
+          <h3 class="guide-sub">［黄昏の約束］フォルティナ S4「黄昏の聖女」</h3>
+          <p>自身が行動を開始してから献身が付くため、バトル開始直後から守れるイリアとは違い、フォルティナの最初の行動より先に受けた攻撃には、この献身は間に合いません。</p>
+          <p>自身のS4による献身が続いている間、フォルティナ自身が攻撃されたときにダメージを65%遮断します。これは献身で味方を守る50%とは別の効果です。公式の説明には書かれていませんが、<a href="https://note.com/wazu_019/n/n720c37624dfc" target="_blank" rel="noopener">ワーズさんの検証記事</a>では、肩代わりしたダメージにもこの65%遮断が働くとされています。</p>
+          <h3 class="guide-sub">専用武器による違い</h3>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">キャラ・スキル</th>
+                  <th scope="col">専用武器による変更</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">神呪イリア S3</th>
+                  <td data-label="専用武器による変更">献身そのものへの直接強化なし</td>
+                </tr>
+                <tr>
+                  <th scope="row">黄昏フォルティナ S4・専用Lv2</th>
+                  <td data-label="専用武器による変更">開幕に解除不可の多重バリア2層を追加。自身の最大HPの10%以上のダメージがバリア消費・無効化の条件</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>専用Lv2のバリアはフォルティナの最初の行動前から付いています。献身の肩代わり割合や3ターンの持続を延ばすものではありません。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="users" aria-labelledby="users-title">
+        <div class="guide-card-head">
+          <h2 id="users-title">参照・利用・強化するキャラ</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>イリアとフォルティナは、どちらも献身本体の付与とその後の効果を自身で担います。献身そのものを新たに付与するスキルとは分けて、耐久を支える関連スキルを整理します。</p>
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">関連スキル</th>
+                  <th scope="col">献身との関係</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="../characters/illya_gods_curse.html#skill-4">［神呪の魔女］イリア S4</a></th>
+                  <td data-label="献身との関係">同一ターン・同じ敵による自身への2回目以降の攻撃由来ダメージを条件付きで70%遮断。開幕の多重バリア1層と、致命傷をHP1で耐えた後の最大HP20%回復も持つ</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="../characters/fortina_twilight.html#skill-2">［黄昏の約束］フォルティナ S2</a></th>
+                  <td data-label="献身との関係">最後の物理攻撃後に、そのスキルで与えた総ダメージの20%を自身のHP回復に使う。肩代わりで減ったHPを補う手段</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>イリアS4の複数体を同時に狙う攻撃のカウントは1回で、S3の味方の人数分を数える被攻撃回数とは別です。HP1で耐える効果はバトル中1回。専用Lv2ではバリアが3層、致命傷後の回復量が最大HP100%になります。<a href="https://note.com/wazu_019/n/nd7af8e620334" target="_blank" rel="noopener">ワーズさんの検証記事</a>では、肩代わりしたダメージも多重バリアで防げる一方、複数の味方が攻撃されたときは、HP1で耐えて回復した直後に肩代わり分を受けて倒れる場合があるとされています。S4の70%遮断が、肩代わりのダメージだけのときにどう働くかは条件が複雑なため、ここでは断定しません。</p>
+          <p>また、イリアの献身終了後に得られる神呪解放は、<a href="../characters/illya_gods_curse.html#skill-2">S2「光呑む神の呪い」</a>の発動条件です。S2は献身ではなく神呪解放を参照します。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="countermeasures" aria-labelledby="countermeasures-title">
+        <div class="guide-card-head">
+          <h2 id="countermeasures-title">防ぐ・対策する方法</h2>
+        </div>
+        <div class="guide-card-body">
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">相手の特徴</th>
+                  <th scope="col">考え方</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">解除不可の献身</th>
+                  <td data-label="考え方">バフ解除、奪取、ターン短縮で消す方法は使えない</td>
+                </tr>
+                <tr>
+                  <th scope="row">イリアの献身</th>
+                  <td data-label="考え方">味方の被攻撃回数10回または生存数条件で終わる。その後の神呪解放による攻撃にも注意</td>
+                </tr>
+                <tr>
+                  <th scope="row">フォルティナの献身</th>
+                  <td data-label="考え方">最初の行動前は未付与。付与後は3ターンの持続と自身の遮断を考慮</td>
+                </tr>
+                <tr>
+                  <th scope="row">献身役にダメージが集まる</th>
+                  <td data-label="考え方">複数の味方を攻撃する場合は、献身役の耐久力やバリアも考慮</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>献身役が先に倒れると、そのキャラによる肩代わりは続きません。複数体攻撃の一撃で必ず倒せると考えず、相手の多重バリアや回復も確認しましょう。自分の編成で使う場合にも、献身役が守り切れる耐久力を確保することが大切です。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="relationships" aria-labelledby="relationships-title">
+        <div class="guide-card-head">
+          <h2 id="relationships-title">関連する特殊効果</h2>
+        </div>
+        <div class="guide-card-body">
+          <ul class="guide-bullets">
+            <li><a href="./resonance.html">共鳴</a>：ダメージを別の付帯者にも発生させる弱体効果。献身は味方のダメージを肩代わりするバフ。</li>
+            <li><a href="./barrier.html">結界</a>：献身ダメージも軽減対象になる防御バフ。</li>
+            <li><a href="./counter.html">カウンタ・カウンタ変更</a>：献身ダメージでは発動しない反撃。</li>
+            <li><a href="./buff-copy.html">バフコピー</a>・<a href="./buff-removal-steal.html">バフ解除・奪取</a>：献身および解除不可の扱い。</li>
+            <li><a href="./turn-duration.html">バフ・弱体効果のターン増減</a>：解除不可の効果は増減の対象外。</li>
+            <li>挑発：敵のランダムな攻撃対象を引き寄せる効果。献身とは異なる。</li>
+          </ul>
+        </div>
+      </section>
+      <section class="guide-card" id="sources" aria-labelledby="sources-title">
+        <div class="guide-card-head">
+          <h2 id="sources-title">出典</h2>
+        </div>
+        <div class="guide-card-body">
+          <p class="guide-source">出典：メメントモリ公式FAQ「バフの種類」（献身・結界・バリア・シールド・挑発）／メメントモリ公式FAQ「弱体効果の種類」（共鳴）／メメントモリ公式FAQ「その他の効果」（遮断・カウンタ・自傷・HPドレイン）／メメントモリ公式FAQ「バフ・弱体効果」（解除不可・コピー・奪取・ターン増減）／ゲーム内公式ヘルプ（戦闘・バフ・弱体・特殊効果）</p>
+          <ul class="guide-bullets guide-source">
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46412799595545" target="_blank" rel="noopener">メメントモリ公式FAQ「バフの種類」（献身・結界・バリア・シールド・挑発）</a></li>
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46414059026841" target="_blank" rel="noopener">メメントモリ公式FAQ「弱体効果の種類」（共鳴）</a></li>
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46414238259097" target="_blank" rel="noopener">メメントモリ公式FAQ「その他の効果」（遮断・カウンタ・自傷・HPドレイン）</a></li>
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/46412673040921" target="_blank" rel="noopener">メメントモリ公式FAQ「バフ・弱体効果」（解除不可・コピー・奪取・ターン増減）</a></li>
+          </ul>
+          <p class="guide-source">検証参考：ワーズさんが公開されている検証結果を参考にさせていただきました。</p>
+          <ul class="guide-bullets guide-source">
+            <li><a href="https://note.com/wazu_019/n/n720c37624dfc" target="_blank" rel="noopener">ワーズさん「キャラ性能解説 ［黄昏の約束］フォルティナ」</a></li>
+            <li><a href="https://note.com/wazu_019/n/nd7af8e620334" target="_blank" rel="noopener">ワーズさん「キャラ性能解説 ［神呪の魔女］イリア」</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <!-- ad:bottom -->
+    <aside class="ad-slot" aria-label="広告">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6389066329814944"
+           data-ad-slot="6111654373"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+    <!-- /ad:bottom -->
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>ミレストのメメントモリ分析データ室 / 非公式ファンサイト</span>
+      <nav class="footer-links" aria-label="サイト内のページ">
+        <a href="/">トップ</a>
+        <a href="../characters/index.html">キャラ一覧</a>
+        <a href="/pages/guide/">このサイトでできること</a>
+        <a href="/privacy.html">プライバシーポリシー</a>
+        <a href="/disclaimer.html">免責事項</a>
+        <a href="/about.html">このサイトについて</a>
+        <a href="/contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../../js/figure-series.js?v=8b71cecf" defer></script>
+</body>
+</html>
