@@ -732,6 +732,13 @@
       "announcement": true,
       "text": "12/25 新キャラ予告：［双哭の魔女］エヌマ＆エリシュが登場予定。ホリデーキャンペーン第2弾も開催予定（公式X発表）。",
       "sourceUrl": "https://x.com/mementomori_boi/status/2135571512958824554"
+    },
+    {
+      "id": "2026-12-23-devotion-guide",
+      "date": "2026-12-23",
+      "kind": "サイト更新",
+      "text": "特殊効果ガイド「献身」を公開。ダメージの肩代わりの仕組み、キャラ別の発動条件・持続と対策を整理。",
+      "url": "pages/status/devotion.html"
     }
   ]
 }
