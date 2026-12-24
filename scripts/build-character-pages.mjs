@@ -83,15 +83,19 @@ function writeIfChanged(path, content) {
  * 生成時に埋めてある。
  */
 function characterPageHtml({ pairs, character, metaHtml, skillListHtml, description, ads, analytics, affiliation, weaponPassive }) {
+  const pageTitle = character.searchTitle || renderer.pageTitle(character);
+  const notePanelHeading = character.notePanelHeading || "評価・運用メモはnoteへ";
+  const notePanelSummary = character.notePanelSummary ||
+    "このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。";
   const notePanel = character.noteUrl
     ? `    <section class="note-panel" id="notePanel">
-      <strong>評価・運用メモはnoteへ</strong><br>
-      このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
+      <strong>${renderer.escapeHtml(notePanelHeading)}</strong><br>
+      ${renderer.escapeHtml(notePanelSummary)}<br>
       <a id="noteLink" href="${renderer.escapeHtml(character.noteUrl)}" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>`
     : `    <section class="note-panel" id="notePanel" hidden>
-      <strong>評価・運用メモはnoteへ</strong><br>
-      このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
+      <strong>${renderer.escapeHtml(notePanelHeading)}</strong><br>
+      ${renderer.escapeHtml(notePanelSummary)}<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>`;
 
@@ -100,14 +104,14 @@ function characterPageHtml({ pairs, character, metaHtml, skillListHtml, descript
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>${renderer.escapeHtml(renderer.pageTitle(character))}</title>
+  <title>${renderer.escapeHtml(pageTitle)}</title>
   <meta name="description" content="${renderer.escapeHtml(description)}">
   <link rel="canonical" href="${renderer.escapeHtml(renderer.canonicalUrl(character))}">
   <!-- OGP。画像は共通のものを使う（キャラごとの画像生成は未対応） -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="${renderer.escapeHtml(renderer.TITLE_SUFFIX)}">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="${renderer.escapeHtml(renderer.pageTitle(character))}">
+  <meta property="og:title" content="${renderer.escapeHtml(pageTitle)}">
   <meta property="og:description" content="${renderer.escapeHtml(description)}">
   <meta property="og:url" content="${renderer.escapeHtml(renderer.canonicalUrl(character))}">
   <meta property="og:image" content="${renderer.escapeHtml(renderer.SITE_ORIGIN)}/assets/ogp/ogp-common.png">
@@ -740,7 +744,7 @@ function buildCharacterPages({ baseData, newsData, terms, ads, analytics, arcana
       character: { ...character, pageSlug: slug },
       metaHtml: renderer.renderMetaHtml(character, newsData, NOW),
       skillListHtml: withMidAdSlot(renderer.renderSkillList(skills, terms), ads),
-      description: renderer.pageDescription(character, skills),
+      description: character.searchDescription || renderer.pageDescription(character, skills),
       affiliation: {
         count: (affiliations.get(character.id) || []).length,
         html: arcanaRenderer.renderAffiliation(character, affiliations.get(character.id) || [], arcanaIndex.characters)
