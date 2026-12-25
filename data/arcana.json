@@ -1,7 +1,7 @@
 {
   "schema": "miresto_arcana_v1",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-25",
   "note": "採用値だけを置く。原文・出典URL・取得日・画像IDは非公開の管理資料にあり、ここには置かない。",
   "arcana": [
     {
@@ -33256,8 +33256,8 @@
         },
         {
           "slot": 2,
-          "characterId": null,
-          "resolutionStatus": "unresolved"
+          "characterId": "enuma_elish",
+          "resolutionStatus": "resolved"
         }
       ],
       "stages": [
@@ -33265,9 +33265,9 @@
           "id": "A102:SR",
           "label": "SR",
           "condition": {
-            "kind": "other",
-            "rarity": null,
-            "displayText": "今後解放予定（ゲーム内のSR表示）",
+            "kind": "all_members_rarity",
+            "rarity": "SR",
+            "displayText": "構成キャラ全員SR",
             "verification": "game_record"
           },
           "effects": [

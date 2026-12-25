@@ -2,7 +2,7 @@
   "schema": "miresto_countermeasures_v1",
   "id": "countermeasures",
   "lastCrossCheck": "2026-10-29",
-  "crossCheckNote": "この日までに実装済みのキャラを対象に、弱体効果の無効・耐性・ターン短縮・解除を持つスキルを確認しています。",
+  "crossCheckNote": "この日までに実装済みのキャラを対象に、弱体効果の無効・耐性・ターン短縮・解除を持つスキルを確認しています。 2026-12-25実装のエヌマ＆エリシュを追加で照合。",
   "types": [
     {
       "key": "immune",
@@ -600,6 +600,31 @@
       "condition": "対象が弱体効果中なら",
       "evidence": [
         "弱体を1つ解除"
+      ]
+    },
+    {
+      "skillId": "enuma_elish-s2",
+      "types": [
+        "cleanse"
+      ],
+      "timing": "最後の攻撃後",
+      "target": "味方全体",
+      "effect": "弱体効果を1つ解除",
+      "evidence": [
+        "弱体効果を1つ解除"
+      ]
+    },
+    {
+      "skillId": "enuma_elish-s3",
+      "types": [
+        "cleanse"
+      ],
+      "timing": "自身がクリティカルヒットを受けたとき",
+      "target": "味方全体",
+      "effect": "弱体効果を1つ解除",
+      "condition": "味方編成の属性が2種類以下の場合",
+      "evidence": [
+        "弱体効果を1つ解除"
       ]
     }
   ],
