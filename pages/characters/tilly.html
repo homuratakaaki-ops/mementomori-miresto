@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">ティリー</h1>
       <p class="role" id="roleMemo">クリティカル耐性で初動を守り、多重バリア持ちを狙う玄人向けサポーター</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">ソーサラー</span><span class="badge">スピード 3074</span><span class="badge">入手 星の導き</span><span class="badge">PU履歴 全4回（日付収録2回）：1回目 2025/1/31 / 4回目（星の導き） 2026/8/6〜8/31（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">ソーサラー</span><span class="badge">スピード 3074</span><span class="badge">入手 星の導き</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全4回（日付収録2回）：1回目 2025/1/31 / 4回目（星の導き） 2026/8/6〜8/31（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,178 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/nd410416480fc" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 蒼金の祝福 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">エースを強化してから撃つ。7ターン目から強化が4倍に。</span>
+<span class="weapon-hint">専用武器　Lv1 対象変更 ／ Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力・クリティカル率を10%増加<span class="flow-chip">4ターン</span></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降に使った場合</span>増加量が40%になる</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">330%</span></span><span class="flow-total">倍率合計 1650%（5体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">魔法<span class="ratio">330%</span> → 魔法<span class="ratio">360%</span>に変更（倍率合計 1800%）</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃力最高味方の攻撃力とクリティカル率を4T10%増加。7T目以降は40%。その後ランダム敵5体に魔法<span class="ratio">330%</span>。専用Lv1でバフ対象2体、専用Lv3で魔法<span class="ratio">360%</span></p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tillie/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> カエルラの閃光 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">多重バリア持ちを優先して剥がしにいく5連魔法。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">240%</span>×5回</span><span class="flow-total">倍率合計 1200%（5回分）</span><span class="flow-note">多重バリアを付帯している敵を優先して攻撃する</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          多重バリアで一撃を無効化するタイプの敵への対策枠。根拠: 対象選択が「多重バリア付帯の敵を優先」のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダム敵に5回魔法<span class="ratio">240%</span>。多重バリア付帯の敵を優先攻撃</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tillie/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 金無垢の加護 <small>パッシブ</small></h2>
+          <span class="summary">高いHPと被弾リカバリーで場に残る。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>最大HPを80%増加<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージの60%をHP回復<span class="flow-note">その攻撃で戦闘不能になる場合は発動しない</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">被攻撃時にHP回復。戦闘不能になる攻撃では発動しない。バトル開始時、最大HP80%増加、解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tillie/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 青い鳥の思い出 <small>パッシブ</small></h2>
+          <span class="summary">序盤だけ、エース3人をクリティカルから守る。</span>
+<span class="weapon-hint">専用武器　Lv2 クリティカル耐性率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が高い味方3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>クリティカル耐性率を30%増加<span class="flow-note">解除不可</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">クリティカル耐性率の増加が60%に変更</span></span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時または敵が戦闘不能になったとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>この効果を受けた味方</span></span><span class="flow-mode">解除条件</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">敵の生存が4体以下なら</span>クリティカル耐性率増加が解除される</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時に付与、解除不可。毎ターン開始時または敵戦闘不能時、敵生存4体以下なら解除</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tillie/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　攻撃力トップのクリティカル率を4ターン10%上げる。7ターン目以降の発動で40%。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 15</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 15</button></div>
@@ -192,188 +363,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>蒼金の祝福</h2>
-          <p class="summary">エースを強化してから撃つ。7ターン目から強化が4倍に。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力・クリティカル率を10%増加<span class="flow-chip">4ターン</span></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降に使った場合</span>増加量が40%になる</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">330%</span></span><span class="flow-total">倍率合計 1650%（5体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">魔法<span class="ratio">360%</span>に変更（倍率合計 1800%）</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃力最高味方の攻撃力とクリティカル率を4T10%増加。7T目以降は40%。その後ランダム敵5体に魔法<span class="ratio">330%</span>。専用Lv1でバフ対象2体、専用Lv3で魔法<span class="ratio">360%</span></p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tillie/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>カエルラの閃光</h2>
-          <p class="summary">多重バリア持ちを優先して剥がしにいく5連魔法。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">240%</span>×5回</span><span class="flow-total">倍率合計 1200%（5回分）</span><span class="flow-note">多重バリアを付帯している敵を優先して攻撃する</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          多重バリアで一撃を無効化するタイプの敵への対策枠。根拠: 対象選択が「多重バリア付帯の敵を優先」のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダム敵に5回魔法<span class="ratio">240%</span>。多重バリア付帯の敵を優先攻撃</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tillie/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>金無垢の加護</h2>
-          <p class="summary">高いHPと被弾リカバリーで場に残る。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>最大HPを80%増加<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージの60%をHP回復<span class="flow-note">その攻撃で戦闘不能になる場合は発動しない</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">被攻撃時にHP回復。戦闘不能になる攻撃では発動しない。バトル開始時、最大HP80%増加、解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tillie/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">解除・操作</span>
-            
-          </div>
-          <h2>青い鳥の思い出</h2>
-          <p class="summary">序盤だけ、エース3人をクリティカルから守る。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が高い味方3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>クリティカル耐性率を30%増加<span class="flow-note">解除不可</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">クリティカル耐性率の増加が60%に変更</span></span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時または敵が戦闘不能になったとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>この効果を受けた味方</span></span><span class="flow-mode">解除条件</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">敵の生存が4体以下なら</span>クリティカル耐性率増加が解除される</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時に付与、解除不可。毎ターン開始時または敵戦闘不能時、敵生存4体以下なら解除</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tillie/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

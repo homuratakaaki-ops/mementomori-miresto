@@ -6,7 +6,7 @@
    for(const b of tabs.children)b.setAttribute('aria-pressed',String(b.dataset.filter===value));
    for(const card of root.querySelectorAll('.family'))card.hidden=value!=='-1'&&card.dataset.cat!==value;
  }
- tabs.hidden=false;
+ tabs.hidden=tabs.children.length <= 2;
  tabs.addEventListener('click',e=>{if(e.target.matches('button'))filter(e.target.dataset.filter)});
  function reveal(){
    const card=document.getElementById(location.hash.slice(1));

@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -56,8 +57,173 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> ワイルドクロー <small>アクティブ · CT 5</small></h2>
+          <span class="summary">倒すたび連撃が増えていく5から9連撃。</span>
+<span class="weapon-hint">専用武器　Lv1 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">315%</span>×5回</span><span class="flow-total">倍率合計 1575%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">315%</span>×5回 → 物理<span class="ratio">340%</span>×5回に変更（倍率合計 1700%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">敵を戦闘不能にするたび</span>攻撃回数が1回増え、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">315%</span>×9回</span><span class="flow-total">条件時：倍率合計 2835%</span><span class="flow-note">最大9回</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">敵を戦闘不能にするたび攻撃回数+1、最大9回</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/mimi/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 宵猫のワルツ <small>アクティブ · CT 4</small></h2>
+          <span class="summary">バフの数だけ痛くなり、殴った分が盾になる。</span>
+<span class="weapon-hint">専用武器　Lv2 対象変更 ／ Lv3 シールド</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">350%</span></span><span class="flow-total">倍率合計 1750%（5体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">自身のバフ1つにつき</span>ダメージが+60%され、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">590%</span></span><span class="flow-total">条件時：倍率合計 2950%</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">自身とHP割合が最も低い味方に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>総与ダメージ20%分の<span class="term-word">シールド</span>を付与<span class="flow-chip">4ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">シールドが総与ダメージ30%分に変更</span></span></summary><span class="term-box">一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくはシールドガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身のバフ1つにつきダメージ+60%、最大590%。総与ダメージ20%のシールド</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/mimi/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 夢踊る野良猫 <small>パッシブ</small></h2>
+          <span class="summary">被弾しない限り攻撃力8割増し。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">3ターン目以降</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">直近2ターンにダメージを受けていなければ</span>毎ターン開始時、攻撃力を80%増加<span class="flow-chip">3ターン</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">3ターン目以降の毎ターン開始時、2ターン以内に自身がダメージを受けていなければ3ターン攻撃力80%増加。解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/mimi/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> ユニゾンダンス <small>パッシブ</small></h2>
+          <span class="summary">一番硬い敵と一番柔らかい敵を「共鳴」で繋ぎ、片方への攻撃をもう片方にも通す。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>防御力が最も高い敵と最も低い敵</span></span><span class="flow-mode">同時に発動</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">共鳴</span>を付与<span class="flow-note">解除不可</span></summary><span class="term-box">2体の敵をつなぎ、一方が受けたダメージの一部をもう一方にも与える弱体効果。<a class="term-guide" href="/pages/status/resonance.html">詳しくは共鳴ガイドへ</a></span></details></li><li>共鳴対象が受けたダメージの80%を、もう一方も受ける</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">共鳴対象のどちらかが戦闘不能になったとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>この効果を受けた敵</span></span><span class="flow-mode">解除条件</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>共鳴が解除される</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          硬い敵を直接殴らず、柔らかい敵経由で削るルートを作る固有機構。単体高火力の味方と組むと効率が良い。根拠: 共鳴のダメージ転写が80%のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時に共鳴を付与。共鳴対象が受けたダメージ80%をもう一方も受ける。敵が戦闘不能になると解除</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/mimi/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S2　自身のバフ数で攻撃倍率が上がる。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 4</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 4</button></div>
@@ -103,194 +269,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 5</span>
-          </div>
-          <h2>ワイルドクロー</h2>
-          <p class="summary">倒すたび連撃が増えていく5から9連撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">315%</span>×5回</span><span class="flow-total">倍率合計 1575%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">340%</span>×5回に変更（倍率合計 1700%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">敵を戦闘不能にするたび</span>攻撃回数が1回増え、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">315%</span>×9回</span><span class="flow-total">条件時：倍率合計 2835%</span><span class="flow-note">最大9回</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">敵を戦闘不能にするたび攻撃回数+1、最大9回</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/mimi/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>宵猫のワルツ</h2>
-          <p class="summary">バフの数だけ痛くなり、殴った分が盾になる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">350%</span></span><span class="flow-total">倍率合計 1750%（5体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">自身のバフ1つにつき</span>ダメージが+60%され、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">590%</span></span><span class="flow-total">条件時：倍率合計 2950%</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">自身とHP割合が最も低い味方に変更</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>総与ダメージ20%分の<span class="term-word">シールド</span>を付与<span class="flow-chip">4ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">シールドが総与ダメージ30%分に変更</span></span></summary><span class="term-box">一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくはシールドガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身のバフ1つにつきダメージ+60%、最大590%。総与ダメージ20%のシールド</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/mimi/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>夢踊る野良猫</h2>
-          <p class="summary">被弾しない限り攻撃力8割増し。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">3ターン目以降</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">直近2ターンにダメージを受けていなければ</span>毎ターン開始時、攻撃力を80%増加<span class="flow-chip">3ターン</span><span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">3ターン目以降の毎ターン開始時、2ターン以内に自身がダメージを受けていなければ3ターン攻撃力80%増加。解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/mimi/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">特殊</span>
-            
-          </div>
-          <h2>ユニゾンダンス</h2>
-          <p class="summary">一番硬い敵と一番柔らかい敵を「共鳴」で繋ぎ、片方への攻撃をもう片方にも通す。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>防御力が最も高い敵と最も低い敵</span></span><span class="flow-mode">同時に発動</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">共鳴</span>を付与<span class="flow-note">解除不可</span></summary><span class="term-box">2体の敵をつなぎ、一方が受けたダメージの一部をもう一方にも与える弱体効果。<a class="term-guide" href="/pages/status/resonance.html">詳しくは共鳴ガイドへ</a></span></details></li><li>共鳴対象が受けたダメージの80%を、もう一方も受ける</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">共鳴対象のどちらかが戦闘不能になったとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>この効果を受けた敵</span></span><span class="flow-mode">解除条件</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>共鳴が解除される</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          硬い敵を直接殴らず、柔らかい敵経由で削るルートを作る固有機構。単体高火力の味方と組むと効率が良い。根拠: 共鳴のダメージ転写が80%のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時に共鳴を付与。共鳴対象が受けたダメージ80%をもう一方も受ける。敵が戦闘不能になると解除</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/mimi/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

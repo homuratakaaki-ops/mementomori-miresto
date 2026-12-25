@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">[二人だけの宝物]フェンリル</h1>
       <p class="role" id="roleMemo">隠し味スタックと結界で支える黄ウォーリア</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">黄</span><span class="badge">ウォーリア</span><span class="badge">スピード 3294</span><span class="badge">入手 PU・運命</span><span class="badge">PU履歴 全3回：1回目 2025/10/16 / 2回目 2026/4/15〜4/30（終了） / 3回目 2026/10/15〜10/29（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">黄</span><span class="badge">ウォーリア</span><span class="badge">スピード 3294</span><span class="badge">入手 PU・運命</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全3回：1回目 2025/10/16 / 2回目 2026/4/15〜4/30（終了） / 3回目 2026/10/15〜10/29（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,188 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> マジカルキャンディ <small>アクティブ · CT 4</small></h2>
+          <span class="summary">エースに「隠し味」を仕込みながら殴る。後半は3倍速で貯まる。</span>
+<span class="weapon-hint">専用武器　Lv1 対象変更</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更（倍率合計 1400%）</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">280%</span></span><span class="flow-total">倍率合計 840%（3体分）</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身以外の攻撃力が最も高い味方</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>隠し味を1<span class="term-word">スタック</span>付与<span class="flow-note">1スタックにつき攻撃力+6%、最大15スタック、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降は</span>付与スタックが3になる</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身以外の攻撃力最高味方に隠し味1スタック。1スタックにつき攻撃力6%増加。7ターン目以降なら付与スタック3</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 魔法のフレーバー <small>アクティブ · CT 5</small></h2>
+          <span class="summary">5連撃＋隠し味。後半はCTが即戻るループ機になる。</span>
+<span class="weapon-hint">専用武器　Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">290%</span>×5回</span><span class="flow-total">倍率合計 1450%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">290%</span>×5回 → 物理<span class="ratio">320%</span>×5回に変更（倍率合計 1600%）</span></span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身以外の攻撃力が最も高い味方</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>隠し味を1<span class="term-word">スタック</span>付与<span class="flow-note">1スタックにつき攻撃力+6%、最大15スタック、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">7ターン目以降は</span>付与後に自身のスキル<span class="term-word">CT</span>を5減少</summary><span class="term-box">アクティブスキルを再び使えるまでの残りクールタイム。直接減少は残りCTをその場で減らし、CT0化は0にします。短縮だけで追加行動は発生しません。<a class="term-guide" href="/pages/status/cooldown-reduction.html">詳しくはCTガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          7ターン目以降は③のCT短縮量がこのスキルのCTと同じになり、エースの隠し味を高頻度で積み直せる。
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">最後の攻撃後、自身以外の攻撃力最高味方に隠し味1スタック。7ターン目以降なら付与後自身のスキルCT-5</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 世界一優しい魔法 <small>パッシブ</small></h2>
+          <span class="summary">自分は6割遮断、隣の2人には結界を配る。</span>
+<span class="weapon-hint">専用武器　Lv2 結界</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>ダメージを60%遮断</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>隣接する味方2体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">結界</span>を付与<span class="flow-chip">4ターン</span><span class="flow-note">最大HP10%を超えた分のダメージを20%遮断、解除不可。発動後、4回行動が終わるまで再発動しない</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">結界の遮断が50%に変更</span></span></summary><span class="term-box">受けるダメージを軽減する特殊な防御バフ。<a class="term-guide" href="/pages/status/barrier.html">詳しくは結界ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">被攻撃時にダメージ60%遮断。ターン開始時、隣接味方2体に4ターン結界を付与。結界は最大HP10%を超えた分のダメージを20%遮断。発動後4回行動終了まで再発動不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 愛情たっぷり <small>パッシブ</small></h2>
+          <span class="summary">序盤6ターン、毎ターン全員を自動回復。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>クリティカル耐性を60%増加<span class="flow-chip">1ターン</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン終了時</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>HPを攻撃力50%分回復<span class="flow-note">6ターン目まで毎ターン</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">6ターン目まで毎ターン終了時、味方全体のHPを攻撃力50%回復。バトル開始時、1ターンクリティカル耐性増加</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S4　開幕1ターン、味方全体のクリティカル耐性を上げる。</p>
 <p class="sp-stack"><strong>スタック</strong>　S1・S2で他の攻撃力トップに隠し味を付与。1つにつき攻撃力＋6%、最大15。7ターン目以降はS1の付与数が3になる。 <a href="../status/stack.html">仕組みを見る</a></p>
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 15</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 5</button><button type="button" aria-pressed="false" data-filter="1">対策できる 10</button></div>
@@ -192,209 +373,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>マジカルキャンディ</h2>
-          <p class="summary">エースに「隠し味」を仕込みながら殴る。後半は3倍速で貯まる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更（倍率合計 1400%）</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">280%</span></span><span class="flow-total">倍率合計 840%（3体分）</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身以外の攻撃力が最も高い味方</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>隠し味を1<span class="term-word">スタック</span>付与<span class="flow-note">1スタックにつき攻撃力+6%、最大15スタック、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降は</span>付与スタックが3になる</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身以外の攻撃力最高味方に隠し味1スタック。1スタックにつき攻撃力6%増加。7ターン目以降なら付与スタック3</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 5</span>
-          </div>
-          <h2>魔法のフレーバー</h2>
-          <p class="summary">5連撃＋隠し味。後半はCTが即戻るループ機になる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">290%</span>×5回</span><span class="flow-total">倍率合計 1450%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">320%</span>×5回に変更（倍率合計 1600%）</span></span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身以外の攻撃力が最も高い味方</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>隠し味を1<span class="term-word">スタック</span>付与<span class="flow-note">1スタックにつき攻撃力+6%、最大15スタック、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">7ターン目以降は</span>付与後に自身のスキル<span class="term-word">CT</span>を5減少</summary><span class="term-box">アクティブスキルを再び使えるまでの残りクールタイム。直接減少は残りCTをその場で減らし、CT0化は0にします。短縮だけで追加行動は発生しません。<a class="term-guide" href="/pages/status/cooldown-reduction.html">詳しくはCTガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          7ターン目以降は③のCT短縮量がこのスキルのCTと同じになり、エースの隠し味を高頻度で積み直せる。
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">最後の攻撃後、自身以外の攻撃力最高味方に隠し味1スタック。7ターン目以降なら付与後自身のスキルCT-5</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>世界一優しい魔法</h2>
-          <p class="summary">自分は6割遮断、隣の2人には結界を配る。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>ダメージを60%遮断</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>隣接する味方2体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">結界</span>を付与<span class="flow-chip">4ターン</span><span class="flow-note">最大HP10%を超えた分のダメージを20%遮断、解除不可。発動後、4回行動が終わるまで再発動しない</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">結界の遮断が50%に変更</span></span></summary><span class="term-box">受けるダメージを軽減する特殊な防御バフ。<a class="term-guide" href="/pages/status/barrier.html">詳しくは結界ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">被攻撃時にダメージ60%遮断。ターン開始時、隣接味方2体に4ターン結界を付与。結界は最大HP10%を超えた分のダメージを20%遮断。発動後4回行動終了まで再発動不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>愛情たっぷり</h2>
-          <p class="summary">序盤6ターン、毎ターン全員を自動回復。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>クリティカル耐性を60%増加<span class="flow-chip">1ターン</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン終了時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>HPを攻撃力50%分回復<span class="flow-note">6ターン目まで毎ターン</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">6ターン目まで毎ターン終了時、味方全体のHPを攻撃力50%回復。バトル開始時、1ターンクリティカル耐性増加</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

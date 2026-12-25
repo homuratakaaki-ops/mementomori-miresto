@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">ソーニャ</h1>
       <p class="role" id="roleMemo">高HP・低HP対象を狙う単体特化の藍属性スナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">藍</span><span class="badge">スナイパー</span><span class="badge">スピード 3376</span><span class="badge">入手 星の導き</span><span class="badge">PU履歴 全10回（日付収録3回）：1回目 2022/12/28 / 9回目（星の導き） 2026/3/24〜4/15（終了） / 10回目（星の導き） 2026/11/9〜11/30（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">藍</span><span class="badge">スナイパー</span><span class="badge">スピード 3376</span><span class="badge">入手 星の導き</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全10回（日付収録3回）：1回目 2022/12/28 / 9回目（星の導き） 2026/3/24〜4/15（終了） / 10回目（星の導き） 2026/11/9〜11/30（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,183 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n53a3967efde1?app_launch=false" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> アックスボンバー <small>アクティブ · CT 3</small></h2>
+          <span class="summary">一番元気な敵に確定クリで斬り込む。倒し損ねたらもう一度。</span>
+<span class="weapon-hint">専用武器　Lv1 攻撃倍率 ／ Lv2 攻撃倍率 ／ Lv3 直接攻撃</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが最も高い敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">400%</span></span><span class="flow-total">倍率合計 400%</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-chip cond">ギルドバトル・グランドバトルでは</span><span class="flow-excl-text">物理<span class="ratio">400%</span> → 物理<span class="ratio">540%</span>に変更（倍率合計 540%）</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-chip cond">ギルドバトル・グランドバトルでは</span><span class="flow-excl-text">物理<span class="ratio">400%</span> → 物理<span class="ratio">720%</span>に変更（倍率合計 720%）</span></span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象のHPが60%以上なら</span><span class="term-word">必ずクリティカル</span>になる</summary><span class="term-box">攻撃が命中した場合に必ずクリティカルヒットする効果です。クリティカル率・クリティカル耐性率に左右されません。命中までは保証しません。<a class="term-guide" href="/pages/status/hit-critical.html">詳しくは必ずクリティカルガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが最も高い敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が戦闘不能でなければ</span>技力250%分の<span class="term-word">直接攻撃</span>を追加<span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">直接攻撃が技力280%分に変更</span></span></summary><span class="term-box">敵の防御力・物理防御力・魔法防御力による軽減を受けず、スキルに指定された値からダメージを計算する攻撃。必中・確定クリティカル・防御効果無視とは別。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは直接攻撃ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">撃破できなければ</span>このスキルを1回再発動<span class="flow-chip num">物理<span class="ratio">400%</span>×2回</span><span class="flow-total">条件時：倍率合計 800%</span><span class="flow-note">初回＋再発動1回で合計2ヒット</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">対象HP60%以上なら確定クリティカル</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sonya/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> ブラックストーム <small>アクティブ · CT 4</small></h2>
+          <span class="summary">一番弱った敵に確定クリのとどめ。倒せたらもう一度。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが最も低い敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">400%</span></span><span class="flow-total">倍率合計 400%</span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象のHPが60%以下なら</span><span class="term-word">必ずクリティカル</span>になる</summary><span class="term-box">攻撃が命中した場合に必ずクリティカルヒットする効果です。クリティカル率・クリティカル耐性率に左右されません。命中までは保証しません。<a class="term-guide" href="/pages/status/hit-critical.html">詳しくは必ずクリティカルガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが最も低い敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が戦闘不能でなければ</span>技力280%分の<span class="term-word">直接攻撃</span>を追加</summary><span class="term-box">敵の防御力・物理防御力・魔法防御力による軽減を受けず、スキルに指定された値からダメージを計算する攻撃。必中・確定クリティカル・防御効果無視とは別。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは直接攻撃ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">このスキルで撃破した場合</span>このスキルを1回再発動<span class="flow-chip num">物理<span class="ratio">400%</span>×2回</span><span class="flow-total">条件時：倍率合計 800%</span><span class="flow-note">初回＋再発動1回で合計2ヒット</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          S1は高HP狙い、S2は低HP狙いで役割が対になっており、S1で削ってS2で刈り取る自己完結設計。根拠: 両者の対象条件と確定クリ条件が相補のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">対象HP60%以下なら確定クリティカル</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sonya/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> スコール！ <small>パッシブ</small></h2>
+          <span class="summary">基礎性能の常時底上げ。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>最大HP30%増加・攻撃力30%増加・命中率50%増加<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身の基礎性能を上げる</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sonya/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> ヴァイキングパワー！ <small>パッシブ</small></h2>
+          <span class="summary">仲間が多いほど全員が強く、しぶとくなる号令。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span><span class="flow-mode">同時に発動</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力・最大HPを3%増加<span class="flow-note">解除不可</span></li><li class="flow-cond-line"><span class="flow-chip cond">自身以外の生存味方1体につき</span>増加量がさらに+3%される</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時、味方全体の攻撃力と最大HPを3%増加。自身以外の味方1体生存ごとに追加で+3%。解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sonya/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　現在HPトップの敵のHPが60%以上なら必ずクリティカル。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 2</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 2</button></div>
@@ -87,204 +263,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 3</span>
-          </div>
-          <h2>アックスボンバー</h2>
-          <p class="summary">一番元気な敵に確定クリで斬り込む。倒し損ねたらもう一度。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが最も高い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">400%</span></span><span class="flow-total">倍率合計 400%</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-chip cond">ギルドバトル・グランドバトルでは</span><span class="flow-excl-text">物理<span class="ratio">540%</span>に変更（倍率合計 540%）</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-chip cond">ギルドバトル・グランドバトルでは</span><span class="flow-excl-text">物理<span class="ratio">720%</span>に変更（倍率合計 720%）</span></span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象のHPが60%以上なら</span><span class="term-word">必ずクリティカル</span>になる</summary><span class="term-box">攻撃が命中した場合に必ずクリティカルヒットする効果です。クリティカル率・クリティカル耐性率に左右されません。命中までは保証しません。<a class="term-guide" href="/pages/status/hit-critical.html">詳しくは必ずクリティカルガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが最も高い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が戦闘不能でなければ</span>技力250%分の<span class="term-word">直接攻撃</span>を追加<span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">直接攻撃が技力280%分に変更</span></span></summary><span class="term-box">敵の防御力・物理防御力・魔法防御力による軽減を受けず、スキルに指定された値からダメージを計算する攻撃。必中・確定クリティカル・防御効果無視とは別。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは直接攻撃ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">撃破できなければ</span>このスキルを1回再発動<span class="flow-chip num">物理<span class="ratio">400%</span>×2回</span><span class="flow-total">条件時：倍率合計 800%</span><span class="flow-note">初回＋再発動1回で合計2ヒット</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">対象HP60%以上なら確定クリティカル</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sonya/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>ブラックストーム</h2>
-          <p class="summary">一番弱った敵に確定クリのとどめ。倒せたらもう一度。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが最も低い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">400%</span></span><span class="flow-total">倍率合計 400%</span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象のHPが60%以下なら</span><span class="term-word">必ずクリティカル</span>になる</summary><span class="term-box">攻撃が命中した場合に必ずクリティカルヒットする効果です。クリティカル率・クリティカル耐性率に左右されません。命中までは保証しません。<a class="term-guide" href="/pages/status/hit-critical.html">詳しくは必ずクリティカルガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが最も低い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が戦闘不能でなければ</span>技力280%分の<span class="term-word">直接攻撃</span>を追加</summary><span class="term-box">敵の防御力・物理防御力・魔法防御力による軽減を受けず、スキルに指定された値からダメージを計算する攻撃。必中・確定クリティカル・防御効果無視とは別。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは直接攻撃ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">このスキルで撃破した場合</span>このスキルを1回再発動<span class="flow-chip num">物理<span class="ratio">400%</span>×2回</span><span class="flow-total">条件時：倍率合計 800%</span><span class="flow-note">初回＋再発動1回で合計2ヒット</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          S1は高HP狙い、S2は低HP狙いで役割が対になっており、S1で削ってS2で刈り取る自己完結設計。根拠: 両者の対象条件と確定クリ条件が相補のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">対象HP60%以下なら確定クリティカル</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sonya/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">攻撃</span>
-            
-          </div>
-          <h2>スコール！</h2>
-          <p class="summary">基礎性能の常時底上げ。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>最大HP30%増加・攻撃力30%増加・命中率50%増加<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身の基礎性能を上げる</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sonya/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>ヴァイキングパワー！</h2>
-          <p class="summary">仲間が多いほど全員が強く、しぶとくなる号令。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span><span class="flow-mode">同時に発動</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力・最大HPを3%増加<span class="flow-note">解除不可</span></li><li class="flow-cond-line"><span class="flow-chip cond">自身以外の生存味方1体につき</span>増加量がさらに+3%される</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時、味方全体の攻撃力と最大HPを3%増加。自身以外の味方1体生存ごとに追加で+3%。解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sonya/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

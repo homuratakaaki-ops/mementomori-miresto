@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">アイシェ</h1>
       <p class="role" id="roleMemo">解析スタックで加速し、高HPの敵へ大火力を狙う紅属性スナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">紅</span><span class="badge">スナイパー</span><span class="badge">スピード 3424</span><span class="badge">入手 PU・運命</span><span class="badge">PU履歴 全2回：1回目 2025/11/13 / 2回目 2026/6/8〜6/23（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">紅</span><span class="badge">スナイパー</span><span class="badge">スピード 3424</span><span class="badge">入手 PU・運命</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全2回：1回目 2025/11/13 / 2回目 2026/6/8〜6/23（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,188 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n5f1d0e419833" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 英知の標 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">自傷してから3連撃。「解析」が貯まっていれば2周する。</span>
+<span class="weapon-hint">専用武器　Lv1 攻撃倍率 ／ Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>現在HP10%の<span class="term-word">自傷</span>ダメージを受ける</summary><span class="term-box">スキルの効果で自分のHPを自分で減らすダメージ。シールドや多重バリアでは防げない。<a class="term-guide" href="/pages/status/self-damage.html">詳しくは自傷ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">610%</span>×3回</span><span class="flow-total">倍率合計 1830%（3回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">610%</span>×3回 → 物理<span class="ratio">610%</span>×4回に変更（倍率合計 2440%）</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">610%</span>×3回 → 物理<span class="ratio">670%</span>×4回に変更（倍率合計 2680%）</span></span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">解析が3スタック以上なら</span>このスキルを1回まで再発動</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身に現在HP10%の自傷。最後の攻撃後、解析3スタック以上で1回まで再発動</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/ayse/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 知識の輪 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">元気な敵ほど痛い5連撃。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>現在HP20%の<span class="term-word">自傷</span>ダメージを受ける</summary><span class="term-box">スキルの効果で自分のHPを自分で減らすダメージ。シールドや多重バリアでは防げない。<a class="term-guide" href="/pages/status/self-damage.html">詳しくは自傷ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">760%</span>×5回</span><span class="flow-total">倍率合計 3800%（5回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象のHP割合が高いほど</span>ダメージが上がり、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">1520%</span>×5回</span><span class="flow-total">条件時：倍率合計 7600%</span><span class="flow-note">判定は攻撃ごと</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身に現在HP20%の自傷。対象HP割合が高いほどダメージ上昇。最大1520%、判定は攻撃ごと</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/ayse/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 理の解読者 <small>パッシブ</small></h2>
+          <span class="summary">自傷のたび「解析」が積もり、満タンで加速する。</span>
+<span class="weapon-hint">専用武器　Lv2 攻撃力</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身か味方が自傷ダメージを受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>解析を1<span class="term-word">スタック</span>付与<span class="flow-note">最大6スタック、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span></span><span class="flow-mode">常時</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>解析1スタックにつき攻撃力+3%、6スタックでスピード+30%<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">解析1スタックにつき攻撃力+10%に変更</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          自傷スキルを持つ味方(グィネヴィア・リリコット等)がいるとスタックが早く貯まり、S1の再発動条件にも早く届く。
+          <br><span class="reason">根拠: カウント対象が自身か味方の自傷回数のため</span>
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身か味方が自傷ダメージを受けるたび解析1スタック付与。最大6スタック。1スタックにつき攻撃力+3%、6スタックでスピード+30%</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/ayse/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 小さな友達 <small>パッシブ</small></h2>
+          <span class="summary">攻撃のついでに敵バフの寿命を縮め、開幕は一撃ガード持ち。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">多重バリア</span>1層を付与<span class="flow-note">最大HP20%以上のダメージを1回無効化、解除不可</span></summary><span class="term-box">発動条件を満たすダメージを受けるたびに1層を消費し、そのダメージを無効化するバフ。発動下限や層数はスキルによって異なる。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくは多重バリアガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃した対象</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が弱体効果中なら</span><span class="flow-chip">確率70%</span>対象のバフ1つの<span class="term-word">ターン</span>数を1減少</summary><span class="term-box">ここでのターンは、バフ・弱体効果の残り時間です。通常は効果を持つキャラの行動終了時に減り、スキルで延長・短縮される場合もあります。残りが0以下になると解除されます。一般の操作と解除不可効果の固有処理は区別します。バトルの「○ターン目」とは別です。<a class="term-guide" href="/pages/status/turn-duration.html">詳しくはターンガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身攻撃後、対象が弱体付帯中なら70%で対象のバフ1つのターン数を1減少。バトル開始時、自身に多重バリア1層。最大HP20%以上のダメージを1回無効化</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/ayse/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S3　味方の自傷で解析が増え、6個でスピードも増加。</p>
 <p class="sp-stack"><strong>スタック</strong>　S3 自傷で解析が増える。S1の最後の攻撃後に3以上で再発動。6でスピードも上がる。 <a href="../status/stack.html">仕組みを見る</a></p>
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 12</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 12</button></div>
@@ -166,209 +347,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>英知の標</h2>
-          <p class="summary">自傷してから3連撃。「解析」が貯まっていれば2周する。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>現在HP10%の<span class="term-word">自傷</span>ダメージを受ける</summary><span class="term-box">スキルの効果で自分のHPを自分で減らすダメージ。シールドや多重バリアでは防げない。<a class="term-guide" href="/pages/status/self-damage.html">詳しくは自傷ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">610%</span>×3回</span><span class="flow-total">倍率合計 1830%（3回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">610%</span>×4回に変更（倍率合計 2440%）</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">670%</span>×4回に変更（倍率合計 2680%）</span></span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">解析が3スタック以上なら</span>このスキルを1回まで再発動</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身に現在HP10%の自傷。最後の攻撃後、解析3スタック以上で1回まで再発動</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/ayse/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>知識の輪</h2>
-          <p class="summary">元気な敵ほど痛い5連撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>現在HP20%の<span class="term-word">自傷</span>ダメージを受ける</summary><span class="term-box">スキルの効果で自分のHPを自分で減らすダメージ。シールドや多重バリアでは防げない。<a class="term-guide" href="/pages/status/self-damage.html">詳しくは自傷ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">760%</span>×5回</span><span class="flow-total">倍率合計 3800%（5回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象のHP割合が高いほど</span>ダメージが上がり、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">1520%</span>×5回</span><span class="flow-total">条件時：倍率合計 7600%</span><span class="flow-note">判定は攻撃ごと</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身に現在HP20%の自傷。対象HP割合が高いほどダメージ上昇。最大1520%、判定は攻撃ごと</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/ayse/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>理の解読者</h2>
-          <p class="summary">自傷のたび「解析」が積もり、満タンで加速する。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身か味方が自傷ダメージを受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>解析を1<span class="term-word">スタック</span>付与<span class="flow-note">最大6スタック、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>解析1スタックにつき攻撃力+3%、6スタックでスピード+30%<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">解析1スタックにつき攻撃力+10%に変更</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          自傷スキルを持つ味方(グィネヴィア・リリコット等)がいるとスタックが早く貯まり、S1の再発動条件にも早く届く。
-          <br><span class="reason">根拠: カウント対象が自身か味方の自傷回数のため</span>
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身か味方が自傷ダメージを受けるたび解析1スタック付与。最大6スタック。1スタックにつき攻撃力+3%、6スタックでスピード+30%</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/ayse/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>小さな友達</h2>
-          <p class="summary">攻撃のついでに敵バフの寿命を縮め、開幕は一撃ガード持ち。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">多重バリア</span>1層を付与<span class="flow-note">最大HP20%以上のダメージを1回無効化、解除不可</span></summary><span class="term-box">発動条件を満たすダメージを受けるたびに1層を消費し、そのダメージを無効化するバフ。発動下限や層数はスキルによって異なる。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくは多重バリアガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃した対象</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が弱体効果中なら</span><span class="flow-chip">確率70%</span>対象のバフ1つの<span class="term-word">ターン</span>数を1減少</summary><span class="term-box">ここでのターンは、バフ・弱体効果の残り時間です。通常は効果を持つキャラの行動終了時に減り、スキルで延長・短縮される場合もあります。残りが0以下になると解除されます。一般の操作と解除不可効果の固有処理は区別します。バトルの「○ターン目」とは別です。<a class="term-guide" href="/pages/status/turn-duration.html">詳しくはターンガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身攻撃後、対象が弱体付帯中なら70%で対象のバフ1つのターン数を1減少。バトル開始時、自身に多重バリア1層。最大HP20%以上のダメージを1回無効化</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/ayse/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -56,8 +57,178 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> ライアースティング <small>アクティブ · CT 4</small></h2>
+          <span class="summary">使うたび7割ずつ強くなる吸血魔法。</span>
+<span class="weapon-hint">専用武器　Lv1 HPドレイン減少追加 ／ Lv2 攻撃倍率 ／ Lv3 確率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">310%</span></span><span class="flow-total">倍率合計 1550%（5体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">魔法<span class="ratio">310%</span> → 魔法<span class="ratio">340%</span>に変更（倍率合計 1700%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">このスキルを使うたび</span>ダメージが+70%される</li><li class="flow-excl-line"><details class="term"><summary><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-body"><span class="flow-chip">確率30%</span><span class="term-word">HPドレイン</span>を30%減少<span class="flow-chip">2ターン</span></span><span class="flow-excl-tail">を追加</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">確率が30% → 60%に変更</span></span></summary><span class="term-box">敵に攻撃が命中したとき、HPドレインのステータスと防御効果反映後のダメージに応じて自身のHPを回復します。敵の残りHPを超えた分は計算に含めず、回避された攻撃では発動しません。不治中は回復できません。<a class="term-guide" href="/pages/status/hp-drain.html">詳しくはHPドレインガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの20%をHP回復する</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダム敵5体に魔法<span class="ratio">310%</span>。このスキルを使うたび魔法ダメージ+70%。自身HPを総与ダメージ20%回復。専用Lv2で340%</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tropon/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> トリックスター <small>アクティブ · CT 4</small></h2>
+          <span class="summary">全体攻撃と直接攻撃。撃破すれば自分のバフが全部延びる。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">350%</span></span><span class="flow-total">倍率合計 1750%（5体分）</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵1体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>自身の魔力320%分の<span class="term-word">直接攻撃</span></summary><span class="term-box">敵の防御力・物理防御力・魔法防御力による軽減を受けず、スキルに指定された値からダメージを計算する攻撃。必中・確定クリティカル・防御効果無視とは別。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは直接攻撃ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">敵を戦闘不能にした場合</span>自身の全バフの<span class="term-word">ターン</span>数を2増やす</summary><span class="term-box">ここでのターンは、バフ・弱体効果の残り時間です。通常は効果を持つキャラの行動終了時に減り、スキルで延長・短縮される場合もあります。残りが0以下になると解除されます。一般の操作と解除不可効果の固有処理は区別します。バトルの「○ターン目」とは別です。<a class="term-guide" href="/pages/status/turn-duration.html">詳しくはターンガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">敵を戦闘不能にした場合、自身の全バフのターン数+2</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tropon/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 優しい詐欺師 <small>パッシブ</small></h2>
+          <span class="summary">HPとスピードの常時底上げ。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>最大HP40%増加・スピード20%増加<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身の最大HPとスピードを増加。解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tropon/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> イリュージョン <small>パッシブ</small></h2>
+          <span class="summary">クリティカルされたら相手のバフを盗み、通常被弾なら弱体を押し返す。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">クリティカルヒットを受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃してきた敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="flow-chip">確率100%</span>バフを1つ解除し、成功した場合に同じ効果を自身に付与（<span class="term-word">バフ解除</span>）</summary><span class="term-box">敵についている解除可能なバフを取り除く働き。弱体効果命中率・耐性率も関係し、100%表記でも成功は確定しない。<a class="term-guide" href="/pages/status/buff-removal-steal.html">詳しくはバフ解除ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">クリティカル以外の攻撃を受けたとき</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="flow-chip">確率100%</span>自身の弱体を1つ解除して攻撃者に付与（<span class="term-word">弱体効果を返す</span>）</summary><span class="term-box">自分の弱体効果を解除し、同じ効果を敵に付与する処理。敵への付与が必ず成功するわけではありません。<a class="term-guide" href="/pages/status/debuff-copy.html">詳しくは弱体効果を返すガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">クリティカル被弾時100%で攻撃者のバフ1つ解除し自身へ付与。非クリティカル被弾時は自身の弱体1つ解除し、解除した弱体を100%で攻撃者に付与</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tropon/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　攻撃後に総与ダメージに応じて自己回復。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 9</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 9</button></div>
@@ -144,188 +315,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>ライアースティング</h2>
-          <p class="summary">使うたび7割ずつ強くなる吸血魔法。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">310%</span></span><span class="flow-total">倍率合計 1550%（5体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">魔法<span class="ratio">340%</span>に変更（倍率合計 1700%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">このスキルを使うたび</span>ダメージが+70%される</li><li class="flow-excl-line"><details class="term"><summary><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-body"><span class="flow-chip">確率30%</span><span class="term-word">HPドレイン</span>を30%減少<span class="flow-chip">2ターン</span></span><span class="flow-excl-tail">を追加</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">確率が60%に変更</span></span></summary><span class="term-box">敵に攻撃が命中したとき、HPドレインのステータスと防御効果反映後のダメージに応じて自身のHPを回復します。敵の残りHPを超えた分は計算に含めず、回避された攻撃では発動しません。不治中は回復できません。<a class="term-guide" href="/pages/status/hp-drain.html">詳しくはHPドレインガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの20%をHP回復する</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダム敵5体に魔法<span class="ratio">310%</span>。このスキルを使うたび魔法ダメージ+70%。自身HPを総与ダメージ20%回復。専用Lv2で340%</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tropon/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>トリックスター</h2>
-          <p class="summary">全体攻撃と直接攻撃。撃破すれば自分のバフが全部延びる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">350%</span></span><span class="flow-total">倍率合計 1750%（5体分）</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵1体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>自身の魔力320%分の<span class="term-word">直接攻撃</span></summary><span class="term-box">敵の防御力・物理防御力・魔法防御力による軽減を受けず、スキルに指定された値からダメージを計算する攻撃。必中・確定クリティカル・防御効果無視とは別。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは直接攻撃ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">敵を戦闘不能にした場合</span>自身の全バフの<span class="term-word">ターン</span>数を2増やす</summary><span class="term-box">ここでのターンは、バフ・弱体効果の残り時間です。通常は効果を持つキャラの行動終了時に減り、スキルで延長・短縮される場合もあります。残りが0以下になると解除されます。一般の操作と解除不可効果の固有処理は区別します。バトルの「○ターン目」とは別です。<a class="term-guide" href="/pages/status/turn-duration.html">詳しくはターンガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">敵を戦闘不能にした場合、自身の全バフのターン数+2</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tropon/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>優しい詐欺師</h2>
-          <p class="summary">HPとスピードの常時底上げ。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>最大HP40%増加・スピード20%増加<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身の最大HPとスピードを増加。解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tropon/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">解除・操作</span>
-            
-          </div>
-          <h2>イリュージョン</h2>
-          <p class="summary">クリティカルされたら相手のバフを盗み、通常被弾なら弱体を押し返す。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">クリティカルヒットを受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃してきた敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="flow-chip">確率100%</span>バフを1つ解除し、成功した場合に同じ効果を自身に付与（<span class="term-word">バフ解除</span>）</summary><span class="term-box">敵についている解除可能なバフを取り除く働き。弱体効果命中率・耐性率も関係し、100%表記でも成功は確定しない。<a class="term-guide" href="/pages/status/buff-removal-steal.html">詳しくはバフ解除ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">クリティカル以外の攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃してきた敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="flow-chip">確率100%</span>自身の弱体を1つ解除して攻撃者に付与（<span class="term-word">弱体効果を返す</span>）</summary><span class="term-box">自分の弱体効果を解除し、同じ効果を敵に付与する処理。敵への付与が必ず成功するわけではありません。<a class="term-guide" href="/pages/status/debuff-copy.html">詳しくは弱体効果を返すガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">クリティカル被弾時100%で攻撃者のバフ1つ解除し自身へ付与。非クリティカル被弾時は自身の弱体1つ解除し、解除した弱体を100%で攻撃者に付与</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/tropon/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

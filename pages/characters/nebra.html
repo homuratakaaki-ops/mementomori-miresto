@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">ネブラ</h1>
       <p class="role" id="roleMemo">泡沫バフと弱体特効で支援する冥属性ソーサラー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">冥</span><span class="badge">ソーサラー</span><span class="badge">スピード 2834</span><span class="badge">入手 PU・運命</span><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2025/7/15 / 3回目 2026/7/23〜8/6（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">冥</span><span class="badge">ソーサラー</span><span class="badge">スピード 2834</span><span class="badge">入手 PU・運命</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2025/7/15 / 3回目 2026/7/23〜8/6（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,173 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 泡沫の祈り <small>アクティブ · CT 4</small></h2>
+          <span class="summary">エースに攻撃・命中バフを配ってから撃つ。</span>
+<span class="weapon-hint">専用武器　Lv1 対象変更 ／ Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">攻撃力が高い味方3体に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力20%増加・命中率20%増加<span class="flow-chip">4ターン</span><span class="flow-note">両者で1つのバフ扱い、解除不可</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">560%</span></span><span class="flow-total">倍率合計 1680%（3体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">魔法<span class="ratio">560%</span> → 魔法<span class="ratio">620%</span>に変更（倍率合計 1860%）</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">4ターン攻撃力が最も高い味方の攻撃力20%増加、命中率20%増加。これらは一つのバフとして扱う。ランダム敵3体に魔法<span class="ratio">560%</span></p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nebra/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 改悔の泡 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">弱体持ちの敵に1.5倍で刺さる魔法。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">760%</span></span><span class="flow-total">倍率合計 2280%（3体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">攻撃前、対象が弱体効果中なら</span>魔法攻撃のダメージが変わる<span class="flow-chip num">魔法<span class="ratio">1140%</span></span><span class="flow-total">条件時：倍率合計 3420%</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          弱体を撒く味方と好相性。カーミラS2とは条件が正反対なので同居させると噛み合わない。根拠: 条件が「弱体効果中」のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃前、対象が弱体効果中なら魔法<span class="ratio">1140%</span></p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nebra/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 泡沫の魔女 <small>パッシブ</small></h2>
+          <span class="summary">殴られるたび相手に「泡沫」を返し、満タンで気絶させる。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">敵の攻撃で自身が戦闘不能にならなかったとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃してきた敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>泡沫を1<span class="term-word">スタック</span>付与<span class="flow-chip">2ターン</span><span class="flow-note">1スタックにつき防御貫通10%減少、最大5スタック。3ターン目以降は発動しない</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">泡沫が5スタックになったら</span>泡沫を解除して<span class="term-word">気絶</span>を付与<span class="flow-chip">1ターン</span></summary><span class="term-box">通常攻撃もアクティブスキルも発動できず、そのまま行動が終わる行動阻害。<a class="term-guide" href="/pages/status/stun.html">詳しくは気絶ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">敵の攻撃で自身が戦闘不能にならなかった場合、攻撃者に2ターン泡沫1スタック付与。泡沫は最大5スタック。1スタックにつき防御貫通10%減少。泡沫5スタック時、泡沫を解除して1ターン気絶を付与。このスキルは3ターン目以降は発動しない</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nebra/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 淀んだ泡 <small>パッシブ</small></h2>
+          <span class="summary">序盤6ターンの75%カット。</span>
+<span class="weapon-hint">専用武器　Lv2 効果追加</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージを75%減少<span class="flow-chip">6ターン</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+
+          <li class="flow-block flow-block-excl">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">7ターン目のターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>受けるダメージを50%減少<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時、6ターン自身の被ダメージ75%減少。被ダメージ減少は解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nebra/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　攻撃力トップに4ターンの命中率増加を付与。専用Lv1で上位3人へ拡大。</p>
 <p class="sp-stack"><strong>スタック</strong>　S3 序盤2ターンに攻撃を受けて生き残ると攻撃者に泡沫＋1。5で泡沫を解除して気絶を付与。 <a href="../status/stack.html">仕組みを見る</a></p>
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 16</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 10</button><button type="button" aria-pressed="false" data-filter="1">対策できる 8</button></div>
@@ -216,183 +382,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>泡沫の祈り</h2>
-          <p class="summary">エースに攻撃・命中バフを配ってから撃つ。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">攻撃力が高い味方3体に変更</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力20%増加・命中率20%増加<span class="flow-chip">4ターン</span><span class="flow-note">両者で1つのバフ扱い、解除不可</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">560%</span></span><span class="flow-total">倍率合計 1680%（3体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">魔法<span class="ratio">620%</span>に変更（倍率合計 1860%）</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">4ターン攻撃力が最も高い味方の攻撃力20%増加、命中率20%増加。これらは一つのバフとして扱う。ランダム敵3体に魔法<span class="ratio">560%</span></p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nebra/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>改悔の泡</h2>
-          <p class="summary">弱体持ちの敵に1.5倍で刺さる魔法。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">760%</span></span><span class="flow-total">倍率合計 2280%（3体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">攻撃前、対象が弱体効果中なら</span>魔法攻撃のダメージが変わる<span class="flow-chip num">魔法<span class="ratio">1140%</span></span><span class="flow-total">条件時：倍率合計 3420%</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          弱体を撒く味方と好相性。カーミラS2とは条件が正反対なので同居させると噛み合わない。根拠: 条件が「弱体効果中」のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃前、対象が弱体効果中なら魔法<span class="ratio">1140%</span></p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nebra/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">敵弱体</span>
-            
-          </div>
-          <h2>泡沫の魔女</h2>
-          <p class="summary">殴られるたび相手に「泡沫」を返し、満タンで気絶させる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">敵の攻撃で自身が戦闘不能にならなかったとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃してきた敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>泡沫を1<span class="term-word">スタック</span>付与<span class="flow-chip">2ターン</span><span class="flow-note">1スタックにつき防御貫通10%減少、最大5スタック。3ターン目以降は発動しない</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">泡沫が5スタックになったら</span>泡沫を解除して<span class="term-word">気絶</span>を付与<span class="flow-chip">1ターン</span></summary><span class="term-box">通常攻撃もアクティブスキルも発動できず、そのまま行動が終わる行動阻害。<a class="term-guide" href="/pages/status/stun.html">詳しくは気絶ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">敵の攻撃で自身が戦闘不能にならなかった場合、攻撃者に2ターン泡沫1スタック付与。泡沫は最大5スタック。1スタックにつき防御貫通10%減少。泡沫5スタック時、泡沫を解除して1ターン気絶を付与。このスキルは3ターン目以降は発動しない</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nebra/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>淀んだ泡</h2>
-          <p class="summary">序盤6ターンの75%カット。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージを75%減少<span class="flow-chip">6ターン</span><span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block flow-block-excl">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">7ターン目のターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>受けるダメージを50%減少<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時、6ターン自身の被ダメージ75%減少。被ダメージ減少は解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nebra/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

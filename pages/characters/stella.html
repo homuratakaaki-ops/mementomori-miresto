@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">ステラ</h1>
       <p class="role" id="roleMemo">沈黙と高倍率シールドで耐える藍属性ウォーリア</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">藍</span><span class="badge">ウォーリア</span><span class="badge">スピード 2698</span><span class="badge">入手 PU・星の導き</span><span class="badge">PU履歴 全7回（日付収録2回）：1回目 2023/9/15 / 7回目（星の導き） 2026/9/24〜10/15（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">藍</span><span class="badge">ウォーリア</span><span class="badge">スピード 2698</span><span class="badge">入手 PU・星の導き</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全7回（日付収録2回）：1回目 2023/9/15 / 7回目（星の導き） 2026/9/24〜10/15（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（2件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,173 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/nca30357e6aee?app_launch=false" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> カオス・スペル <small>アクティブ · CT 4</small></h2>
+          <span class="summary">弱った敵を黙らせにいく追い打ち。</span>
+<span class="weapon-hint">専用武器　Lv1 確率・沈黙確率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が低い敵3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">400%</span></span><span class="flow-total">倍率合計 1200%（3体分）</span></li><li><details class="term"><summary><span class="flow-chip">確率20%</span><span class="term-word">沈黙</span>を付与<span class="flow-chip">1ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">確率が20% → 40%に変更</span></span></summary><span class="term-box">アクティブスキルを発動できなくなり、その行動では通常攻撃を行う行動阻害。<a class="term-guide" href="/pages/status/silence.html">詳しくは沈黙ガイドへ</a></span></details></li><li class="flow-cond-line"><span class="flow-chip cond">対象の腕力が自身より低ければ</span>沈黙の確率が40%になる<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">沈黙の確率が80%に変更</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">HP割合が低い敵3体に物理<span class="ratio">400%</span>。20%で1ターン沈黙。対象の腕力が自身より低ければ40%。専用武器Lv1で40%/80%</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/stella/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 邪眼発動 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">敵エースを殴った分で、一番傷ついた味方を癒す。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">1200%</span></span><span class="flow-total">倍率合計 1200%</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い味方</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの50%分回復</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃後、HP割合が最も低い味方を回復</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/stella/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> ステラさんシールド <small>パッシブ</small></h2>
+          <span class="summary">開幕の大型シールド。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">1ターン目開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>攻撃力800%分の<span class="term-word">シールド</span>を付与<span class="flow-chip">6ターン</span><span class="flow-note">解除不可</span></summary><span class="term-box">一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくはシールドガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">1ターン目のターン開始時に自身へシールド付与</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/stella/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 星を統べる者 <small>パッシブ</small></h2>
+          <span class="summary">防御バフが剥がれたら張り直し、ついでに沈黙をばら撒く。</span>
+<span class="weapon-hint">専用武器　Lv2 確率 ／ Lv3 スピード追加</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力を50%増加<span class="flow-chip">10ターン</span></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-body">スピードを25%増加<span class="flow-chip">1ターン</span></span><span class="flow-excl-tail">を追加</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>この防御力増加の<span class="term-word">ターン</span>数が1減少</summary><span class="term-box">ここでのターンは、バフ・弱体効果の残り時間です。通常は効果を持つキャラの行動終了時に減り、スキルで延長・短縮される場合もあります。残りが0以下になると解除されます。一般の操作と解除不可効果の固有処理は区別します。バトルの「○ターン目」とは別です。<a class="term-guide" href="/pages/status/turn-duration.html">詳しくはターンガイドへ</a></span></details></li><li>防御力増加がない状態なら再付与する<span class="flow-chip">10ターン</span><span class="flow-note">その攻撃で戦闘不能になる場合は発動しない</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">防御力増加を再付与したとき</span><span class="flow-chip">確率40%</span><span class="term-word">沈黙</span>を付与<span class="flow-chip">2ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">確率が40% → 80%に変更</span></span></summary><span class="term-box">アクティブスキルを発動できなくなり、その行動では通常攻撃を行う行動阻害。<a class="term-guide" href="/pages/status/silence.html">詳しくは沈黙ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時、10ターン自身の防御力50%増加。被攻撃時にこの防御力増加ターン数-1。自身が付与した防御力増加がない状態で被攻撃時、10ターン防御力50%増加し、40%でランダム敵5体に2ターン沈黙。戦闘不能になる攻撃では発動しない。専用Lv2で沈黙80%</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/stella/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S3　1ターン目に自身へ6ターンのシールドを付与。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 17</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 7</button><button type="button" aria-pressed="false" data-filter="2">苦手 10</button></div>
@@ -211,183 +377,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">敵弱体</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>カオス・スペル</h2>
-          <p class="summary">弱った敵を黙らせにいく追い打ち。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が低い敵3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">400%</span></span><span class="flow-total">倍率合計 1200%（3体分）</span></li><li><details class="term"><summary><span class="flow-chip">確率20%</span><span class="term-word">沈黙</span>を付与<span class="flow-chip">1ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">確率が40%に変更</span></span></summary><span class="term-box">アクティブスキルを発動できなくなり、その行動では通常攻撃を行う行動阻害。<a class="term-guide" href="/pages/status/silence.html">詳しくは沈黙ガイドへ</a></span></details></li><li class="flow-cond-line"><span class="flow-chip cond">対象の腕力が自身より低ければ</span>沈黙の確率が40%になる<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">沈黙の確率が80%に変更</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">HP割合が低い敵3体に物理<span class="ratio">400%</span>。20%で1ターン沈黙。対象の腕力が自身より低ければ40%。専用武器Lv1で40%/80%</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/stella/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">回復・復活</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>邪眼発動</h2>
-          <p class="summary">敵エースを殴った分で、一番傷ついた味方を癒す。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">1200%</span></span><span class="flow-total">倍率合計 1200%</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い味方</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの50%分回復</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃後、HP割合が最も低い味方を回復</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/stella/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>ステラさんシールド</h2>
-          <p class="summary">開幕の大型シールド。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">1ターン目開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>攻撃力800%分の<span class="term-word">シールド</span>を付与<span class="flow-chip">6ターン</span><span class="flow-note">解除不可</span></summary><span class="term-box">一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくはシールドガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">1ターン目のターン開始時に自身へシールド付与</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/stella/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">敵弱体</span>
-            
-          </div>
-          <h2>星を統べる者</h2>
-          <p class="summary">防御バフが剥がれたら張り直し、ついでに沈黙をばら撒く。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力を50%増加<span class="flow-chip">10ターン</span></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-body">スピードを25%増加<span class="flow-chip">1ターン</span></span><span class="flow-excl-tail">を追加</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>この防御力増加の<span class="term-word">ターン</span>数が1減少</summary><span class="term-box">ここでのターンは、バフ・弱体効果の残り時間です。通常は効果を持つキャラの行動終了時に減り、スキルで延長・短縮される場合もあります。残りが0以下になると解除されます。一般の操作と解除不可効果の固有処理は区別します。バトルの「○ターン目」とは別です。<a class="term-guide" href="/pages/status/turn-duration.html">詳しくはターンガイドへ</a></span></details></li><li>防御力増加がない状態なら再付与する<span class="flow-chip">10ターン</span><span class="flow-note">その攻撃で戦闘不能になる場合は発動しない</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">防御力増加を再付与したとき</span><span class="flow-chip">確率40%</span><span class="term-word">沈黙</span>を付与<span class="flow-chip">2ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">確率が80%に変更</span></span></summary><span class="term-box">アクティブスキルを発動できなくなり、その行動では通常攻撃を行う行動阻害。<a class="term-guide" href="/pages/status/silence.html">詳しくは沈黙ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時、10ターン自身の防御力50%増加。被攻撃時にこの防御力増加ターン数-1。自身が付与した防御力増加がない状態で被攻撃時、10ターン防御力50%増加し、40%でランダム敵5体に2ターン沈黙。戦闘不能になる攻撃では発動しない。専用Lv2で沈黙80%</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/stella/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

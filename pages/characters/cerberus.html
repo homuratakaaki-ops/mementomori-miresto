@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <script src="../../js/gacha-switch.js?v=017ee83b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -46,7 +47,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">ケルベロス</h1>
       <p class="role" id="roleMemo">高いスピードと即時戦闘不能条件を持つ天属性ウォーリア</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">天</span><span class="badge">ウォーリア</span><span class="badge">スピード 3363</span><span class="badge">入手 星の導き</span><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回（日付収録3回）：1回目 2023\u002f1\u002f17 \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回（日付収録3回）：1回目 2023/1/17 / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">天</span><span class="badge">ウォーリア</span><span class="badge">スピード 3363</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">星の導き開催中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回（日付収録3回）：1回目 2023\u002f1\u002f17 \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回（日付収録3回）：1回目 2023/1/17 / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（3件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -57,8 +58,173 @@
       スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 雷啼の爪 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">格下の物防を剥がしながらの6連撃。</span>
+<span class="weapon-hint">専用武器　Lv1 効果追加 ／ Lv3 クリダメ強化</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">520%</span>×6回</span><span class="flow-total">倍率合計 3120%（6回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象の腕力が自身より低い場合</span>物理防御力50%減少を付与<span class="flow-chip">1ターン</span></li></ul></div>
+          </li>
+
+          <li class="flow-block flow-block-excl">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv1</span>この枠ごと追加</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">このスキルで敵を戦闘不能にした場合</span>クリダメ強化を30%増加<span class="flow-chip">2ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">クリダメ強化の増加が60%に変更</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">対象の腕力が自身より低い場合、1ターン物理防御力50%減少</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> タルタロスの雷 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">弱った敵に「処刑」判定のある5連撃。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">480%</span>×5回</span><span class="flow-total">倍率合計 2400%（5回分）</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">倒しきれず、対象のHP割合が15%以下かつ現在HPが自身の攻撃力1500%分以下なら</span><span class="term-word">即時戦闘不能</span>にする</summary><span class="term-box">スキルに指定された条件を満たした敵を戦闘不能にする処理。直接攻撃とは別で、発動順やHP条件はスキルごとに確認する。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは即時戦闘不能ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">敵を戦闘不能にできず、対象HP割合15%以下かつ現在HPが自身の攻撃力1500%以下の場合、即時戦闘不能にする</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 魔法の言葉 <small>パッシブ</small></h2>
+          <span class="summary">2ターン目に自分の弱体を一掃。きれいなら弱体無効に。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">2ターン目開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">同時に発動</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>自身の弱体効果を全解除</li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">解除前に弱体を持っていなければ</span><span class="term-word">弱体効果無効</span>を付与<span class="flow-chip">3ターン</span></summary><span class="term-box">新たな弱体効果を広く防ぐバフ。解除不可の弱体効果は対象外で、すでに付いている弱体は消えない。<a class="term-guide" href="/pages/status/debuff-immunity.html">詳しくは弱体効果無効ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">2ターン目のターン開始時、自身の弱体効果を全解除。解除前に弱体効果を付帯していない場合、3ターン弱体効果無効を付与</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 制御不能の力 <small>パッシブ</small></h2>
+          <span class="summary">攻撃力とクリ率の常時ブースト。</span>
+<span class="weapon-hint">専用武器　Lv2 効果追加</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力40%増加・クリティカル率20%増加<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+
+          <li class="flow-block flow-block-excl">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>スピードを20%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃力増加とクリティカル率増加は解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S3　2ターン目の開始時に自身の弱体を全解除。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 11</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 3</button><button type="button" aria-pressed="false" data-filter="1">対策できる 5</button><button type="button" aria-pressed="false" data-filter="2">苦手 5</button></div>
@@ -177,183 +343,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>雷啼の爪</h2>
-          <p class="summary">格下の物防を剥がしながらの6連撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">520%</span>×6回</span><span class="flow-total">倍率合計 3120%（6回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象の腕力が自身より低い場合</span>物理防御力50%減少を付与<span class="flow-chip">1ターン</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block flow-block-excl">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv1</span>この枠ごと追加</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">このスキルで敵を戦闘不能にした場合</span>クリダメ強化を30%増加<span class="flow-chip">2ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">クリダメ強化の増加が60%に変更</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">対象の腕力が自身より低い場合、1ターン物理防御力50%減少</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>タルタロスの雷</h2>
-          <p class="summary">弱った敵に「処刑」判定のある5連撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">480%</span>×5回</span><span class="flow-total">倍率合計 2400%（5回分）</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">倒しきれず、対象のHP割合が15%以下かつ現在HPが自身の攻撃力1500%分以下なら</span><span class="term-word">即時戦闘不能</span>にする</summary><span class="term-box">スキルに指定された条件を満たした敵を戦闘不能にする処理。直接攻撃とは別で、発動順やHP条件はスキルごとに確認する。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは即時戦闘不能ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">敵を戦闘不能にできず、対象HP割合15%以下かつ現在HPが自身の攻撃力1500%以下の場合、即時戦闘不能にする</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>魔法の言葉</h2>
-          <p class="summary">2ターン目に自分の弱体を一掃。きれいなら弱体無効に。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">2ターン目開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">同時に発動</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>自身の弱体効果を全解除</li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">解除前に弱体を持っていなければ</span><span class="term-word">弱体効果無効</span>を付与<span class="flow-chip">3ターン</span></summary><span class="term-box">新たな弱体効果を広く防ぐバフ。解除不可の弱体効果は対象外で、すでに付いている弱体は消えない。<a class="term-guide" href="/pages/status/debuff-immunity.html">詳しくは弱体効果無効ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">2ターン目のターン開始時、自身の弱体効果を全解除。解除前に弱体効果を付帯していない場合、3ターン弱体効果無効を付与</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>制御不能の力</h2>
-          <p class="summary">攻撃力とクリ率の常時ブースト。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力40%増加・クリティカル率20%増加<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block flow-block-excl">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>スピードを20%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃力増加とクリティカル率増加は解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

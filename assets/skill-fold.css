@@ -1,0 +1,29 @@
+/* キャラ詳細の折り畳み。編成画面で共有するカードには適用しない。 */
+#skillGuide { font-size: 19px; margin: 18px 0 10px; }
+.skill-fold { overflow-wrap: anywhere; min-width: 0; }
+.skill-fold > summary { list-style: none; cursor: pointer; position: relative; padding: 15px; gap: 7px; background: white; }
+.skill-fold > summary::-webkit-details-marker { display:none; }
+.skill-fold > summary:focus-visible { outline: 3px solid #26648b; outline-offset:-4px; }
+.skill-fold > summary::after { content:""; position:absolute; right:18px; top:21px; width:8px; height:8px; border:solid #24546a; border-width:0 2px 2px 0; transform:rotate(45deg); }
+.skill-fold[open] > summary::after { transform:rotate(225deg); top:25px; }
+.skill-fold h2 { padding-right:24px; font-size:19px; line-height:1.5; }
+.skill-fold h2 span { color:#805f26; font-size:15px; }
+.skill-fold h2 small { display:inline-block; color:#52677b; font-size:12px; font-weight:500; }
+.skill-fold .summary { font-size:15px; font-weight:500; }
+.weapon-hint { color:#215881; font-size:13px; font-weight:700; }
+.skill-fold[open] .weapon-hint, .skill-fold .flow-label, .skill-fold .block-title:has(+ .flow) { display:none; }
+.skill-fold .flow-block { border:0; border-radius:0; }
+.skill-fold .flow-block + .flow-block { border-top:1px solid var(--line); }
+.skill-fold .flow-when { border:0; padding:9px 0 4px; background:white; }
+.skill-fold .flow-row { display:block; padding:4px 0 8px; }
+.skill-fold .flow-excl, .skill-fold .flow-excl-line, .skill-fold .flow-block-excl .flow-when {
+  display:block; margin:6px 0; padding:8px 10px; background:#eef5fa; color:#194e74;
+  border:0; border-left:3px solid #397397; border-radius:0; white-space:normal;
+}
+.skill-fold .flow-chip.excl { background:none; color:#194e74; padding:0; border:0; margin-right:6px; }
+.skill-fold .flow-when-head, .skill-fold .flow-when-target, .skill-fold .flow-effects, .skill-fold .skill-body { min-width:0; max-width:100%; }
+#characterName { text-wrap:balance; font-size:clamp(22px,6.2vw,38px); line-height:1.35; }
+.pickup-history { max-width:100%; font-size:14px; }
+.pickup-history summary { color:#215881; padding:7px 0; cursor:pointer; }
+.pickup-history[open] { flex-basis:100%; }
+#characterMeta .active { color:#175744; background:#e9f6ef; }

@@ -119,7 +119,8 @@ function characterPageHtml({ pairs, character, metaHtml, skillListHtml, descript
   <link rel="icon" href="/favicon.ico" sizes="32x32">
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
-  <link rel="stylesheet" href="../../${versioned("assets/character-page.css")}">${pairs ? `
+  <link rel="stylesheet" href="../../${versioned("assets/character-page.css")}">
+  <link rel="stylesheet" href="../../${versioned("assets/skill-fold.css")}">${pairs ? `
 <!-- pairs:assets --><link rel="stylesheet" href="../../${versioned("assets/skill-pairs.css")}"><script defer src="../../${versioned("js/skill-pairs.js")}"></script><!-- /pairs:assets -->` : ""}
   <script src="../../${versioned("js/gacha-status.js")}" defer></script>
   <script src="../../${versioned("js/render-character.js")}" defer></script>
@@ -141,14 +142,15 @@ ${affiliation.count ? `<!-- arcana:jump --><p class="arcana-jump"><a href="#arca
 
   <main>
 ${notePanel}
-${pairs}    <section class="skill-list" id="skillList">${skillListHtml}</section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">${skillListHtml}</section>
 ${weaponPassive ? `    <!-- dedicated-weapon:passive -->
     <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
       <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：${renderer.escapeHtml(weaponPassive.name)}</h2>
       <p>専用パッシブ（LR Lv240で確認）：${renderer.escapeHtml(weaponPassive.effects)}</p>
     </section>
     <!-- /dedicated-weapon:passive -->
-` : ""}${affiliation.html}
+` : ""}${pairs}${affiliation.html}
 ${adRenderer.renderAdSlot(ads, "    ")}
   </main>
 

@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=c4bed24b" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <script src="../../js/gacha-switch.js?v=017ee83b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -46,7 +47,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">リヴェリア</h1>
       <p class="role" id="roleMemo">砂塵スタックで被ダメージを伸ばす天属性スナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">天</span><span class="badge">スナイパー</span><span class="badge">スピード 3597</span><span class="badge">入手 PU・運命</span><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-06T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全3回：1回目 2025\u002f12\u002f25 \u002f 2回目 2026\u002f6\u002f15〜6\u002f30（終了） \u002f 3回目 2026\u002f12\u002f21〜1\u002f6（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全3回：1回目 2025/12/25 / 2回目 2026/6/15〜6/30（終了） / 3回目 2026/12/21〜1/6（開催中〜1/6 14:29）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">天</span><span class="badge">スナイパー</span><span class="badge">スピード 3597</span><span class="badge">入手 PU・運命</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-06T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">復刻中（〜1/6 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-06T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全3回：1回目 2025\u002f12\u002f25 \u002f 2回目 2026\u002f6\u002f15〜6\u002f30（終了） \u002f 3回目 2026\u002f12\u002f21〜1\u002f6（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全3回：1回目 2025/12/25 / 2回目 2026/6/15〜6/30（終了） / 3回目 2026/12/21〜1/6（開催中〜1/6 14:29）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -57,8 +58,183 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 砂塵の猛攻 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">「砂塵」を積んで敵を柔らかくしながらの5連撃。</span>
+<span class="weapon-hint">専用武器　Lv1 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="flow-chip">確率70%</span>砂塵を1<span class="term-word">スタック</span>付与<span class="flow-chip">2ターン</span><span class="flow-note">1スタックにつき被ダメージ5%増加、最大4スタック</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li><li class="flow-cond-line"><span class="flow-chip cond">砂塵付与後、対象のHP割合が70%以上なら</span>砂塵をさらに1スタック追加</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">480%</span>×5回</span><span class="flow-total">倍率合計 2400%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">480%</span>×5回 → 物理<span class="ratio">480%</span>×8回に変更（倍率合計 3840%）</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃前、70%で2ターン対象に砂塵を1スタック付与。砂塵は最大4スタック。砂塵1スタックにつき被ダメージ5%増加。砂塵付与後、対象HP割合70%以上なら砂塵スタック数+1</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liberia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 砂塵乱風 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">砂塵が満タンの敵がいると、バフ剥がし＋CTリセットまで付く大技。</span>
+<span class="weapon-hint">専用武器　Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が砂塵4スタックなら</span>バフを2つ解除（<span class="term-word">バフ解除</span>）<span class="flow-note">2つの解除は弱体効果の命中判定が1回だけ</span></summary><span class="term-box">敵についている解除可能なバフを取り除く働き。弱体効果命中率・耐性率も関係し、100%表記でも成功は確定しない。<a class="term-guide" href="/pages/status/buff-removal-steal.html">詳しくはバフ解除ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">710%</span>×5回</span><span class="flow-total">倍率合計 3550%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">710%</span>×5回 → 物理<span class="ratio">780%</span>×5回に変更（倍率合計 3900%）</span></span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">砂塵4スタックの敵がいれば</span>自身のスキル<span class="term-word">CT</span>を0にする<span class="flow-note">バトル中1回。ギルドバトル・グランドバトルの連戦では各バトル1回</span></summary><span class="term-box">アクティブスキルを再び使えるまでの残りクールタイム。直接減少は残りCTをその場で減らし、CT0化は0にします。短縮だけで追加行動は発生しません。<a class="term-guide" href="/pages/status/cooldown-reduction.html">詳しくはCTガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          S1で砂塵を積むほどS2の解除・CTリセットが働く自己完結型。
+          <br><span class="reason">根拠: S2の条件が砂塵4スタックのため</span>
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃前、対象が砂塵4スタック付帯中ならバフを2つ解除(命中判定は1回)。最後の物理攻撃後、砂塵4スタック付帯中の敵がいれば自身のスキルCTを0にする。CT0化はバトル中1回のみ(ギルドバトル・グランドバトルの連戦では各バトル1回)</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liberia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 戦士の鼓舞 <small>パッシブ</small></h2>
+          <span class="summary">エースに「対象自身の防御力2倍ぶん」の攻撃バフを渡す。</span>
+<span class="weapon-hint">専用武器　Lv2 対象変更</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力をステータス増減前の対象の防御力200%分増加<span class="flow-chip">4ターン</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時、4ターン攻撃力が最も高い味方の攻撃力を増加。増加量はステータス増減前の対象の防御力200%分。攻撃力増加は解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liberia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> はじめての友達 <small>パッシブ</small></h2>
+          <span class="summary">開幕の命中保証と、序盤2ターンの一撃ガード。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>命中率を50%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">1・2ターン目の開始時</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">多重バリア</span>1層を付与<span class="flow-note">最大HP10%以上のダメージを1回無効化</span></summary><span class="term-box">発動条件を満たすダメージを受けるたびに1層を消費し、そのダメージを無効化するバフ。発動下限や層数はスキルによって異なる。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくは多重バリアガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時、2ターン自身の命中率50%増加。命中率増加は解除不可。1ターン目と2ターン目のターン開始時、自身に多重バリア1層を付与。多重バリアは最大1層で解除不可。自身最大HP10%以上のダメージを受けると1層消費して無効化</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liberia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S4　1・2ターン目の開始時に自身へ1層を付与。</p>
 <p class="sp-stack"><strong>スタック</strong>　S1 砂塵を付けた時に対象のHPが70%以上ならさらに＋1。S2のCTを0にするには最後の攻撃後に砂塵4の敵が必要。発動は1回まで。 <a href="../status/stack.html">仕組みを見る</a></p>
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 24</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 13</button><button type="button" aria-pressed="false" data-filter="2">苦手 13</button></div>
@@ -292,204 +468,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>砂塵の猛攻</h2>
-          <p class="summary">「砂塵」を積んで敵を柔らかくしながらの5連撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="flow-chip">確率70%</span>砂塵を1<span class="term-word">スタック</span>付与<span class="flow-chip">2ターン</span><span class="flow-note">1スタックにつき被ダメージ5%増加、最大4スタック</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li><li class="flow-cond-line"><span class="flow-chip cond">砂塵付与後、対象のHP割合が70%以上なら</span>砂塵をさらに1スタック追加</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">480%</span>×5回</span><span class="flow-total">倍率合計 2400%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">480%</span>×8回に変更（倍率合計 3840%）</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃前、70%で2ターン対象に砂塵を1スタック付与。砂塵は最大4スタック。砂塵1スタックにつき被ダメージ5%増加。砂塵付与後、対象HP割合70%以上なら砂塵スタック数+1</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liberia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>砂塵乱風</h2>
-          <p class="summary">砂塵が満タンの敵がいると、バフ剥がし＋CTリセットまで付く大技。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が砂塵4スタックなら</span>バフを2つ解除（<span class="term-word">バフ解除</span>）<span class="flow-note">2つの解除は弱体効果の命中判定が1回だけ</span></summary><span class="term-box">敵についている解除可能なバフを取り除く働き。弱体効果命中率・耐性率も関係し、100%表記でも成功は確定しない。<a class="term-guide" href="/pages/status/buff-removal-steal.html">詳しくはバフ解除ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">710%</span>×5回</span><span class="flow-total">倍率合計 3550%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">780%</span>×5回に変更（倍率合計 3900%）</span></span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">砂塵4スタックの敵がいれば</span>自身のスキル<span class="term-word">CT</span>を0にする<span class="flow-note">バトル中1回。ギルドバトル・グランドバトルの連戦では各バトル1回</span></summary><span class="term-box">アクティブスキルを再び使えるまでの残りクールタイム。直接減少は残りCTをその場で減らし、CT0化は0にします。短縮だけで追加行動は発生しません。<a class="term-guide" href="/pages/status/cooldown-reduction.html">詳しくはCTガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          S1で砂塵を積むほどS2の解除・CTリセットが働く自己完結型。
-          <br><span class="reason">根拠: S2の条件が砂塵4スタックのため</span>
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃前、対象が砂塵4スタック付帯中ならバフを2つ解除(命中判定は1回)。最後の物理攻撃後、砂塵4スタック付帯中の敵がいれば自身のスキルCTを0にする。CT0化はバトル中1回のみ(ギルドバトル・グランドバトルの連戦では各バトル1回)</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liberia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>戦士の鼓舞</h2>
-          <p class="summary">エースに「対象自身の防御力2倍ぶん」の攻撃バフを渡す。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力をステータス増減前の対象の防御力200%分増加<span class="flow-chip">4ターン</span><span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時、4ターン攻撃力が最も高い味方の攻撃力を増加。増加量はステータス増減前の対象の防御力200%分。攻撃力増加は解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liberia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>はじめての友達</h2>
-          <p class="summary">開幕の命中保証と、序盤2ターンの一撃ガード。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>命中率を50%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">1・2ターン目の開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">多重バリア</span>1層を付与<span class="flow-note">最大HP10%以上のダメージを1回無効化</span></summary><span class="term-box">発動条件を満たすダメージを受けるたびに1層を消費し、そのダメージを無効化するバフ。発動下限や層数はスキルによって異なる。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくは多重バリアガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時、2ターン自身の命中率50%増加。命中率増加は解除不可。1ターン目と2ターン目のターン開始時、自身に多重バリア1層を付与。多重バリアは最大1層で解除不可。自身最大HP10%以上のダメージを受けると1層消費して無効化</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liberia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>
