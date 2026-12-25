@@ -64,3 +64,15 @@
 
   window.MirestoCharacterPage = { init: initCharacterPage };
 }());
+
+// ガイド等から特定スキルに直接来たときだけ該当カードを開く。
+function revealLinkedSkill() {
+  if (!/^#skill-[1-4]$/.test(location.hash)) return;
+  const card = document.getElementById(location.hash.slice(1));
+  const fold = card?.querySelector("details.skill-fold");
+  if (!fold) return;
+  fold.open = true;
+  card.scrollIntoView({ block: "start" });
+}
+window.addEventListener("hashchange", revealLinkedSkill);
+window.addEventListener("DOMContentLoaded", revealLinkedSkill);

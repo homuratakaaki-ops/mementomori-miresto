@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">[夏の残響]コルディ</h1>
       <p class="role" id="roleMemo">命中支援・攻撃力バフ・回復をまとめて担う紅属性スナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">紅</span><span class="badge">スナイパー</span><span class="badge">スピード 3575</span><span class="badge">入手 星の導き</span><span class="badge">PU履歴 全4回（日付収録2回）：1回目 2023/8/14 / 4回目（星の導き） 2026/7/15〜8/6（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">紅</span><span class="badge">スナイパー</span><span class="badge">スピード 3575</span><span class="badge">入手 星の導き</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全4回（日付収録2回）：1回目 2023/8/14 / 4回目（星の導き） 2026/7/15〜8/6（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（3件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,178 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n78647426f9a6" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 花雷 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">エース2人の命中を保証してから撃つ支援攻撃。</span>
+<span class="weapon-hint">専用武器　Lv1 命中率・回避率 ／ Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が高い味方2体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>命中率25%増加・回避率25%減少を付与<span class="flow-chip">4ターン</span><span class="flow-note">2つで1つのバフ扱い</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">命中率の増加が50%、回避率の減少が50%に変更</span></span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">330%</span>×4回</span><span class="flow-total">倍率合計 1320%（4回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">330%</span>×4回 → 物理<span class="ratio">330%</span>×5回に変更（倍率合計 1650%）</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃前、攻撃力が高い味方2体に4ターン命中率25%増加・回避率25%減少を付与(1つのバフ扱い)。その後ランダム敵に4回物理<span class="ratio">330%</span>。専用Lv1で50%/50%、専用Lv3で5回</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cordie_yukata/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> スターマイン <small>アクティブ · CT 4</small></h2>
+          <span class="summary">バフがあれば1.5倍。殴った分で一番傷ついた味方を回復。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">300%</span></span><span class="flow-total">倍率合計 1500%（5体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">自身のバフが1つ以上なら</span>ダメージが1.5倍になる<span class="flow-chip num">物理<span class="ratio">450%</span>（300%×1.5）</span><span class="flow-total">条件時：倍率合計 2250%</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い味方</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの30%分回復する</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          ③の回復はアクティブスキル由来のため、アクティブ回復回数を参照する味方のスタック源になる。根拠: アクティブスキルによる回復のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身のバフ数1以上ならダメージ1.5倍。HP割合最低味方を総与ダメージ30%回復</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cordie_yukata/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> お祭り騒ぎ <small>パッシブ</small></h2>
+          <span class="summary">定期的にエースへ、コルディの攻撃力6割ぶんのバフを渡す。</span>
+<span class="weapon-hint">専用武器　Lv2 対象変更</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を、自身の攻撃力60%分増加<span class="flow-chip">2ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ターン開始時、2ターンの間攻撃力最高味方の攻撃力を自身の攻撃力60%分増加。発動後4回行動終了まで再発動不可。専用Lv2で対象が攻撃力高い味方2体</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cordie_yukata/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 拍手喝采 <small>パッシブ</small></h2>
+          <span class="summary">撃ち合うほど硬くなる。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身が攻撃したとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力・魔法防御力+10%を付与<span class="flow-chip">1ターン</span><span class="flow-note">最大10スタック＝+100%、解除不可</span></li><li>攻撃した回数1回につき、その回の増加量が+10%大きくなる</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>同じように発動し、被攻撃回数1回につき増加量が+10%大きくなる</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身が攻撃するたび、1ターン防御力と魔法防御力が10%増加(最大10スタック、最大100%、解除不可)。攻撃した回数または被攻撃回数1回につき増加量+10%。自身が攻撃を受けるたびにも発動</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cordie_yukata/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S2　自身にバフがあればダメージ1.5倍。</p>
 <p class="sp-stack"><strong>スタック</strong>　S4 攻撃する時も受ける時も防御力と魔法防御力が上がる。1ターン、最大10。 <a href="../status/stack.html">仕組みを見る</a></p>
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 3</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 3</button></div>
@@ -95,199 +266,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>花雷</h2>
-          <p class="summary">エース2人の命中を保証してから撃つ支援攻撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が高い味方2体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>命中率25%増加・回避率25%減少を付与<span class="flow-chip">4ターン</span><span class="flow-note">2つで1つのバフ扱い</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">命中率の増加が50%、回避率の減少が50%に変更</span></span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">330%</span>×4回</span><span class="flow-total">倍率合計 1320%（4回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">330%</span>×5回に変更（倍率合計 1650%）</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃前、攻撃力が高い味方2体に4ターン命中率25%増加・回避率25%減少を付与(1つのバフ扱い)。その後ランダム敵に4回物理<span class="ratio">330%</span>。専用Lv1で50%/50%、専用Lv3で5回</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cordie_yukata/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>スターマイン</h2>
-          <p class="summary">バフがあれば1.5倍。殴った分で一番傷ついた味方を回復。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">300%</span></span><span class="flow-total">倍率合計 1500%（5体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">自身のバフが1つ以上なら</span>ダメージが1.5倍になる<span class="flow-chip num">物理<span class="ratio">450%</span>（300%×1.5）</span><span class="flow-total">条件時：倍率合計 2250%</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い味方</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの30%分回復する</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          ③の回復はアクティブスキル由来のため、アクティブ回復回数を参照する味方のスタック源になる。根拠: アクティブスキルによる回復のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身のバフ数1以上ならダメージ1.5倍。HP割合最低味方を総与ダメージ30%回復</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cordie_yukata/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>お祭り騒ぎ</h2>
-          <p class="summary">定期的にエースへ、コルディの攻撃力6割ぶんのバフを渡す。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を、自身の攻撃力60%分増加<span class="flow-chip">2ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ターン開始時、2ターンの間攻撃力最高味方の攻撃力を自身の攻撃力60%分増加。発動後4回行動終了まで再発動不可。専用Lv2で対象が攻撃力高い味方2体</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cordie_yukata/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>拍手喝采</h2>
-          <p class="summary">撃ち合うほど硬くなる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身が攻撃したとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力・魔法防御力+10%を付与<span class="flow-chip">1ターン</span><span class="flow-note">最大10スタック＝+100%、解除不可</span></li><li>攻撃した回数1回につき、その回の増加量が+10%大きくなる</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>同じように発動し、被攻撃回数1回につき増加量が+10%大きくなる</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身が攻撃するたび、1ターン防御力と魔法防御力が10%増加(最大10スタック、最大100%、解除不可)。攻撃した回数または被攻撃回数1回につき増加量+10%。自身が攻撃を受けるたびにも発動</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cordie_yukata/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

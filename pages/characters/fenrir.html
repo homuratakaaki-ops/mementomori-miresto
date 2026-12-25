@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -56,8 +57,173 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n4e6dab1a4e38?app_launch=false" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 雪狼の牙 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">撃ったあと、隣2人のスキルを早回しする。</span>
+<span class="weapon-hint">専用武器　Lv1 CT ／ Lv2 攻撃力追加 ／ Lv3 攻撃力</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵1体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">720%</span></span><span class="flow-total">倍率合計 720%</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>隣接する味方2体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>スキル<span class="term-word">CT</span>を1減少<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">スキルCTの減少が2に変更</span></span></summary><span class="term-box">アクティブスキルを再び使えるまでの残りクールタイム。直接減少は残りCTをその場で減らし、CT0化は0にします。短縮だけで追加行動は発生しません。<a class="term-guide" href="/pages/status/cooldown-reduction.html">詳しくはCTガイドへ</a></span></details></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-body">攻撃力を10%増加<span class="flow-chip">2ターン</span></span><span class="flow-excl-tail">を追加</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">攻撃力の増加が20%に変更</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          メルティーユS2と同じCT操作系。隣接配置が条件のため、並び順で支援先を選べる。根拠: 対象が「隣接する味方2体」のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダム敵1体に魔法<span class="ratio">720%</span>。攻撃後、隣接する味方2体のスキルCTを1減少。専用Lv1でCT減少量2</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> アイシクルシャワー <small>アクティブ · CT 4</small></h2>
+          <span class="summary">撃ちながら自分と隣の弱体を掃除する。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">380%</span></span><span class="flow-total">倍率合計 1900%（5体分）</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と隣接する味方2体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>弱体効果を2つ解除<span class="flow-note">対象ごとに2つずつかはゲーム内説明に記載なし</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダム敵5体に魔法攻撃後、自身と隣接味方2体の弱体を2つ解除(対象ごとに2つずつかはゲーム内説明に記載なし)</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> スノープリズム <small>パッシブ</small></h2>
+          <span class="summary">半分以下まで削られた味方を自動で回復。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">味方が攻撃を受けるか回避したとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>その味方</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">HPが50%以下なら</span>最大HP20%分回復<span class="flow-note">発動後、1回行動が終わるまで再発動しない</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">味方が攻撃を受けるか回避した後、HP50%以下ならその味方を最大HP20%回復。発動後1回行動終了まで再発動不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> ブレイブエール <small>パッシブ</small></h2>
+          <span class="summary">防御の常時底上げ。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力を80%増加<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身の防御力を上げる</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S2　自身と両隣から弱体を2つずつ解除。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 7</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 6</button><button type="button" aria-pressed="false" data-filter="1">対策できる 1</button></div>
@@ -137,183 +303,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">味方強化</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>雪狼の牙</h2>
-          <p class="summary">撃ったあと、隣2人のスキルを早回しする。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵1体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">720%</span></span><span class="flow-total">倍率合計 720%</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>隣接する味方2体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>スキル<span class="term-word">CT</span>を1減少<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">スキルCTの減少が2に変更</span></span></summary><span class="term-box">アクティブスキルを再び使えるまでの残りクールタイム。直接減少は残りCTをその場で減らし、CT0化は0にします。短縮だけで追加行動は発生しません。<a class="term-guide" href="/pages/status/cooldown-reduction.html">詳しくはCTガイドへ</a></span></details></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-body">攻撃力を10%増加<span class="flow-chip">2ターン</span></span><span class="flow-excl-tail">を追加</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">攻撃力の増加が20%に変更</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          メルティーユS2と同じCT操作系。隣接配置が条件のため、並び順で支援先を選べる。根拠: 対象が「隣接する味方2体」のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダム敵1体に魔法<span class="ratio">720%</span>。攻撃後、隣接する味方2体のスキルCTを1減少。専用Lv1でCT減少量2</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">解除・操作</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>アイシクルシャワー</h2>
-          <p class="summary">撃ちながら自分と隣の弱体を掃除する。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">380%</span></span><span class="flow-total">倍率合計 1900%（5体分）</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と隣接する味方2体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>弱体効果を2つ解除<span class="flow-note">対象ごとに2つずつかはゲーム内説明に記載なし</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダム敵5体に魔法攻撃後、自身と隣接味方2体の弱体を2つ解除(対象ごとに2つずつかはゲーム内説明に記載なし)</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">回復・復活</span>
-            
-          </div>
-          <h2>スノープリズム</h2>
-          <p class="summary">半分以下まで削られた味方を自動で回復。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">味方が攻撃を受けるか回避したとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>その味方</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">HPが50%以下なら</span>最大HP20%分回復<span class="flow-note">発動後、1回行動が終わるまで再発動しない</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">味方が攻撃を受けるか回避した後、HP50%以下ならその味方を最大HP20%回復。発動後1回行動終了まで再発動不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>ブレイブエール</h2>
-          <p class="summary">防御の常時底上げ。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力を80%増加<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身の防御力を上げる</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fenrir/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

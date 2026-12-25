@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -56,8 +57,173 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n79c29726cc37" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> お師匠さまのように <small>アクティブ · CT 4</small></h2>
+          <span class="summary">エースの弱体を剥がすか、無傷なら攻撃バフに変わる。</span>
+<span class="weapon-hint">専用武器　Lv1 HP追加・クリダメ強化追加 ／ Lv2 対象変更・弱体解除数</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">スキル発動時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>弱体効果を1つ解除<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">弱体効果の解除数が2つに変更</span></span></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-body"><span class="flow-chip cond">対象のHP割合が50%未満なら</span>HPをマーリンの攻撃力350%分回復</span><span class="flow-excl-tail">を追加</span></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-body"><span class="flow-chip cond">対象のHP割合が50%以上なら</span>クリダメ強化を20%増加<span class="flow-chip">2ターン</span></span><span class="flow-excl-tail">を追加</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象に弱体効果がない場合は</span>攻撃力を40%増加<span class="flow-chip">2ターン</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+          <div><h3 class="block-title">専用武器</h3><table class="weapon-table"><tr><th>専用Lv3</th><td>クリダメ強化の増加量が40%になる</td></tr></table></div>
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">対象に弱体効果がない場合は2ターン攻撃力40%増加</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/merlyn/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> ヴァインストリーム <small>アクティブ · CT 4</small></h2>
+          <span class="summary">敵のバフを剥がしつつ、一番傷ついた味方を回復。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が高い敵3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>対象のバフを1つ解除（<span class="term-word">バフ解除</span>）</summary><span class="term-box">敵についている解除可能なバフを取り除く働き。弱体効果命中率・耐性率も関係し、100%表記でも成功は確定しない。<a class="term-guide" href="/pages/status/buff-removal-steal.html">詳しくはバフ解除ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が高い敵3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">380%</span></span><span class="flow-total">倍率合計 1140%（3体分）</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い味方</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>HPを総与ダメージの15%回復</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃前に対象のバフを1つ解除してから魔法攻撃し、HP割合が最も低い味方を総与ダメージ15%回復</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/merlyn/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> お弟子さん募集中！ <small>パッシブ</small></h2>
+          <span class="summary">味方が多いうちはクリ支援、減ったら守りに切り替わる。</span>
+
+        </summary>
+        <div class="skill-body">
+          <div class="summary">Lv41〜200は隣の1人が対象。Lv201から両隣に届きます。<br><a href="../mechanics.html#merlin-3">特殊仕様・検証 ｜ 隣の味方を固定するには？ →</a></div>
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と隣接する味方2体</span></span><span class="flow-mode">同時に発動</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">味方の生存が3体以上なら</span>クリティカル率を40%増加<span class="flow-note">解除不可</span></li><li class="flow-cond-line"><span class="flow-chip cond">味方の生存が2体以下なら</span>防御力を40%増加<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          クリティカル依存のアタッカー(フローレンスS1等)を隣に置くと①が直接効く。
+          <br><span class="reason">根拠: バフの内容がクリティカル率のため</span>
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">毎ターン開始時、味方生存3体以上ならクリ率増加、2体以下なら防御力増加(いずれも解除不可)</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/merlyn/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 師弟の絆 <small>パッシブ</small></h2>
+          <span class="summary">HPが減った自分と隣を再生で立て直す。</span>
+
+        </summary>
+        <div class="skill-body">
+          <div class="summary">Lv61〜220の再生は自身と隣の1人。両隣に届くのはLv221からです。<br><a href="../mechanics.html#merlin-4">特殊仕様・検証 ｜ 再生も両隣に届くのはいつ？ →</a></div>
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時または攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と隣接する味方2体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">自身のHPが50%未満なら</span><span class="term-word">再生</span>を付与<span class="flow-note">最大HP5%回復、解除不可</span></summary><span class="term-box">毎ターン行動開始時にHPを回復する継続回復効果。回復量や継続ターンは付与した効果ごとに異なる。<a class="term-guide" href="/pages/status/regeneration.html">詳しくは再生ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">毎ターン開始時または被攻撃時、自身HP50%未満なら再生を付与</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/merlyn/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>隣の味方のクリティカル率を上げる。生存人数で効果が切り替わる。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 15</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 15</button></div>
@@ -190,194 +356,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">解除・操作</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>お師匠さまのように</h2>
-          <p class="summary">エースの弱体を剥がすか、無傷なら攻撃バフに変わる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">スキル発動時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>弱体効果を1つ解除<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">弱体効果の解除数が2つに変更</span></span></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-body"><span class="flow-chip cond">対象のHP割合が50%未満なら</span>HPをマーリンの攻撃力350%分回復</span><span class="flow-excl-tail">を追加</span></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-body"><span class="flow-chip cond">対象のHP割合が50%以上なら</span>クリダメ強化を20%増加<span class="flow-chip">2ターン</span></span><span class="flow-excl-tail">を追加</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象に弱体効果がない場合は</span>攻撃力を40%増加<span class="flow-chip">2ターン</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          <div><h3 class="block-title">専用武器</h3><table class="weapon-table"><tr><th>専用Lv3</th><td>クリダメ強化の増加量が40%になる</td></tr></table></div>
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">対象に弱体効果がない場合は2ターン攻撃力40%増加</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/merlyn/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">解除・操作</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>ヴァインストリーム</h2>
-          <p class="summary">敵のバフを剥がしつつ、一番傷ついた味方を回復。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が高い敵3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>対象のバフを1つ解除（<span class="term-word">バフ解除</span>）</summary><span class="term-box">敵についている解除可能なバフを取り除く働き。弱体効果命中率・耐性率も関係し、100%表記でも成功は確定しない。<a class="term-guide" href="/pages/status/buff-removal-steal.html">詳しくはバフ解除ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が高い敵3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">380%</span></span><span class="flow-total">倍率合計 1140%（3体分）</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い味方</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>HPを総与ダメージの15%回復</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃前に対象のバフを1つ解除してから魔法攻撃し、HP割合が最も低い味方を総与ダメージ15%回復</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/merlyn/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>お弟子さん募集中！</h2>
-          <p class="summary">味方が多いうちはクリ支援、減ったら守りに切り替わる。</p>
-        </header>
-        <div class="skill-body">
-          <div class="summary">Lv41〜200は隣の1人が対象。Lv201から両隣に届きます。<br><a href="../mechanics.html#merlin-3">特殊仕様・検証 ｜ 隣の味方を固定するには？ →</a></div>
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と隣接する味方2体</span></span><span class="flow-mode">同時に発動</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">味方の生存が3体以上なら</span>クリティカル率を40%増加<span class="flow-note">解除不可</span></li><li class="flow-cond-line"><span class="flow-chip cond">味方の生存が2体以下なら</span>防御力を40%増加<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          クリティカル依存のアタッカー(フローレンスS1等)を隣に置くと①が直接効く。
-          <br><span class="reason">根拠: バフの内容がクリティカル率のため</span>
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">毎ターン開始時、味方生存3体以上ならクリ率増加、2体以下なら防御力増加(いずれも解除不可)</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/merlyn/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>師弟の絆</h2>
-          <p class="summary">HPが減った自分と隣を再生で立て直す。</p>
-        </header>
-        <div class="skill-body">
-          <div class="summary">Lv61〜220の再生は自身と隣の1人。両隣に届くのはLv221からです。<br><a href="../mechanics.html#merlin-4">特殊仕様・検証 ｜ 再生も両隣に届くのはいつ？ →</a></div>
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時または攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と隣接する味方2体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">自身のHPが50%未満なら</span><span class="term-word">再生</span>を付与<span class="flow-note">最大HP5%回復、解除不可</span></summary><span class="term-box">毎ターン行動開始時にHPを回復する継続回復効果。回復量や継続ターンは付与した効果ごとに異なる。<a class="term-guide" href="/pages/status/regeneration.html">詳しくは再生ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">毎ターン開始時または被攻撃時、自身HP50%未満なら再生を付与</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/merlyn/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

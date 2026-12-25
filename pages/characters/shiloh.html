@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">シロ</h1>
       <p class="role" id="roleMemo">味方火力支援と9ターン目以降の強化を持つ黄スナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">黄</span><span class="badge">スナイパー</span><span class="badge">スピード 3229</span><span class="badge">入手 にじさんじコラボ</span><span class="badge">PU履歴 全1回：1回目 2026/7/28〜8/24（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">黄</span><span class="badge">スナイパー</span><span class="badge">スピード 3229</span><span class="badge">入手 にじさんじコラボ</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全1回：1回目 2026/7/28〜8/24（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,178 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> お手伝いするねっ! <small>アクティブ · CT 4</small></h2>
+          <span class="summary">味方2人のクリティカルを強化してから、自分も殴る応援スキル。</span>
+<span class="weapon-hint">専用武器　Lv1 対象変更 ／ Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が高い味方2体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>クリティカル率とクリティカルダメージ強化を15%増加<span class="flow-chip">4ターン</span></li><li class="flow-cond-line"><span class="flow-chip cond">オートバトル・ボスバトル、または9ターン目以降の発動なら</span>増加量が30%になる</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更（倍率合計 2650%）</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">530%</span></span><span class="flow-total">倍率合計 1590%（3体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">530%</span> → 物理<span class="ratio">580%</span>に変更（倍率合計 2900%）</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          クリティカル依存で火力が伸びる味方(クリティカルで攻撃回数や倍率が増えるスキル持ち)と噛み合う。
+          <br><span class="reason">根拠: クリ率・クリダメ強化が相手の発動条件を満たしやすくするため</span>
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">Lv2で攻撃前に攻撃力が高い味方2体のクリティカル率とクリダメ強化を増加。メインクエストまたは9ターン目以降は増加量上昇</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shiloh/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> アンと一緒！ <small>アクティブ · CT 4</small></h2>
+          <span class="summary">9ターン目以降、味方のバフの数だけ火力が跳ね上がる長期戦アタック。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">640%</span>×5回</span><span class="flow-total">倍率合計 3200%（5回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">9ターン目以降の発動なら</span>バフが最も多い味方のバフ1つにつき倍率が上がり、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">940%</span>×5回</span><span class="flow-total">条件時：倍率合計 4700%</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          バフを多く積む味方がいるほど倍率が伸びる。
+          <br><span class="reason">根拠: 倍率参照がバフ個数のため</span>
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">9ターン目以降はバフ数最多の味方のバフ数に応じて倍率上昇</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shiloh/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 幸せの魔法 <small>パッシブ</small></h2>
+          <span class="summary">毎ターン、一番のアタッカーに攻撃バフを配る。</span>
+<span class="weapon-hint">専用武器　Lv2 対象変更</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を10%増加<span class="flow-chip">4ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></li><li class="flow-cond-line"><span class="flow-chip cond">オートバトル・ボスバトル、または9ターン目以降の発動なら</span>増加量が50%になる</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ターン開始時に攻撃力が最も高い味方へ攻撃力増加。発動後4回行動終了まで再発動しない</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shiloh/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 心からの笑顔 <small>パッシブ</small></h2>
+          <span class="summary">自分と味方2人にシロの防御力を分け与え、自分は常時ダメージカット。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>受けるダメージを75%減少<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">行動開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と自身以外の攻撃力が高い味方2体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力バフを3つ付与<span class="flow-chip">4ターン</span><span class="flow-note">付与者の防御力50%分×3。それぞれ別のバフ扱い。発動後、4回行動が終わるまで再発動しない</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身の行動開始時に防御力バフを3つ付与。発動後4回行動終了まで再発動しない</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shiloh/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　攻撃前に攻撃力上位2人のクリティカル率を4ターン15%上げる。オート・ボス戦か9ターン目以降は30%。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 24</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 24</button></div>
@@ -265,199 +436,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">味方強化</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>お手伝いするねっ!</h2>
-          <p class="summary">味方2人のクリティカルを強化してから、自分も殴る応援スキル。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が高い味方2体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>クリティカル率とクリティカルダメージ強化を15%増加<span class="flow-chip">4ターン</span></li><li class="flow-cond-line"><span class="flow-chip cond">オートバトル・ボスバトル、または9ターン目以降の発動なら</span>増加量が30%になる</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更（倍率合計 2650%）</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">530%</span></span><span class="flow-total">倍率合計 1590%（3体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">580%</span>に変更（倍率合計 2900%）</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          クリティカル依存で火力が伸びる味方(クリティカルで攻撃回数や倍率が増えるスキル持ち)と噛み合う。
-          <br><span class="reason">根拠: クリ率・クリダメ強化が相手の発動条件を満たしやすくするため</span>
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">Lv2で攻撃前に攻撃力が高い味方2体のクリティカル率とクリダメ強化を増加。メインクエストまたは9ターン目以降は増加量上昇</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shiloh/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>アンと一緒！</h2>
-          <p class="summary">9ターン目以降、味方のバフの数だけ火力が跳ね上がる長期戦アタック。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">640%</span>×5回</span><span class="flow-total">倍率合計 3200%（5回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">9ターン目以降の発動なら</span>バフが最も多い味方のバフ1つにつき倍率が上がり、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">940%</span>×5回</span><span class="flow-total">条件時：倍率合計 4700%</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          バフを多く積む味方がいるほど倍率が伸びる。
-          <br><span class="reason">根拠: 倍率参照がバフ個数のため</span>
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">9ターン目以降はバフ数最多の味方のバフ数に応じて倍率上昇</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shiloh/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>幸せの魔法</h2>
-          <p class="summary">毎ターン、一番のアタッカーに攻撃バフを配る。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い味方<span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">攻撃力が高い味方2体に変更</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を10%増加<span class="flow-chip">4ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></li><li class="flow-cond-line"><span class="flow-chip cond">オートバトル・ボスバトル、または9ターン目以降の発動なら</span>増加量が50%になる</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ターン開始時に攻撃力が最も高い味方へ攻撃力増加。発動後4回行動終了まで再発動しない</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shiloh/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>心からの笑顔</h2>
-          <p class="summary">自分と味方2人にシロの防御力を分け与え、自分は常時ダメージカット。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>受けるダメージを75%減少<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">行動開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と自身以外の攻撃力が高い味方2体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力バフを3つ付与<span class="flow-chip">4ターン</span><span class="flow-note">付与者の防御力50%分×3。それぞれ別のバフ扱い。発動後、4回行動が終わるまで再発動しない</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身の行動開始時に防御力バフを3つ付与。発動後4回行動終了まで再発動しない</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shiloh/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

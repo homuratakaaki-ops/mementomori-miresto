@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -56,8 +57,168 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 胡蝶の舞 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">一番元気な敵の攻撃力を半減させにいく高倍率。</span>
+<span class="weapon-hint">専用武器　Lv1 確率 ／ Lv3 対象変更</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが高い敵2体<span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">現在HPが高い敵3体に変更（倍率合計 2160%）</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">720%</span></span><span class="flow-total">倍率合計 1440%（2体分）</span></li><li><span class="flow-chip">確率50%</span>攻撃力50%減少を付与<span class="flow-chip">2ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">確率が50% → 70%に変更</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">50%の確率で2ターン攻撃力50%減少</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/hathor/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 黄泉への誘い <small>アクティブ · CT 4</small></h2>
+          <span class="summary">弱体持ちは気絶、無傷には浸食を配る全体攻撃。</span>
+<span class="weapon-hint">専用武器　Lv2 確率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">500%</span></span><span class="flow-total">倍率合計 2500%（5体分）</span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が弱体効果中なら</span><span class="flow-chip">確率40%</span><span class="term-word">気絶</span>を付与<span class="flow-chip">1ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">確率が40% → 70%に変更</span></span></summary><span class="term-box">通常攻撃もアクティブスキルも発動できず、そのまま行動が終わる行動阻害。<a class="term-guide" href="/pages/status/stun.html">詳しくは気絶ガイドへ</a></span></details></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">弱体効果を付帯していない対象には</span><span class="term-word">浸食</span>を付与<span class="flow-chip">2ターン</span><span class="flow-note">行動開始時にこのスキルの総与ダメージ20%分のダメージ</span></summary><span class="term-box">毎ターン行動開始時に、浸食を付与したスキルの総与ダメージに応じたダメージを受ける持続ダメージ効果。<a class="term-guide" href="/pages/status/erosion.html">詳しくは浸食ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージ15%分のHPを回復する</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">対象が弱体効果中なら40%で気絶。自身のHPを総与ダメージ15%回復。弱体がない対象に浸食</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/hathor/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 夢舞う踊り子 <small>パッシブ</small></h2>
+          <span class="summary">被弾しない限り攻撃力8割増しで舞い続ける。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">3ターン目以降</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">直近2ターンにダメージを受けていなければ</span>毎ターン開始時、攻撃力を80%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          ステルス・透明・挑発持ちの味方で被弾を避けるほど条件を維持しやすい。根拠: 条件が「2ターン以内に被弾なし」のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">3ターン目以降の毎ターン開始時、2ターン以内に自身がダメージを受けていなければ攻撃力80%増加。解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/hathor/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 黄砂の舞 <small>パッシブ</small></h2>
+          <span class="summary">通常攻撃でクリティカルすると、デバフが当てやすくなる。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">通常攻撃強化</span>による攻撃がクリティカルヒットしたとき、弱体効果命中率を50%増加<span class="flow-chip">1ターン</span><span class="flow-note">解除不可</span></summary><span class="term-box">通常攻撃の対象・回数・ダメージや、回復・弱体効果解除などの付随効果が、強化元のスキルに応じて変わる特殊効果です。重ね掛けはできず、自身で付与した強化が優先されます。<a class="term-guide" href="/pages/status/normal-attack-enhancement.html">詳しくは通常攻撃強化ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">通常攻撃時にクリティカルヒットした場合、1ターン自身の弱体効果命中率50%増加。解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/hathor/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S2　弱体中の敵に40%の確率で気絶を付与。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 16</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 12</button><button type="button" aria-pressed="false" data-filter="2">苦手 5</button></div>
@@ -210,178 +371,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>胡蝶の舞</h2>
-          <p class="summary">一番元気な敵の攻撃力を半減させにいく高倍率。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>現在HPが高い敵2体<span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">現在HPが高い敵3体に変更（倍率合計 2160%）</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">720%</span></span><span class="flow-total">倍率合計 1440%（2体分）</span></li><li><span class="flow-chip">確率50%</span>攻撃力50%減少を付与<span class="flow-chip">2ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">確率が70%に変更</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">50%の確率で2ターン攻撃力50%減少</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/hathor/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>黄泉への誘い</h2>
-          <p class="summary">弱体持ちは気絶、無傷には浸食を配る全体攻撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">500%</span></span><span class="flow-total">倍率合計 2500%（5体分）</span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が弱体効果中なら</span><span class="flow-chip">確率40%</span><span class="term-word">気絶</span>を付与<span class="flow-chip">1ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">確率が70%に変更</span></span></summary><span class="term-box">通常攻撃もアクティブスキルも発動できず、そのまま行動が終わる行動阻害。<a class="term-guide" href="/pages/status/stun.html">詳しくは気絶ガイドへ</a></span></details></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">弱体効果を付帯していない対象には</span><span class="term-word">浸食</span>を付与<span class="flow-chip">2ターン</span><span class="flow-note">行動開始時にこのスキルの総与ダメージ20%分のダメージ</span></summary><span class="term-box">毎ターン行動開始時に、浸食を付与したスキルの総与ダメージに応じたダメージを受ける持続ダメージ効果。<a class="term-guide" href="/pages/status/erosion.html">詳しくは浸食ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージ15%分のHPを回復する</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">対象が弱体効果中なら40%で気絶。自身のHPを総与ダメージ15%回復。弱体がない対象に浸食</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/hathor/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>夢舞う踊り子</h2>
-          <p class="summary">被弾しない限り攻撃力8割増しで舞い続ける。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">3ターン目以降</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">直近2ターンにダメージを受けていなければ</span>毎ターン開始時、攻撃力を80%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          ステルス・透明・挑発持ちの味方で被弾を避けるほど条件を維持しやすい。根拠: 条件が「2ターン以内に被弾なし」のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">3ターン目以降の毎ターン開始時、2ターン以内に自身がダメージを受けていなければ攻撃力80%増加。解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/hathor/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">攻撃</span>
-            
-          </div>
-          <h2>黄砂の舞</h2>
-          <p class="summary">通常攻撃でクリティカルすると、デバフが当てやすくなる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">通常攻撃強化</span>による攻撃がクリティカルヒットしたとき、弱体効果命中率を50%増加<span class="flow-chip">1ターン</span><span class="flow-note">解除不可</span></summary><span class="term-box">通常攻撃の対象・回数・ダメージや、回復・弱体効果解除などの付随効果が、強化元のスキルに応じて変わる特殊効果です。重ね掛けはできず、自身で付与した強化が優先されます。<a class="term-guide" href="/pages/status/normal-attack-enhancement.html">詳しくは通常攻撃強化ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">通常攻撃時にクリティカルヒットした場合、1ターン自身の弱体効果命中率50%増加。解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/hathor/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

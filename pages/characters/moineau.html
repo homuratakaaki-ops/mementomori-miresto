@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">モワノー</h1>
       <p class="role" id="roleMemo">脱力とバフコピーを扱う黄スナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">黄</span><span class="badge">スナイパー</span><span class="badge">スピード 3145</span><span class="badge">入手 PU・運命</span><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2025/5/30 / 3回目 2026/8/24〜9/8（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">黄</span><span class="badge">スナイパー</span><span class="badge">スピード 3145</span><span class="badge">入手 PU・運命</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2025/5/30 / 3回目 2026/8/24〜9/8（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（2件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,168 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 宵闇の羽刃 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">脱力と防御ダウンを重ねて敵の攻守を削る。</span>
+<span class="weapon-hint">専用武器　Lv1 対象変更 ／ Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理防御力を25%減少<span class="flow-chip">4ターン</span><span class="flow-note">オートバトル・ボスバトルでは解除不可</span></li><li class="flow-cond-line"><span class="flow-chip cond">無窮の塔では</span>減少量が50%になる</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更（倍率合計 2700%）</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">540%</span></span><span class="flow-total">倍率合計 1620%（3体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">540%</span> → 物理<span class="ratio">590%</span>に変更（倍率合計 2950%）</span></span></li><li><details class="term"><summary><span class="term-word">脱力</span>を付与<span class="flow-chip">4ターン</span><span class="flow-note">バトル中ステータスの攻撃力40%減少</span></summary><span class="term-box">バトル中ステータスの攻撃力を下げる弱体効果。重ね掛けすると、より大きい減少量と、より長い残りターンを引き継いだ1つの効果になる。<a class="term-guide" href="/pages/status/weakness.html">詳しくは脱力ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">攻撃前に物理防御力25%減少(4ターン。オートバトル・ボスバトルでは解除不可、無窮の塔では減少量50%)。4ターン脱力付与(バトル中ステータスの攻撃力40%減少)</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/moineau/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 優雅なる執事 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">3回目から2倍になる遅延付き砲撃。</span>
+<span class="weapon-hint">専用武器　Lv2 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">980%</span></span><span class="flow-total">倍率合計 2940%（3体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">このスキルの3回目以降は</span>物理攻撃のダメージが変わる<span class="flow-chip num">物理<span class="ratio">1960%</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">物理<span class="ratio">1960%</span> → 物理<span class="ratio">2450%</span>に変更</span></span></li><li><details class="term"><summary><span class="flow-chip">確率70%</span><span class="term-word">遅延</span>を付与<span class="flow-chip">1ターン</span></summary><span class="term-box">スキルのクールタイムが戻るのを遅らせ、次のアクティブスキル発動を遅くする弱体効果。<a class="term-guide" href="/pages/status/delay.html">詳しくは遅延ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">70%で1ターン遅延。3回目以降は物理<span class="ratio">1960%</span></p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/moineau/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 百色の仮面 <small>パッシブ</small></h2>
+          <span class="summary">一番バフを持っている味方から、バフを丸ごとコピーする。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">行動開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>自身以外でバフ数が最も多い味方から、バフを全コピー（<span class="term-word">バフコピー</span>）<span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></summary><span class="term-box">対象が持つバフと同じ効果を自分にも付ける仕組み。コピー元のバフは残り、献身や解除不可のバフはコピー対象外です。<a class="term-guide" href="/pages/status/buff-copy.html">詳しくはバフコピーガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          バフを大量に積む味方がいるほどコピーの価値が上がる。根拠: コピー対象が「バフ数が最も多い味方」のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">行動開始時に自身以外のバフ数最多の味方からランダムなバフを全コピー。発動後4回行動終了まで再発動しない</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/moineau/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 銀貨の約束 <small>パッシブ</small></h2>
+          <span class="summary">開幕から10ターン持つ大きめの自己シールド。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">1ターン目開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>攻撃力800%分の<span class="term-word">シールド</span>を付与<span class="flow-chip">10ターン</span><span class="flow-note">解除不可</span></summary><span class="term-box">一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくはシールドガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">1ターン目開始時、10ターン自身にシールド。解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/moineau/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　攻撃前に敵3人の物理防御力を4ターン下げる。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 9</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 4</button><button type="button" aria-pressed="false" data-filter="2">苦手 5</button></div>
@@ -145,178 +306,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>宵闇の羽刃</h2>
-          <p class="summary">脱力と防御ダウンを重ねて敵の攻守を削る。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理防御力を25%減少<span class="flow-chip">4ターン</span><span class="flow-note">オートバトル・ボスバトルでは解除不可</span></li><li class="flow-cond-line"><span class="flow-chip cond">無窮の塔では</span>減少量が50%になる</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更（倍率合計 2700%）</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">540%</span></span><span class="flow-total">倍率合計 1620%（3体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">590%</span>に変更（倍率合計 2950%）</span></span></li><li><details class="term"><summary><span class="term-word">脱力</span>を付与<span class="flow-chip">4ターン</span><span class="flow-note">バトル中ステータスの攻撃力40%減少</span></summary><span class="term-box">バトル中ステータスの攻撃力を下げる弱体効果。重ね掛けすると、より大きい減少量と、より長い残りターンを引き継いだ1つの効果になる。<a class="term-guide" href="/pages/status/weakness.html">詳しくは脱力ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">攻撃前に物理防御力25%減少(4ターン。オートバトル・ボスバトルでは解除不可、無窮の塔では減少量50%)。4ターン脱力付与(バトル中ステータスの攻撃力40%減少)</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/moineau/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>優雅なる執事</h2>
-          <p class="summary">3回目から2倍になる遅延付き砲撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">980%</span></span><span class="flow-total">倍率合計 2940%（3体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">このスキルの3回目以降は</span>物理攻撃のダメージが変わる<span class="flow-chip num">物理<span class="ratio">1960%</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">物理<span class="ratio">2450%</span>に変更</span></span></li><li><details class="term"><summary><span class="flow-chip">確率70%</span><span class="term-word">遅延</span>を付与<span class="flow-chip">1ターン</span></summary><span class="term-box">スキルのクールタイムが戻るのを遅らせ、次のアクティブスキル発動を遅くする弱体効果。<a class="term-guide" href="/pages/status/delay.html">詳しくは遅延ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">70%で1ターン遅延。3回目以降は物理<span class="ratio">1960%</span></p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/moineau/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">解除・操作</span>
-            
-          </div>
-          <h2>百色の仮面</h2>
-          <p class="summary">一番バフを持っている味方から、バフを丸ごとコピーする。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">行動開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>自身以外でバフ数が最も多い味方から、バフを全コピー（<span class="term-word">バフコピー</span>）<span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></summary><span class="term-box">対象が持つバフと同じ効果を自分にも付ける仕組み。コピー元のバフは残り、献身や解除不可のバフはコピー対象外です。<a class="term-guide" href="/pages/status/buff-copy.html">詳しくはバフコピーガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          バフを大量に積む味方がいるほどコピーの価値が上がる。根拠: コピー対象が「バフ数が最も多い味方」のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">行動開始時に自身以外のバフ数最多の味方からランダムなバフを全コピー。発動後4回行動終了まで再発動しない</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/moineau/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>銀貨の約束</h2>
-          <p class="summary">開幕から10ターン持つ大きめの自己シールド。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">1ターン目開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>攻撃力800%分の<span class="term-word">シールド</span>を付与<span class="flow-chip">10ターン</span><span class="flow-note">解除不可</span></summary><span class="term-box">一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくはシールドガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">1ターン目開始時、10ターン自身にシールド。解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/moineau/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

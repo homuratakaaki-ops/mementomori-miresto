@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">[黄昏の誓い]フローレンス</h1>
       <p class="role" id="roleMemo">回復回数を重ね7ターン目以降に黄昏の誓いで火力化する翠ウォーリア</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">ウォーリア</span><span class="badge">スピード 3077</span><span class="badge">入手 PU・運命</span><span class="badge">PU履歴 全1回：1回目 2026/8/13〜9/8（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">ウォーリア</span><span class="badge">スピード 3077</span><span class="badge">入手 PU・運命</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全1回：1回目 2026/8/13〜9/8（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,193 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 一閃光斬 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">序盤は回復しながら殴り、7ターン目からは回復をやめて火力に全振り。</span>
+<span class="weapon-hint">専用武器　Lv1 攻撃倍率 ／ Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い味方</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>HPをフローレンス自身の攻撃力15%分回復</li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降は</span>回復しない</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">890%</span>×2回</span><span class="flow-total">倍率合計 1780%（2回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">890%</span>×2回 → 物理<span class="ratio">890%</span>×3回に変更（倍率合計 2670%）</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">890%</span>×2回 → 物理<span class="ratio">980%</span>×3回に変更（倍率合計 2940%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降は</span>物理攻撃のダメージが変わる<span class="flow-chip num">物理<span class="ratio">1780%</span>×2回</span><span class="flow-total">条件時：倍率合計 3560%</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">1780%</span>×2回 → 物理<span class="ratio">1960%</span>×3回に変更</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">HP割合が最も低い味方のHPを自身の攻撃力15%回復。その後ランダムな敵に物理<span class="ratio">890%</span>×2回。7ターン目以降に発動した場合は回復効果が発動せず、物理攻撃が1780%になる</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/florence_twilight/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> 夕空光散 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">黄昏の誓い中だけ撃てる大連撃。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">自身が黄昏の誓いを付帯している場合に発動</span>物理攻撃<span class="flow-chip num">物理<span class="ratio">1050%</span>×6回</span><span class="flow-total">倍率合計 6300%（6回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">クリティカルするたびに</span>攻撃回数が1回増える<span class="flow-chip num">物理<span class="ratio">1050%</span>×10回</span><span class="flow-total">条件時：倍率合計 10500%</span><span class="flow-note">最大10回</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          クリティカル率を上げる支援と噛み合い、逆に自身のクリ率を下げる敵・クリ耐性の高い敵が相手だと伸びにくい。
+          <br><span class="reason">根拠: 攻撃回数の増加条件がクリティカル発生のため</span>
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身が黄昏の誓いを付帯している場合に発動。クリティカル1回につき攻撃回数+1（最大10回）</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/florence_twilight/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 夕陽色の絆 <small>パッシブ</small></h2>
+          <span class="summary">回復の回数を積み、7ターン目に黄昏の誓いを解禁するカウンター。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力・物理防御力を各100%増加<span class="flow-chip">10ターン</span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身か味方のアクティブスキルがHP回復効果を発動したとき</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>攻撃力・クリティカル率各6%増加を1<span class="term-word">スタック</span>付与<span class="flow-note">最大10スタック、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">7ターン目以降</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">毎ターン開始時に、このスキルのスタック数が10なら</span>黄昏の誓いを付与</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          アクティブスキルで回復を複数回発動する味方(例: コベルの3回連続回復)がいるとスタックが早く貯まる。
+          <br><span class="reason">根拠: カウント対象がアクティブスキルによる回復の発動回数のため</span>
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時、10ターン防御力・物理防御力を各100%増加。自身か味方のアクティブスキルがHP回復効果を発動するたび攻撃力・クリティカル率各6%増加を1スタック付与。7ターン目以降の毎ターン開始時、10スタックなら黄昏の誓いを付与</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/florence_twilight/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 黄昏の騎士 <small>パッシブ</small></h2>
+          <span class="summary">通常攻撃が5体攻撃と回復に変わる常時強化。</span>
+<span class="weapon-hint">専用武器　Lv2 被ダメージ軽減・最大HP</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">同時に発動</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージを10%減少・最大HPを20%増加<span class="flow-note">解除不可</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">被ダメージの減少が40%、最大HPの増加が100%に変更</span></span></li><li><details class="term"><summary><span class="term-word">通常攻撃強化</span>を付与<span class="flow-chip">10ターン</span></summary><span class="term-box">通常攻撃の対象・回数・ダメージや、回復・弱体効果解除などの付随効果が、強化元のスキルに応じて変わる特殊効果です。重ね掛けはできず、自身で付与した強化が優先されます。<a class="term-guide" href="/pages/status/normal-attack-enhancement.html">詳しくは通常攻撃強化ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>強化した通常攻撃<span class="flow-chip num">物理<span class="ratio">390%</span></span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が低い味方3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>HPを対象の最大HP10%回復</li><li class="flow-cond-line"><span class="flow-chip cond">回復前のHP割合が50%以上なら</span>その対象の行動阻害をすべて解除</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">バトル開始時、自身の被ダメージ10%減少・最大HP20%増加(解除不可)。通常攻撃を強化。通常攻撃後に味方3体を回復し、条件を満たすと行動阻害を解除</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/florence_twilight/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S3　回復発動で攻撃力とクリティカル率の強化を蓄積。</p>
 <p class="sp-stack"><strong>スタック</strong>　S3 アクティブ回復で攻撃力とクリティカル率が各6%上がる。最大10まで。 <a href="../status/stack.html">仕組みを見る</a></p>
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 21</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 21</button></div>
@@ -238,214 +424,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>一閃光斬</h2>
-          <p class="summary">序盤は回復しながら殴り、7ターン目からは回復をやめて火力に全振り。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い味方</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>HPをフローレンス自身の攻撃力15%分回復</li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降は</span>回復しない</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">890%</span>×2回</span><span class="flow-total">倍率合計 1780%（2回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">890%</span>×3回に変更（倍率合計 2670%）</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">980%</span>×3回に変更（倍率合計 2940%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">7ターン目以降は</span>物理攻撃のダメージが変わる<span class="flow-chip num">物理<span class="ratio">1780%</span>×2回</span><span class="flow-total">条件時：倍率合計 3560%</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">1960%</span>×3回に変更</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">HP割合が最も低い味方のHPを自身の攻撃力15%回復。その後ランダムな敵に物理<span class="ratio">890%</span>×2回。7ターン目以降に発動した場合は回復効果が発動せず、物理攻撃が1780%になる</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/florence_twilight/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>夕空光散</h2>
-          <p class="summary">黄昏の誓い中だけ撃てる大連撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">自身が黄昏の誓いを付帯している場合に発動</span>物理攻撃<span class="flow-chip num">物理<span class="ratio">1050%</span>×6回</span><span class="flow-total">倍率合計 6300%（6回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">クリティカルするたびに</span>攻撃回数が1回増える<span class="flow-chip num">物理<span class="ratio">1050%</span>×10回</span><span class="flow-total">条件時：倍率合計 10500%</span><span class="flow-note">最大10回</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          クリティカル率を上げる支援と噛み合い、逆に自身のクリ率を下げる敵・クリ耐性の高い敵が相手だと伸びにくい。
-          <br><span class="reason">根拠: 攻撃回数の増加条件がクリティカル発生のため</span>
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身が黄昏の誓いを付帯している場合に発動。クリティカル1回につき攻撃回数+1（最大10回）</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/florence_twilight/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>夕陽色の絆</h2>
-          <p class="summary">回復の回数を積み、7ターン目に黄昏の誓いを解禁するカウンター。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力・物理防御力を各100%増加<span class="flow-chip">10ターン</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身か味方のアクティブスキルがHP回復効果を発動したとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>攻撃力・クリティカル率各6%増加を1<span class="term-word">スタック</span>付与<span class="flow-note">最大10スタック、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">7ターン目以降</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">毎ターン開始時に、このスキルのスタック数が10なら</span>黄昏の誓いを付与</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          アクティブスキルで回復を複数回発動する味方(例: コベルの3回連続回復)がいるとスタックが早く貯まる。
-          <br><span class="reason">根拠: カウント対象がアクティブスキルによる回復の発動回数のため</span>
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時、10ターン防御力・物理防御力を各100%増加。自身か味方のアクティブスキルがHP回復効果を発動するたび攻撃力・クリティカル率各6%増加を1スタック付与。7ターン目以降の毎ターン開始時、10スタックなら黄昏の誓いを付与</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/florence_twilight/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">攻撃</span>
-            
-          </div>
-          <h2>黄昏の騎士</h2>
-          <p class="summary">通常攻撃が5体攻撃と回復に変わる常時強化。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">同時に発動</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージを10%減少・最大HPを20%増加<span class="flow-note">解除不可</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">被ダメージの減少が40%、最大HPの増加が100%に変更</span></span></li><li><details class="term"><summary><span class="term-word">通常攻撃強化</span>を付与<span class="flow-chip">10ターン</span></summary><span class="term-box">通常攻撃の対象・回数・ダメージや、回復・弱体効果解除などの付随効果が、強化元のスキルに応じて変わる特殊効果です。重ね掛けはできず、自身で付与した強化が優先されます。<a class="term-guide" href="/pages/status/normal-attack-enhancement.html">詳しくは通常攻撃強化ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>強化した通常攻撃<span class="flow-chip num">物理<span class="ratio">390%</span></span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が低い味方3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>HPを対象の最大HP10%回復</li><li class="flow-cond-line"><span class="flow-chip cond">回復前のHP割合が50%以上なら</span>その対象の行動阻害をすべて解除</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">バトル開始時、自身の被ダメージ10%減少・最大HP20%増加(解除不可)。通常攻撃を強化。通常攻撃後に味方3体を回復し、条件を満たすと行動阻害を解除</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/florence_twilight/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <script src="../../js/gacha-switch.js?v=017ee83b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -46,7 +47,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">A.A.</h1>
       <p class="role" id="roleMemo">直接ダメージを持つ冥属性サブアタッカー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">冥</span><span class="badge">ソーサラー</span><span class="badge">スピード 2687</span><span class="badge">入手 星の導き</span><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回（日付収録3回）：1回目 2023\u002f2\u002f15 \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回（日付収録3回）：1回目 2023/2/15 / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">冥</span><span class="badge">ソーサラー</span><span class="badge">スピード 2687</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">星の導き開催中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回（日付収録3回）：1回目 2023\u002f2\u002f15 \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回（日付収録3回）：1回目 2023/2/15 / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（3件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -57,8 +58,168 @@
       スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n6701e43e0e69" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 錆鉄の剣閃 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">素直な4連撃の主砲。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">710%</span>×4回</span><span class="flow-total">倍率合計 2840%（4回分）</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダム敵に4回魔法攻撃</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/aa/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> リミッター解除 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">防御を素通しする直接攻撃と吸血。</span>
+<span class="weapon-hint">専用武器　Lv3 直接攻撃</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵4体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>自身の魔力890%分の<span class="term-word">直接攻撃</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">直接攻撃が自身の魔力980%分に変更</span></span></summary><span class="term-box">敵の防御力・物理防御力・魔法防御力による軽減を受けず、スキルに指定された値からダメージを計算する攻撃。必中・確定クリティカル・防御効果無視とは別。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは直接攻撃ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの20%をHP回復する</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダム敵4体に自身の魔力890%の直接攻撃。自身HPを総与ダメージ20%回復。専用Lv3で980%</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/aa/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 最高傑作 <small>パッシブ</small></h2>
+          <span class="summary">通常攻撃にも直接攻撃のおまけが付く。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">通常攻撃強化</span>による攻撃で、自身の魔力330%分の直接攻撃</summary><span class="term-box">通常攻撃の対象・回数・ダメージや、回復・弱体効果解除などの付随効果が、強化元のスキルに応じて変わる特殊効果です。重ね掛けはできず、自身で付与した強化が優先されます。<a class="term-guide" href="/pages/status/normal-attack-enhancement.html">詳しくは通常攻撃強化ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身の通常攻撃を強化。通常攻撃時ランダム敵3体に自身の魔力330%の直接攻撃</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/aa/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 愛の天使 <small>パッシブ</small></h2>
+          <span class="summary">6割遮断の常時装甲。</span>
+<span class="weapon-hint">専用武器　Lv1 遮断 ／ Lv2 効果追加</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>ダメージを60%遮断<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">4ターン目のターン終了時まで遮断が85%に変更</span></span></li></ul></div>
+          </li>
+
+          <li class="flow-block flow-block-excl">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>命中率を40%増加<span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身が攻撃を受けたとき、ダメージ60%遮断。4ターン目終了時まで85%遮断は専用Lv1効果</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/aa/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S2　直接攻撃後に総与ダメージに応じて自己回復。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 10</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 7</button><button type="button" aria-pressed="false" data-filter="2">苦手 3</button></div>
@@ -152,178 +313,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>錆鉄の剣閃</h2>
-          <p class="summary">素直な4連撃の主砲。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">710%</span>×4回</span><span class="flow-total">倍率合計 2840%（4回分）</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダム敵に4回魔法攻撃</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/aa/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>リミッター解除</h2>
-          <p class="summary">防御を素通しする直接攻撃と吸血。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵4体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>自身の魔力890%分の<span class="term-word">直接攻撃</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">直接攻撃が自身の魔力980%分に変更</span></span></summary><span class="term-box">敵の防御力・物理防御力・魔法防御力による軽減を受けず、スキルに指定された値からダメージを計算する攻撃。必中・確定クリティカル・防御効果無視とは別。<a class="term-guide" href="/pages/status/direct-instant.html">詳しくは直接攻撃ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの20%をHP回復する</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダム敵4体に自身の魔力890%の直接攻撃。自身HPを総与ダメージ20%回復。専用Lv3で980%</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/aa/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">攻撃</span>
-            
-          </div>
-          <h2>最高傑作</h2>
-          <p class="summary">通常攻撃にも直接攻撃のおまけが付く。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">通常攻撃強化</span>による攻撃で、自身の魔力330%分の直接攻撃</summary><span class="term-box">通常攻撃の対象・回数・ダメージや、回復・弱体効果解除などの付随効果が、強化元のスキルに応じて変わる特殊効果です。重ね掛けはできず、自身で付与した強化が優先されます。<a class="term-guide" href="/pages/status/normal-attack-enhancement.html">詳しくは通常攻撃強化ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身の通常攻撃を強化。通常攻撃時ランダム敵3体に自身の魔力330%の直接攻撃</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/aa/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>愛の天使</h2>
-          <p class="summary">6割遮断の常時装甲。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>ダメージを60%遮断<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">4ターン目のターン終了時まで遮断が85%に変更</span></span></li></ul></div>
-          </li>
-        
-          <li class="flow-block flow-block-excl">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>命中率を40%増加<span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身が攻撃を受けたとき、ダメージ60%遮断。4ターン目終了時まで85%遮断は専用Lv1効果</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/aa/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

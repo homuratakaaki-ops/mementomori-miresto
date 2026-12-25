@@ -124,6 +124,10 @@
     const historyTimeline = gachaStatus.displayTimeline(history, day, (at) => ({
       text: formatPickupHistory(history, character.pickupCount, at), cls: "badge"
     }));
+    const liveTimeline = gachaStatus.displayTimeline(character.pickupHistory || [], day, (at) => {
+      const active = gachaStatus.gachaStatus(character, at);
+      return { text: active.state === "ongoing" ? active.text : "", cls: "badge active" };
+    });
     const upcomingTimeline = gachaStatus.displayTimeline(character.pickupHistory || [], day, (at) => {
       const next = gachaStatus.gachaStatus(character, at);
       return { text: next.state === "upcoming" ? next.text : "", cls: "badge upcoming" };
@@ -134,7 +138,8 @@
       valueOrDash(character.speed) ? `<span class="badge">スピード ${escapeHtml(character.speed)}</span>` : "",
       character.availability ? `<span class="badge">入手 ${escapeHtml(character.availability)}</span>` : "",
       status.state === "upcoming" || upcomingTimeline.length ? `<span class="badge upcoming"${gachaStatus.timelineAttribute(upcomingTimeline)}${status.state === "upcoming" ? "" : " hidden"}>${status.state === "upcoming" ? escapeHtml(status.text) : ""}</span>` : "",
-      historyText ? `<span class="badge"${gachaStatus.timelineAttribute(historyTimeline)}>${escapeHtml(historyText)}</span>` : "",
+      status.state === "ongoing" || liveTimeline.length ? `<span class="badge active"${gachaStatus.timelineAttribute(liveTimeline)}${status.state === "ongoing" ? "" : " hidden"}>${status.state === "ongoing" ? escapeHtml(status.text) : ""}</span>` : "",
+      historyText ? `<details class="pickup-history"><summary>PU履歴</summary><span class="badge"${gachaStatus.timelineAttribute(historyTimeline)}>${escapeHtml(historyText)}</span></details>` : "",
       ...(character.updates || []).map((item) => `<span style="flex-basis: 100%"><a href="${escapeHtml(item.url)}">${escapeHtml(item.label)}情報：${escapeHtml(item.date.replace(/-/g, "/"))}（変更内容を見る）</a></span>`)
     ].filter(Boolean).join("");
   }
@@ -296,11 +301,24 @@
       .filter((item) => item.kind !== "add")
       .filter((item) => (kind === "multiplier" ? Boolean(item.multiplier) : !item.multiplier))
       .map((item) => {
-        if (item.multiplier) return exclusiveChange(item.lv, highlightRatios(item.multiplier), exclusiveTotalSuffix(skill, effect, item.lv, item), item.condition);
-        if (item.duration) return exclusiveChange(item.lv, `継続が${escapeHtml(item.duration)}`, "", item.condition);
-        if (item.chance) return exclusiveChange(item.lv, `確率が${escapeHtml(item.chance)}`, "", item.condition);
+        const delta = (before, after) => skill.foldedPage && before && before !== after
+          ? highlightRatios(before) + " → " + highlightRatios(after) : highlightRatios(after);
+        if (item.multiplier) return exclusiveChange(item.lv, delta(effect.multiplier, item.multiplier), exclusiveTotalSuffix(skill, effect, item.lv, item), item.condition);
+        if (item.duration) return exclusiveChange(item.lv, `継続が${delta(effect.duration, item.duration)}`, "", item.condition);
+        if (item.chance) return exclusiveChange(item.lv, `確率が${delta(effect.chance, item.chance)}`, "", item.condition);
         // 用語は専用武器の変化の文にしか出ないことがある（例：D.D. S4の「カウンタダメージ」）。
         // その場合は語に下線を付け、説明の枠は効果の行全体にまとめて出す（renderFlowEffect）。
+        // 単一の同種の数値だけが変わる場合に限る。条件や説明文は必ず保持する。
+        if (skill.foldedPage && !item.term && item.text && effect.text) {
+          const ratios = text => text.match(/[0-9]+(?:[.][0-9]+)?%/g) || [];
+          const a = ratios(effect.text), b = ratios(item.text);
+          const comparable = text => text.replace(/[0-9]+(?:[.][0-9]+)?%/, "%");
+          if (a.length === 1 && b.length === 1 && a[0] !== b[0] &&
+              (comparable(effect.text) === comparable(item.text) ||
+               (effect.term === "シールド" && [item.text,effect.text].every(t => t.includes("付帯者の攻撃力"))))) {
+            return exclusiveChange(item.lv, highlightRatios(item.text.replace(b[0], a[0] + " → " + b[0])), "", item.condition);
+          }
+        }
         const termed = item.term ? termParts(item, terms) : null;
         return exclusiveChange(item.lv, termed ? termed.text : highlightRatios(item.text || ""), "", item.condition);
       })
@@ -345,7 +363,7 @@
    * 1枠。帯の見出しに「いつ」と「誰に」を並べて出す（対象は毎枠出す）。
    * 効果が1つだけの枠では「同時に発動」ラベルを出さない。
    */
-  function renderFlowBlock(skill, block, terms, numbered) {
+  function renderFlowBlock(skill, block, terms, numbered, skipTarget) {
     const effects = block.effects || [];
     const mode = block.mode === "simultaneous" && effects.length < 2 ? "" : (FLOW_MODE_LABEL[block.mode] || "");
     // 専用武器でしか起きない枠。帯に「専用Lv○」を出し、枠ごと追加であることを明示する。
@@ -355,7 +373,7 @@
       : (mode ? escapeHtml(mode) : "");
     return `
           <li class="flow-block${exclusiveLv ? " flow-block-excl" : ""}">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">${escapeHtml(flowOrderMark(block, numbered))}${escapeHtml(block.when)}</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>${escapeHtml(block.target)}${exclusiveTargetNotes(skill, block)}</span></span>${label ? `<span class="flow-mode">${label}</span>` : ""}</p>
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">${escapeHtml(flowOrderMark(block, numbered))}${escapeHtml(block.when)}</span>${skipTarget ? "" : `<span class="flow-when-target"><span class="flow-when-sep">｜</span>${escapeHtml(block.target)}${exclusiveTargetNotes(skill, block)}</span>`}</span>${label ? `<span class="flow-mode">${label}</span>` : ""}</p>
             <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects">${effects.map((effect) => renderFlowEffect(skill, block, effect, terms)).join("")}</ul></div>
           </li>
         `;
@@ -366,7 +384,8 @@
     if (!Array.isArray(skill.flow) || skill.flow.length === 0) return "";
     const dict = terms || defaultTerms;
     const numbered = skill.flow.filter((block) => block.mode === "sequence").length > 1;
-    const blocks = skill.flow.map((block) => renderFlowBlock(skill, block, dict, numbered)).join("");
+    const commonTarget = skill.foldedPage && skill.flow.every(b => b.target === skill.flow[0].target && !b.exclusiveTarget?.length && !b.exclusiveLv);
+    const blocks = skill.flow.map((block, i) => renderFlowBlock(skill, block, dict, numbered, commonTarget && i > 0)).join("");
     return `
         <div>
           <h3 class="block-title">いつ・誰に・何が起きる？</h3>
@@ -549,12 +568,49 @@
     return `<div class="summary">${note ? escapeHtml(note) + "<br>" : ""}<a href="../mechanics.html#${escapeHtml(key)}">特殊仕様・検証 ｜ ${escapeHtml(title)} →</a></div>`;
   }
 
+
+  // 変化の種類は flow の構造から取得。複数段階・追加効果内の再強化も拾う。
+  function weaponHint(skill) {
+    const hints = new Map();
+    function add(lv, label) {
+      if (!hints.has(lv)) hints.set(lv, new Set());
+      hints.get(lv).add(label);
+    }
+    function visit(effect) {
+      for (const item of effect.exclusive || []) {
+        const label = item.hint || (item.kind === "add" ? (item.term || "効果") + "追加" : item.multiplier ? "攻撃倍率" :
+          item.chance ? "確率" : item.duration ? "継続時間" : item.term || effect.term || "効果変更");
+        add(item.lv, label);
+        visit(item);
+      }
+    }
+    for (const block of skill.flow || []) {
+      if (block.exclusiveLv) add(block.exclusiveLv, "効果追加");
+      for (const item of block.exclusiveTarget || []) add(item.lv, "対象変更");
+      const effects = block.effects || [];
+      effects.forEach(visit);
+    }
+    const labels = [...hints].sort(([a],[b]) => a-b)
+      .map(([lv,set]) => "Lv" + lv + " " + [...set].join("・"));
+    return labels.length ? `<span class="weapon-hint">専用武器　${escapeHtml(labels.join(" ／ "))}</span>` : "";
+  }
+
+  function foldHeading(skill, ct) {
+    const meta = [skill.skillType, ct !== "" ? "CT " + ct : ""].filter(Boolean).join(" · ");
+    return `<details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S${escapeHtml(skill.number)}</span> ${escapeHtml(skill.name)} <small>${escapeHtml(meta)}</small></h2>
+          <span class="summary">${escapeHtml(skill.plainSummary)}</span>
+${weaponHint(skill)}
+        </summary>`;
+  }
+
   function renderSkillCard(skill, terms, options) {
     const ct = skill.ct === null || skill.ct === undefined ? "" : skill.ct;
     const anchor = options && options.anchor ? ` id="skill-${escapeHtml(skill.number)}"` : "";
     return `
       <article class="skill-card"${anchor}>
-        <header class="skill-head">
+        ${anchor ? foldHeading(skill, ct) : `<header class="skill-head">
           <div class="tag-row">
             <span class="tag">S${escapeHtml(skill.number)}</span>
             ${skill.skillType ? `<span class="tag">${escapeHtml(skill.skillType)}</span>` : ""}
@@ -563,7 +619,7 @@
           </div>
           <h2>${escapeHtml(skill.name)}</h2>
           ${skill.plainSummary ? `<p class="summary">${escapeHtml(skill.plainSummary)}</p>` : ""}
-        </header>
+        </header>`}
         <div class="skill-body">
           ${anchor ? renderMechanicsLink(skill) : ""}${renderSteps(skill, terms)}
           ${hasFlow(skill) ? "" : renderDataRows(skill)}
@@ -572,13 +628,14 @@
           ${renderWeapon(skill)}
           ${renderOriginalText(skill)}
         </div>
+        ${anchor ? "</details>" : ""}
       </article>
     `;
   }
 
   /** キャラページのスキル一覧。カードには状態異常ガイドからの直リンク用 id を付ける。 */
   function renderSkillList(skills, terms) {
-    return skills.map((skill) => renderSkillCard(skill, terms || defaultTerms, { anchor: true })).join("");
+    return skills.map((skill) => renderSkillCard({ ...skill, foldedPage: true }, terms || defaultTerms, { anchor: true })).join("").replace(/[ \t]+$/gm, "");
   }
 
   function roleMemoText(character) {

@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">リズ</h1>
       <p class="role" id="roleMemo">クリ率バフ依存で火力を伸ばすコラボソーサラー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">藍</span><span class="badge">ソーサラー</span><span class="badge">スピード 2999</span><span class="badge">入手 星の導き</span><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2024/2/15 / 3回目 2026/2/26〜3/16（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">藍</span><span class="badge">ソーサラー</span><span class="badge">スピード 2999</span><span class="badge">入手 星の導き</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2024/2/15 / 3回目 2026/2/26〜3/16（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,168 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n983831ba7bc2" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> グングニル <small>アクティブ · CT 4</small></h2>
+          <span class="summary">自分が元気なら1.5倍で撃てる4体魔法。</span>
+<span class="weapon-hint">専用武器　Lv1 対象変更</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵4体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更（倍率合計 2700%）</span></span></span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">540%</span></span><span class="flow-total">倍率合計 2160%（4体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">自身のHPが50%以上なら</span>ダメージが1.5倍になる<span class="flow-chip num">魔法<span class="ratio">810%</span>（540%×1.5）</span><span class="flow-total">条件時：倍率合計 3240%</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身HP50%以上ならダメージ1.5倍。専用Lv1で対象が5体になる</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liselotte/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> スプリングウォーター <small>アクティブ · CT 4</small></h2>
+          <span class="summary">攻撃ごとに5割で気絶を狙う5連撃。</span>
+<span class="weapon-hint">専用武器　Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">660%</span>×5回</span><span class="flow-total">倍率合計 3300%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">魔法<span class="ratio">660%</span>×5回 → 魔法<span class="ratio">720%</span>×5回に変更（倍率合計 3600%）</span></span></li><li><details class="term"><summary><span class="flow-chip">確率50%</span><span class="term-word">気絶</span>を付与<span class="flow-chip">1ターン</span><span class="flow-note">攻撃するたび判定</span></summary><span class="term-box">通常攻撃もアクティブスキルも発動できず、そのまま行動が終わる行動阻害。<a class="term-guide" href="/pages/status/stun.html">詳しくは気絶ガイドへ</a></span></details></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダムな敵に5回魔法<span class="ratio">660%</span>。攻撃ごとに50%で1ターン気絶。専用Lv3で720%</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liselotte/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> 文献を紐解きましょう <small>パッシブ</small></h2>
+          <span class="summary">クリ率バフをもらっている間だけ火力が跳ねる。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">行動開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">自身がクリティカル率増加を付帯していれば</span>攻撃力を50%増加<span class="flow-chip">1ターン</span><span class="flow-note">解除不可</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          クリティカル率バフを配る味方が発動条件そのもの。単独では発動しない。根拠: 条件が「クリティカル率増加の付帯」のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">行動開始時、自身がクリティカル率増加を付帯していれば1ターン攻撃力50%増加 / 効果は解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liselotte/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> 玲瓏の秘書官 <small>パッシブ</small></h2>
+          <span class="summary">一度だけ、削られたら再生で立て直す保険。</span>
+<span class="weapon-hint">専用武器　Lv2 効果追加</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時または攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">HPが75%未満なら</span><span class="term-word">再生</span>を付与<span class="flow-chip">2ターン</span><span class="flow-note">行動開始時に最大HP25%分回復。解除不可、バトル中1回</span></summary><span class="term-box">毎ターン行動開始時にHPを回復する継続回復効果。回復量や継続ターンは付与した効果ごとに異なる。<a class="term-guide" href="/pages/status/regeneration.html">詳しくは再生ガイドへ</a></span></details></li></ul></div>
+          </li>
+
+          <li class="flow-block flow-block-excl">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>スピードを20%増加<span class="flow-chip">1ターン</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ターン開始時または被攻撃時、HP75%未満なら2ターン再生 / 再生は行動開始時に最大HP25%回復 / バトル中1回のみ発動</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liselotte/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S3　行動開始時にクリティカル率増加があれば攻撃力＋50%。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 16</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 9</button><button type="button" aria-pressed="false" data-filter="2">苦手 7</button></div>
@@ -202,178 +363,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>グングニル</h2>
-          <p class="summary">自分が元気なら1.5倍で撃てる4体魔法。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵4体<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">ランダムな敵5体に変更（倍率合計 2700%）</span></span></span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">540%</span></span><span class="flow-total">倍率合計 2160%（4体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">自身のHPが50%以上なら</span>ダメージが1.5倍になる<span class="flow-chip num">魔法<span class="ratio">810%</span>（540%×1.5）</span><span class="flow-total">条件時：倍率合計 3240%</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身HP50%以上ならダメージ1.5倍。専用Lv1で対象が5体になる</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liselotte/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">敵弱体</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>スプリングウォーター</h2>
-          <p class="summary">攻撃ごとに5割で気絶を狙う5連撃。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">660%</span>×5回</span><span class="flow-total">倍率合計 3300%（5回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">魔法<span class="ratio">720%</span>×5回に変更（倍率合計 3600%）</span></span></li><li><details class="term"><summary><span class="flow-chip">確率50%</span><span class="term-word">気絶</span>を付与<span class="flow-chip">1ターン</span><span class="flow-note">攻撃するたび判定</span></summary><span class="term-box">通常攻撃もアクティブスキルも発動できず、そのまま行動が終わる行動阻害。<a class="term-guide" href="/pages/status/stun.html">詳しくは気絶ガイドへ</a></span></details></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダムな敵に5回魔法<span class="ratio">660%</span>。攻撃ごとに50%で1ターン気絶。専用Lv3で720%</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liselotte/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">味方強化</span>
-            
-          </div>
-          <h2>文献を紐解きましょう</h2>
-          <p class="summary">クリ率バフをもらっている間だけ火力が跳ねる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">行動開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">自身がクリティカル率増加を付帯していれば</span>攻撃力を50%増加<span class="flow-chip">1ターン</span><span class="flow-note">解除不可</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          クリティカル率バフを配る味方が発動条件そのもの。単独では発動しない。根拠: 条件が「クリティカル率増加の付帯」のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">行動開始時、自身がクリティカル率増加を付帯していれば1ターン攻撃力50%増加 / 効果は解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liselotte/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">回復・復活</span>
-            
-          </div>
-          <h2>玲瓏の秘書官</h2>
-          <p class="summary">一度だけ、削られたら再生で立て直す保険。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時または攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">HPが75%未満なら</span><span class="term-word">再生</span>を付与<span class="flow-chip">2ターン</span><span class="flow-note">行動開始時に最大HP25%分回復。解除不可、バトル中1回</span></summary><span class="term-box">毎ターン行動開始時にHPを回復する継続回復効果。回復量や継続ターンは付与した効果ごとに異なる。<a class="term-guide" href="/pages/status/regeneration.html">詳しくは再生ガイドへ</a></span></details></li></ul></div>
-          </li>
-        
-          <li class="flow-block flow-block-excl">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>スピードを20%増加<span class="flow-chip">1ターン</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ターン開始時または被攻撃時、HP75%未満なら2ターン再生 / 再生は行動開始時に最大HP25%回復 / バトル中1回のみ発動</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/liselotte/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>

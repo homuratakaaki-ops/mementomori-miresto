@@ -19,10 +19,11 @@
   <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
-<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=826bb984"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
+<!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
-  <script src="../../js/render-character.js?v=f2aab5d5" defer></script>
-  <script src="../../js/character-page.js?v=a4f1e3d0" defer></script>
+  <script src="../../js/render-character.js?v=37e97bfe" defer></script>
+  <script src="../../js/character-page.js?v=5fb4144b" defer></script>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
   <script>
@@ -45,7 +46,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">[小さな大冒険]ニーナ</h1>
       <p class="role" id="roleMemo">全体防御支援とシールドで守る夏イベントスナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">藍</span><span class="badge">スナイパー</span><span class="badge">スピード 2793</span><span class="badge">入手 PU・運命</span><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2024/7/16 / 3回目 2026/7/7〜7/23（終了）</span></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">藍</span><span class="badge">スナイパー</span><span class="badge">スピード 2793</span><span class="badge">入手 PU・運命</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2024/7/16 / 3回目 2026/7/7〜7/23（終了）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -56,8 +57,178 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/nffa94a7831ec" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
+    <h2 id="skillGuide">スキルの説明</h2>
+    <section class="skill-list" id="skillList">
+      <article class="skill-card" id="skill-1">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S1</span> 迷子雷鳴 <small>アクティブ · CT 4</small></h2>
+          <span class="summary">撃ちながら全員の防御を上げる。クリが出るほど硬くなる。</span>
+<span class="weapon-hint">専用武器　Lv1 増加量 ／ Lv3 攻撃倍率</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">380%</span></span><span class="flow-total">倍率合計 1900%（5体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">380%</span> → 物理<span class="ratio">420%</span>に変更（倍率合計 2100%）</span></span></li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力を10%増加<span class="flow-chip">2ターン</span></li><li class="flow-cond-line"><span class="flow-chip cond">クリティカル1回につき</span>増加量が+5%される<span class="flow-note">最大35%</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">クリティカル1回につき+10%、最大60%に変更</span></span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダム敵5体に物理<span class="ratio">380%</span>。2ターン味方全体の防御力10%増加。クリティカル回数1回につき防御力+5%、最大35%。専用Lv3で420%、専用Lv1で+10%/最大60%</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nina_summer/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-2">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S2</span> あっちいけー!! <small>アクティブ · CT 4</small></h2>
+          <span class="summary">味方の弱体を剥がしつつ、敵を柔らかくする。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな味方3体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>弱体効果を1つ解除</li></ul></div>
+          </li>
+
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">420%</span></span><span class="flow-total">倍率合計 2100%（5体分）</span></li><li><span class="flow-chip">確率70%</span>被ダメージを10%増加<span class="flow-chip">3ターン</span></li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">ランダム味方3体の弱体効果を1つ解除 / 70%で3ターン対象の被ダメージ10%増加</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nina_summer/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-3">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S3</span> ニーナハイタッチ <small>パッシブ</small></h2>
+          <span class="summary">行動阻害を受けたら、自分とエースを強化して浄化で返す。</span>
+
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身がアクティブスキルで行動阻害を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と自身以外の攻撃力が高い味方2体</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を10%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li><li class="flow-cond-line"><span class="flow-chip cond">付帯中の行動阻害のうち残りターン数が最も多いものの残りターン1ターンにつき</span>増加量が+10%される<span class="flow-note">最大40%</span></li><li>対象の弱体効果を2つ解除</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
+        <li>
+          気絶・睡眠など行動阻害を多用してくる敵に対する逆用設計。根拠: 発動条件が「行動阻害を受けたとき」のため
+
+        </li>
+      </ul></div>
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">自身がアクティブスキルで行動阻害を受けた時、自身と自身以外の攻撃力が高い味方2体の攻撃力増加 / 2ターン攻撃力増加、行動阻害の残りターン数で最大40% / 対象の弱体効果を2つ解除 / 効果は解除不可</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nina_summer/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+
+      <article class="skill-card" id="skill-4">
+        <details class="skill-fold">
+        <summary class="skill-head">
+          <h2><span>S4</span> よい子の印 <small>パッシブ</small></h2>
+          <span class="summary">開幕と、味方が倒れた瞬間に自分とエースへ盾を張る。</span>
+<span class="weapon-hint">専用武器　Lv2 効果追加</span>
+        </summary>
+        <div class="skill-body">
+
+        <div>
+          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
+          <ol class="flow">
+          <li class="flow-block">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">1ターン目開始時または自身以外の味方が戦闘不能になったとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と自身以外で攻撃力が最も高い味方</span></span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>攻撃力200%分の<span class="term-word">シールド</span>を付与<span class="flow-chip">3ターン</span></summary><span class="term-box">一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくはシールドガイドへ</a></span></details></li><li>同時に攻撃力を5%増加<span class="flow-note">戦闘不能の味方1体につき+5%（最大25%）、解除不可。このスキルのバフを付帯中なら新しい値で上書き</span></li></ul></div>
+          </li>
+
+          <li class="flow-block flow-block-excl">
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">このスキルで付与したシールドを付帯していれば</span>ダメージを40%遮断</li></ul></div>
+          </li>
+        </ol>
+        </div>
+
+
+
+
+
+
+        <details class="original-text">
+          <summary>スキル説明</summary>
+          <div class="original-text-body">
+            <p class="original-text-main">1ターン目開始時または自身以外の味方戦闘不能時、自身と自身以外の攻撃力最高味方に3ターンシールド。シールド量は自身の攻撃力200%。同時に攻撃力5%増加、戦闘不能の味方1体につき+5%、最大25%。このスキルのバフを付帯中なら新しい値で上書き。自身への遮断は専用Lv2効果</p>
+            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
+            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nina_summer/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
+          </div>
+        </details>
+
+        </div>
+        </details>
+      </article>
+</section>
 <!-- pairs:start --><section class="sp" id="matchups">
-<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↓</a></div>
+<div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　クリティカル回数で味方全体の防御力上昇量が増える。</p>
 
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 22</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 11</button><button type="button" aria-pressed="false" data-filter="1">対策できる 1</button><button type="button" aria-pressed="false" data-filter="2">苦手 11</button></div>
@@ -268,199 +439,7 @@
 <div class="sp-row"><a href="../../speed-calc.html">スピード計算 ↗</a><a href="../status/defense-ignore.html">防御効果無視の仕組み ↗</a></div>
 </section>
 
-<header class="sp sp-block sp-guide" id="skillGuide"><h2>スキルの説明</h2><p>S1〜S4の効果・発動条件・専用武器による変化</p></header><!-- pairs:end -->
-    <section class="skill-list" id="skillList">
-      <article class="skill-card" id="skill-1">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S1</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">攻撃</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>迷子雷鳴</h2>
-          <p class="summary">撃ちながら全員の防御を上げる。クリが出るほど硬くなる。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">380%</span></span><span class="flow-total">倍率合計 1900%（5体分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">420%</span>に変更（倍率合計 2100%）</span></span></li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>防御力を10%増加<span class="flow-chip">2ターン</span></li><li class="flow-cond-line"><span class="flow-chip cond">クリティカル1回につき</span>増加量が+5%される<span class="flow-note">最大35%</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">クリティカル1回につき+10%、最大60%に変更</span></span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダム敵5体に物理<span class="ratio">380%</span>。2ターン味方全体の防御力10%増加。クリティカル回数1回につき防御力+5%、最大35%。専用Lv3で420%、専用Lv1で+10%/最大60%</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nina_summer/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-2">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S2</span>
-            <span class="tag">アクティブ</span>
-            <span class="tag major">解除・操作</span>
-            <span class="tag">CT 4</span>
-          </div>
-          <h2>あっちいけー!!</h2>
-          <p class="summary">味方の弱体を剥がしつつ、敵を柔らかくする。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな味方3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>弱体効果を1つ解除</li></ul></div>
-          </li>
-        
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵5体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">420%</span></span><span class="flow-total">倍率合計 2100%（5体分）</span></li><li><span class="flow-chip">確率70%</span>被ダメージを10%増加<span class="flow-chip">3ターン</span></li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">ランダム味方3体の弱体効果を1つ解除 / 70%で3ターン対象の被ダメージ10%増加</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nina_summer/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <!-- ad:mid -->
-      <aside class="ad-slot ad-slot--mid" aria-label="広告">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-6389066329814944"
-             data-ad-slot="9192142429"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </aside>
-      <!-- /ad:mid -->
-      <article class="skill-card" id="skill-3">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S3</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">解除・操作</span>
-            
-          </div>
-          <h2>ニーナハイタッチ</h2>
-          <p class="summary">行動阻害を受けたら、自分とエースを強化して浄化で返す。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身がアクティブスキルで行動阻害を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と自身以外の攻撃力が高い味方2体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を10%増加<span class="flow-chip">2ターン</span><span class="flow-note">解除不可</span></li><li class="flow-cond-line"><span class="flow-chip cond">付帯中の行動阻害のうち残りターン数が最も多いものの残りターン1ターンにつき</span>増加量が+10%される<span class="flow-note">最大40%</span></li><li>対象の弱体効果を2つ解除</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
-        <li>
-          気絶・睡眠など行動阻害を多用してくる敵に対する逆用設計。根拠: 発動条件が「行動阻害を受けたとき」のため
-          
-        </li>
-      </ul></div>
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">自身がアクティブスキルで行動阻害を受けた時、自身と自身以外の攻撃力が高い味方2体の攻撃力増加 / 2ターン攻撃力増加、行動阻害の残りターン数で最大40% / 対象の弱体効果を2つ解除 / 効果は解除不可</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nina_summer/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    
-      <article class="skill-card" id="skill-4">
-        <header class="skill-head">
-          <div class="tag-row">
-            <span class="tag">S4</span>
-            <span class="tag">パッシブ</span>
-            <span class="tag major">防御</span>
-            
-          </div>
-          <h2>よい子の印</h2>
-          <p class="summary">開幕と、味方が倒れた瞬間に自分とエースへ盾を張る。</p>
-        </header>
-        <div class="skill-body">
-          
-        <div>
-          <h3 class="block-title">いつ・誰に・何が起きる？</h3>
-          <ol class="flow">
-          <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">1ターン目開始時または自身以外の味方が戦闘不能になったとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身と自身以外で攻撃力が最も高い味方</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>攻撃力200%分の<span class="term-word">シールド</span>を付与<span class="flow-chip">3ターン</span></summary><span class="term-box">一定量のダメージを吸収するバフ。受けたダメージに応じて残量が減り、残量を超える分はその後の防御判定やHPへ進む。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくはシールドガイドへ</a></span></details></li><li>同時に攻撃力を5%増加<span class="flow-note">戦闘不能の味方1体につき+5%（最大25%）、解除不可。このスキルのバフを付帯中なら新しい値で上書き</span></li></ul></div>
-          </li>
-        
-          <li class="flow-block flow-block-excl">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv2</span>この枠ごと追加</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">このスキルで付与したシールドを付帯していれば</span>ダメージを40%遮断</li></ul></div>
-          </li>
-        </ol>
-        </div>
-      
-          
-          
-          
-          
-          
-        <details class="original-text">
-          <summary>スキル説明</summary>
-          <div class="original-text-body">
-            <p class="original-text-main">1ターン目開始時または自身以外の味方戦闘不能時、自身と自身以外の攻撃力最高味方に3ターンシールド。シールド量は自身の攻撃力200%。同時に攻撃力5%増加、戦闘不能の味方1体につき+5%、最大25%。このスキルのバフを付帯中なら新しい値で上書き。自身への遮断は専用Lv2効果</p>
-            <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
-            <p class="original-text-source"><a href="https://ichigogames.net/mementomori/nina_summer/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
-          </div>
-        </details>
-      
-        </div>
-      </article>
-    </section>
+<!-- pairs:end -->
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>
