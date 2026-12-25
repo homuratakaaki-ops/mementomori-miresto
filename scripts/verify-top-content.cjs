@@ -12,7 +12,7 @@ const characters = require("../data/mementomori-skills.json").characters;
 const actual = require("../data/top-search-index.json");
 assert.deepEqual(buildSearch(root, top), actual);
 assert.equal(actual.filter(x => x.type === "キャラ").length, require("../data/character-index.json").characters.length);
-assert.equal(actual.filter(x => x.type === "ツール・案内").length, 11);
+assert.equal(actual.filter(x => x.type === "ツール・案内").length, 12);
 assert.equal(new Set(actual.map(x => x.url)).size, actual.length);
 assert(actual.some(x => x.url === "pages/status/cooldown-reduction.html" && x.terms.includes("CT")));
 
