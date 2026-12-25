@@ -1,7 +1,7 @@
 {
   "schema": "mementomori_skill_compare_v1",
-  "updatedAt": "2026-12-14T17:30:00+09:00",
-  "gachaStatusUpdatedAt": "2026-10-03",
+  "updatedAt": "2026-12-25T16:30:00+09:00",
+  "gachaStatusUpdatedAt": "2026-12-25",
   "notes": [
     "Skill effects are summarized for comparison and are not copied as full official text.",
     "Damage condition max may include theoretical values; use realityRank and rankingTarget for UI filtering.",
@@ -4092,11 +4092,11 @@
       "reading": {
         "name": "らみす"
       },
-      "catchcopy": "シールドと「聖なる導き」で味方を支え、発動回数に応じて魔法攻撃を強化する。所属アルカナ「アルヘナの代償」は今後解放予定",
+      "catchcopy": "シールドと「聖なる導き」で味方を支え、発動回数に応じて魔法攻撃を強化する。所属アルカナ「アルヘナの代償」はエヌマ＆エリシュと構成",
       "attribute": "黄",
       "weaponType": "ソーサラー",
       "availability": "ピックアップ",
-      "roleMemo": "黄属性へのシールドとソーサラーへのスタック付与に条件付きの強化を持つ、黄属性ソーサラー。所属アルカナ「アルヘナの代償」は今後解放予定",
+      "roleMemo": "黄属性へのシールドとソーサラーへのスタック付与に条件付きの強化を持つ、黄属性ソーサラー。所属アルカナ「アルヘナの代償」はエヌマ＆エリシュと構成",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "",
@@ -4211,6 +4211,39 @@
           "endTimeSource": "同ガチャのゲーム内開催期間（2026-12-14確認、JST）"
         }
       ]
+    },
+    {
+      "id": "enuma_elish",
+      "pageSlug": "enuma_elish",
+      "name": "[双哭の魔女]エヌマ＆エリシュ",
+      "reading": {
+        "name": "えぬま・えりしゅ",
+        "title": "そうこくのまじょ"
+      },
+      "catchcopy": "共鳴で敵2体をつなぎ、属性耐性・弱体解除・シールドで味方を支える。",
+      "attribute": "天",
+      "weaponType": "ソーサラー",
+      "availability": "ピックアップ",
+      "roleMemo": "共鳴で防御力が最高・最低の敵をつなぎ、味方全体への属性耐性、弱体解除、自身と味方へのシールドを持つ天属性ソーサラー。",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "https://boi.jp/news/261225o.html",
+      "speed": 2691,
+      "pickupCount": 1,
+      "pickupHistory": [
+        {
+          "date": "2026-12-25",
+          "startTime": "16:30",
+          "endDate": "2027-01-14",
+          "endTime": "14:29",
+          "kind": "PU",
+          "round": 1,
+          "announced": true,
+          "startTimeSource": "メメントモリ公式X（2026-12-25告知、JST）https://x.com/mementomori_boi/status/2136364103241462023",
+          "endTimeSource": "BOI公式ニュース（2026-12-25確認、JST）https://boi.jp/news/261225o.html"
+        }
+      ],
+      "showWeaponPassive": true
     }
   ],
   "skills": [
@@ -41113,6 +41146,337 @@
         }
       ],
       "synergyNotes": []
+    },
+    {
+      "id": "enuma_elish-s1",
+      "characterId": "enuma_elish",
+      "number": 1,
+      "name": "双哭の楔",
+      "skillType": "アクティブ",
+      "category": "火力",
+      "majorCategory": "攻撃",
+      "subCategory": "共鳴 / 被ダメ共有",
+      "target": "防御力が最も高い敵と最も低い敵",
+      "multiplierText": "魔法750%×2体 / 敵1体時1500%",
+      "duration": "4T",
+      "ct": 4,
+      "condition": "防御力が最も高い敵と最も低い敵に4ターンの共鳴（互いに受けたダメージの40%、解除不可）を付与してから魔法750%で攻撃。攻撃前の生存敵が1体なら魔法ダメージ2倍。片方の戦闘不能または自身の次のS1発動で共鳴解除。",
+      "exclusiveWeapon": "専用Lv1: 共鳴で互いに受けるダメージが50%になる。",
+      "compareMemo": "専用武器：双星の叙事詩。",
+      "weaponPassive": "魔力+8% / 攻撃力+18% / 物魔防御貫通+7000",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "https://mmmr.huijiwiki.com/wiki/%E8%A7%92%E8%89%B2/160",
+      "plainSummary": "防御力が最も高い敵と最も低い敵に4ターンの共鳴（互いに受けたダメージの40%、解除不可）を付与してから魔法750%で攻撃。攻撃前の生存敵が1体なら魔法ダメージ2倍。片方の戦闘不能または自身の次のS1発動で共鳴解除。",
+      "steps": [
+        {
+          "text": "共鳴を付与"
+        },
+        {
+          "text": "互いに相手が受けたダメージの40%を受ける"
+        },
+        {
+          "text": "魔法攻撃（2体）（魔法750%）"
+        },
+        {
+          "text": "魔法ダメージが2倍になる（魔法1500%）"
+        },
+        {
+          "text": "このスキルで付与した共鳴が解除される"
+        },
+        {
+          "text": "前回このスキルで付与した共鳴が解除される"
+        }
+      ],
+      "flow": [
+        {
+          "when": "攻撃前",
+          "mode": "sequence",
+          "target": "防御力が最も高い敵と最も低い敵",
+          "effects": [
+            {
+              "text": "共鳴を付与",
+              "term": "共鳴",
+              "duration": "4ターン",
+              "note": "解除不可"
+            },
+            {
+              "text": "互いに相手が受けたダメージの40%を受ける",
+              "exclusive": [
+                {
+                  "lv": 1,
+                  "kind": "change",
+                  "text": "互いに相手が受けたダメージの50%を受ける"
+                }
+              ]
+            }
+          ],
+          "order": 1
+        },
+        {
+          "when": "攻撃時",
+          "mode": "sequence",
+          "target": "防御力が最も高い敵と最も低い敵",
+          "effects": [
+            {
+              "text": "魔法攻撃（2体）",
+              "multiplier": "魔法750%",
+              "damageTotal": "base"
+            },
+            {
+              "text": "魔法ダメージが2倍になる",
+              "condition": "魔法攻撃前の生存敵が1体の場合",
+              "multiplier": "魔法1500%"
+            }
+          ],
+          "order": 2
+        },
+        {
+          "when": "共鳴対象のどちらかが戦闘不能になったとき",
+          "mode": "release",
+          "target": "防御力が最も高い敵と最も低い敵",
+          "effects": [
+            {
+              "text": "このスキルで付与した共鳴が解除される"
+            }
+          ]
+        },
+        {
+          "when": "次に自身がこのスキルを発動したとき",
+          "mode": "release",
+          "target": "防御力が最も高い敵と最も低い敵",
+          "effects": [
+            {
+              "text": "前回このスキルで付与した共鳴が解除される"
+            }
+          ]
+        }
+      ],
+      "synergyNotes": [],
+      "damage": {
+        "singleMultiplier": 750,
+        "hitCount": 2,
+        "baseTotal": 1500,
+        "conditionMaxTotal": 1500,
+        "conditionMaxNote": "敵1体の場合は魔法攻撃のダメージ2倍（1500%×1体）。共鳴による共有ダメージは合計に含めない。",
+        "powerType": "魔法攻撃"
+      },
+      "exclusiveIntegrated": [
+        1
+      ]
+    },
+    {
+      "id": "enuma_elish-s2",
+      "characterId": "enuma_elish",
+      "number": 2,
+      "name": "双哭の凍風",
+      "skillType": "アクティブ",
+      "category": "火力",
+      "majorCategory": "攻撃",
+      "subCategory": "弱体解除",
+      "target": "ランダムな敵2体 / 味方全体",
+      "multiplierText": "魔法760%×4回",
+      "duration": "",
+      "ct": 4,
+      "condition": "ランダムな敵2体（共鳴を付帯する敵を優先）に魔法760%で攻撃し、魔法攻撃を1回再発動。最後の攻撃後、味方全体の弱体効果を1つずつ解除。",
+      "exclusiveWeapon": "専用Lv3: 魔法攻撃が840%になる。",
+      "compareMemo": "",
+      "weaponPassive": "魔力+8% / 攻撃力+18% / 物魔防御貫通+7000",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "https://mmmr.huijiwiki.com/wiki/%E8%A7%92%E8%89%B2/160",
+      "plainSummary": "ランダムな敵2体（共鳴を付帯する敵を優先）に魔法760%で攻撃し、魔法攻撃を1回再発動。最後の攻撃後、味方全体の弱体効果を1つずつ解除。",
+      "steps": [
+        {
+          "text": "共鳴を付帯している敵を優先して魔法攻撃。1回再発動（2体×2発動）（魔法760%×4回）"
+        },
+        {
+          "text": "弱体効果を1つ解除"
+        }
+      ],
+      "flow": [
+        {
+          "when": "攻撃時",
+          "mode": "sequence",
+          "target": "ランダムな敵2体",
+          "effects": [
+            {
+              "text": "共鳴を付帯している敵を優先して魔法攻撃。1回再発動（2体×2発動）",
+              "multiplier": "魔法760%×4回",
+              "damageTotal": "base",
+              "exclusive": [
+                {
+                  "lv": 3,
+                  "kind": "change",
+                  "multiplier": "魔法840%×4回"
+                }
+              ]
+            }
+          ],
+          "order": 1
+        },
+        {
+          "when": "最後の攻撃後",
+          "mode": "sequence",
+          "target": "味方全体",
+          "effects": [
+            {
+              "text": "弱体効果を1つ解除",
+              "term": "弱体効果解除"
+            }
+          ],
+          "order": 2
+        }
+      ],
+      "synergyNotes": [],
+      "damage": {
+        "singleMultiplier": 760,
+        "hitCount": 4,
+        "baseTotal": 3040,
+        "conditionMaxTotal": 3040,
+        "exclusiveLv3Total": 3360,
+        "powerType": "魔法攻撃"
+      },
+      "exclusiveIntegrated": [
+        3
+      ]
+    },
+    {
+      "id": "enuma_elish-s3",
+      "characterId": "enuma_elish",
+      "number": 3,
+      "name": "私と僕の『どこか』",
+      "skillType": "パッシブ",
+      "category": "バフ",
+      "majorCategory": "味方強化",
+      "subCategory": "属性耐性 / 弱体解除",
+      "target": "味方全体",
+      "multiplierText": "属性耐性15%",
+      "duration": "",
+      "ct": null,
+      "condition": "バトル開始時、味方全体に属性耐性を付与（解除不可）。付帯者に対して属性相性が有利な敵からの被ダメージを15%減らす。味方編成の属性が2種類以下で、自身がクリティカルヒットを受けた場合、味方全体の弱体効果を1つずつ解除。",
+      "exclusiveWeapon": "",
+      "compareMemo": "",
+      "weaponPassive": "魔力+8% / 攻撃力+18% / 物魔防御貫通+7000",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "https://mmmr.huijiwiki.com/wiki/%E8%A7%92%E8%89%B2/160",
+      "plainSummary": "バトル開始時、味方全体に属性耐性を付与（解除不可）。付帯者に対して属性相性が有利な敵からの被ダメージを15%減らす。味方編成の属性が2種類以下で、自身がクリティカルヒットを受けた場合、味方全体の弱体効果を1つずつ解除。",
+      "steps": [
+        {
+          "text": "属性耐性を付与"
+        },
+        {
+          "text": "付帯者に対して属性相性が有利な敵から受けるダメージを15%減少"
+        },
+        {
+          "text": "弱体効果を1つ解除"
+        }
+      ],
+      "flow": [
+        {
+          "when": "バトル開始時",
+          "mode": "simultaneous",
+          "target": "味方全体",
+          "effects": [
+            {
+              "text": "属性耐性を付与",
+              "term": "属性耐性",
+              "note": "解除不可"
+            },
+            {
+              "text": "付帯者に対して属性相性が有利な敵から受けるダメージを15%減少"
+            }
+          ]
+        },
+        {
+          "when": "自身がクリティカルヒットを受けたとき",
+          "mode": "conditional",
+          "target": "味方全体",
+          "effects": [
+            {
+              "text": "弱体効果を1つ解除",
+              "condition": "味方編成の属性が2種類以下の場合",
+              "term": "弱体効果解除"
+            }
+          ]
+        }
+      ],
+      "synergyNotes": []
+    },
+    {
+      "id": "enuma_elish-s4",
+      "characterId": "enuma_elish",
+      "number": 4,
+      "name": "双つで一つ",
+      "skillType": "パッシブ",
+      "category": "耐久補助",
+      "majorCategory": "防御",
+      "subCategory": "防御力増加 / シールド",
+      "target": "自身 / 自身以外で攻撃力が最も高い味方",
+      "multiplierText": "防御力・物理防御力各+150% / 物理クリダメ緩和+40%",
+      "duration": "シールド6T",
+      "ct": null,
+      "condition": "自身の防御力・物理防御力を各150%、物理クリダメ緩和を40%増加（解除不可）。1ターン目開始時に自身と自身以外で攻撃力が最も高い味方に、付帯者の攻撃力200%分のシールドを6ターン付与（解除不可）。",
+      "exclusiveWeapon": "専用Lv2: シールドが付帯者の攻撃力500%分になる。",
+      "compareMemo": "",
+      "weaponPassive": "魔力+8% / 攻撃力+18% / 物魔防御貫通+7000",
+      "noteUrl": "",
+      "imageUrl": "",
+      "sourceUrl": "https://mmmr.huijiwiki.com/wiki/%E8%A7%92%E8%89%B2/160",
+      "plainSummary": "自身の防御力・物理防御力を各150%、物理クリダメ緩和を40%増加（解除不可）。1ターン目開始時に自身と自身以外で攻撃力が最も高い味方に、付帯者の攻撃力200%分のシールドを6ターン付与（解除不可）。",
+      "steps": [
+        {
+          "text": "防御力・物理防御力を各150%増加"
+        },
+        {
+          "text": "物理クリダメ緩和を40%増加"
+        },
+        {
+          "text": "付帯者の攻撃力200%分のシールドを付与"
+        }
+      ],
+      "flow": [
+        {
+          "when": "常時",
+          "mode": "passive",
+          "target": "自身",
+          "effects": [
+            {
+              "text": "防御力・物理防御力を各150%増加",
+              "note": "解除不可"
+            },
+            {
+              "text": "物理クリダメ緩和を40%増加",
+              "note": "解除不可"
+            }
+          ]
+        },
+        {
+          "when": "1ターン目開始時",
+          "mode": "simultaneous",
+          "target": "自身と自身以外で攻撃力が最も高い味方",
+          "effects": [
+            {
+              "text": "付帯者の攻撃力200%分のシールドを付与",
+              "duration": "6ターン",
+              "term": "シールド",
+              "note": "解除不可",
+              "exclusive": [
+                {
+                  "lv": 2,
+                  "kind": "change",
+                  "text": "シールドが付帯者の攻撃力500%分"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "synergyNotes": [],
+      "exclusiveIntegrated": [
+        2
+      ]
     }
   ],
   "tags": [

@@ -124,7 +124,7 @@ check("P06", () => {
   const bytes = Buffer.byteLength(json), gzipBytes = gzipSync(json).length;
   assert.ok(gzipBytes <= 150 * 1024);
   assert.equal(index.arcana.length, 104);
-  assert.equal(Object.keys(index.characters).length, 136);
+  assert.equal(Object.keys(index.characters).length, 137);
   assert.deepEqual(Object.keys(index), ["schema", "note", "arcana", "characters"]);
   assert.equal(index.schema, "miresto_arcana_index_v1");
   const canonical = new Map(base.characters.map(character => [character.id, character]));
@@ -154,7 +154,7 @@ check("P06", () => {
         pending: ["conflict", "unknown"].includes(effect.verification) }))
     }));
   }
-  return `アルカナ104件 / キャラ136体 / 正本との射影一致 / 生${bytes} bytes / gzip ${gzipBytes} bytes（150KB以下）`;
+  return `アルカナ104件 / キャラ137体 / 正本との射影一致 / 生${bytes} bytes / gzip ${gzipBytes} bytes（150KB以下）`;
 });
 check("P07", () => {
   function git(...args) {
@@ -214,10 +214,10 @@ check("P08", () => {
     assert.equal(page.includes(`所属アルカナ（${items.length}件）へ`), items.length > 0, character.id);
     total += items.length;
   }
-  assert.equal(total, 220);
+  assert.equal(total, 221);
   assert.equal(Math.max(...detailPages.map(row => row.items.length)), 5);
   assert.deepEqual(detailPages.find(row => row.character.id === "soltina").items.map(item => item.id), ["A007", "A018", "A031", "A047", "A061"]);
-  return `正本${base.characters.length}体に所属欄1つずつ / 合計220件・最大5件 / ソルティーナの5件一致`;
+  return `正本${base.characters.length}体に所属欄1つずつ / 合計221件・最大5件 / ソルティーナの5件一致`;
 });
 check("P09", () => {
   const { escapeHtml } = require("../js/render-arcana.js");
@@ -316,10 +316,11 @@ check("P14", () => {
     const summary = card[2].match(/<div class="arcana-lr">([\s\S]*?)<\/div>/);
     assert.ok(summary, item.id);
     if (item.id === 'A102') {
-      // 未解放の新アルカナは画像で確認したSRのみ。LRの性能を作らない。
+      // A102は構成キャラが確定済み。画像で確認したSRのみ、LRの性能を作らない。
       assert.equal(summary[1], '');
       assert.deepEqual(item.stages.map(stage => stage.label), ['SR']);
-      assert.ok(card[2].includes('今後解放予定'));
+      assert.deepEqual(item.members.map(member => member.characterId), ['lamis','enuma_elish']);
+      assert.ok(card[2].includes('構成キャラ全員SR'));
     } else {
       assert.equal((summary[1].match(/<h3>構成キャラ全員LR<\/h3>/g) || []).length, 1, item.id);
       summaries++;
@@ -327,7 +328,7 @@ check("P14", () => {
     const details = card[2].slice(card[2].indexOf('<details class="arcana-details">'));
     const headings = [...details.matchAll(/<section class="arcana-stage" data-stage-label="([^"]+)"><h3>([^<]+)<\/h3>/g)];
     assert.deepEqual(headings.map(match => [match[1], match[2]]),
-      item.stages.map(stage => [stage.label, item.id === "A102" ? stage.label : `構成キャラ全員${stage.label}`]), item.id);
+      item.stages.map(stage => [stage.label, `構成キャラ全員${stage.label}`]), item.id);
     stages += headings.length;
   }
   assert.equal(summaries, 103);

@@ -15610,12 +15610,12 @@
       "name": "アルヘナの代償",
       "members": [
         "lamis",
-        null
+        "enuma_elish"
       ],
       "stages": [
         {
           "label": "SR",
-          "condition": "今後解放予定（ゲーム内のSR表示）",
+          "condition": "構成キャラ全員SR",
           "pending": false,
           "effects": [
             {
@@ -16754,6 +16754,28 @@
           "endTime": "14:29",
           "kind": "PU",
           "round": 1
+        }
+      ]
+    },
+    "enuma_elish": {
+      "name": "[双哭の魔女]エヌマ＆エリシュ",
+      "reading": {
+        "name": "えぬま・えりしゅ",
+        "title": "そうこくのまじょ"
+      },
+      "attribute": "天",
+      "pageSlug": "enuma_elish",
+      "availability": "ピックアップ",
+      "pickupCount": 1,
+      "pickupHistory": [
+        {
+          "date": "2026-12-25",
+          "endDate": "2027-01-14",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "PU",
+          "round": 1,
+          "announced": true
         }
       ]
     },

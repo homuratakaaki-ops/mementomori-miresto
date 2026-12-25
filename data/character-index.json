@@ -2,9 +2,9 @@
   "schema": "character-index/1",
   "note": "data/mementomori-skills.json の characters から自動生成。直接編集しないこと（scripts/build-character-pages.mjs が上書きする）。",
   "generatedFrom": "data/mementomori-skills.json",
-  "updatedAt": "2026-12-14T17:30:00+09:00",
-  "generatedAt": "2026-12-14T17:47:46.733+09:00",
-  "statusDate": "2026-12-14",
+  "updatedAt": "2026-12-25T16:30:00+09:00",
+  "generatedAt": "2026-12-25T19:40:07.606+09:00",
+  "statusDate": "2026-12-25",
   "characters": [
     {
       "id": "aa_dark",
@@ -400,6 +400,19 @@
       "attribute": "冥",
       "weaponType": "ウォーリア",
       "speed": 2949,
+      "availability": "ピックアップ"
+    },
+    {
+      "id": "enuma_elish",
+      "pageSlug": "enuma_elish",
+      "name": "[双哭の魔女]エヌマ＆エリシュ",
+      "reading": {
+        "name": "えぬま・えりしゅ",
+        "title": "そうこくのまじょ"
+      },
+      "attribute": "天",
+      "weaponType": "ソーサラー",
+      "speed": 2691,
       "availability": "ピックアップ"
     },
     {

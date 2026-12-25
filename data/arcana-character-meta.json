@@ -802,6 +802,11 @@
       "origin": "canonical",
       "initialRarity": "SR",
       "releaseClass": "unknown"
+    },
+    "enuma_elish": {
+      "origin": "canonical",
+      "initialRarity": "SR",
+      "releaseClass": "unknown"
     }
   }
 }
