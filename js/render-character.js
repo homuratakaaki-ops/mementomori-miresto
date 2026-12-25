@@ -590,6 +590,8 @@
       const effects = block.effects || [];
       effects.forEach(visit);
     }
+    // flow に統合せず専用武器欄に残した段階。
+    for (const [lv, label] of Object.entries(skill.weaponHints || {})) add(Number(lv), label);
     const labels = [...hints].sort(([a],[b]) => a-b)
       .map(([lv,set]) => "Lv" + lv + " " + [...set].join("・"));
     return labels.length ? `<span class="weapon-hint">専用武器　${escapeHtml(labels.join(" ／ "))}</span>` : "";

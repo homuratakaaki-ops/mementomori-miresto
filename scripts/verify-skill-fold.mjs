@@ -16,7 +16,10 @@ for (const c of characters) {
     assert(heading.includes('class="summary"') && !heading.includes('class="skill-body"'), s.id);
     const hint = heading.match(/class="weapon-hint">([^<]+)/)?.[1] || "";
     const levels = [...hint.matchAll(/Lv(\d+)/g)].map(m => Number(m[1]));
-    assert.deepEqual(levels, [...(s.exclusiveIntegrated || [])].map(Number).sort(), s.id);
+    const written = [...String(s.exclusiveWeapon || "").matchAll(/専用Lv(\d):/g)].map(m => Number(m[1]));
+    assert.deepEqual(levels, [...new Set([...(s.exclusiveIntegrated || []).map(Number), ...written])].sort(), s.id);
+    for (const e of (s.flow || []).flatMap(b => b.effects || [])) for (const x of e.exclusive || [])
+      if (x.kind !== "add" && x.multiplier && /×\d+回/.test(e.multiplier || "")) assert(/×\d+回/.test(x.multiplier), s.id + " 攻撃回数の欠落");
     assert(!hint.includes("効果変更"), s.id + " 強化対象をhintに記入");
     for (const lv of levels) assert(card.includes("専用Lv" + lv), s.id);
     checked++;
