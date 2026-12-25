@@ -174,6 +174,7 @@
   {"name":"総合案内所","url":"pages/guide/","type":"ツール・案内","terms":["目的別に探す"]},
   {"name":"ガチャ計算","url":"gacha-calc.html","type":"ツール・案内","terms":["必要ダイヤ・引き数"]},
   {"name":"ガチャシミュレーター","url":"gacha-simulator.html","type":"ツール・案内","terms":["抽選のばらつき"]},
+  {"name":"夜明けの灯ガチャ","url":"yoake-lr.html","type":"ツール・案内","terms":["成長の種火・心片・模擬抽選"]},
   {"name":"スピード計算","url":"speed-calc.html","type":"ツール・案内","terms":["行動順の目安","SPD","速度"]},
   {"name":"進化必要枚数","url":"evolution-calc.html","type":"ツール・案内","terms":["同名・素材キャラ"]},
   {"name":"魔水晶・専用武器","url":"dedicated-weapon-calc.html","type":"ツール・案内","terms":["育成に必要な素材"]}

@@ -1,0 +1,145 @@
+<!doctype html><html lang="ja">
+<head>
+<meta name="description" content="メメントモリの灯属性の進化をSRからLRまで計算。成長の種火・心片・想いの細片・必要開催数を確認し、夜明けの灯ガチャの期待値と模擬抽選を試せます。">
+<link rel="canonical" href="https://memento.musoudc.com/yoake-lr.html">
+<meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>夜明けの灯ガチャ｜灯属性の進化プラン</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="./assets/miresto/miresto-icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="./assets/miresto/miresto-icon-180.png">
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="夜明けの灯ガチャ｜灯属性の進化プラン">
+<meta property="og:description" content="メメントモリの灯属性の進化をSRからLRまで計算。成長の種火・心片・想いの細片・必要開催数を確認し、夜明けの灯ガチャの期待値と模擬抽選を試せます。">
+<meta property="og:url" content="https://memento.musoudc.com/yoake-lr.html">
+<meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box;min-width:0}body{margin:auto;max-width:730px;background:#f4f2ec;color:#223854;font:14px/1.7 system-ui;padding:12px}header,section{padding:clamp(14px,4vw,26px);border-radius:20px;background:white;margin:0 0 14px;box-shadow:0 4px 20px #20334009}header{position:relative;overflow:hidden;background:linear-gradient(125deg,#102039 15%,#355572 75%,#be8872);color:#fff}svg{position:absolute;right:0;top:0;height:100%;width:39%}h1,h2,p{margin:4px 0 10px}h1{font: bold clamp(18px,5.6vw,29px) serif;position:relative}h2{font-size:18px}header small,i{color:#f9ce90;letter-spacing:.13em}i{font:italic 19px Georgia;color:#a66a36;padding-right:10px}nav,.grid,.metrics{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}nav{position:sticky;top:0;z-index:1;background:#f4f2ec;grid-template-columns:repeat(4,1fr);gap:4px;padding:6px 0 10px}a,button{border:0;text-decoration:none;cursor:pointer;font:600 14px system-ui;text-align:center;border-radius:10px;padding:12px 3px;background:#e3eeeb;color:#17615e}a{background:#fff;color:#284664;font-size:13px}a:hover,button:hover,button.on{background:#264869;color:white}section{scroll-margin-top:65px}label,small,summary{font-size:13px;color:#51657a}input,select{display:block;width:100%;font:16px system-ui;color:#152f4e;border:1px solid #cdd7df;background:#f9fbfc;border-radius:9px;padding:10px;margin:4px 0}aside:not(.ad-slot){background:#edf6f3;color:#255852;padding:14px;border-radius:14px;margin:12px 0}strong{font-size:22px;line-height:1.5}b{color:#12665c}article{border-left:3px solid #d9a260;padding-left:10px;margin:12px 0;color:#835121}summary{cursor:pointer;padding:9px 0;color:#186861}table{width:100%;border-collapse:collapse;font-size:13px}td,th{text-align:right;padding:8px 1px;border-bottom:1px solid #e8edee}td:first-child,th:first-child{text-align:left}#ev{scroll-margin-top:70px}#ev td:first-child{width:43%}th{color:#51657a;font-size:12px}progress{width:100%;accent-color:#20746c}button{width:100%;margin:5px 0}#draw{background:#165f5b;color:white;font-size:16px;padding:14px}button:disabled{opacity:.5}.metrics{background:#1c3856;color:white;border-radius:14px;padding:16px;margin:14px 0;grid-template-columns:repeat(3,1fr);font-size:12px}.metrics strong{display:block;color:#ffdcac}#stock>div{display:grid;grid-template-columns:1fr 1fr 42px;align-items:end;gap:8px}#stock button{color:#92533b;background:#f9eee7}.pills{display:flex;gap:5px;flex-wrap:wrap}.pills button{flex:1;font-size:13px}#result aside{max-height:290px;overflow:auto}footer{margin:15px 4px 32px}details{margin-top:6px}hr{border:0;border-top:1px solid #dde5e9}
+</style>
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head>
+<body>
+<a href="./index.html" style="display:inline-block;padding:8px 12px;margin-bottom:10px">← ミレストの計算ツールへ</a>
+<header><svg viewBox="0 0 150 130" preserveAspectRatio="xMaxYMax meet" aria-hidden="true"><defs><radialGradient id="glow"><stop stop-color="#ffd599"/><stop offset="1" stop-color="#efa581" stop-opacity="0"/></radialGradient></defs><circle fill="url(#glow)" cx="92" cy="62" r="62"/><circle fill="#fff3c8" cx="92" cy="62" r="21"/><path fill="#f7d4a9" opacity=".6" d="M0 89H150V130H0Z"/><path fill="#37526a" d="M0 88L33 84 60 89 105 89 150 74V130H0Z"/><path fill="#e4b78b" d="M0 89H122L70 97 111 99 28 107 87 99 45 96 99 91Z"/><path fill="#1d354c" d="M69 93L76 45H89L96 93H115L150 77V130H38L79 116 57 111 102 101 62 97Z M72 46L82 37 93 46Z"/><path fill="#fff3c8" d="M78 48H87V56H78Z"/></svg><small>MEMENTOMORI</small><h1>夜明けの灯ガチャ</h1>灯属性の進化プラン</header>
+<nav><a href="#evolve">進化</a><a href="#trade">心片交換</a><a href="#bonus">期待値</a><a href="#trial">予行演習</a></nav>
+<section id=evolve><h2><i>01</i>どこまで進化させる？</h2>
+<div class=grid id=base><label>現在のレアリティ<select id=start></select></label><label>目標<select id=end></select></label></div>
+<div id=goal aria-live=polite></div><details><summary>進化素材の内訳を見る</summary><table><thead><tr><th>進化先</th><th>必要な素材</th><th>累計種火</th></tr></thead><tbody id=steps></tbody></table>4色は藍・紅・翠・黄のどれでも使えます。天・冥は使えません。段階別の数は独立した2件の記録で一致し、SR→SSRはゲーム画面でも確認しています。</details></section>
+<section id=trade><h2><i>02</i>心片を交換する</h2>
+<div class=grid id=slots></div><small>使用済みチケットの増加分は残り枠に含めてください。未使用分は今回使う枚数だけ入力（1枚＋5枠）。</small>
+<div id=cost></div><details><summary>開催ごとの計画を見る</summary><table><thead><tr><th>開催</th><th>交換数</th><th>引く回数</th><th>細片残り</th></tr></thead><tbody id=timeline></tbody></table><small>途中は10連優先で細片を持ち越し、最後だけ必要な単発を追加。今回を含め、次回以降は各30枠と仮定します。</small></details>
+<hr><h2>今の手持ちで引ける回数</h2><p>LR+5以上を所持するキャラのうち、交換に使ってよい心片だけをキャラ別に入力。</p>
+<div id=stock></div><button onclick="add()">＋ 入力欄を追加</button><div id=have></div>
+<details><summary>交換と持ち越しのルール</summary>初期SRの心片60個または同じ初期Rの心片540個で、想いの細片90個。SRの別キャラ間の端数合算は未確認のため個別に計算。基本30枠とチケットの追加枠は開催終了でリセット。細片と回数報酬の進捗は引き継ぎます。単発200個、10連1,800個。チケット込みの交換上限は未確認です。</details></section>
+<section id=bonus><h2><i>03</i>おまけの期待値</h2>
+<div class=pills id=modes><button onclick="choose(0)">目標まで</button><button onclick="choose(1)">手持ち分</button><button onclick="choose(2)">自由入力</button></div>
+<label>試す回数（自由入力は最大1万回）<input id=count type=number min=0 max=10000 value=10></label>
+<div id=sample></div><a href="#trial" style="display:block;background:#e4f0ee;color:#17615e">この回数で予行演習へ ↓</a>
+<p><small>平均は合計個数。「出る」は1回以上当たる確率。数量違いは合算し、今回の抽選結果と比較できます。</small></p>
+<table id=ev><thead><tr><th>アイテム</th><th>平均</th><th>出る</th><th>今回</th></tr></thead><tbody id=rows></tbody></table><details><summary>全37枠の提供割合を見る</summary><div id=rates></div></details></section>
+<section id=trial><h2><i>04</i>ガチャの予行演習</h2><div class=grid><button onclick="custom(10)">10連に変更</button><button onclick="choose(0)">目標までに変更</button></div><button id=draw onclick="run()">引いてみる</button><div id=result aria-live=polite></div><a href="#ev" style="display:block;scroll-margin-top:70px">↑ 平均と結果を見比べる</a><small>毎回引き直します。入力した心片や細片は減りません。</small></section>
+<section><h2>関連ツールと参考資料</h2>
+<p><a href="./gacha-calc.html">ガチャ計算</a>　<a href="./evolution-calc.html">進化必要枚数</a></p>
+<small>進化素材の確認に使った記録</small>
+<p><a href="https://ichigogames.net/mementomori/video-guides/023/">ichigo Games</a>　<a href="https://note.com/wazu_019/n/n511e4660a955">ワーズの解説</a></p></section>
+<!-- ad:bottom -->
+<aside class="ad-slot" aria-label="広告">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6389066329814944"
+       data-ad-slot="6111654373"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /ad:bottom -->
+<footer><p><a href="./index.html">トップ</a>　<a href="./privacy.html">プライバシー</a>　<a href="./contact.html">お問い合わせ</a></p><small>非公式ツール ｜ 2026年12月14〜25日開催分のゲーム内表示と調査記録に基づく試算。10回目の報酬は実機資料で確認。以後も10回ごとに種火10個とする複数報告を採用し、上限なしと仮定。進化条件の判定や他の入手経路は含みません。入力内容は再読み込みでリセットされます。</small></footer>
+<script>
+const $=id=>document.getElementById(id),fmt=x=>x.toLocaleString('ja-JP',{maximumFractionDigits:3}),val=e=>Math.min(+e.max,Math.max(+e.min,Math.floor(+e.value||0)))
+const data=[
+['生命樹の雫',1,1,5,.5],['魔水晶',1,1.8,10,.2],['灯心鉄',1,1.8,10,.2],['星の導きガチャチケット',1,.9,10,.1],
+...['ゴールド','経験珠','潜在宝珠','育成セット'].map((t,i)=>[t+'（1時間）',i===3?4:8,i===3?2:3]),
+['強化水',50,3],['強化秘薬',5,5,20,1.5],['魔装香油',1,3],['精錬鋼',10000,3],['聖装鋼',1000,3],
+...['ナヘマー','サンダルフォン','アスタロト'].flatMap((t,i)=>['巻物','魔書'].map(w=>[t+'の'+w,1,[3,1.5,.5][i]])),
+['初級封印の鍵',10,6],['中級封印の鍵',3,3],['上級封印の鍵',1,1],['ボスチケット',1,3],['無窮の塔チケット',1,3],['ルーンチケット',10,5],
+...['祈りの泉更新','高速バトル','レギュラーショップ更新','武具研磨'].map(t=>[t+'チケット',1,6.25]),
+...[4,5,6].map(i=>['未鑑定ルーンLv'+i,1,i===6?2:3])]
+let pool=[]
+data.forEach(([t,q,p,u,v],i)=>{pool.push([i,q,p]);if(v)pool.push([i,u,v])})
+$('rates').innerHTML=pool.map(([i,q,p])=>data[i][0]+' × '+q+'　'+p+'%').join('<br>')
+const rank=['SR','SR+','SSR','SSR+','UR','UR+','LR'],fire=[0,60,60,180,180,180,420],plus=[0,0,2,2,2,2,2],ss=[0,0,0,0,1,2,2]
+const field=(id,label,value=0,max=999999)=>'<label>'+label+'<input type=number inputmode=numeric min=0 max='+max+' id='+id+' value='+value+'></label>'
+$('base').insertAdjacentHTML('beforeend',field('owned','所持する種火')+field('gauge','報酬ゲージ（0〜9）',0,9)+field('sr','素材用の4色 SR+')+field('ssr','素材用の4色 SSR+'))
+$('slots').innerHTML=field('shards','想いの細片')+field('left','今回の残り交換枠',30,999)+field('tickets','追加チケット（枚）',0,999)
+for(let j=0;j<7;j++){
+ for(const id of ['start','end'])$(id).add(new Option(rank[j],j))
+ if(j)$('steps').insertAdjacentHTML('beforeend','<tr><td>'+rank[j]+'</td><td>'+(['','種火60個','4色 SR+ × 2','種火120個','4色 SSR+ × 1','4色 SSR+ × 1','種火240個'][j])+'</td><td>'+fire[j]+'個</td></tr>')
+}
+$('end').value=6
+let mode=0,target=0,now=0,serial=0
+const get=id=>val($(id)),pos=n=>Math.max(n,0),price=n=>1800*Math.floor(n/10)+200*(n%10),capacity=f=>10*Math.floor(f/1800)+Math.floor(f%1800/200),reward=n=>Math.floor((get('gauge')+n)/10)*10
+function add(){
+let j=++serial
+$('stock').insertAdjacentHTML('beforeend','<div>'+field('s'+j,'初期SR  '+j+'人目')+field('r'+j,'初期R  '+j+'人目')+'<button aria-label="この行を削除" onclick="this.parentNode.remove();calc()">×</button></div>');calc()
+}
+function calc(){
+let a=+$('start').value,b=Math.max(a,+$('end').value)
+$('end').value=b;Array.from($('end').options).forEach((o,i)=>o.disabled=i<a)
+let full=fire[b]-fire[a],need=pos(full-get('owned')),p=get('gauge'),n=target=pos(Math.ceil(need/10)*10-p),f=get('shards'),k=get('left')+5*get('tickets'),e=Math.ceil(pos(price(n)-f)/90),rounds=e||n?1+Math.ceil(pos(e-k)/30):0
+let s=pos(plus[b]-plus[a]-get('sr')),t=pos(ss[b]-ss[a]-get('ssr'))
+$('goal').innerHTML='<div class=metrics><div>不足の種火<strong>'+need+'個</strong></div><div>必要な抽選<strong>'+n+'回</strong></div><div>最短開催数<strong>'+rounds+'回</strong></div></div><b>'+rank[a]+' → '+rank[b]+'</b>　必要な種火 '+full+'個<br>ほかに不足する素材<br>'+([s?'4色 SR+ × '+s:'',t?'4色 SSR+ × '+t:''].filter(Boolean).join('、')||'なし')+'<article>目安｜心片が十分にある場合の種火集めの目安です。今回を含み、10回ごとに種火10個が続くと仮定。</article>'
+$('cost').innerHTML='<aside><strong>必要な交換 '+e+'回</strong>　今回の枠 '+k+'回<br>10連 × '+Math.floor(n/10)+' ＋ 単発 × '+n%10+' ＝ 細片 '+fmt(price(n))+'個<br>所持分を引いた不足は '+fmt(pos(price(n)-f))+'個'+(n%10===9?'<br>単発9回と10連は同じ1,800個です。10連なら1回多く引けます。':'')+'</aside>初期SRだけなら <b>'+fmt(60*e)+'個（'+e+'体分）</b><br>初期Rだけなら <b>'+fmt(540*e)+'個（'+fmt(9*e)+'体分）</b>'+(e>k?'<br>今回の枠だけでは '+(e-k)+'回分不足します。':'')
+let remain=e,money=f,draws=n,html=''
+for(let i=0;i<rounds;i++){
+ let x=Math.min(remain,i?30:k);remain-=x;money+=90*x
+ let y=remain?Math.min(draws,Math.floor(money/1800)*10):draws
+ money-=price(y);draws-=y
+ html+='<tr><td>'+(i?i+1+'回目':'今回')+'</td><td>'+x+'</td><td>'+y+'</td><td>'+fmt(money)+'</td></tr>'
+}
+$('timeline').innerHTML=html||'<tr><td colspan=4>追加の抽選は不要です</td></tr>'
+let A=0,B=0
+$('stock').querySelectorAll('input').forEach((el,i)=>i%2?B+=Math.floor(val(el)/540):A+=Math.floor(val(el)/60))
+let x=Math.min(k,A+B),budget=f+90*x,r=Math.min(B,e),missing=pos(e-A-B)
+now=capacity(budget)
+$('have').innerHTML='<aside>心片換算　SR '+fmt(A)+'回 ＋ R '+fmt(B)+'回<br>今回 '+x+'回交換すると細片 '+fmt(budget)+'個<br><strong>最大 '+fmt(now)+'回</strong>　種火 ＋'+fmt(reward(now))+'個<br>10連だけなら '+Math.floor(now/10)+'セット・細片 '+budget%1800+'個残り<progress max="'+(n||1)+'" value="'+(n?Math.min(n,now):1)+'"></progress>'+(now<n?'今回引ける分を除いてあと '+(n-now)+'回':'目標の種火に届きます')+'</aside>'+(e?'目標までの交換例（R優先）<br>R心片 '+fmt(540*r)+'個 ＋ SR心片 '+fmt(60*(e-r))+'個':'')+(missing?'<article>全開催分であと '+missing+'交換分の心片が必要です。初期SR換算で '+fmt(missing*60)+'個。</article>':'')
+choose(mode)
+}
+function custom(n){$('count').value=n;choose(2)}
+function choose(i){
+ mode=i;let c=$('count');c.max=i===2?10000:9999999
+ if(i!==2)c.value=i===0?target:now
+ c.readOnly=i!==2
+ Array.from($('modes').children).forEach((el,j)=>el.classList.toggle('on',i===j))
+ run(false)
+}
+function run(test=true){
+let n=get('count'),hits=data.map(()=>0)
+$('sample').innerHTML='<aside>10連優先で細片 '+fmt(price(n))+'個<br>回数報酬　<strong>種火 ＋'+fmt(reward(n))+'個</strong></aside>'
+$('draw').textContent=n?fmt(n)+'回 引いてみる':'回数を選んでください'
+$('draw').disabled=!n
+if(test)for(let j=0;j<n;j++){let x=Math.random()*10000;for(let [i,q,p] of pool)if((x-=Math.round(p*100))<0){hits[i]+=q;break}}
+$('result').innerHTML=test?'<aside><b>種火 ＋'+fmt(reward(n))+'個　／　おまけ '+hits.filter(Boolean).length+'種類</b><hr>'+hits.map((h,i)=>h?data[i][0]+' × '+fmt(h):'').filter(Boolean).join('<br>')+'</aside>':''
+$('rows').innerHTML=data.map(([t,q,p,u=0,v=0],i)=>{
+let prob=100*(1-(1-(p+v)/100)**n)
+return '<tr><td>'+t+'</td><td>'+fmt(n*(q*p+u*v)/100)+'</td><td>'+(prob>99.9?'&gt;99.9':fmt(prob))+'%</td><td>'+(test?fmt(hits[i]):'–')+'</td></tr>'}).join('')
+}
+document.oninput=e=>e.target.id==='count'?run(false):calc()
+document.onchange=e=>{if(e.target.type==='number')e.target.value=val(e.target)}
+add()
+</script>
+</body>
+</html>
