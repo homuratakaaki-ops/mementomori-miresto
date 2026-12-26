@@ -41271,15 +41271,15 @@
       "subCategory": "共鳴 / 被ダメ共有",
       "target": "防御力が最も高い敵と最も低い敵",
       "multiplierText": "魔法750%×2体 / 敵1体時1500%",
-      "duration": "4T",
+      "duration": "ターン制限なし",
       "ct": 4,
-      "condition": "防御力が最も高い敵と最も低い敵に4ターンの共鳴（互いに受けたダメージの40%、解除不可）を付与してから魔法750%で攻撃。攻撃前の生存敵が1体なら魔法ダメージ2倍。片方の戦闘不能または自身の次のS1発動で共鳴解除。",
+      "condition": "防御力が最も高い敵と最も低い敵にターン制限のない共鳴（互いに受けたダメージの40%、解除不可）を付与してから魔法750%で攻撃。攻撃前の生存敵が1体なら魔法ダメージ2倍。片方の戦闘不能または自身の次のS1発動で共鳴解除。",
       "exclusiveWeapon": "専用Lv1: 共鳴で互いに受けるダメージが50%になる。",
       "compareMemo": "専用武器：双星の叙事詩。",
       "weaponPassive": "魔力+8% / 攻撃力+18% / 物魔防御貫通+7000",
       "noteUrl": "",
       "imageUrl": "",
-      "sourceUrl": "https://mmmr.huijiwiki.com/wiki/%E8%A7%92%E8%89%B2/160",
+      "sourceUrl": "https://ichigogames.net/mementomori/enuma_elish/",
       "plainSummary": "共鳴で敵2体のダメージを共有させ、魔法攻撃する。",
       "steps": [
         {
@@ -41310,7 +41310,7 @@
             {
               "text": "共鳴を付与",
               "term": "共鳴",
-              "duration": "4ターン",
+              "duration": "ターン制限なし",
               "note": "解除不可"
             },
             {
