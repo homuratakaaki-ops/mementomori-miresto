@@ -1,0 +1,110 @@
+<!doctype html><html lang="ja">
+<head>
+<meta name="description" content="メメントモリのルーン合成を比較。手持ちから必要チケット・ゴールド・ダイヤと目標スピードに届く組み合わせを計算できます。">
+<link rel="canonical" href="https://memento.musoudc.com/rune-calc.html">
+<meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>ルーン合成・必要素材・スピード逆算｜メメントモリ攻略</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="./assets/miresto/miresto-icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="./assets/miresto/miresto-icon-180.png">
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ルーン合成・必要素材・スピード逆算｜メメントモリ攻略">
+<meta property="og:description" content="メメントモリのルーン合成を比較。手持ちから必要チケット・ゴールド・ダイヤと目標スピードに届く組み合わせを計算できます。">
+<meta property="og:url" content="https://memento.musoudc.com/rune-calc.html">
+<meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f4ef;color:#223c40;font:15px/1.65 system-ui;font-variant-numeric:tabular-nums}main{max-width:700px;margin:auto;padding:14px}header{background:linear-gradient(120deg,#10333e,#22615e);color:white;padding:24px;border-radius:20px}small{letter-spacing:2px;color:#ebd29b}h1{font: bold 26px serif;margin:8px 0}section,details{background:white;border:1px solid #dfe4dd;border-radius:16px;margin:12px 0;padding:16px}h2{font-size:16px;margin:0 0 10px}button,input,select{font:inherit;font-size:16px;border:1px solid #cddbd6;border-radius:9px;background:white;padding:8px;color:inherit;min-width:0;width:100%}button,summary{cursor:pointer;font-weight:bold}button{font-size:14px}button.on{background:#165954;color:white}nav,.grid,.row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}nav{margin-top:14px}.grid{grid-template-columns:repeat(5,1fr)}label{font-size:12px;color:#51696d;min-width:0}input{text-align:center;padding:7px 1px}p{font-size:13px;color:#56696a;margin:8px 0}.hero{background:#e3f2eb;padding:14px;border-radius:12px}strong{font-size:26px;color:#075f54}.bad{color:#ad402e}.line{padding:10px 0;border-bottom:1px solid #e5eae8}b{color:#11635d}details{font-size:14px}summary{color:#175955;padding:10px 0}footer small{letter-spacing:0;color:#56696a}a{color:#136a65}#out{overflow-wrap:anywhere}.grid input:not(:placeholder-shown){background:#fff3d8} [hidden]{display:none!important}body{padding-bottom:40px}
+</style>
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head><body><main>
+<a href="./index.html">← トップ</a>
+<header><small>◇　MIRESTO　 /　メメントモリ</small><h1>ルーン合成ノート</h1>合成する前に、3部位の合計を比べよう。</header>
+<nav id=tabs><button class=on>合成比較</button><button>必要素材</button><button>速度逆算</button></nav>
+<section><h2 id=head></h2>
+<div class=row><label style="grid-column:span 2">ルーン<select id=kind><option>スピード</option><option>物魔防御貫通</option><option>攻撃力</option><option>クリティカル</option></select></label><label>使える部位<select id=slots><option>3</option><option>2</option><option>1</option></select></label></div>
+<div id=goal><p>各部位の目標Lv以上を用意します。0は指定なし。</p><div class=row id=targets></div></div>
+<div id=speed class=row><label>素の速度<input id=base type=number value=3000 min=0 max=99999></label><label>バフ %<input id=buff type=number value=0 step=0.1 min=0 max=999></label><label>目標速度<input id=aim type=number value=3300 min=1 max=999999></label></div>
+<p id=note></p><div class=row><button onclick="preset(1)">記事の例</button><button onclick="preset(2)">貫通の例</button><button onclick="preset(0)">手持ちゼロ</button></div>
+<p id=state></p><div class=grid id=stock></div>
+<details><summary>他のキャラ用に取り置く個数</summary><p>上の総数のうち、使わずに残す個数を入力。</p><div class=grid id=keep></div></details>
+<label id=wallet>所持チケット（枚）<input type=number min=0 max=9999999 id=ticket value=0></label>
+</section><section id=out aria-live=polite></section>
+<details><summary>計算条件・出典</summary>1人分の同種ルーンを比較。取り置きは装着にも合成にも使いません。分解なし。Lv9まで直接交換し、残りは低い順に合成。枠解放費は別。必要素材・速度は追加チケット、ダイヤ、ゴールドの順に節約。同費用では合計値を優先。速度は（素の速度＋ルーン）×（1＋バフ％÷100）の切り捨て目安。乱数やデバフは含まず先手保証なし。<p>攻略資料に基づく参考値です。入力はページを閉じると消えます。</p><a href="https://wikiwiki.jp/mememori/ルーン">有志Wiki</a> ／ <a href="https://note.com/wazu_019/n/n471b0bd38d97">ワーズさんの解説</a></details>
+<a href="./speed-calc.html">編成全体の行動順を確認する →</a>
+<p style="margin-bottom:40px">合成の前に、ほかの編成で使うルーンが取り置きに含まれているか確認してください。</p>
+<!-- ad:bottom -->
+<aside class="ad-slot" aria-label="広告">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6389066329814944"
+       data-ad-slot="6111654373"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /ad:bottom -->
+<footer><p><a href="./index.html">トップ</a>　<a href="./privacy.html">プライバシー</a>　<a href="./contact.html">お問い合わせ</a></p><small>非公式ツール ｜ 2026年12月時点の攻略資料に基づく参考値です。入力内容は再読み込みでリセットされます。</small></footer>
+</main><script>
+const $=x=>document.getElementById(x),data=[[10,25,240,60],[18,45,440,100],[33,80,810,190],[53,140,1480,370],[80,250,2710,730],[110,430,4950,1450],[150,750,9050,2890],[195,1300,16500,5770],[240,2200,30200,11500],[300,3710,55300,22900],[360,6250,101000,45700],[425,10400,184000,91300],[500,15900,338000,167000],[575,21900,617000,277000],[660,26900,1090000,416000]],N=x=>x.toLocaleString('ja-JP'),zero=()=>Array(16).fill(0),levels=Array.from({length:15},(_,i)=>i+1),fmt=a=>a.length?'Lv'+a.join('・'):'なし',list=a=>levels.filter(i=>a[i]).map(i=>'Lv'+i+'×'+a[i]).join('、')||'なし'
+let mode=0,inv=Array.from({length:4},()=>[zero(),zero()]),k=0
+for(let id of ['stock','keep','targets'])$(id).innerHTML=(id=='targets'?[1,2,3]:levels).map(i=>'<label>'+(id=='targets'?i+'部位目':'Lv'+i)+'<input type=number inputmode=numeric min=0 max='+(id=='targets'?15:999)+' placeholder="0" '+(id=='targets'?'value=13':'')+'></label>').join('')
+const fields=id=>Array.from($(id).querySelectorAll('input'))
+function paint(){['stock','keep'].forEach((id,j)=>fields(id).forEach((e,i)=>e.value=inv[k][j][i+1]||''));$('kind').selectedIndex=k;run()}
+function preset(i){if(i){mode=0;k=i-1;$('slots').value=3}inv[k]=[zero(),zero()];for(let l of i==1?[13,13,11,11]:i==2?[9,9,8,7,7]:[])inv[k][0][l]++;paint()}
+Array.from($('tabs').children).forEach((e,i)=>e.onclick=()=>{mode=i;if(i==2)k=0;paint()})
+$('kind').onchange=e=>{k=e.target.selectedIndex;paint()}
+document.oninput=e=>{if(e.target.id!='kind')run()}
+function plan(a,h){
+let need=zero(),left=h.slice(),mix=zero(),buy=zero(),t=0,g=0,d=0
+a.forEach(i=>need[i]++)
+for(let i=15;i;i--){let n=Math.max(0,need[i]-h[i]);left[i]=Math.max(0,h[i]-need[i]);if(i==1){t=n*2;buy[i]=n}else{mix[i]=n;need[i-1]+=2*n;if(i>=13)d+=n*(i-12)*100;else g+=n*[0,0,5,10,25,50,100,175,250,375,500,625,750][i]*1000}}
+for(let i=1;i<9;i++){let n=Math.min(Math.floor(buy[i]/2),mix[i+1]);buy[i]-=2*n;buy[i+1]+=n;mix[i+1]-=n}
+return {a,t,g,d,left,buy,mix,v:a.reduce((s,i)=>s+data[i-1][k],0)}
+}
+function run(){
+let m=mode,s=+$('slots').value,o=$('out')
+Array.from($('tabs').children).forEach((b,i)=>b.className=i==m?'on':'')
+$('kind').disabled=m==2;$('speed').hidden=m!=2;$('goal').hidden=m!=1;$('wallet').hidden=!m
+fields('targets').forEach((e,i)=>e.disabled=i>=s)
+$('head').textContent=['手持ちだけで最も伸びる合成順','目標まであと何枚？','目標速度に届く最少チケット'][m]
+$('note').textContent=(m==2?'素の速度はルーン・バフを除いた値。':'')+'使いたい装着分も含めて入力。種類ごとに手持ちを保持します。'
+$('state').textContent=$('kind').value+'の手持ち（個）'
+if([...document.querySelectorAll('input')].some(e=>!e.closest('[hidden]')&&!e.disabled&&(!e.validity.valid||(!e.value&&['base','aim'].includes(e.id)))))return o.textContent='入力範囲を確認してください。個数は0〜999、目標Lvは0〜15です。'
+let h=zero()
+for(let j=0;j<2;j++)fields(j?'keep':'stock').forEach((e,i)=>inv[k][j][i+1]=+e.value)
+for(let i of levels){h[i]=inv[k][0][i]-inv[k][1][i];if(h[i]<0)return o.textContent='Lv'+i+'の取り置きが手持ちを超えています。'}
+let target=fields('targets').slice(0,s).map(e=>+e.value).filter(Boolean).sort((a,b)=>b-a)
+if(m==1&&!target.length)return o.textContent='目標Lvを1つ以上入力してください。'
+let vel=v=>Math.floor((+$('base').value+v)*(1000+Math.round(10*$('buff').value))/1000),all=[]
+function walk(a,max){if(m!=1||a.length==target.length&&a.every((x,i)=>x>=target[i])){let p=plan(a,h);if(m==0?!p.t:m==1||vel(p.v)>=+$('aim').value)all.push(p)}
+if(a.length<(m==1?target.length:s))for(let i=max;i;i--)walk([...a,i],i)}
+walk([],15)
+if(!all.length)return o.textContent='この部位数では届きません。最大速度は '+N(vel(s*660))+' です。'
+let cost=(x,y)=>x.t-y.t||x.d-y.d||x.g-y.g||y.v-x.v||x.a.length-y.a.length
+all.sort((x,y)=>m?cost(x,y):y.v-x.v||cost(x,y))
+let p=all[0],top=h=>levels.slice().reverse().flatMap(i=>Array(Math.min(s,h[i])).fill(i)).slice(0,s),now=plan(top(h),h),diff=x=>'<b class="'+(x<0?'bad':'')+'">'+(x>0?'+':'')+N(x)+'</b>',cash=x=>N(x.t)+'枚 ／ '+N(x.g)+' G ／ '+N(x.d)+' ダイヤ'
+let r='<div class=hero>'+fmt(p.a)+'<br><strong>'+(m==2?'速度 '+N(vel(p.v)):'＋'+N(p.v))+'</strong><br>'+(m?'追加費用':'合成前 '+fmt(now.a)+'（＋'+N(now.v)+'） → 差 '+diff(p.v-now.v))+'<br>'+cash(p)+'</div>'
+if(m)r+='<p>チケット不足 <b>'+N(Math.max(0,p.t-$('ticket').value))+'枚</b> ／ ルーン合計 ＋'+N(p.v)+'</p>'
+r+='<div class=line>交換　'+list(p.buy)+'</div><div class=line>合成手順（低い順）<br>'+(levels.filter(i=>p.mix[i]).map(i=>'Lv'+(i-1)+' → Lv'+i+'　'+N(p.mix[i])+'回').join('<br>')||'合成不要')+'</div><p>余り（取り置き別）　'+list(p.left)+'</p>'
+if(!m){r+='<h2>次の1回だけ合成したら？</h2>';let lines=levels.filter(i=>i<15&&h[i]>=2).map(i=>{let z=h.slice();z[i]-=2;z[i+1]++;let q=plan(top(z),z),loss=now.v-q.v,rep=levels.find(j=>data[j-1][k]>=loss);return '<div class=line>Lv'+i+'同士 → '+fmt(q.a)+'<br>合計 '+N(q.v)+'　'+diff(-loss)+(loss>0&&q.a.length<s?'<br>空きにLv'+rep+'以上で元の合計に到達':'')+'</div>'});r+=lines.join('')||'<p>合成できる同種・同Lvのペアがありません。</p>'}
+else r+='<details><summary>ほかの候補</summary>'+ (all.slice(1,5).map(q=>'<div class=line>'+fmt(q.a)+'　'+N(m==2?vel(q.v):q.v)+'<br>'+cash(q)+'</div>').join('')||'なし')+'</details>'
+o.innerHTML=r
+}
+document.addEventListener("click",({target})=>{if(target.matches("input[type=number]") && target.value!=="") target.select()})
+preset(1)
+</script></body></html>

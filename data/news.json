@@ -792,6 +792,13 @@
       "url": "pages/characters/shizu_snow.html",
       "text": "［雪花の誓い］シズの復刻予告。12/28開始予定。開始時刻・終了日時は未発表。",
       "sourceUrl": "https://x.com/mementomori_boi/status/2136658566459375841"
+    },
+    {
+      "id": "2026-12-27-rune-calc",
+      "date": "2026-12-27",
+      "kind": "サイト更新",
+      "text": "ルーン合成の計算ツールを追加。手持ちから合成前後の差、必要素材、目標スピードに届く組み合わせを確認できます。",
+      "url": "rune-calc.html"
     }
   ]
 }
