@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
 <meta name="twitter:card" content="summary_large_image">
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f3f4ef;color:#223c40;font:15px/1.65 system-ui;font-variant-numeric:tabular-nums}main{max-width:700px;margin:auto;padding:14px}header{background:linear-gradient(120deg,#10333e,#22615e);color:white;padding:24px;border-radius:20px}small{letter-spacing:2px;color:#ebd29b}h1{font: bold 26px serif;margin:8px 0}section,details{background:white;border:1px solid #dfe4dd;border-radius:16px;margin:12px 0;padding:16px}h2{font-size:16px;margin:0 0 10px}button,input,select{font:inherit;font-size:16px;border:1px solid #cddbd6;border-radius:9px;background:white;padding:8px;color:inherit;min-width:0;width:100%}button,summary{cursor:pointer;font-weight:bold}button{font-size:14px}button.on{background:#165954;color:white}nav,.grid,.row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}nav{margin-top:14px}.grid{grid-template-columns:repeat(5,1fr)}label{font-size:12px;color:#51696d;min-width:0}input{text-align:center;padding:7px 1px}p{font-size:13px;color:#56696a;margin:8px 0}.hero{background:#e3f2eb;padding:14px;border-radius:12px}strong{font-size:26px;color:#075f54}.bad{color:#ad402e}.line{padding:10px 0;border-bottom:1px solid #e5eae8}b{color:#11635d}details{font-size:14px}summary{color:#175955}a{color:#136a65}#out{overflow-wrap:anywhere}.grid input:not(:placeholder-shown){background:#fff3d8} [hidden]{display:none!important}body{padding-bottom:40px}
+*{box-sizing:border-box}body{margin:0;background:#f3f4ef;color:#223c40;font:15px/1.65 system-ui;font-variant-numeric:tabular-nums}main{max-width:700px;margin:auto;padding:14px}header{background:linear-gradient(120deg,#10333e,#22615e);color:white;padding:24px;border-radius:20px}small{letter-spacing:2px;color:#ebd29b}h1{font: bold 26px serif;margin:8px 0}section,details{background:white;border:1px solid #dfe4dd;border-radius:16px;margin:12px 0;padding:16px}h2{font-size:16px;margin:0 0 10px}button,input,select{font:inherit;font-size:16px;border:1px solid #cddbd6;border-radius:9px;background:white;padding:8px;color:inherit;min-width:0;width:100%}button,summary{cursor:pointer;font-weight:bold}button{font-size:14px}button.on{background:#165954;color:white}nav,.grid,.row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}nav{margin-top:14px}.grid{grid-template-columns:repeat(5,1fr)}label{font-size:12px;color:#51696d;min-width:0}input{text-align:center;padding:7px 1px}p{font-size:13px;color:#56696a;margin:8px 0}.hero{background:#e3f2eb;padding:14px;border-radius:12px}strong{font-size:26px;color:#075f54}.bad{color:#ad402e}.line{padding:10px 0;border-bottom:1px solid #e5eae8}b{color:#11635d}details{font-size:14px}summary{color:#175955;padding:10px 0}footer small{letter-spacing:0;color:#56696a}a{color:#136a65}#out{overflow-wrap:anywhere}.grid input:not(:placeholder-shown){background:#fff3d8} [hidden]{display:none!important}body{padding-bottom:40px}
 </style>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -58,7 +58,7 @@
   <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
 </aside>
 <!-- /ad:bottom -->
-<footer><p><a href="./index.html">トップ</a>　<a href="./privacy.html">プライバシー</a>　<a href="./contact.html">お問い合わせ</a></p><small>非公式ツール ｜ 2026年12月14〜25日開催分のゲーム内表示と調査記録に基づく試算。10回目の報酬は実機資料で確認。以後も10回ごとに種火10個とする複数報告を採用し、上限なしと仮定。進化条件の判定や他の入手経路は含みません。入力内容は再読み込みでリセットされます。</small></footer>
+<footer><p><a href="./index.html">トップ</a>　<a href="./privacy.html">プライバシー</a>　<a href="./contact.html">お問い合わせ</a></p><small>非公式ツール ｜ 2026年12月時点の攻略資料に基づく参考値です。入力内容は再読み込みでリセットされます。</small></footer>
 </main><script>
 const $=x=>document.getElementById(x),data=[[10,25,240,60],[18,45,440,100],[33,80,810,190],[53,140,1480,370],[80,250,2710,730],[110,430,4950,1450],[150,750,9050,2890],[195,1300,16500,5770],[240,2200,30200,11500],[300,3710,55300,22900],[360,6250,101000,45700],[425,10400,184000,91300],[500,15900,338000,167000],[575,21900,617000,277000],[660,26900,1090000,416000]],N=x=>x.toLocaleString('ja-JP'),zero=()=>Array(16).fill(0),levels=Array.from({length:15},(_,i)=>i+1),fmt=a=>a.length?'Lv'+a.join('・'):'なし',list=a=>levels.filter(i=>a[i]).map(i=>'Lv'+i+'×'+a[i]).join('、')||'なし'
 let mode=0,inv=Array.from({length:4},()=>[zero(),zero()]),k=0
@@ -73,7 +73,7 @@ function plan(a,h){
 let need=zero(),left=h.slice(),mix=zero(),buy=zero(),t=0,g=0,d=0
 a.forEach(i=>need[i]++)
 for(let i=15;i;i--){let n=Math.max(0,need[i]-h[i]);left[i]=Math.max(0,h[i]-need[i]);if(i==1){t=n*2;buy[i]=n}else{mix[i]=n;need[i-1]+=2*n;if(i>=13)d+=n*(i-12)*100;else g+=n*[0,0,5,10,25,50,100,175,250,375,500,625,750][i]*1000}}
-for(let i=1;i<9;i++){let n=Math.floor(buy[i]/2);buy[i]-=2*n;buy[i+1]+=n;mix[i+1]-=n}
+for(let i=1;i<9;i++){let n=Math.min(Math.floor(buy[i]/2),mix[i+1]);buy[i]-=2*n;buy[i+1]+=n;mix[i+1]-=n}
 return {a,t,g,d,left,buy,mix,v:a.reduce((s,i)=>s+data[i-1][k],0)}
 }
 function run(){
