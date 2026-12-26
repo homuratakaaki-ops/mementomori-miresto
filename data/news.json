@@ -782,6 +782,16 @@
       "kind": "サイト更新",
       "url": "pages/characters/enuma_elish.html",
       "text": "エヌマ＆エリシュのS1と共鳴ガイドを訂正。共鳴にターン数の制限はなく、解除条件とCT4はそのままです。"
+    },
+    {
+      "id": "2026-12-26-shizu-snow-announcement",
+      "date": "2026-12-26",
+      "kind": "復刻",
+      "characterId": "shizu_snow",
+      "announcement": true,
+      "url": "pages/characters/shizu_snow.html",
+      "text": "［雪花の誓い］シズの復刻予告。12/28開始予定。開始時刻・終了日時は未発表。",
+      "sourceUrl": "https://x.com/mementomori_boi/status/2136658566459375841"
     }
   ]
 }

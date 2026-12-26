@@ -18500,7 +18500,7 @@
       "attribute": "紅",
       "pageSlug": "shizu_snow",
       "availability": "星の導き",
-      "pickupCount": 2,
+      "pickupCount": 3,
       "pickupHistory": [
         {
           "date": "2025-02-14",
@@ -18512,6 +18512,12 @@
           "endDate": "2026-01-15",
           "kind": "復刻",
           "round": 2
+        },
+        {
+          "date": "2026-12-28",
+          "kind": "復刻",
+          "round": 3,
+          "announced": true
         }
       ]
     },
