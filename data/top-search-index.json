@@ -167,6 +167,7 @@
   {"name":"透明","url":"pages/status/transparency.html","type":"ガイド","terms":["敵味方の対象から外れるバフ。味方の回復・強化への影響、付与3キャラの持続・条件、ステルスとの違いを比較します。"]},
   {"name":"バフ・弱体効果のターン増減","url":"pages/status/turn-duration.html","type":"ガイド","terms":["効果の残り時間を伸ばす・縮める仕組みと、解除・固有消費・付与時の持続調整の違い。"]},
   {"name":"脱力","url":"pages/status/weakness.html","type":"ガイド","terms":["脱力は、対象のバトル中ステータスの攻撃力を下げる弱体効果です。重ね掛けしたときの扱いと、使えるキャラを整理します。"]},
+  {"name":"ルーン攻略","url":"rune-guide.html","type":"ガイド","terms":["合成の順番とチケットの使い方","るーん","物魔防御貫通","スピードルーン"]},
   {"name":"キャラ一覧","url":"pages/characters/index.html","type":"ツール・案内","terms":["属性・スキル・育成"]},
   {"name":"スキル比較DB","url":"compare-prototype.html","type":"ツール・案内","terms":["火力・シールド・妨害"]},
   {"name":"状態異常・特殊効果","url":"pages/status/index.html","type":"ツール・案内","terms":["効果の仕組み・対策"]},
