@@ -550,8 +550,9 @@
   **ツールは操作部から離れた最下部だけ**（入力欄やボタンの近くに置かない）。
 - 出さない: TOP（ナビ主体）／404／`pack-viewer.html`（開発用）／
   `about` ・ `disclaimer` ・ `privacy` ・ `contact` などの薄いページ／`veela.html`（転送）／所有権確認ファイル。
-- 出すページの一覧は `scripts/build-ads.mjs` の `EXPECTED_AD_PAGES` にあり、
-  **ここに挙げたページに枠が無いとビルドが止まります**（目印の置き忘れ対策）。増やすときは依頼で決めてから足すこと。
+- 新規HTMLは掲載方針を決めてから `scripts/build-ads.mjs` の下部必須 `EXPECTED_AD_PAGES` または非掲載 `NO_AD_PAGES` に登録。
+  キャラ詳細と状態異常ガイドは character-index.json の pageSlug と data/status/*.json から自動登録する。
+  未登録・重複・登録先消失はエラー。全停止・一時停止中も必須の下部目印は残す。検査は `node scripts/verify-ad-policy.mjs`。
 
 ### 生成時に点検していること
 

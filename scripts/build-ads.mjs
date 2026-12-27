@@ -48,12 +48,51 @@ const EXPECTED_AD_PAGES = [
   "gacha-simulator.html",
   "party-builder.html",
   "speed-calc.html",
+  "rune-calc.html",
+  "rune-guide.html",
+  "yoake-lr.html",
   "pages/arcana/index.html",
   "pages/characters/index.html",
   "pages/guide/index.html",
   "pages/status/index.html",
-  "pages/status/poison.html"
+  "pages/status/countermeasures.html"
 ];
+
+const NO_AD_PAGES = [
+  "404.html", "about.html", "contact.html", "disclaimer.html", "index.html",
+  "pack-viewer.html", "privacy.html", "support.html", "google979fbe70cb4d3990.html",
+  "pages/characters/veela.html", "pages/mechanics.html", "pages/updates/aine-2026-10-15.html",
+  "previews/20261029-a8f3c1/elfriede_superbia.html"
+];
+
+// HTMLの広告目印に依存せず、生成元と明示的な掲載方針から対象を確定する。
+function pagePolicy(errors) {
+  const policy = new Map();
+  function register(path, required) {
+    if (policy.has(path)) errors.push(`${path}: 広告方針の登録が重複`);
+    policy.set(path, required);
+  }
+  for (const path of EXPECTED_AD_PAGES) register(path, true);
+  for (const path of NO_AD_PAGES) register(path, false);
+  const index = JSON.parse(readFileSync(join(ROOT, "data/character-index.json"), "utf8"));
+  for (const { pageSlug } of index.characters) register(`pages/characters/${pageSlug}.html`, true);
+  for (const file of readdirSync(join(ROOT, "data/status"))) {
+    if (file.endsWith(".json")) register(`pages/status/${file.slice(0, -5)}.html`, true);
+  }
+  return policy;
+}
+
+function checkPolicy(path, html, required, errors) {
+  if (required === undefined) {
+    errors.push(`${path}: 広告方針が未登録（EXPECTED_AD_PAGES または NO_AD_PAGES を確認）`);
+  } else if (!required) {
+    if ([ad.SLOT_MARK, ad.SLOT_END, ad.MID_MARK, ad.MID_END, ad.HEAD_MARK, ad.HEAD_END]
+        .some(mark => html.includes(mark))) errors.push(`${path}: 非掲載ページに広告目印があります`);
+  } else if (countOf(html, ad.SLOT_MARK) !== 1 || countOf(html, ad.SLOT_END) > 1 ||
+      (html.includes(ad.SLOT_END) && html.indexOf(ad.SLOT_END) < html.indexOf(ad.SLOT_MARK))) {
+    errors.push(`${path}: 下部広告の目印が欠落・重複・順序不正（<!-- ad:bottom --> が1つ必要）`);
+  }
+}
 
 function listHtml(dir, out) {
   for (const name of readdirSync(dir)) {
@@ -370,35 +409,34 @@ export function buildAds(options) {
   const midPages = { character: [], guide: [] };
 
   validateConfig(ads, errors);
+  const remaining = pagePolicy(errors);
 
   for (const path of files) {
     const relPath = relative(ROOT, path).split(sep).join("/");
     const original = readFileSync(path, "utf8");
 
+    const required = remaining.get(relPath);
+    remaining.delete(relPath);
+    const before = errors.length;
+    checkPolicy(relPath, original, required, errors);
     validateAbSource(relPath, original, ads, errors);
+    if (errors.length !== before) continue;
     const applied = applyToPage(relPath, original, ads);
     if (applied.missingHead) errors.push(`${relPath}: </head> が見つからず読み込みタグを入れられない`);
     if (applied.html !== original && writeIfChanged(path, applied.html)) written.push(relPath);
 
     const result = validatePage(relPath, applied.html, ads, errors);
+    if (required && (countOf(applied.html, ad.SLOT_MARK) !== 1 ||
+        countOf(applied.html, ad.SLOT_END) !== 1 ||
+        (ad.adsReady(ads) && !result.off && !result.shown))) {
+      errors.push(`${relPath}: 下部広告の生成結果が不正`);
+    }
     if (result.shown) shown += 1;
     if (result.midShown) midShown[result.midKind] += 1;
     if (result.midKind && applied.html.includes(ad.MID_MARK)) midPages[result.midKind].push(relPath);
   }
 
-  // 出すと決めたページに目印が無いまま公開されるのを防ぐ。
-  const slotPages = new Set();
-  for (const path of files) {
-    const relPath = relative(ROOT, path).split(sep).join("/");
-    const html = readFileSync(path, "utf8");
-    if (html.includes('class="adsbygoogle"') ||
-      (relPath === ad.AB_PAGE && ad.abReady(ads) && html.includes('id="ab01-bottom"'))) slotPages.add(relPath);
-  }
-  if (ad.adsReady(ads)) {
-    for (const relPath of EXPECTED_AD_PAGES) {
-      if (!slotPages.has(relPath)) errors.push(`${relPath}: 広告を出すページなのに枠が無い（<!-- ad:bottom --> を置くこと）`);
-    }
-  }
+  for (const path of remaining.keys()) errors.push(`${path}: 広告方針の登録先が存在しません`);
 
   if (errors.length) {
     for (const message of errors) console.error(`検証NG: ${message}`);
