@@ -74,7 +74,7 @@ nav{grid-template-columns:1fr}nav a{border-bottom:1px solid #cfded9;text-decorat
 <p>一方、今週の累計が34回なら、あと1回で週間報酬の魔水晶3個がもらえます。こちらは月曜午前4時にリセットされるので、今週中に受け取りたい場合は残り時間を確認しましょう。</p>
 <figure><a href="./assets/weapon-guide/gacha.webp"><img loading="lazy" decoding="async" width="1090" height="583" alt="左上は「あと5回で魔水晶10個確定」、右下は「35／35」。週間報酬を取り切った後も、確定までの回数は別に進みます。" src="./assets/weapon-guide/gacha.webp"></a><figcaption>左上は「あと5回で魔水晶10個確定」、右下は「35／35」。週間報酬を取り切った後も、確定までの回数は別に進みます。</figcaption></figure>
 <table><tr><th>今週の累計</th><th>4回</th><th>15回</th><th>25回</th><th>35回</th></tr><tr><td>その時の報酬</td><td>2個</td><td>2個</td><td>3個</td><td>3個</td></tr></table><p>毎日無料分だけを引く週でも、4回目の2個は受け取れます。</p>
-<details><summary>ゲーム内の回数報酬と提供割合を見る</summary>
+<details id="gacha-rewards"><summary>ゲーム内の回数報酬と提供割合を見る</summary>
 <figure><a href="./assets/weapon-guide/rules.webp"><img loading="lazy" decoding="async" width="780" height="288" alt="毎日1回無料。累計ガチャ回数は月曜午前4時にリセット。" src="./assets/weapon-guide/rules.webp"></a><figcaption>毎日1回無料。累計ガチャ回数は月曜午前4時にリセット。</figcaption></figure>
 <figure><a href="./assets/weapon-guide/rewards-early.webp"><img loading="lazy" decoding="async" width="780" height="302" alt="4・15・25回目の報酬" src="./assets/weapon-guide/rewards-early.webp"></a><figcaption>4・15・25回目の報酬</figcaption></figure>
 <figure><a href="./assets/weapon-guide/rewards-late.webp"><img loading="lazy" decoding="async" width="780" height="186" alt="25・35回目の報酬。25回目は上の画像と重複。" src="./assets/weapon-guide/rewards-late.webp"></a><figcaption>25・35回目の報酬。25回目は上の画像と重複。</figcaption></figure>
@@ -116,4 +116,29 @@ nav{grid-template-columns:1fr}nav a{border-bottom:1px solid #cfded9;text-decorat
 <!-- /ad:bottom -->
 <footer><a href="./index.html">トップ</a>　<a href="./privacy.html">プライバシー</a>　<a href="./contact.html">お問い合わせ</a></footer></main>
 
+<script>
+(() => {
+  const rewards = document.getElementById('gacha-rewards');
+  // この履歴項目だけに記録し、スクロール位置の復元はブラウザに任せる。
+  function remember(open) {
+    if (Boolean(history.state?.weaponRewardsOpen) === open) return;
+    try {
+      history.replaceState({ ...history.state, weaponRewardsOpen: open }, '');
+    } catch {
+      // 履歴を変更できない場合も通常の画像リンクとして使える。
+    }
+  }
+  if (performance.getEntriesByType('navigation')[0]?.type === 'back_forward') {
+    if (history.state?.weaponRewardsOpen) rewards.open = true;
+  } else {
+    remember(false);
+  }
+  rewards.addEventListener('click', event => {
+    if (event.target.closest('figure a') && rewards.open) remember(true);
+  });
+  rewards.addEventListener('toggle', () => {
+    if (!rewards.open) remember(false);
+  });
+})();
+</script>
 </body></html>
