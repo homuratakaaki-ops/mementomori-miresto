@@ -170,7 +170,7 @@ function renderGachaPlan() {
   document.querySelector('#planExpectedTotal').textContent = `${formatNumber(result.total, 2)}個`;
 
   const shortage = Math.max(targetCrystals - state.crystals, 0);
-  const longTermPlan = calcWeeksAndDiamonds(shortage, plan, state.usedTodayFree, state.gachaTickets);
+  const longTermPlan = calcWeeksAndDiamonds(shortage, plan, state.usedTodayFree, state.gachaTickets, state.pullsUntilGuaranteed);
   const weeksNeeded = longTermPlan?.weeksNeeded || 0;
   const totalPaidPulls = longTermPlan?.paidPulls || 0;
 
