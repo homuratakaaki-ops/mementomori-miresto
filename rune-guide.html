@@ -25,6 +25,26 @@ nav{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#eaf3ef;font-s
 table{width:100%;border-collapse:collapse;font-size:clamp(12px,3.5vw,15px);font-variant-numeric:tabular-nums;line-height:1.55}
 td,th{text-align:right;padding:10px 3px;border-bottom:1px solid #d6e2df}th{background:#235852;color:white}td:first-child,th:first-child{text-align:left}tr:nth-child(odd) td{background:#edf5f2}
 ul{padding-left:1.3em}li{margin:10px 0}.go{display:block;text-align:center;background:#145e58;color:white;padding:12px;border-radius:10px;font-weight:bold}footer{font-size:14px}
+small{color:#795375;font-weight:bold}
+.ask{display:flex;align-items:center;background:#faf2f7;border-radius:18px;padding:8px;margin-top:12px;gap:3%}
+.ask img{width:29%;max-width:145px;height:auto}
+.ask h1{font-size:clamp(16px,4.65vw,29px);line-height:1.55;color:#492f49}
+td,th{padding:11px clamp(5px,2vw,18px);font-variant-numeric:tabular-nums}
+td:first-child,th:first-child{padding-left:clamp(9px,3vw,20px)}
+td:last-child,th:last-child{padding-right:clamp(9px,3vw,20px)}
+.start :is(th,td):nth-child(2),table:last-of-type :is(td,th):first-child{text-align:center}
+.start tr:last-child td{background:#def4e9;color:#12594b;font-weight:bold}
+em{font-style:normal;color:#a3454b;font-size:.88em}
+tr:last-child em{color:#11635d}
+nav a{background:white;border-radius:9px;padding:10px}
+nav{gap:7px;padding:8px}
+ @media(max-width:540px){table{font-size:12px}
+em{display:block}
+nav a{font-size:13px;padding:7px 4px}
+main{padding:0 6px}
+article{padding:12px}
+td,th{padding:9px 4px}
+}
 </style>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -41,19 +61,19 @@ ul{padding-left:1.3em}li{margin:10px 0}.go{display:block;text-align:center;backg
   <!-- /ad:head -->
 </head><body><main id="top">
 <a href="./index.html">トップ</a>　／　<a href="./pages/guide/">総合案内所</a>
-<header><small>メメントモリ　／　育成ガイド</small><h1>ルーン攻略<br>合成の順番とチケットの使い方</h1></header>
-<article>
-<p>スピードルーンのLv13が2個、Lv11が2個。3部位に付けられるなら、どちらを先に合成しますか？</p>
-<p>私はLv11同士を合成します。Lv14を作る方に目が行きますが、ここでLv13同士を合成すると、200ダイヤ使って今より遅くなるんですよね。</p>
-<table>
-<tr><th scope="col">選んだ操作</th><th scope="col">装着するLv</th><th scope="col">スピード合計</th></tr>
-<tr><td>合成しない</td><td>13・13・11</td><td>＋1,360</td></tr>
-<tr><td>Lv13同士を合成</td><td>14・11・11</td><td>＋1,295</td></tr>
-<tr><td>Lv11同士を合成</td><td>13・13・12</td><td>＋1,425</td></tr>
+<article><small>ミレストの育成ガイド　／　ルーン編</small>
+<div class="ask"><img width="512" height="512" loading="eager" src="./assets/miresto/miresto-hmm.webp" alt="考えるミレスト"><h1>ルーンを合成したら、<br>前より遅くなる？</h1></div>
+<p><b>空いた部位に何を付けるかがカギです。</b></p>
+<p>スピードルーンはLv13とLv11が各2個。<br>3か所に付けるなら、今回は<b>Lv11同士</b>を合成。</p>
+<table class="start">
+<tr><th scope="col">合成</th><th scope="col">装着Lv</th><th scope="col">スピード</th></tr>
+<tr><td>なし</td><td>13・13・11</td><td>＋1,360</td></tr>
+<tr><td>Lv13同士</td><td>14・11・11</td><td>＋1,295 <em>−65</em></td></tr>
+<tr><td>Lv11同士</td><td>13・13・12</td><td>＋1,425 <em>＋65</em></td></tr>
 </table>
-<p>どちらも追加のルーンチケットは0枚。Lv11同士なら合成に75万ゴールドがかかりますが、ダイヤは使いません。<b>同じ手持ちから、次にどの2個を合成するかでスピードに130の差が出ます。</b></p>
+<p>Lv13を2個使うと、Lv14が1個できます。空いた部位にはLv11しか残っていないので、200ダイヤ使って合計は65ダウン。</p><p>Lv11同士なら、Lv13を2個とも残せます。75万ゴールドで合計は65アップ。<b>2つの選択でスピードに130の差が出ます。</b></p>
 <a class="go" href="./rune-calc.html">ルーン合成ノートで試す →</a>
-<nav aria-label="目次"><a href="#s1">1　チケットの差</a><a href="#s2">2　合成の順番</a><a href="#s3">3　集中と分散</a><a href="#s4">4　交換の優先度</a><a href="#s5">5　付け替えの注意</a><a href="#s6">6　効果量早見表</a></nav>
+<h3>気になるところから読む</h3><nav aria-label="目次"><a href="#s1">Lv14に何枚必要？</a><a href="#s2">どれから合成する？</a><a href="#s3">1か所にまとめる？</a><a href="#s4">何と交換する？</a><a href="#s5">一括合成の注意点は？</a><a href="#s6">効果量の早見表を見る</a></nav>
 <h2 id="s1">Lv14を急がなければ、もう1人に何を付けられる？</h2>
 <p>今度は手持ちゼロから、チケット交換と合成でそろえる場合です。武器・アクセサリー・手防具にそれぞれ空きがあり、バフは含めません。</p>
 <table>
@@ -102,7 +122,7 @@ ul{padding-left:1.3em}li{margin:10px 0}.go{display:block;text-align:center;backg
 <p>このLv帯の命中なら、200下がる代わりに2枠を空けられます。そこに不足しているスピードや物魔防御貫通を付けられるなら、まとめる意味があります。</p>
 <p>ただし、命中もLv12を2個からLv13を1個にすると926,000から835,000へ下がります。低いLvで差が小さかった種類も、合成のたびに確認しましょう。</p>
 <h2 id="s4">チケットで何を交換する？ 負けた場面から考える</h2>
-<p>チケットは幻影の神殿、封印の宝箱、武具ガチャ、イベント交換所などで入手できます。攻略資料によると未鑑定ルーンからはスピードと物魔防御貫通が出ないため、私はこの2種類から交換を考えます。</p>
+<p>チケットは幻影の神殿、封印の宝箱、武具ガチャ、イベント交換所などで入手できます。未鑑定ルーンからはスピードと物魔防御貫通が出ないため、私はこの2種類から交換を考えます。</p>
 <ul><li><b>支援が攻撃に間に合わない</b>　先に動かしたいキャラのスピードを確認。攻撃役のルーンを1個外すだけで順番を調整できるなら、交換は後回しにできます。</li><li><b>当たるのに削れない</b>　物魔防御貫通が候補。武具の魔装で上げる「防御貫通」とは別の数値です。主力のダメージが直接攻撃によるものなら、先にスキルの説明を確認しましょう。</li><li><b>攻撃が外れる</b>　手持ちの命中ルーンと味方の命中バフを確認。自分で命中を補えるキャラから、命中が足りないキャラへ回す方法もあります。</li><li><b>弱体効果が入らない</b>　攻撃自体が外れたのか、命中しても弱体効果が付かなかったのかを切り分けます。相手の無効効果やスキルの発動条件も確認します。</li></ul>
 <p>序盤は主力と、その主力より先に動かしたい支援役から。攻撃役を2人に増やす時期は、2人目に残す分を決めてから合成します。複数部隊を同時に使う場合は、1部隊で付け替えて使うときよりも予備が必要です。</p>
 <h3>スピード＋300に必要な枚数</h3>
