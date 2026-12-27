@@ -15,6 +15,7 @@ assert.equal(actual.filter(x => x.type === "キャラ").length, require("../data
 assert.equal(actual.filter(x => x.type === "ツール・案内").length, 13);
 assert(actual.some(x => x.url === "rune-calc.html"));
 assert(actual.some(x => x.url === "rune-guide.html" && x.type === "ガイド"));
+assert(actual.some(x => x.url === "equipment-guide.html" && x.type === "ガイド" && x.terms.includes("精錬")));
 assert(actual.some(x => x.url === "dedicated-weapon-guide.html" && x.type === "ガイド"));
 assert(actual.some(x => x.url === "evolution-guide.html" && x.type === "ガイド"));
 assert(actual.some(x => x.url === "evolution-stats.html" && x.type === "ガイド"));

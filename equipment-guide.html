@@ -1,0 +1,135 @@
+<!doctype html><html lang="ja">
+<head>
+<meta name="description" content="装備を替えて弱くなったときの確認手順。武具継承で移る強化Lv・ルーンと、研磨や精錬の注意点をゲーム画面で解説します。">
+<link rel="canonical" href="https://memento.musoudc.com/equipment-guide.html">
+<meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>装備の基本と継承｜強化Lv・ルーン・研磨・精錬【メメントモリ】</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="./assets/miresto/miresto-icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="./assets/miresto/miresto-icon-180.png">
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="装備の基本と継承｜強化Lv・ルーン・研磨・精錬【メメントモリ】">
+<meta property="og:description" content="装備を替えて弱くなったときの確認手順。武具継承で移る強化Lv・ルーンと、研磨や精錬の注意点をゲーム画面で解説します。">
+<meta property="og:url" content="https://memento.musoudc.com/equipment-guide.html">
+<meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>*{box-sizing:border-box}
+body{background:#f5f5ef;color:#243e43;margin:0;font:16px/1.85 system-ui;overflow-wrap:anywhere}
+main{max-width:760px;margin:auto;padding:20px 14px}
+article,header,nav{border-radius:16px;background:white;padding:clamp(13px,4vw,28px);margin:16px 0}
+header{background:linear-gradient(115deg,#133443,#195f5b);color:white}
+small{color:#efd299;letter-spacing:.15em}
+h1{font:700 clamp(23px,5vw,32px)/1.5 serif;margin:6px 0}
+a,b{color:#11635d}
+h2{margin:42px 0 12px;padding:12px 0;border-top:2px solid #347973;font-size:21px;line-height:1.5}
+h3{font-size:18px;margin-top:30px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#eaf3ef;font-size:14px}
+nav a{padding:9px 3px}
+table{width:100%;border-collapse:collapse;font-size:clamp(12px,3.5vw,15px);font-variant-numeric:tabular-nums;line-height:1.55}
+td,th{text-align:right;padding:10px 3px;border-bottom:1px solid #d6e2df}
+th{background:#235852;color:white}
+td:first-child,th:first-child{text-align:left}
+tr:nth-child(odd) td{background:#edf5f2}
+ul{padding-left:1.3em}
+li{margin:10px 0}
+.go{display:block;text-align:center;background:#145e58;color:white;padding:12px;border-radius:10px;font-weight:bold}
+footer{font-size:14px}
+small{color:#795375;font-weight:bold}
+.ask{display:flex;align-items:center;background:#faf2f7;border-radius:18px;padding:8px;margin-top:12px;gap:3%}
+.ask img{width:29%;max-width:145px;height:auto}
+.ask h1{font-size:clamp(16px,4.65vw,29px);line-height:1.55;color:#492f49}
+td,th{padding:11px clamp(5px,2vw,18px);font-variant-numeric:tabular-nums}
+td:first-child,th:first-child{padding-left:clamp(9px,3vw,20px)}
+td:last-child,th:last-child{padding-right:clamp(9px,3vw,20px)}
+
+body{line-break:strict}h1,h2,h3{font-family:system-ui}h2{margin-top:32px;scroll-margin-top:10px}h3{line-height:1.5}nav{display:block;padding:8px 16px}nav a{display:block;text-decoration:none;border-bottom:1px solid #cee0da}nav a:last-child{border:0}nav a:after{content:'↓';float:right}small{display:block;margin-bottom:10px}td,th,td:last-child,th:last-child{padding:10px 6px}table{font-size:clamp(13px,3.6vw,15px)}td:not(:first-child){white-space:nowrap}.note,figcaption{font-size:14px;line-height:1.7;color:#516669}.notice{background:#fbf4e4;border-left:4px solid #b98630;padding:12px 14px}.answer{font-size:17px}.bars{display:grid;gap:10px;margin:18px 0}.bars div{display:flex;justify-content:space-between;align-items:center;font-size:14px;gap:6px}.bars i{display:block;border-radius:5px;height:10px;background:#719197;margin-top:-6px}.bars strong{font-size:16px}figure{margin:20px 0}summary{cursor:pointer;font-weight:bold;padding:12px 0;color:#165e59}details{border-bottom:1px solid #d5e4e1}details p{margin:0 0 14px}.back{display:block;text-align:right;padding:10px 0;font-size:14px}.go{text-decoration:none;margin:16px 0}ol{padding-left:1.55em}label{display:flex;gap:10px;align-items:flex-start;padding:10px 0;border-bottom:1px solid #dee7e4}input{flex:none;width:20px;height:20px;accent-color:#126458;margin:4px 0}label:has(:checked){color:#547d76;background:#eff8f3}.links a{display:block;padding:6px 0}button{padding:9px 15px;color:#155a55;border:1px solid #8baea8;border-radius:8px;background:white;font:inherit;font-size:14px}small{color:#795375}footer{padding-bottom:22px}.ask h1{font-family:system-ui}h3{color:#205d58} .shot{margin:18px 0 26px;padding:0;background:none;border:0}.shot button{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.shot img{display:block;width:100%;height:auto;border-radius:9px}.shot figcaption{font-size:14px;line-height:1.65;color:#365951;padding:7px 3px}dialog{width:98vw;max-width:none;padding:0;border:none;background:#142a2a;color:white}dialog::backdrop{background:#102121eb}dialog div{clear:both;overflow:auto;max-height:78vh}dialog img{width:max(100%,1050px);max-width:none;display:block}dialog button{padding:12px;background:white;color:#15443e;border:none;float:right}dialog p{padding:9px;margin:0;font-size:13px;color:white}dialog img{height:auto}dialog button{min-height:44px}footer{text-align:center;font-size:14px}</style>
+<!-- ga:head -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BHKBSRGSJF');
+</script>
+<!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head><body><main id="top">
+<a href="./index.html">トップ</a>　／　<a href="./pages/guide/">総合案内所</a>
+<article><small>ミレストの育成ガイド　／　装備編 01</small>
+<div class="ask"><img alt="ミレスト" src="./assets/miresto/miresto-hmm.webp"><h1>SからSSRに替えたのに、<br>前より弱くなったのはどうして？</h1></div>
+<p class="answer"><b>まず、外した武具の「強化Lv」を見てください。</b> 古い武具に強化が残っていたら、新しい武具へ「継承」できるか確認しましょう。</p>
+<p>例えば、強化Lv180まで育てたSの頭防具を、手に入れたばかりのSSRアスタロトに替えるとします。どちらも武具Lvは180です。</p>
+<figure><h3>頭防具1つの物理防御力はどう変わる？</h3>
+<div class="bars"><div>交換前のS　強化180<strong>約50,300</strong></div><i style="width:51.1%"></i><div>SSRに交換　強化0<strong style="color:#9e482e">22,307</strong></div><i style="width:22.65%;background:#c07a53"></i><div>SSRに継承　強化180<strong style="color:#126458">約98,500</strong></div><i style="background:#167466"></i></div>
+<figcaption>有志公開の武具データによる試算。ゲーム画面では未照合です。頭防具の基礎効果だけを比較しています。</figcaption></figure>
+<p>交換するだけだと、この部位の物理防御力は元の半分以下。ところが、同じSSRでも強化を引き継ぐと、交換前の約2倍になります。</p>
+<p><b>私なら、強化秘薬を使って一から育て直す前に、継承先と継承後の数値を確認します。</b></p>
+<details><summary>試算の内訳を見る</summary><p>強化Lv180の倍率を4.4162倍として、SSRの基礎値22,307に掛けると約98,512です。表示は百の位に丸めています。キャラ全体の防御力や実際の被ダメージが同じ割合で変わるわけではありません。</p></details>
+<h2 id="toc">今、どこで困っていますか？</h2>
+<nav><a href="#basic">01　武具Lvと強化Lvの違い</a><a href="#move">02　何を引き継げる？</a><a href="#stay">03　強化やルーンが移らない</a><a href="#set">04　継承しても弱い・反映されない</a><a href="#discard">05　古い装備を精錬できないときは？</a></nav>
+<a class="back" href="#toc">目次に戻る ↑</a><h2 id="basic">武具の「Lv180」と「＋180」は別の数字</h2>
+<p>武具のアイコンにある「Lv」は武具そのもののレベル。「＋」は強化した分です。同じLv180でも、＋0と＋180では基礎効果に差が出ます。</p>
+<table><tr><th>表示の例</th><th>何を表す？</th></tr><tr><td>S・SSR</td><td>レアリティ</td></tr><tr><td>Lv180</td><td>武具Lv</td></tr><tr><td>＋180</td><td>強化Lv</td></tr></table>
+<details><summary>6部位の基礎効果を確認する</summary><p>武器は攻撃力、アクセサリーは弱体効果耐性、手と足は防御力、頭は物理防御力、胴は魔法防御力です。冒頭の例で比べたのは頭の「物理防御力」です。</p></details>
+<a class="back" href="#toc">目次に戻る ↑</a><h2 id="move">継承で何が移る？</h2>
+<p>継承は、頭から頭、胴から胴のように同じ部位の武具どうしで行います。今まで育てた方が<b>継承元</b>、これから使いたい方が<b>継承先</b>です。</p>
+<ol><li>装備を替えるときに、古い武具の「＋」と、装着しているルーンを確認します。</li><li>「継承」の確認画面で、強化を受け取る武具が合っているか、継承後の表示を見ます。</li><li>持ち替えた後、使うキャラの装備画面で強化Lvとルーンを確認します。</li></ol>
+<h3>確定する前に、右側の「継承先」を見る</h3><p>下の例では、強化Lv・魔装Lv・聖装Lv・ルーンの4項目にチェックが入っています。右側にも聖装Lv2、魔装Lv9と、左と同じ4個のルーンが並んでいます。</p><figure class="shot"><button type="button" aria-label="拡大　継承確認画面。左右を下にスクロールすると、ルーンの種類とLvを見比べられます。"><img alt="継承確認画面。左右を下にスクロールすると、ルーンの種類とLvを見比べられます。" loading="lazy" decoding="async" width="1536" height="709" src="./assets/equipment-guide/inherit.webp"></button><figcaption>継承確認画面。左右を下にスクロールすると、ルーンの種類とLvを見比べられます。（タップで拡大）</figcaption></figure><figure class="shot"><button type="button" aria-label="拡大　継承後の「破邪の双脚」。＋180、聖装Lv2、魔装Lv9、ルーンLv8・7・8・8を確認できます。"><img alt="継承後の「破邪の双脚」。＋180、聖装Lv2、魔装Lv9、ルーンLv8・7・8・8を確認できます。" loading="lazy" decoding="async" width="1842" height="850" src="./assets/equipment-guide/result.webp"></button><figcaption>継承後の「破邪の双脚」。＋180、聖装Lv2、魔装Lv9、ルーンLv8・7・8・8を確認できます。（タップで拡大）</figcaption></figure><h3>強化Lvは足し算にならない</h3>
+<p>例えば、同じ武具Lv180の頭防具が2つあり、古い方が＋120、新しい方が＋30の場合。強化Lvを継承すると、次のように入れ替わります。</p>
+<table><tr><th>頭防具</th><th>継承前</th><th>継承後</th></tr><tr><td>古い方（元）</td><td>＋120</td><td>＋30</td></tr><tr><td>新しい方（先）</td><td>＋30</td><td><b>＋120</b></td></tr></table>
+<p>新しい方は＋150にはなりません。古い方にも＋30が残るので、処分する前にもう一度確認しておきましょう。</p>
+<h3>項目ごとに引き継ぎ方が違います</h3>
+<ul><li><b>強化Lv・魔装・聖装</b>　それぞれ高い方が継承先に移ります。選択継承では、移す項目を確認しましょう。</li><li><b>ルーン</b>　通常の継承では、開放済みの枠数によって移るかどうかが変わります。</li><li><b>研磨</b>　腕力・技力・魔力・耐久力の配分は移りません。</li></ul>
+<h3 id="polish">研磨した数値も引き継げる？</h3><p>強化で伸びるのは武具の基礎効果です。研磨で変わるのは、追加効果の腕力・技力・魔力・耐久力の配分です。先ほどの継承画面に「研磨」のチェック欄はありません。</p><figure class="shot"><button type="button" aria-label="拡大　一括研磨の候補。右側の「研磨前」と「研磨後」を比較します。"><img alt="一括研磨の候補。右側の「研磨前」と「研磨後」を比較します。" loading="lazy" decoding="async" width="1842" height="850" src="./assets/equipment-guide/polish.webp"></button><figcaption>一括研磨の候補。右側の「研磨前」と「研磨後」を比較します。（タップで拡大）</figcaption></figure><p>この候補を選ぶと、腕力は257,260から288,624に増えます。一方、耐久力は100,272から78,138に下がります。腕力を伸ばしたいときと、耐久力を残したいときでは、選ぶ候補が変わります。</p><p>私なら、もうすぐ装備を替える部位は、次の装備を手に入れてから研磨にダイヤを使うか考えます。</p><p class="notice">ほかのキャラが装備している武具にも継承できます。強化が消えたように見えたら、控えのキャラが同じ部位に何を装備しているかも見てみましょう。</p>
+<a class="back" href="#toc">目次に戻る ↑</a><h2 id="stay">継承したのに、強化やルーンが移らない</h2>
+<h3>ルーンは「入っている個数」より「開いている枠数」を見る</h3>
+<p>通常の継承では、古い武具の方が開放済みの枠数が多いときに、ルーンが枠ごと移ります。</p>
+<table><tr><th>元 → 先</th><th>通常の継承でルーンは？</th></tr><tr><td>4枠 → 2枠</td><td>枠ごと移る</td></tr><tr><td>4枠 → 4枠</td><td>元に残る</td></tr><tr><td>2枠 → 4枠</td><td>元に残る</td></tr></table>
+<p>この表は通常の継承の場合です。選択継承では「ルーン」のチェックと継承先の表示を確認してください。継承後も元の武具にルーンが残っていたら、外して新しい方に付け直しましょう。</p>
+<a class="go" href="./rune-guide.html">ルーンの選び方と合成の順番を見る →</a>
+<h3>強化Lvの方が継承先の武具Lvより高いとき</h3>
+<p>例えば、＋250を武具Lv180の装備に移したい場合。＋250のまま使うことはできません。ここはメインクエストの進行度によって、確認する内容が変わります。</p>
+<p><b>18-24クリア前</b><br>通常の継承では、この例の強化Lvは移りません。元の＋250をそのまま生かしたいなら、武具Lv250以上の継承先を用意しましょう。</p>
+<p><b>18-24クリア後</b><br>選択継承で強化Lv・魔装・聖装・ルーンを個別に選べるようになります。この例では＋180まで移し、超えた分は強化素材で受け取れます。</p>
+<figure class="shot"><button type="button" aria-label="拡大　武具Lv350・＋250から武具Lv180へ。＋180まで引き継ぎ、超過した70段階分は素材で戻ります。"><img alt="武具Lv350・＋250から武具Lv180へ。＋180まで引き継ぎ、超過した70段階分は素材で戻ります。" loading="lazy" decoding="async" width="1536" height="709" src="./assets/equipment-guide/refund.webp"></button><figcaption>武具Lv350・＋250から武具Lv180へ。＋180まで引き継ぎ、超過した70段階分は素材で戻ります。（タップで拡大）</figcaption></figure><p>この画面で見るのは、武具Lvの差ではなく、元の「＋250」と新しい武具の上限「180」の差です。上限を超えた分は、別の武具に強化Lvとして移せるわけではありません。確定前に「獲得」欄で返還予定の素材を確認しましょう。</p><p class="note">18-24の解放条件は攻略資料を参照。掲載したルーンの例では、継承先の変更前の開放枠数までは確認できていません。</p>
+<a class="back" href="#toc">目次に戻る ↑</a><h2 id="set">強化は移ったのに、前より弱いとき</h2>
+<h3>装備を替えた直後なら、セット効果を確認</h3>
+<p>同じシリーズを2つ装備しているときに、片方だけ別シリーズへ替えると、2セット効果が外れます。進化でシリーズ名が変わる場合も同様です。</p>
+<p>ただし、セットが崩れても、武器の覚醒で追加されるスキルが役立つ場面もあります。私は、今まで発動していた効果と、新しい装備で増える効果を見比べてから判断します。</p>
+<a class="go" href="./dedicated-weapon-guide.html">専用武器の覚醒とセット効果を見る →</a>
+<h3>リーグやギルドバトルだけなら、装備固定を確認</h3>
+<p>装備固定を使うと、固定した時点の装備で戦えます。普段の装備を変更しても、固定した内容は自動で更新されません。</p>
+<figure class="shot"><button type="button" aria-label="拡大　バトルリーグ・レジェンドリーグの更新確認。固定した武具と強さを現在の状態で上書きします。"><img alt="バトルリーグ・レジェンドリーグの更新確認。固定した武具と強さを現在の状態で上書きします。" loading="lazy" decoding="async" width="1842" height="850" src="./assets/equipment-guide/fixed.webp"></button><figcaption>バトルリーグ・レジェンドリーグの更新確認。固定した武具と強さを現在の状態で上書きします。（タップで拡大）</figcaption></figure><p>例えば、主力の武器を強化したのにギルドバトルで以前の装備が使われていたら、固定内容を確認します。ギルドバトルの登録画面には現在の装備が表示されるため、そこだけでは見分けにくい点に注意してください。</p>
+<p>新しい装備で戦いたい場合は、変更できる時間に対象コンテンツの固定内容を更新しましょう。別の編成用に固定している場合は、上書きする前に今の構成を確認してください。</p>
+<a class="back" href="#toc">目次に戻る ↑</a><h2 id="discard">古い装備を精錬できないときは？</h2>
+<p><b>魔装・聖装が付いた武具や、ルーンを装着した武具は、そのままでは精錬できません。</b> 一括精錬で装着中のルーンまで消してしまう心配はありません。</p>
+<p>古い武具が精錬の一覧に出てこないときは、武具の詳細を開いて、次の順に確認してみてください。</p>
+<h3>① ルーンが付いている</h3>
+<p>ルーンを外すか、使いたい武具に継承しましょう。ルーンを装着したままだと、分解も神装強化の素材にすることもできません。</p>
+<h3>② 魔装Lv・聖装Lvが付いている</h3>
+<p>どちらか一方でも付いていると、精錬も分解もできません。新しい武具で使いたい場合は継承しましょう。通常武具なら、別の武具の神装強化に使って強化分を引き継ぐ方法もあります。</p>
+<h3>③ シリーズ武具・専用武器だった</h3>
+<p>この2種類は、ルーンや神装効果がなくても精錬できません。不要になったらアイテムボックスから「分解」を選びます。神装強化の素材にも使えないので、魔装・聖装が付いていたら先に継承しましょう。</p>
+<h3>強化に使った素材は無駄になる？</h3>
+<p>古い武具に「＋」が残っていても、精錬すると、その強化に使った<b>ゴールド・強化水・強化秘薬</b>が戻ります。素材を回収するためだけに、別の武具へ強化Lvを移しておく必要はありません。</p>
+<p class="notice">ルーン本体と、枠を開ける費用は別です。ルーンは外してまた使えますが、枠の加工や研磨に使ったゴールド・ダイヤは戻りません。枠を生かしたいときは、精錬する前に継承先へ枠ごと移せるか確認しましょう。</p>
+<details class="links"><summary>参考資料と数値の根拠</summary><a href="https://mementomori.zendesk.com/hc/ja/articles/44196712980889">公式FAQ｜精錬について</a><a href="https://mementomori.zendesk.com/hc/ja/articles/44196187283225">公式FAQ｜武具継承</a><a href="https://mementomori.zendesk.com/hc/ja/articles/18717542603545">公式FAQ｜強化Lvとルーンが移らない場合</a><a href="https://mementomori.zendesk.com/hc/ja/articles/17770345903513">公式FAQ｜強化が消えた場合</a><a href="https://mementomori.zendesk.com/hc/ja/articles/15422337926681">公式FAQ｜素材の回収</a><a href="https://mementomori.zendesk.com/hc/ja/articles/44186572666521">公式FAQ｜装備固定</a><a href="https://mementomori.zendesk.com/hc/ja/articles/39236415527065">公式FAQ｜ギルドバトルの表示</a><a href="https://note.com/wazu_019/n/n1717cd05609f">ワーズさん｜選択継承と分解</a><a href="https://github.com/moonheart/mementomori-masterbook">有志公開のゲームデータ（参照版 4a8d436）</a></details><a class="back" href="#toc">目次に戻る ↑</a></article>
+<dialog><button onclick="this.parentNode.close()">閉じる ×</button><p>左右にスクロールして確認できます</p><div><img alt=""></div></dialog>
+<!-- ad:bottom -->
+<aside class="ad-slot" aria-label="広告">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6389066329814944"
+       data-ad-slot="6111654373"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /ad:bottom -->
+<footer><a href="./index.html">トップ</a>　<a href="./privacy.html">プライバシー</a>　<a href="./contact.html">お問い合わせ</a></footer></main><script>const d=document.querySelector('dialog');document.querySelectorAll('.shot button').forEach(b=>b.onclick=()=>{let i=d.querySelector('img');i.src=b.firstChild.src;i.alt=b.firstChild.alt;d.showModal();i.parentNode.scrollLeft=(i.width-i.parentNode.clientWidth)/2})</script></body></html>
