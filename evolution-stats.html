@@ -1,0 +1,163 @@
+<!doctype html><html lang="ja">
+<head>
+<meta name="description" content="レアリティを上げるとどう強くなる？ コルディの技力をLv1とLv510で比較し、進化によるステータス変化と育成上限を解説します。">
+<link rel="canonical" href="https://memento.musoudc.com/evolution-stats.html">
+<meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>進化でどれだけ強くなる？｜同じレベルで技力と上限を比較【メメントモリ】</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="./assets/miresto/miresto-icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="./assets/miresto/miresto-icon-180.png">
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="進化でどれだけ強くなる？｜同じレベルで技力と上限を比較【メメントモリ】">
+<meta property="og:description" content="レアリティを上げるとどう強くなる？ コルディの技力をLv1とLv510で比較し、進化によるステータス変化と育成上限を解説します。">
+<meta property="og:url" content="https://memento.musoudc.com/evolution-stats.html">
+<meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>*{box-sizing:border-box}
+body{background:#f5f5ef;color:#243e43;margin:0;font:16px/1.85 system-ui;overflow-wrap:anywhere}
+main{max-width:760px;margin:auto;padding:20px 14px}
+article,header,nav{border-radius:16px;background:white;padding:clamp(13px,4vw,28px);margin:16px 0}
+header{background:linear-gradient(115deg,#133443,#195f5b);color:white}
+small{color:#efd299;letter-spacing:.15em}
+h1{font:700 clamp(23px,5vw,32px)/1.5 serif;margin:6px 0}
+a,b{color:#11635d}
+h2{margin:42px 0 12px;padding:12px 0;border-top:2px solid #347973;font-size:21px;line-height:1.5}
+h3{font-size:18px;margin-top:30px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#eaf3ef;font-size:14px}
+nav a{padding:9px 3px}
+table{width:100%;border-collapse:collapse;font-size:clamp(12px,3.5vw,15px);font-variant-numeric:tabular-nums;line-height:1.55}
+td,th{text-align:right;padding:10px 3px;border-bottom:1px solid #d6e2df}
+th{background:#235852;color:white}
+td:first-child,th:first-child{text-align:left}
+tr:nth-child(odd) td{background:#edf5f2}
+ul{padding-left:1.3em}
+li{margin:10px 0}
+.go{display:block;text-align:center;background:#145e58;color:white;padding:12px;border-radius:10px;font-weight:bold}
+footer{font-size:14px}
+small{color:#795375;font-weight:bold}
+.ask{display:flex;align-items:center;background:#faf2f7;border-radius:18px;padding:8px;margin-top:12px;gap:3%}
+.ask img{width:29%;max-width:145px;height:auto}
+.ask h1{font-size:clamp(16px,4.65vw,29px);line-height:1.55;color:#492f49}
+td,th{padding:11px clamp(5px,2vw,18px);font-variant-numeric:tabular-nums}
+td:first-child,th:first-child{padding-left:clamp(9px,3vw,20px)}
+td:last-child,th:last-child{padding-right:clamp(9px,3vw,20px)}
+.start :is(th,td):nth-child(2),table:last-of-type :is(td,th):first-child{text-align:center}
+.start tr:last-child td{background:#def4e9;color:#12594b;font-weight:bold}
+em{font-style:normal;color:#a3454b;font-size:.88em}
+tr:last-child em{color:#11635d}
+nav a{background:white;border-radius:9px;padding:10px}
+nav{gap:7px;padding:8px}
+ @media(max-width:540px){table{font-size:12px}
+em{display:block}
+nav a{font-size:13px;padding:7px 4px}
+main{padding:0 6px}
+article{padding:12px}
+td,th{padding:9px 4px}
+}
+
+.tag{display:inline-flex;align-items:center;gap:4px;font-weight:750;font-size:14px;padding:3px 9px;background:#f8e8f1;color:#843969;border-radius:30px;white-space:nowrap}
+.tag svg{width:18px;height:18px;fill:currentColor}
+.attr{background:#e3efff;color:#20568a;border-radius:6px}
+.list{border:1px solid #dbe4df;border-radius:14px;overflow:hidden;margin:14px auto}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;text-align:center;padding:10px 2%;font-weight:650}
+.row:nth-child(even){background:#f3f7f5}
+.row:first-child{background:#235852;color:white;font-size:14px}
+.row .tag{justify-self:center}
+.note{background:#f7f4ed;padding:14px;border-radius:12px}
+.line{padding:12px;background:#edf6f1;border-radius:12px;display:flex;justify-content:space-around;gap:3px;margin:8px 0}
+.line span{background:white;padding:4px 2%;border-radius:6px}
+.line b{color:white;background:#146557;padding:4px 2%;border-radius:6px}
+details{border-bottom:1px solid #cadcd5;padding:12px 0}
+summary{font-weight:bold;color:#155b53;cursor:pointer}
+.bar{height:14px;background:#825676;border-radius:5px;margin:4px 0 16px}
+.bar.alt{background:#187366}
+small{letter-spacing:.05em}
+nav a:last-child{grid-column:auto!important}
+select{padding:8px;border:1px solid #88a79e;border-radius:8px;background:white;font:inherit;color:#154e48}
+td,th{text-align:center!important;padding:10px 4px!important}
+td .tag{font-size:12px;padding:2px 5px}
+td .tag svg{width:14px}
+
+h1,h2,td,th,nav a{line-break:strict;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,td,th,nav a{word-break:normal;text-wrap:balance}
+.ask h1{font-family:inherit;font-size:clamp(15px,4.55vw,29px)}
+.scope{font-size:14px;color:#53646a}
+.start td,.start th{text-align:left!important;width:50%;font-size:clamp(13px,3.55vw,16px);padding:12px 9px}
+.start strong{display:block;font-size:1.2em;color:#9f4341}
+.start tr:last-child strong{color:#12594b}
+.back{display:block;text-align:right;font-size:14px;margin-top:18px}
+nav a:last-child{grid-column:1/-1}
+nav a:hover,.go:hover{filter:brightness(.92)}
+h2{margin-top:18px}
+ol{padding-left:1.4em}
+table:nth-of-type(2) td{white-space:nowrap}
+th,td{padding-inline:6px}
+footer{text-align:center;color:#586967}
+article>p{margin:14px 0}
+</style>
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head><body><main id="top">
+<a href="./index.html">トップ</a>　／　<a href="./pages/guide/">総合案内所</a>
+<article><small>ミレストの育成ガイド　／　進化の効果</small>
+<div class="ask"><img width="512" height="512" src="./assets/miresto/miresto-analyzing.webp" alt="ミレスト"><h1>レベルが同じでも、<br>進化で強くなる？</h1></div>
+<p><b>はい。進化しただけでステータスが上がり、さらにレベルの上限も上がります。</b></p>
+<p>例えばSSR+のLv160からURにすると、レベルは160のまま、上限が180になります。そこから20レベル分、さらに育てられます。</p>
+<h2>同じレベルで、技力を比べる</h2>
+<p>コルディの技力を、装備などの加算分を除いた検証値で比べます。レベルを切り替えてみてください。</p>
+<label>比較するレベル　<select id="level"><option>Lv1</option><option>Lv510</option></select></label>
+<div id="chart" aria-live="polite"></div>
+<noscript>Lv1の技力はSRで1,912、SSR+で4,000、URで4,423、LRで5,102です。</noscript>
+<p class="note">技力が高くなると、スナイパーのコルディは攻撃力も上がります。装備などで加わる分があるので、技力が1.5倍でも、与えるダメージがそのまま1.5倍になるとは限りません。</p>
+<h2>同じ進化でも、伸び率は変わる</h2>
+<p>SSR+ → URで技力はLv1なら4,000から4,423へ<b>約10.6％増</b>。Lv510では3,251,203から3,484,690へ<b>約7.2％増</b>です。</p>
+<p class="scope">ワーズさんのコルディ検証から抜粋した参考値です。Lv510はレベルリンクを使う高レベル帯の例です。別のキャラやLv160時点の上昇率にはそのまま当てはめられません。</p>
+<h2>レベルを上げると何が変わる？</h2>
+<p>ステータスに加え、決まったレベルでスキルを覚えたり、効果が強くなったりします。装備できる武具のLv上限も上がります。</p>
+<table>
+<tr><th>進化先</th><th>通常のLv上限</th><th>前の段階との差</th></tr>
+<tr><td>SR</td><td>100</td><td>―</td></tr>
+<tr><td>SR+</td><td>120</td><td>+20</td></tr>
+<tr><td>SSR</td><td>140</td><td>+20</td></tr>
+<tr><td>SSR+</td><td>160</td><td>+20</td></tr>
+<tr><td>UR</td><td>180</td><td>+20</td></tr>
+<tr><td>UR+</td><td>200</td><td>+20</td></tr>
+<tr><td>LR</td><td>240</td><td>+40</td></tr></table>
+<p>仲間全体のレベルを上げたいなら、5人目が上限で止まっていないか確認しましょう。</p>
+<a class="go" href="evolution-guide.html#lv">レベルリンクの例を見る →</a>
+<h3>参考資料</h3><p><a href="https://mementomori.zendesk.com/hc/ja/articles/44188978322841">公式FAQ「キャラについて」</a><br><a href="https://note.com/wazu_019/n/n5fe5ef49ba1c">ワーズさん「進化による成長率」</a><br><a href="https://wikiwiki.jp/mememori/キャラ">メメントモリ 有志Wiki「キャラ」</a></p>
+<script>
+{
+const level=document.querySelector('#level'), chart=document.querySelector('#chart');
+function show(){let a=level.selectedIndex?[2144267,3251203,3484690,4289813]:[1912,4000,4423,5102];
+chart.innerHTML=a.map((v,i)=>'<p>'+['SR','SSR+','UR','LR'][i]+'　<b>'+v.toLocaleString('ja-JP')+'</b>　（SRの'+(v/a[0]).toFixed(2)+'倍）</p><div class="bar '+(i>1?'alt':'')+'" style="width:'+v/a[3]*100+'%"></div>').join('')}
+level.onchange=show;show();
+}
+</script>
+<p><a href="#top">ページ上部へ戻る</a></p></article>
+<!-- ad:bottom -->
+<aside class="ad-slot" aria-label="広告">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6389066329814944"
+       data-ad-slot="6111654373"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /ad:bottom -->
+<footer><a href="./index.html">トップ</a>　<a href="./privacy.html">プライバシー</a>　<a href="./contact.html">お問い合わせ</a></footer></main></body></html>

@@ -8,6 +8,8 @@ const guidePattern = /<a class="guide-index-card" href="\.\/([a-z0-9-]+\.html)">
 const tilePattern = /<a class="tile (?:db(?: guide)?|tool)" href="\.\/([a-z0-9/_-]+(?:\.html|\/))">\s*<span[^>]*>[^<]+<\/span>\s*<span class="tile-copy"><strong>([^<]+)<\/strong><small>([^<]+)<\/small>/g;
 const charSlug = /^[a-z0-9_-]+$/;
 const aliases = {
+  "evolution-guide.html": ["進化", "同名", "同属性", "初期R", "レベルリンク"],
+  "evolution-stats.html": ["進化", "レアリティ", "能力値", "ステータス", "技力", "コルディ"],
   "rune-guide.html": ["るーん", "物魔防御貫通", "スピードルーン"],
   "pages/status/counter.html": ["カウンター", "反撃"],
   "pages/status/cooldown-reduction.html": ["CT", "クールタイム"],
@@ -32,7 +34,7 @@ function buildSearch(root, html) {
     }
   }
   collect(guides, guidePattern, "pages/status/", "ガイド");
-  collect(html, /<a class="simple-link" href="\.\/(rune-guide\.html)"><span><strong>([^<]+)<\/strong><small>([^<]+)<\/small>/g, "", "ガイド");
+  collect(html, /<a class="simple-link" href="\.\/((?:rune-guide|evolution-guide|evolution-stats)\.html)"><span><strong>([^<]+)<\/strong><small>([^<]+)<\/small>/g, "", "ガイド");
   collect(html, tilePattern, "", "ツール・案内");
   const seen = new Set();
   return rows.filter(row => {
