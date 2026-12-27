@@ -822,7 +822,7 @@ function buildCharacterIndex({ baseData }) {
 function buildTopPage({ newsData, baseData }) {
   const path = join(ROOT, "index.html");
   const html = readFileSync(path, "utf8");
-  const items = newsRenderer.selectNews(newsData, undefined, NOW);
+  const items = newsRenderer.selectNews(newsData, undefined, NOW, baseData.characters);
   const listHtml = items.length ? `${newsRenderer.renderNewsList(items)}\n      ` : "";
 
   const listPattern = /(<div class="news-list" id="newsList">)[\s\S]*?(<\/div>)/;

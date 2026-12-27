@@ -1,0 +1,18 @@
+const assert = require('node:assert/strict');
+const {selectNews, renderNewsList} = require('../js/render-news.js');
+const date = '2026-12-27';
+const items = Array.from({length:10}, (_,i)=>({date,kind:'サイト更新',text:String(i)}));
+items.push({date,kind:'復刻',characterId:'a',announcement:true,pickupKind:'復刻',pickupRound:2,text:'予告'});
+items.push({date,kind:'イベント',text:'イベント',displayUntil:'2027-01-01T00:00'});
+items.push({date:'2027-01-02',kind:'イベント',text:'未来'});
+const history = [{date:'2026-12-28',startTime:'14:30',kind:'復刻',round:2}];
+const at = now => selectNews({items},undefined,now,[{id:'a',pickupHistory:history}]).map(x=>x.text);
+const updates=['9','8','7','6','5'];
+assert.deepEqual(at('2026-12-28T14:29'),['イベント','予告',...updates]);
+assert.deepEqual(at('2026-12-28T14:30'),['イベント',...updates]);
+assert.deepEqual(at('2027-01-01T00:00'),updates);
+delete history[0].startTime;
+assert.deepEqual(at('2026-12-28T00:00'),['イベント',...updates]);
+assert(!renderNewsList(selectNews({items},5,'2027-01-01')).includes('ゲーム最新情報'));
+assert.equal(renderNewsList([]),'');
+console.log('PASS news groups and JST boundaries');

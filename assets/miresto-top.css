@@ -34,3 +34,7 @@ footer{background:#edf1f6;border-top:1px solid var(--line);padding:22px 16px 28p
 .gacha-empty{color:var(--muted);font-size:.9rem}
 .result-link span{min-width:0;overflow-wrap:anywhere}
 @media(max-width:759px){.tile[href="./gacha-simulator.html"] strong{font-size:.81rem}}
+
+#newsList h3{font-size:.9rem;margin:0;padding:7px 10px;color:#344867;background:#edf2f8;border-radius:6px}
+#newsList .game-news h3{color:#15584e;background:#e0f3eb}
+.game-news{margin-bottom:14px}

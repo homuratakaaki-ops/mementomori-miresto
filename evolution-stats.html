@@ -1,6 +1,6 @@
 <!doctype html><html lang="ja">
 <head>
-<meta name="description" content="レアリティを上げるとどう強くなる？ コルディの技力をLv1とLv510で比較し、進化によるステータス変化と育成上限を解説します。">
+<meta name="description" content="レアリティを上げるとどう強くなる？ コルディの技力をLv1・Lv160・Lv510で比較し、進化によるステータス変化と育成上限を解説します。">
 <link rel="canonical" href="https://memento.musoudc.com/evolution-stats.html">
 <meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>進化でどれだけ強くなる？｜同じレベルで技力と上限を比較【メメントモリ】</title>
 <link rel="icon" href="/favicon.ico" sizes="32x32">
@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="進化でどれだけ強くなる？｜同じレベルで技力と上限を比較【メメントモリ】">
-<meta property="og:description" content="レアリティを上げるとどう強くなる？ コルディの技力をLv1とLv510で比較し、進化によるステータス変化と育成上限を解説します。">
+<meta property="og:description" content="レアリティを上げるとどう強くなる？ コルディの技力をLv1・Lv160・Lv510で比較し、進化によるステータス変化と育成上限を解説します。">
 <meta property="og:url" content="https://memento.musoudc.com/evolution-stats.html">
 <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -97,6 +97,14 @@ table:nth-of-type(2) td{white-space:nowrap}
 th,td{padding-inline:6px}
 footer{text-align:center;color:#586967}
 article>p{margin:14px 0}
+
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+figure{margin:12px auto;max-width:420px}
+.examples figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid #d8ded8}
+figcaption{font-size:14px;line-height:1.6;margin-top:6px}
+.phrase{display:inline-block}
+@media(max-width:370px){.examples{gap:6px}figcaption{font-size:13px}}
 </style>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -115,17 +123,27 @@ article>p{margin:14px 0}
 <a href="./index.html">トップ</a>　／　<a href="./pages/guide/">総合案内所</a>
 <article><small>ミレストの育成ガイド　／　進化の効果</small>
 <div class="ask"><img width="512" height="512" src="./assets/miresto/miresto-analyzing.webp" alt="ミレスト"><h1>レベルが同じでも、<br>進化で強くなる？</h1></div>
-<p><b>はい。進化しただけでステータスが上がり、さらにレベルの上限も上がります。</b></p>
+<p><b>はい。進化だけでもステータスが上がります。レベルの上限も、進化の段階に応じて上がります。</b></p>
 <p>例えばSSR+のLv160からURにすると、レベルは160のまま、上限が180になります。そこから20レベル分、さらに育てられます。</p>
 <h2>同じレベルで、技力を比べる</h2>
 <p>コルディの技力を、装備などの加算分を除いた検証値で比べます。レベルを切り替えてみてください。</p>
-<label>比較するレベル　<select id="level"><option>Lv1</option><option>Lv510</option></select></label>
-<div id="chart" aria-live="polite"></div>
+<label>比較するレベル　<select id="level"><option>Lv1</option><option selected>Lv160</option><option>Lv510</option></select></label>
+<div aria-live="polite" id="chart"></div>
 <noscript>Lv1の技力はSRで1,912、SSR+で4,000、URで4,423、LRで5,102です。</noscript>
 <p class="note">技力が高くなると、スナイパーのコルディは攻撃力も上がります。装備などで加わる分があるので、技力が1.5倍でも、与えるダメージがそのまま1.5倍になるとは限りません。</p>
-<h2>同じ進化でも、伸び率は変わる</h2>
+<h2>Lv160のままURにすると？</h2>
+<p>コルディの技力は、SSR+の114,449からURの122,800へ。レベルを上げる前に<b>8,351増加（約7.3％）</b>する計算です。ここからLv180まで育てた分は含みません。</p>
+<h3>同じ進化でも、伸び率は変わる</h3>
 <p>SSR+ → URで技力はLv1なら4,000から4,423へ<b>約10.6％増</b>。Lv510では3,251,203から3,484,690へ<b>約7.2％増</b>です。</p>
-<p class="scope">ワーズさんのコルディ検証から抜粋した参考値です。Lv510はレベルリンクを使う高レベル帯の例です。別のキャラやLv160時点の上昇率にはそのまま当てはめられません。</p>
+<p class="scope">Lv160は有志公開のゲームデータに基づく計算値で、実機未確認です。Lv1とLv510はワーズさんの検証による参考値です。Lv510はレベルリンクを使う高レベル帯の例です。別のキャラやレベルに同じ比率を当てはめることはできません。</p>
+<h2>進化確認画面では、どこを見る？</h2>
+<p>「戦闘力」と「レベル上限」を別々に見ます。こちらはコルディの技力比較とは別の、ゲーム内の表示例です。</p><div class="examples"><figure><a href="./assets/evolution/43.webp"><img loading="lazy" src="./assets/evolution/43.webp" width="604" height="550" alt="R+ → SR。戦闘力は7,619増え、上限はLv100のまま。"></a><figcaption>R+ → SR。戦闘力は7,619増え、上限はLv100のまま。</figcaption></figure>
+<figure><a href="./assets/evolution/46.webp"><img loading="lazy" src="./assets/evolution/46.webp" width="604" height="550" alt="SR → SR+。戦闘力は7,799増え、上限もLv100から120へ。"></a><figcaption>SR → SR+。戦闘力は7,799増え、上限もLv100から120へ。</figcaption></figure>
+</div>
+<details><summary>別のキャラの表示例も見る</summary><div class="examples"><figure><a href="./assets/evolution/47.webp"><img loading="lazy" src="./assets/evolution/47.webp" width="604" height="550" alt="SR → SR+。戦闘力は8,010増加。"></a><figcaption>SR → SR+。戦闘力は8,010増加。</figcaption></figure>
+<figure><a href="./assets/evolution/48.webp"><img loading="lazy" src="./assets/evolution/48.webp" width="604" height="550" alt="SR+ → SSR。戦闘力は6,972増加。"></a><figcaption>SR+ → SSR。戦闘力は6,972増加。</figcaption></figure>
+</div>
+<p>戦闘力の増加量はこの画面での例です。進化前後の差はキャラや育成状況によって変わります。</p></details>
 <h2>レベルを上げると何が変わる？</h2>
 <p>ステータスに加え、決まったレベルでスキルを覚えたり、効果が強くなったりします。装備できる武具のLv上限も上がります。</p>
 <table>
@@ -143,7 +161,12 @@ article>p{margin:14px 0}
 <script>
 {
 const level=document.querySelector('#level'), chart=document.querySelector('#chart');
-function show(){let a=level.selectedIndex?[2144267,3251203,3484690,4289813]:[1912,4000,4423,5102];
+function show(){
+if(level.value==='Lv160'){
+  chart.innerHTML = '<p>SSR+　<b>114,449</b></p><div class="bar" style="width:93.2%"></div><p>UR　<b>122,800</b></p><div class="bar alt"></div>';
+  return;
+}
+let a=level.value==='Lv510'?[2144267,3251203,3484690,4289813]:[1912,4000,4423,5102];
 chart.innerHTML=a.map((v,i)=>'<p>'+['SR','SSR+','UR','LR'][i]+'　<b>'+v.toLocaleString('ja-JP')+'</b>　（SRの'+(v/a[0]).toFixed(2)+'倍）</p><div class="bar '+(i>1?'alt':'')+'" style="width:'+v/a[3]*100+'%"></div>').join('')}
 level.onchange=show;show();
 }
