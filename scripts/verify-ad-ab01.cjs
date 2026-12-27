@@ -15,7 +15,7 @@ const pagePath = "gacha-calc.html";
 const configPath = "data/site-config.json";
 const { ads } = JSON.parse(fs.readFileSync(path.join(root, configPath)));
 const mockA = "1111111111", mockB = "2222222222";
-const raw = fs.readFileSync(path.join(root, pagePath), "utf8");
+const committed = fs.readFileSync(path.join(root, pagePath), "utf8");
 const variant = (name, file) => path.join(fixture, name, file);
 const write = (name, file, body) => fs.writeFileSync(variant(name, file), body);
 const read = (name, file) => fs.readFileSync(variant(name, file), "utf8");
@@ -37,11 +37,16 @@ async function main() {
     // Never place a generated fixture within the source being scanned by the ad build.
     fs.cpSync(root, variant(name, ""), { recursive: true, filter: f => ![".git","node_modules"].includes(path.basename(f)) });
   }
-  assert.deepEqual(ads.experiments.ab01, ab(false, "", ""), "submission must be OFF");
+  // 現行設定の再生成一致を確認してから、隔離コピーだけを試験開始前に戻す。
+  result(build("off"));
+  assert.equal(read("off", pagePath), committed, "committed HTML must match current config");
+  config("off", ab(false, "", ""));
+  result(build("off"));
+  const raw = read("off", pagePath);
   result(build("off"));
   assert.equal(read("off", pagePath), raw);
   assert.doesNotMatch(raw, /assignAb01|mountAb01|ab01_(view|copy|save)/);
-  assert.match(raw, /data-ad-slot="6111654373"/);
+  assert.ok(raw.includes(`data-ad-slot="${ads.slot}"`));
   config("on", ab(true)); result(build("on"));
   const generated = read("on", pagePath);
   const headSyntax = generated.match(/<script>(\(function assignAb01[\s\S]+?<\/script>)/)?.[1].replace(/<\/script>$/, "");

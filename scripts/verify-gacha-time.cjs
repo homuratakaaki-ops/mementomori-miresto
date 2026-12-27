@@ -155,8 +155,41 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
     });
     assert.equal(result.status, 0, '旧ロジックの現行データビルド失敗\n' + result.stdout + result.stderr);
     build(at);
-    // 相性ブロックの外にある開催情報は旧版と全文比較する。
-    // 旧版にない特殊仕様リンクは遷移先と掲載スキルを独立に検査する。
+    // 詳細ページはSEO・スキル折り畳み等の変更がある。旧版の開催欄は別に保存し、
+    // 全文比較用には同じ現行テンプレートに旧版の判定APIを注入して再生成する。
+    const legacyStatus = require(path.join(oldFixture, 'js/gacha-status.js'));
+    const previous = new Map();
+    const meta = html => {
+      const rows = [...html.matchAll(/<div class="meta-row" id="characterMeta">([^\n]*?)<\/div>/g)];
+      assert.equal(rows.length, 1, 'characterMeta は1件必要');
+      return rows[0][1]
+        .replace(/ data-gacha-timeline="[^"]*"/g, '')
+        .replace(/<span class="badge (?:active|upcoming)" hidden><\/span>/g, '')
+        .replace(/<details class="pickup-history"><summary>PU履歴<\/summary>(<span class="badge">[^<]+<\/span>)<\/details>/g, '$1')
+        .replace(/(\d+回目)（星の導き）/g, '$1');
+    };
+    for (const c of compatibilityData.characters) {
+      const file = 'pages/characters/' + (c.pageSlug || c.id) + '.html';
+      const old = fs.readFileSync(path.join(oldFixture, file), 'utf8');
+      // 旧版にない開催中バッジは旧判定の文言・有無と照合してから取り除く。
+      const status = legacyStatus.gachaStatus(c, at);
+      const currentMeta = meta(read(file));
+      const live = /<span class="badge active">([^<]+)<\/span>/g;
+      assert.deepEqual([...currentMeta.matchAll(live)].map(m => m[1]),
+        status.state === 'ongoing' ? [status.text] : [], file + ' 開催中バッジ');
+      assert.equal(currentMeta.replace(live, ''), meta(old), file + ' 旧版の開催情報と不一致');
+      previous.set(file, read(file));
+    }
+    // ブラウザ配信用JSを変えず、隔離ビルドのNodeだけで旧判定を使う。
+    const preload = path.join(oldFixture, 'legacy.cjs');
+    fs.writeFileSync(preload, "Object.assign(require(" + JSON.stringify(path.join(fixture, 'js/gacha-status.js')) +
+      "), require('./js/gacha-status.js'));");
+    const legacy = spawnSync(process.execPath, ['-r', preload, 'scripts/build-character-pages.mjs'],
+      { cwd: fixture, env, encoding: 'utf8' });
+    assert.equal(legacy.status, 0, legacy.stdout + legacy.stderr);
+    for (const [file, html] of previous) assert.equal(read(file), html, file + ' 現行テンプレート全文差');
+    build(at);
+
     const links = [];
     for (const c of compatibilityData.characters) {
       const slug = c.pageSlug || c.id;
@@ -210,13 +243,8 @@ test('時刻項目なしの比較用データ・同一日時で旧新ロジッ�
     // アルカナ一覧は旧版ビルドが生成しないページで、開催判定は verify-arcana-gacha.cjs が検証するため比較から外す
     for (const file of files.filter(f => f.endsWith('.html') && !f.startsWith('pages/arcana/'))) {
       const oldHtml = fs.readFileSync(path.join(oldFixture, file), 'utf8');
-      let current = read(file);
-      // 本文中枠の判定は旧版と違う（verify-character-mid-ad.mjs で検証）。S3直前の正規広告枠のみを旧版と揃える。
-      if (file.startsWith('pages/characters/') && !oldHtml.includes('<!-- ad:mid -->')) {
-        const slot = require('../js/render-ad-slot.js').renderAdMidSlot(require('../data/site-config.json').ads, '      ') + '\n';
-        const marker = '      <article class="skill-card" id="skill-3">';
-        current = current.replace(slot + marker, marker);
-      }
+      const current = read(file);
+      if (previous.has(file)) continue; // 上で旧開催欄と現行テンプレート全文を照合済み
       if (strip(current) !== strip(file === indexPath ? expectedIndex(oldHtml) : oldHtml)) changed.push(file);
     }
     console.log(`  表示文・その他の差 ${changed.length}ページ`);
@@ -240,7 +268,15 @@ test('冬ルスティカの専用武器補足は対象ページだけに出る',
   assert.match(section[1], /攻撃力\+18% \/ 命中\+10% \/ クリティカル耐性\+10%/);
   assert.match(read(p), /7ターン目以降に発動した場合[^\n]+物理<span class="ratio">680%<\/span>×4回（倍率合計2720%）/);
   const actual = files.filter(f => f.startsWith('pages/characters/') && f.endsWith('.html') && read(f).includes('<!-- dedicated-weapon:passive -->'));
-  assert.deepEqual(actual, [p]);
+  const expected = data.characters.filter(c => c.showWeaponPassive === true)
+    .map(c => 'pages/characters/' + (c.pageSlug || c.id) + '.html').sort();
+  assert.deepEqual(actual.sort(), expected);
+  for (const file of expected) {
+    const html = read(file);
+    assert.equal(html.split('<!-- dedicated-weapon:passive -->').length, 2, file);
+    if (file !== p) assert.ok(!html.includes('冬暁のインジェミスコ'), file);
+  }
+  assert.match(read('pages/characters/enuma_elish.html'), /専用武器：双星の叙事詩/);
 });
 test('不正な時刻・終了日欠落・出典欠落・開始終了逆転でビルド停止', () => {
   for (const [patch, message] of [
@@ -293,7 +329,7 @@ async function browserTests() {
   await new Promise(resolve => server.listen(0, '127.0.0.1', resolve));
   let browser;
   try {
-    browser = await chromium.launch({ headless: true });
+    browser = await chromium.launch({ headless: true, executablePath: process.env.CHROME_BIN });
     const base = `http://127.0.0.1:${server.address().port}/`;
     const context = await browser.newContext();
     await context.route('**/*', route => route.request().url().startsWith(base) ? route.continue() : route.abort());
