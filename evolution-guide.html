@@ -1,0 +1,215 @@
+<!doctype html><html lang="ja">
+<head>
+<meta name="description" content="通常4属性の進化に必要な同名キャラと同属性素材の違いを図で解説。SRからLRまでの枚数やレベルリンクの育て方も確認できます。">
+<link rel="canonical" href="https://memento.musoudc.com/evolution-guide.html">
+<meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>進化素材の選び方｜同名と同属性の違い・レベルリンク【メメントモリ】</title>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/png" href="./assets/miresto/miresto-icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="./assets/miresto/miresto-icon-180.png">
+<!-- OGP -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="進化素材の選び方｜同名と同属性の違い・レベルリンク【メメントモリ】">
+<meta property="og:description" content="通常4属性の進化に必要な同名キャラと同属性素材の違いを図で解説。SRからLRまでの枚数やレベルリンクの育て方も確認できます。">
+<meta property="og:url" content="https://memento.musoudc.com/evolution-guide.html">
+<meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<style>*{box-sizing:border-box}
+body{background:#f5f5ef;color:#243e43;margin:0;font:16px/1.85 system-ui;overflow-wrap:anywhere}
+main{max-width:760px;margin:auto;padding:20px 14px}
+article,header,nav{border-radius:16px;background:white;padding:clamp(13px,4vw,28px);margin:16px 0}
+header{background:linear-gradient(115deg,#133443,#195f5b);color:white}
+small{color:#efd299;letter-spacing:.15em}
+h1{font:700 clamp(23px,5vw,32px)/1.5 serif;margin:6px 0}
+a,b{color:#11635d}
+h2{margin:42px 0 12px;padding:12px 0;border-top:2px solid #347973;font-size:21px;line-height:1.5}
+h3{font-size:18px;margin-top:30px}
+nav{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#eaf3ef;font-size:14px}
+nav a{padding:9px 3px}
+table{width:100%;border-collapse:collapse;font-size:clamp(12px,3.5vw,15px);font-variant-numeric:tabular-nums;line-height:1.55}
+td,th{text-align:right;padding:10px 3px;border-bottom:1px solid #d6e2df}
+th{background:#235852;color:white}
+td:first-child,th:first-child{text-align:left}
+tr:nth-child(odd) td{background:#edf5f2}
+ul{padding-left:1.3em}
+li{margin:10px 0}
+.go{display:block;text-align:center;background:#145e58;color:white;padding:12px;border-radius:10px;font-weight:bold}
+footer{font-size:14px}
+small{color:#795375;font-weight:bold}
+.ask{display:flex;align-items:center;background:#faf2f7;border-radius:18px;padding:8px;margin-top:12px;gap:3%}
+.ask img{width:29%;max-width:145px;height:auto}
+.ask h1{font-size:clamp(16px,4.65vw,29px);line-height:1.55;color:#492f49}
+td,th{padding:11px clamp(5px,2vw,18px);font-variant-numeric:tabular-nums}
+td:first-child,th:first-child{padding-left:clamp(9px,3vw,20px)}
+td:last-child,th:last-child{padding-right:clamp(9px,3vw,20px)}
+.start :is(th,td):nth-child(2),table:last-of-type :is(td,th):first-child{text-align:center}
+.start tr:last-child td{background:#def4e9;color:#12594b;font-weight:bold}
+em{font-style:normal;color:#a3454b;font-size:.88em}
+tr:last-child em{color:#11635d}
+nav a{background:white;border-radius:9px;padding:10px}
+nav{gap:7px;padding:8px}
+ @media(max-width:540px){table{font-size:12px}
+em{display:block}
+nav a{font-size:13px;padding:7px 4px}
+main{padding:0 6px}
+article{padding:12px}
+td,th{padding:9px 4px}
+}
+
+.tag{display:inline-flex;align-items:center;gap:4px;font-weight:750;font-size:14px;padding:3px 9px;background:#f8e8f1;color:#843969;border-radius:30px;white-space:nowrap}
+.tag svg{width:18px;height:18px;fill:currentColor}
+.attr{background:#e3efff;color:#20568a;border-radius:6px}
+.list{border:1px solid #dbe4df;border-radius:14px;overflow:hidden;margin:14px auto}
+.row{display:grid;grid-template-columns:1fr 1fr 1fr;align-items:center;text-align:center;padding:10px 2%;font-weight:650}
+.row:nth-child(even){background:#f3f7f5}
+.row:first-child{background:#235852;color:white;font-size:14px}
+.row .tag{justify-self:center}
+.note{background:#f7f4ed;padding:14px;border-radius:12px}
+.line{padding:12px;background:#edf6f1;border-radius:12px;display:flex;justify-content:space-around;gap:3px;margin:8px 0}
+.line span{background:white;padding:4px 2%;border-radius:6px}
+.line b{color:white;background:#146557;padding:4px 2%;border-radius:6px}
+details{border-bottom:1px solid #cadcd5;padding:12px 0}
+summary{font-weight:bold;color:#155b53;cursor:pointer}
+.bar{height:14px;background:#825676;border-radius:5px;margin:4px 0 16px}
+.bar.alt{background:#187366}
+small{letter-spacing:.05em}
+nav a:last-child{grid-column:auto!important}
+select{padding:8px;border:1px solid #88a79e;border-radius:8px;background:white;font:inherit;color:#154e48}
+td,th{text-align:center!important;padding:10px 4px!important}
+td .tag{font-size:12px;padding:2px 5px}
+td .tag svg{width:14px}
+
+h1,h2,td,th,nav a{line-break:strict;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,td,th,nav a{word-break:normal;text-wrap:balance}
+.ask h1{font-family:inherit;font-size:clamp(15px,4.55vw,29px)}
+.scope{font-size:14px;color:#53646a}
+.start td,.start th{text-align:left!important;width:50%;font-size:clamp(13px,3.55vw,16px);padding:12px 9px}
+.start strong{display:block;font-size:1.2em;color:#9f4341}
+.start tr:last-child strong{color:#12594b}
+.back{display:block;text-align:right;font-size:14px;margin-top:18px}
+nav a:last-child{grid-column:1/-1}
+nav a:hover,.go:hover{filter:brightness(.92)}
+h2{margin-top:18px}
+ol{padding-left:1.4em}
+table:nth-of-type(2) td{white-space:nowrap}
+th,td{padding-inline:6px}
+footer{text-align:center;color:#586967}
+article>p{margin:14px 0}
+</style>
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head><body><main id="top">
+<a href="./index.html">トップ</a>　／　<a href="./pages/guide/">総合案内所</a>
+<article><small>ミレストの育成ガイド　／　進化編</small>
+<div class="ask"><img width="512" height="512" src="./assets/miresto/miresto-hmm.webp" alt="ミレスト"><h1>進化の素材、<br>誰を使えばいい？</h1></div>
+<p><b>「同名」なら同じキャラ。「同属性」なら、まずRから育てたキャラを使おう。</b></p>
+<p class="scope">藍・紅・翠・黄の初期SRキャラを育てるときの基本です。天・冥・灯は対象外です。</p>
+<p><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span>　<b>本人と同じキャラが必要</b><br>ソルティーナなら、素材もソルティーナ。</p>
+<p><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span>　<b>属性が同じなら別のキャラでOK</b><br>ソルティーナなら、藍の別キャラも使えます。</p>
+<div class="note">素材を選んで注意が出たら、いったん確認。<b>次の進化に使う同名のSR+を残せる？</b></div>
+<nav><a href="#mat">素材の早見図</a><a href="#lv">誰から育てる？</a><a href="#start">初期Rと初期SR</a><a href="#faq">必要枚数・失敗したら</a></nav>
+<h2 id="mat">何を、何体用意する？</h2>
+<p>左は育てる本体の<b>進化先</b>。右は素材に使うキャラの<b>今のレアリティと数</b>です。</p>
+<div class="list">
+<div class="row"><span>進化先</span><span>条件</span><span>素材</span></div>
+<div class="row"><span>→ SR+</span><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span><span>SR × 1</span></div>
+<div class="row"><span>→ SSR</span><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span><span>SR+ × 2</span></div>
+<div class="row"><span>→ SSR+</span><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span><span>SR+ × 1</span></div>
+<div class="row"><span>→ UR</span><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span><span>SSR+ × 1</span></div>
+<div class="row"><span>→ UR+</span><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span><span>SSR+ × 1</span></div>
+<div class="row"><span>→ LR</span><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span><span>SR+ × 2</span></div></div><p>例えば、ソルティーナをSSRにするときは、藍のSR+を2体。次のSSR+でソルティーナのSR+を1体使います。予備までSSRにすると、そのままでは使えません。</p>
+<a class="go" href="./evolution-calc.html">手持ちから足りない数を調べる →</a>
+<h2 id="lv">強くしたいとき、誰から進化させる？</h2>
+<p><b>まずはレベルを上げよう。上限で止まったら、進化の出番です。</b></p>
+<p>仲間をまとめて強くするなら、レベルリンクの基準になる5人を確認。最初は、5人の中で一番低いレベルがリンク先の基準になります。</p>
+<b>いまの5人　リンク先はLv160</b><div class="line"><span>180</span><span>180</span><span>180</span><span>180</span><b>160</b></div>
+<p>最後の1人がSSR+の上限なら、URに進化させて、<b>実際にLv180まで育てます。</b></p>
+<b>育成後　リンク先もLv180へ</b><div class="line"><span>180</span><span>180</span><span>180</span><span>180</span><b>180</b></div>
+<p>主力だけをLv200にしても、5人目がLv160のままならリンク先もLv160です。</p>
+<p class="scope">リンク先のキャラ自身に上限がある場合はそこまで。5人がLv240に到達すると仕組みが変わります。</p>
+<a class="go" href="evolution-stats.html">進化だけでどれくらい強くなる？ →</a>
+<h2 id="start">初期Rと初期SR、何が違う？</h2>
+<p>「初期」は、そのキャラが元々どのレアリティから育つかを表します。<b>今は同じSR+でも、育てられる上限が違います。</b></p>
+<table>
+<tr><th>出発点</th><th>通常の進化上限</th><th>序盤の使い方</th></tr>
+<tr><td>初期R</td><td>SSR+</td><td>同属性の素材候補</td></tr>
+<tr><td>初期SR</td><td>LR以上へ進める</td><td>育てる分を残す</td></tr></table>
+<p>使っている初期Rは残してOK。特定の初期Rは、パーティLv300で解放される「進化解放」でUR以上にも進めます。</p>
+<h2 id="faq">必要なところだけ、もう少し詳しく</h2>
+<details><summary>LRまでに何枚必要？</summary>
+<p><b>本体を含めて、SSRまでは2枚、SSR+からUR+までは4枚、LRで8枚</b>です。表の同名SRと同属性Rは、最初からその段階までの合計です。</p>
+<p>「同名」は育てているキャラと同じキャラ。「同属性」は属性が同じなら別のキャラでも使える枠です。</p>
+<table>
+<tr><th scope="col">進化先</th><th scope="col">使う素材</th><th scope="col">同名SR<br>本体込み</th><th scope="col">同属性R<br>累計目安</th></tr>
+<tr><td>SR+</td><td><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span><br>SR × 1</td><td>2枚</td><td>0枚</td></tr>
+<tr><td>SSR</td><td><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span><br>SR+ × 2</td><td>2枚</td><td>36枚</td></tr>
+<tr><td>SSR+</td><td><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span><br>SR+ × 1</td><td>4枚</td><td>36枚</td></tr>
+<tr><td>UR</td><td><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span><br>SSR+ × 1</td><td>4枚</td><td>108枚</td></tr>
+<tr><td>UR+</td><td><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span><br>SSR+ × 1</td><td>4枚</td><td>180枚</td></tr>
+<tr><td>LR</td><td><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span><br>SR+ × 2</td><td>8枚</td><td>180枚</td></tr></table>
+<p>右端は同属性の素材をすべて初期Rから作る場合の累計です。すでに作った分は差し引いてください。</p>
+<p>例えば、SSR+からUR+までに必要なのは、同属性のSSR+が合計2体。R換算でさらに144枚です。ここでは同名SRを追加で集める必要はありません。</p>
+<p>逆に、UR+からLRに必要なのは同名SR+が2体。ここで足りない分は同属性のRでは補えません。</p>
+</details>
+<details><summary>Rが36枚あっても足りないのはなぜ？</summary>
+<p><b>最初のR+を作るには、同じキャラのRが3枚ずつ必要です。</b> SSRの素材になるSR+を2体作るには、まずR+が12体そろうかを見てください。</p>
+<p>同じ属性のRキャラを3種類、合計36枚持っている場合を比べます。</p>
+<table>
+<tr><th scope="col">3種類の内訳</th><th scope="col">作れるR+</th><th scope="col">残り</th></tr>
+<tr><td>12枚・12枚・12枚</td><td>4＋4＋4＝12体</td><td>0枚</td></tr>
+<tr><td>13枚・13枚・10枚</td><td>4＋4＋3＝11体</td><td>各1枚</td></tr></table>
+<p>下の例で余るのは、違うキャラが1枚ずつ。私なら、<b>どれか1種類をあと2枚</b>集めます。別々の種類を1枚ずつ増やしても、R+はまだ11体のままです。</p>
+<p>計算ツールでR換算の不足が0でも、ゲーム内で同名3枚の組がいくつ作れるか確認しましょう。</p>
+</details>
+<details><summary>素材にしたキャラは戻せる？</summary>
+<p><b>同属性の枠に使ったキャラを指定して取り戻すことはできません。</b> 例えば、ソルティーナを2体とも使い、手元にSSRのソルティーナが1体しか残っていなければ、レアリティリセットも使えません。</p>
+<p>一方、同じ初期SRキャラを2体ともSSR以上に育ててしまった場合は、レアリティリセットを確認してください。低い方を500ダイヤでSR+に戻せます。</p>
+<p>通常4属性で返ってくるものは、進化時の枠によって変わります。</p>
+<ul><li>同名指定の枠 → 同名キャラのSR+</li><li>同属性指定の枠 → 同属性の魔女の手紙</li></ul>
+<p>素材にしたキャラのレベル上げに使った素材や武具は自動で返還されます。キャラ自身が戻るかどうかは別です。</p>
+<p><a href="https://mementomori.zendesk.com/hc/ja/articles/47402925255961">公式FAQでリセット条件と返還表を確認する</a></p>
+</details>
+<details><summary>LR+5までに同名SRは何枚必要？</summary>
+<p><b>本体込みで20枚です。</b> LRからLR+4までは毎回同名SR+を1体ずつ使います。最後のLR+4からLR+5だけは2体、SR換算で4枚必要です。</p>
+<table>
+<tr><th scope="col">目標</th><th scope="col">同名SRの累計（本体込み）</th></tr>
+<tr><td>LR</td><td>8枚</td></tr>
+<tr><td>LR+1</td><td>10枚</td></tr>
+<tr><td>LR+2</td><td>12枚</td></tr>
+<tr><td>LR+3</td><td>14枚</td></tr>
+<tr><td>LR+4</td><td>16枚</td></tr>
+<tr><td>LR+5</td><td>20枚</td></tr></table>
+<p>すでに本体がSR+なら、そこにSRを2枚使っています。ほかに予備がなければ、これから集めるのは残り18枚です。</p>
+</details>
+<details><summary>計算に本体も含める？</summary>
+<p><b>SRからLRまでを計算するとき、予備の欄に本体は含めません。</b> 同名SRが本体込みで7枚なら、入力は6枚。LRまであと1枚です。</p>
+<p>一括進化を使うときも、確定前にこの3つを確認してみてください。</p>
+<ol><li>同属性の枠に、次の進化で必要な同名キャラが入っていない？</li><li>素材のレアリティは合っている？ Rは同名3枚ずつ組める？</li><li>その素材を使うと、レベルリンクの5人目の進化が止まらない？</li></ol>
+<p><a class="go" href="./evolution-calc.html">進化素材計算で残りの枚数を確認する</a></p>
+</details><p class="scope">公式FAQ　<a href="https://mementomori.zendesk.com/hc/ja/articles/44185892856089">進化</a> ／ <a href="https://mementomori.zendesk.com/hc/ja/articles/44188689983129">進化解放</a> ／ <a href="https://mementomori.zendesk.com/hc/ja/articles/44186152314777">レベルリンク</a></p>
+<p><a href="#top">ページ上部へ戻る</a></p></article>
+<!-- ad:bottom -->
+<aside class="ad-slot" aria-label="広告">
+  <ins class="adsbygoogle"
+       style="display:block"
+       data-ad-client="ca-pub-6389066329814944"
+       data-ad-slot="6111654373"
+       data-ad-format="auto"
+       data-full-width-responsive="true"></ins>
+  <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+</aside>
+<!-- /ad:bottom -->
+<footer><a href="./index.html">トップ</a>　<a href="./privacy.html">プライバシー</a>　<a href="./contact.html">お問い合わせ</a></footer></main></body></html>

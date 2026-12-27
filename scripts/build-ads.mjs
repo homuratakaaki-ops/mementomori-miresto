@@ -50,6 +50,8 @@ const EXPECTED_AD_PAGES = [
   "speed-calc.html",
   "rune-calc.html",
   "rune-guide.html",
+  "evolution-guide.html",
+  "evolution-stats.html",
   "yoake-lr.html",
   "pages/arcana/index.html",
   "pages/characters/index.html",
