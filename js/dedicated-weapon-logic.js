@@ -192,15 +192,31 @@ function formatTimeUntilReset(now = new Date()) {
   return `${hours}時間${minutes}分`;
 }
 
-function calcWeeksAndDiamonds(crystalsNeeded, weeklyPullsPlan, usedTodayFree, gachaTickets = 0) {
+function calcWeeksAndDiamonds(crystalsNeeded, weeklyPullsPlan, usedTodayFree, gachaTickets = 0, pullsUntilGuaranteed = GACHA.GUARANTEED_EVERY) {
   const needed = Math.max(Number(crystalsNeeded) || 0, 0);
   const plan = toNonNegativeInteger(weeklyPullsPlan);
   if (needed <= 0) return { weeksNeeded: 0, totalPulls: 0, paidPulls: 0, diamonds: 0, arrivalDate: getJST() };
   if (plan <= 0) return null;
 
-  const ev = calcCrystalEV(plan, plan, null);
-  if (ev.total <= 0) return null;
-  const weeksNeeded = Math.ceil(needed / ev.total);
+  // 週間報酬だけ週ごとにリセットし、10回確定は累計の抽選回数で判定する。
+  const { weeklyReward } = calcCrystalEV(plan, plan, pullsUntilGuaranteed);
+  const reachesTarget = (weeks) => {
+    const pulls = weeks * plan;
+    const slots = guaranteedDrawCount(pulls, pullsUntilGuaranteed);
+    const fixed = slots * GACHA.GUARANTEED_CRYSTALS + weeks * weeklyReward;
+    return fixed + (pulls - slots) * GACHA.NORMAL_CRYSTAL_EV >= needed;
+  };
+
+  // 全枠を通常抽選として見積もった週数を上限に、最初に届く週を探す。
+  let low = 1;
+  let high = Math.ceil(needed / (plan * GACHA.NORMAL_CRYSTAL_EV + weeklyReward));
+  if (!Number.isSafeInteger(high)) return null;
+  while (low < high) {
+    const mid = low + Math.floor((high - low) / 2);
+    if (reachesTarget(mid)) high = mid;
+    else low = mid + 1;
+  }
+  const weeksNeeded = low;
   const totalPulls = weeksNeeded * plan;
   const totalFree = Math.max(weeksNeeded * 7 - (usedTodayFree ? 1 : 0), 0);
   const ticketPulls = Math.min(toNonNegativeInteger(gachaTickets), Math.max(totalPulls - totalFree, 0));
