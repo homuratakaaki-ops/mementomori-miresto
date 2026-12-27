@@ -97,6 +97,14 @@ table:nth-of-type(2) td{white-space:nowrap}
 th,td{padding-inline:6px}
 footer{text-align:center;color:#586967}
 article>p{margin:14px 0}
+
+.examples{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+figure{margin:12px auto;max-width:420px}
+.examples figure{margin:0}
+figure img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid #d8ded8}
+figcaption{font-size:14px;line-height:1.6;margin-top:6px}
+.phrase{display:inline-block}
+@media(max-width:370px){.examples{gap:6px}figcaption{font-size:13px}}
 </style>
   <!-- ga:head -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
@@ -119,7 +127,19 @@ article>p{margin:14px 0}
 <p class="scope">藍・紅・翠・黄の初期SRキャラを育てるときの基本です。天・冥・灯は対象外です。</p>
 <p><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span>　<b>本人と同じキャラが必要</b><br>ソルティーナなら、素材もソルティーナ。</p>
 <p><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span>　<b>属性が同じなら別のキャラでOK</b><br>ソルティーナなら、藍の別キャラも使えます。</p>
-<div class="note">素材を選んで注意が出たら、いったん確認。<b>次の進化に使う同名のSR+を残せる？</b></div>
+<div class="examples"><figure><a href="./assets/evolution/44.webp"><img loading="lazy" src="./assets/evolution/44.webp" width="486" height="362" alt="同名｜素材枠に本人の顔が見える"></a><figcaption>同名｜素材枠に本人の顔が見える</figcaption></figure>
+<figure><a href="./assets/evolution/41.webp"><img loading="lazy" src="./assets/evolution/41.webp" width="486" height="362" alt="同属性｜顔の代わりにシルエットが見える"></a><figcaption>同属性｜顔の代わりにシルエットが見える</figcaption></figure>
+</div>
+<p class="scope">画像は翠属性の例です。左上の葉が翠の印。画像をタップすると拡大できます。</p>
+<details><summary>素材を入れた画面を見比べる</summary><div class="examples"><figure><a href="./assets/evolution/45.webp"><img loading="lazy" src="./assets/evolution/45.webp" width="486" height="362" alt="同名の例。上と下が同じ顔"></a><figcaption>同名の例。上と下が同じ顔</figcaption></figure>
+<figure><a href="./assets/evolution/42.webp"><img loading="lazy" src="./assets/evolution/42.webp" width="486" height="362" alt="同属性の例。下の2体は別の顔でも、葉の印は同じ"></a><figcaption>同属性の例。下の2体は別の顔でも、葉の印は同じ</figcaption></figure>
+</div>
+</details>
+<h3>「初期レアリティSR」の注意が出たら？</h3>
+<figure><a href="./assets/evolution/49.webp"><img loading="lazy" src="./assets/evolution/49.webp" width="604" height="290" alt="初期SRのキャラを素材に選んだときの確認画面"></a><figcaption>初期SRのキャラを素材に選んだときの確認画面</figcaption></figure>
+<p><b>迷ったら「キャンセル」。</b>同属性の枠なら、初期Rから育てたキャラで代用できるか確認しましょう。</p>
+<details><summary>同じ顔の素材を使う前に確認すること</summary><figure><a href="./assets/evolution/48.webp"><img loading="lazy" src="./assets/evolution/48.webp" width="604" height="550" alt="藍のSR+を2体使う例。素材の左側が育てるキャラと同じ顔です。"></a><figcaption>藍のSR+を2体使う例。素材の左側が育てるキャラと同じ顔です。</figcaption></figure>
+<p>このまま進化すると、次のSSR+で必要になる同名のSR+を1体使います。ほかに残っていないなら、別の藍のSR+に替えましょう。</p></details>
 <nav><a href="#mat">素材の早見図</a><a href="#lv">誰から育てる？</a><a href="#start">初期Rと初期SR</a><a href="#faq">必要枚数・失敗したら</a></nav>
 <h2 id="mat">何を、何体用意する？</h2>
 <p>左は育てる本体の<b>進化先</b>。右は素材に使うキャラの<b>今のレアリティと数</b>です。</p>
@@ -132,7 +152,7 @@ article>p{margin:14px 0}
 <div class="row"><span>→ UR+</span><span class="tag attr"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1L23 12 12 23 1 12Z M12 7L7 12 12 17 17 12Z"/></svg>同属性</span><span>SSR+ × 1</span></div>
 <div class="row"><span>→ LR</span><span class="tag "><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a5 5 0 1 0 .01 0M2 23v-2a10 9 0 0 1 20 0v2Z"/></svg>同名</span><span>SR+ × 2</span></div></div><p>例えば、ソルティーナをSSRにするときは、藍のSR+を2体。次のSSR+でソルティーナのSR+を1体使います。予備までSSRにすると、そのままでは使えません。</p>
 <a class="go" href="./evolution-calc.html">手持ちから足りない数を調べる →</a>
-<h2 id="lv">強くしたいとき、誰から進化させる？</h2>
+<h2 id="lv">強くしたいとき、<span class="phrase">誰から進化させる？</span></h2>
 <p><b>まずはレベルを上げよう。上限で止まったら、進化の出番です。</b></p>
 <p>仲間をまとめて強くするなら、レベルリンクの基準になる5人を確認。最初は、5人の中で一番低いレベルがリンク先の基準になります。</p>
 <b>いまの5人　リンク先はLv160</b><div class="line"><span>180</span><span>180</span><span>180</span><span>180</span><b>160</b></div>

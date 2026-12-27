@@ -59,7 +59,22 @@
 <a class="gacha-row" href="./pages/characters/rea.html"><span class="attr" style="--attr:#276b56">翠</span><span class="gacha-name">レア</span><span class="gacha-meta"><span class="gacha-kind" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-kind&quot;}]">星の導き開催中</span><span class="gacha-until" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;gacha-until&quot;}]">1/14 14:29まで</span></span></a></div></details>
 <p class="gacha-empty">現在開催中の対象ガチャはありません。</p>
 <!-- top-gacha:end --></section>
- <section class="panel" aria-labelledby="news-title" id="newsSection"><header class="section-head"><h2 id="news-title">最新のお知らせ</h2></header><div class="news-list" id="newsList">
+ <section class="panel" aria-labelledby="news-title" id="newsSection"><header class="section-head"><h2 id="news-title">最新のお知らせ</h2></header><div class="news-list" id="newsList"><section class="game-news"><h3>ゲーム最新情報</h3>
+          <article class="news-item" data-until="2026-12-28T00:00">
+            <time class="news-date" datetime="2026-12-26">2026/12/26</time>
+            <span class="badge pickup">復刻</span>
+            <span class="news-text"><a href="pages/characters/shizu_snow.html">［雪花の誓い］シズの復刻予告。12/28開始予定。開始時刻・終了日時は未発表。</a></span>
+          </article>
+          <article class="news-item" data-until="2027-01-14T14:30">
+            <time class="news-date" datetime="2026-12-25">2026/12/25</time>
+            <span class="badge pickup">新キャラ</span>
+            <span class="news-text"><a href="pages/characters/enuma_elish.html">［双哭の魔女］エヌマ＆エリシュを追加。ピックアップは12/25 16:30〜1/14 14:29。共鳴・弱体解除・シールドのスキルと所属アルカナを掲載。</a></span>
+          </article></section><section><h3>サイト更新</h3>
+          <article class="news-item">
+            <time class="news-date" datetime="2026-12-27">2026/12/27</time>
+            <span class="badge pickup">サイト更新</span>
+            <span class="news-text"><a href="evolution-guide.html">進化ガイドに素材選びのゲーム画面とLv160の技力比較を追加。お知らせをゲーム情報とサイト更新に分けました。</a></span>
+          </article>
           <article class="news-item">
             <time class="news-date" datetime="2026-12-27">2026/12/27</time>
             <span class="badge pickup">サイト更新</span>
@@ -79,12 +94,7 @@
             <time class="news-date" datetime="2026-12-27">2026/12/27</time>
             <span class="badge pickup">サイト更新</span>
             <span class="news-text"><a href="rune-guide.html">ルーン攻略を公開。合成の順番で変わるスピードやチケットの使い方を具体例で解説します。</a></span>
-          </article>
-          <article class="news-item">
-            <time class="news-date" datetime="2026-12-27">2026/12/27</time>
-            <span class="badge pickup">サイト更新</span>
-            <span class="news-text"><a href="rune-calc.html">ルーン合成の計算ツールを追加。手持ちから合成前後の差、必要素材、目標スピードに届く組み合わせを確認できます。</a></span>
-          </article>
+          </article></section>
       </div></section>
 </aside></div></main>
 <footer><p>ミレストのメメントモリ分析データ室 / 非公式ファンサイト</p><nav class="footer-links" aria-label="固定ページ">
@@ -99,13 +109,13 @@
   <script defer src="./js/top-search.js"></script>
   <script defer src="./js/gacha-switch.js"></script>
   <script defer src="./js/top-gacha.js"></script>
-  <script src="./js/render-news.js"></script>
+  <script src="./js/render-news.js?v=20261227"></script>
   <script>
     // 描画の組み立ては js/render-news.js に集約してある（二重管理の禁止）。
-    function renderNews(newsData) {
+    function renderNews(newsData, characters) {
       const renderer = window.MirestoRenderNews;
       if (!renderer) throw new Error("js/render-news.jsが読み込まれていません");
-      const items = renderer.selectNews(newsData);
+      const items = renderer.selectNews(newsData, undefined, undefined, characters);
       if (!items.length) return;
       document.querySelector("#newsSection").hidden = false;
       document.querySelector("#newsList").innerHTML = renderer.renderNewsList(items);
@@ -126,13 +136,24 @@
       if (document.body.hasAttribute("data-prerendered")) return;
       try {
         const newsData = await fetchJson("./data/news.json", true);
-        renderNews(newsData);
+        const data = await fetchJson("./data/mementomori-skills.json", true);
+        renderNews(newsData, data.characters);
       } catch (error) {
         console.error(error);
       }
     }
 
-    init();
+    init().then(() => {
+      const refresh = () => window.MirestoRenderNews.expireNews(document.querySelector("#newsSection"));
+      refresh();
+      if (document.querySelector(".game-news")) {
+        const timer = setInterval(() => {
+          refresh();
+          if (!document.querySelector(".game-news")) clearInterval(timer);
+        }, 30000);
+        window.addEventListener("pageshow", refresh);
+      }
+    });
   </script>
 </body>
 </html>

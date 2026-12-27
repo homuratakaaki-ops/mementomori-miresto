@@ -763,6 +763,8 @@
     },
     {
       "id": "2026-12-25-enuma-elish",
+      "pickupRound": 1,
+      "pickupKind": "PU",
       "date": "2026-12-25",
       "kind": "新キャラ",
       "characterId": "enuma_elish",
@@ -785,6 +787,8 @@
     },
     {
       "id": "2026-12-26-shizu-snow-announcement",
+      "pickupRound": 3,
+      "pickupKind": "復刻",
       "date": "2026-12-26",
       "kind": "復刻",
       "characterId": "shizu_snow",
@@ -826,6 +830,13 @@
       "date": "2026-12-27",
       "kind": "サイト更新",
       "text": "進化素材の選び方と、進化でどれだけ強くなるかを解説する2つのガイドを公開しました。",
+      "url": "evolution-guide.html"
+    },
+    {
+      "id": "2026-12-27-evolution-news",
+      "date": "2026-12-27",
+      "kind": "サイト更新",
+      "text": "進化ガイドに素材選びのゲーム画面とLv160の技力比較を追加。お知らせをゲーム情報とサイト更新に分けました。",
       "url": "evolution-guide.html"
     }
   ]
