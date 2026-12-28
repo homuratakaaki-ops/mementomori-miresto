@@ -21,6 +21,8 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/shizu-review.css?v=6bd980c8">
+  <script defer src="../../js/enuma-review.js?v=763e10b6"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -47,18 +49,81 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">[雪花の誓い]シズ</h1>
       <p class="role" id="roleMemo">防御力依存の攻撃力増加と高速自傷連撃で速攻紅パを支える紅属性ウォーリア</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">紅</span><span class="badge">ウォーリア</span><span class="badge">スピード 3582</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">復刻中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全3回：1回目 2025\u002f2\u002f14 \u002f 2回目 2025\u002f12\u002f31〜1\u002f15（終了） \u002f 3回目 2026\u002f12\u002f28〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全3回：1回目 2025/2/14 / 2回目 2025/12/31〜1/15（終了） / 3回目 2026/12/28〜1/14（開催中〜1/14 14:29）</span></details></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">紅</span><span class="badge">ウォーリア</span><span class="badge">スピード 3582</span><span class="badge">入手 復刻ピックアップ</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">復刻中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全3回：1回目 2025\u002f2\u002f14 \u002f 2回目 2025\u002f12\u002f31〜1\u002f15（終了） \u002f 3回目 2026\u002f12\u002f28〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全3回：1回目 2025/2/14 / 2回目 2025/12/31〜1/15（終了） / 3回目 2026/12/28〜1/14（開催中〜1/14 14:29）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
 
   <main>
     <section class="note-panel" id="notePanel">
-      <strong>評価・運用メモはnoteへ</strong><br>
-      このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
+      <strong>シズの関連記事</strong><br>
+      noteに掲載した評価・運用メモもあわせて確認できます。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n23691a6537e3" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <h2 id="skillGuide">スキルの説明</h2>
+<nav class="review-nav" aria-label="評価と育成">
+  <a href="#rating">評価</a><a href="#copies">1枚・凸</a><a href="#weapon">武器</a><a href="#skillGuide">スキル</a><a href="#test">検証</a><a href="#team">編成</a>
+</nav>
+<div class="box"><b>キャラLv240以上・スキル最大で評価</b></div>
+<section class="box" id="rating">
+  <div class="k">引くべき？　｜　12月28日 暫定評価</div>
+  <h2>紅の速攻・自傷編成の主力を探しているなら候補。<br>他の主力が育っているなら急いで引かなくてもよい</h2>
+  <p>［雪花の誓い］シズは、開幕から連撃できる物理アタッカーです。自身の基礎スピードは3,582。専用武器SSRで8連撃と減速の付与機会が増え、条件を満たすと2ターン目にも高火力を出せます。自傷を活用する紅編成と好相性ですが、味方の自傷回数を待たず攻撃できるため、紅以外の速攻編成でも選択肢になります。</p>
+  <div class="tint"><b>引く前に確認したいこと</b><br>防御力を伸ばす手足の武具まで育成できるか。開幕の多重バリア1層だけで足りるか。現在の主力と役割が重ならないか。本人はスピード増加を持たず、減速が効くのは次のターンからです。<br><a href="../../speed-calc.html">スピード計算で比べる ↗</a></div>
+  <h3>コンテンツ別評価</h3>
+  <div class="row">対人戦<b>△</b><span>紅自傷・速攻で火力を集中するなら候補。先手・生存・相手の防御力が重要。</span></div>
+  <div class="row">メイン<br>クエスト<b>△</b><span>敵の現在HPが高いとS2の倍率条件を満たしやすい。短期火力の候補だが、敵の防御を抜けるか、2ターン目まで生き残れるかが課題。</span></div>
+  <div class="row">無窮の塔<b>△</b><span>連撃で短期に倒し切れる階向き。現行の同条件での攻略比較は未確認。</span></div>
+  <div class="row">ギルド<br>レイド<b>―</b><span>敵1体にもS1の連撃を集中できる想定。S2は1体分の倍率。総ダメージと長期戦での生存は比較未確認。</span></div>
+  <div class="row">紅の塔<b>△</b><span>紅の主力火力として候補。支援役と合わせ、高いHP条件やバリア対策を生かせるか確認したい。</span></div>
+  <div class="row">ギルド<br>バトル<b>―</b><span>カウンタ対策の用途は考えられるが、挑発を解除する効果はない。連戦の結果を踏まえた評価は保留。</span></div>
+  <p class="hint">◎ 有力候補　△ 条件次第　― 判断保留。スキル仕様と2025年の動画要約に基づく暫定判断。時空の洞窟では高火力の報告がありますが、通常クエストや塔での同条件比較は未実施です。</p>
+</section>
+<section class="box" id="copies">
+  <h2>1枚だけでも使える？</h2>
+  <h3>1枚確保｜減速・自傷連携を狙うなら候補</h3>
+  <p>Lv240以上なら、1枚（SR）でもスキルの倍率・効果は最大Lvのものを使えます。S1は6連撃（専用武器SSRで8連撃）で、命中・弱体耐性などの条件を満たせば次のターンのスピードを30％下げられます。行動開始時のS4で、弱体効果が通ればカウンタが最も高い敵1体の被ダメージを10％増加させることもできます。</p>
+  <p>ただし、シズ自身が行動前に倒されないことが前提。低進化では防御力と攻撃力が低くなりやすく、カウンタ減少の防御力条件も満たしにくいため、主力火力には期待しにくいです。減速や自傷連携のためだけに1枠使う価値がある編成なら1枚確保を検討。無凸の実戦での有効性は当サイトでは未検証です。</p>
+  <p class="hint">ワーズさんの<a href="https://note.com/wazu_019/n/n4c17f1905128" target="_blank" rel="noopener">性能考察</a>でも、SRでの活躍は限定的ながら、減速役として採用する余地があると評価されています。</p>
+  <h3>主力として使う｜凸して防具・武器まで育成</h3>
+  <p>進化でスキルそのものが変わるわけではなく、主に本人のステータスが伸びます。シズは増減前の防御力に応じて攻撃力が伸びるため、攻撃力だけでなく手足の防具も育成したいキャラです。主力にするなら凸の価値が高いですが、主力として育てるか決まっていないなら、無理に凸する必要はありません。</p>
+  <details id="copy-calculator">
+    <summary>必要枚数を確認する（同名SRの累計）</summary>
+    <p class="hint">紅属性：本体込み4枚と同属性素材でUR＋、20枚でLR＋5（追加16枚）。LR＋5でメタトロン武具の装備条件を満たします。専用武器URと本人UR＋は別で、レベルリンクなどの装備条件を満たせばSRでも専用武器SSR・URを使えます。</p>
+    <div class="tabs">
+      <button type="button" data-count="1" data-rank="SR" aria-pressed="false">SR<span>1枚</span></button>
+      <button type="button" data-count="4" data-rank="UR＋" aria-pressed="false">UR＋<span>4枚</span></button>
+      <button type="button" data-count="8" data-rank="LR" aria-pressed="false">LR<span>8枚</span></button>
+      <button type="button" data-count="20" data-rank="LR＋5" aria-pressed="false">LR＋5<span>20枚</span></button>
+    </div>
+    <label>確保済み <input type="number" min="0" max="999" step="1" inputmode="numeric" value="0"> 枚</label>
+    <output aria-live="polite"></output>
+    <p class="hint">本体・進化に使った分・パックで入手した分も数えます。同属性素材は別途必要です。</p>
+    <a class="link" href="../../evolution-guide.html">進化素材・枚数の根拠を見る ↗</a>
+    <a class="link" href="../../gacha-calc.html">必要なダイヤとガチャ回数を計算する ↗</a>
+  </details>
+</section>
+<section class="box" id="weapon">
+  <div class="k">専用武器　白雪一点花</div>
+  <h2>専用武器のダメージ比較</h2>
+  <p>スキルの倍率だけを比べると、SSRは初手の連撃、URは2手目の火力を大きく伸ばします。LRでは初手の倍率だけがさらに伸びます。</p>
+  <p class="hint">攻撃力100万で固定し、敵の防御・クリティカル・その他のダメージ補正を考慮しない理論値です。S1は全連撃の合計、S2は敵1体分です。</p>
+  <table>
+    <thead><tr><th scope="col">武器</th><th scope="col">S1<br>全連撃</th><th scope="col">S2<br>敵1体</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">なし</th><td>3,120万<br>520％×6</td><td>1,120万<br>条件時1,680万</td></tr>
+      <tr><th scope="row">SSR<br><small>専用Lv1</small></th><td><b>4,160万</b><br>＋33.3％</td><td>1,120万<br>条件時1,680万</td></tr>
+      <tr class="goal"><th scope="row">UR<br><small>専用Lv2</small></th><td>4,160万</td><td><b>1,520万<br>条件時2,280万</b><br>＋35.7％</td></tr>
+      <tr><th scope="row">LR<br><small>専用Lv3</small></th><td><b>4,640万</b><br>＋11.5％</td><td>1,520万<br>条件時2,280万</td></tr>
+    </tbody>
+  </table>
+  <p class="hint">増加率はひとつ前の武器段階と比較。S2は相手の現在HPが自身より高い場合に1.5倍。</p>
+  <div class="tint"><b>UR→LRでどれくらい変わる？</b><br>同じ攻撃力なら、S1全連撃は4,160万→4,640万（＋480万、約11.5％増）、S2は変わりません。LR武器は本人LR＋5（紅属性の同名SR累計20枚）が装備条件なので、URとLRの間には育成の大きな壁があります。</div>
+  <p>実際には武器・防具の基礎ステータス、専用パッシブ、セット効果やシズの防御力依存の攻撃力が変わるため、実ダメージがこの比率で伸びるとは限りません。</p>
+  <a class="link" href="../../dedicated-weapon-guide.html">専用武器の装備・覚醒条件を見る ↗</a>
+  <a class="link" href="../../dedicated-weapon-calc.html">必要素材を計算する ↗</a>
+</section>
+<h2 id="skillGuide">スキルの説明</h2>
+<p class="hint">S3の攻撃力増加は<b>ステータス増減前の防御力×200％</b>。S4のカウンタ減少は対象より防御力が高い場合のみ。S4は挑発を解除する効果ではありません。</p>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
@@ -79,7 +144,7 @@
 
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">520%</span>×6回</span><span class="flow-total">倍率合計 3120%（6回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">520%</span>×6回 → 物理<span class="ratio">520%</span>×8回に変更（倍率合計 4160%）</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">520%</span>×6回 → 物理<span class="ratio">580%</span>×8回に変更（倍率合計 4640%）</span></span></li><li><span class="flow-chip">確率70%</span>対象のスピードを30%減少<span class="flow-chip">2ターン</span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">520%</span>×6回</span><span class="flow-total">倍率合計 3120%（6回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">物理<span class="ratio">520%</span>×6回 → 物理<span class="ratio">520%</span>×8回に変更（倍率合計 4160%）</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">物理<span class="ratio">520%</span>×6回 → 物理<span class="ratio">580%</span>×8回に変更（倍率合計 4640%）</span></span></li><li><span class="flow-chip">確率70%</span>攻撃1回ごとに対象のスピードを30%減少<span class="flow-chip">2ターン</span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -92,7 +157,7 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">自身に現在HP20%の自傷。70%で2ターン対象のスピード30%減少</p>
+            <p class="original-text-main">自身に現在HP20%の自傷。攻撃1回ごとに70%で、対象のスピードを30%減少（2ターン）</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shizu_spring/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
@@ -129,7 +194,7 @@
 
           <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
         <li>
-          S1の自傷で自分のHPが下がるほど③の条件を満たしやすくなる自己完結型。根拠: 条件が「対象の現在HP＞自身の現在HP」のため
+          S1とS2の自傷で自分のHPが下がるほど、相手の現在HPが自身より高いという条件を満たしやすくなる。
 
         </li>
       </ul></div>
@@ -153,7 +218,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S3</span> 月照の構え <small>パッシブ</small></h2>
-          <span class="summary">防御の2倍ぶんを攻撃力に上乗せする開幕ブースト。</span>
+          <span class="summary">防御力に応じて攻撃力を増加し、開幕多重バリアで自身を守る。</span>
 
         </summary>
         <div class="skill-body">
@@ -163,7 +228,7 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">同時に発動</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力をステータス増減前の防御力200%分増加<span class="flow-note">解除不可</span></li><li><details class="term"><summary><span class="term-word">多重バリア</span>1層を付与<span class="flow-note">最大HP20%以上のダメージを1回無効化</span></summary><span class="term-box">発動条件を満たすダメージを受けるたびに1層を消費し、そのダメージを無効化するバフ。発動下限や層数はスキルによって異なる。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくは多重バリアガイドへ</a></span></details></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力をステータス増減前の防御力200%分増加<span class="flow-note">解除不可</span></li><li><details class="term"><summary><span class="term-word">多重バリア</span>1層を付与<span class="flow-note">最大HP20%以上のダメージを1回無効化・解除不可</span></summary><span class="term-box">発動条件を満たすダメージを受けるたびに1層を消費し、そのダメージを無効化するバフ。発動下限や層数はスキルによって異なる。<a class="term-guide" href="/pages/status/barrier-shield.html">詳しくは多重バリアガイドへ</a></span></details></li></ul></div>
           </li>
         </ol>
         </div>
@@ -176,7 +241,7 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">バトル開始時、攻撃力がステータス増減前の防御力200%分増加。多重バリア1層付与。最大HP20%以上のダメージを受けると1層消費して無効化</p>
+            <p class="original-text-main">バトル開始時、攻撃力がステータス増減前の防御力200%分増加。多重バリア1層（最大HP20%以上のダメージを1回無効化）を付与。両方とも解除不可。</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shizu_spring/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
@@ -190,7 +255,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S4</span> 一花冬至為誰開 <small>パッシブ</small></h2>
-          <span class="summary">カウンタの高い敵を狙って弱体化させる対タンク性能。</span>
+          <span class="summary">カウンタの高い敵の被ダメージを増やし、条件付きで反撃も弱める。</span>
 
         </summary>
         <div class="skill-body">
@@ -199,8 +264,8 @@
           <h3 class="block-title">いつ・誰に・何が起きる？</h3>
           <ol class="flow">
           <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">行動開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>カウンタが最も高い敵</span></span><span class="flow-mode">同時に発動</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージを10%増加<span class="flow-chip">2ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象の防御力が自身より低ければ</span><span class="term-word">カウンタ</span>を40%減少<span class="flow-note">被ダメージ増加と合わせて1つの弱体効果扱い</span></summary><span class="term-box">敵から受けたダメージに応じて、攻撃してきた敵へダメージを返す能力。<a class="term-guide" href="/pages/status/counter.html">詳しくはカウンタガイドへ</a></span></details></li></ul></div>
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">行動開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>カウンタが最も高い敵1体</span></span><span class="flow-mode">同時に発動</span></p>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージを10%増加<span class="flow-chip">2ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象の防御力が自身より低ければ</span><span class="term-word">カウンタ</span>を40%減少<span class="flow-chip">2ターン</span><span class="flow-note">被ダメージ増加と合わせて1つの弱体効果扱い</span></summary><span class="term-box">敵から受けたダメージに応じて、攻撃してきた敵へダメージを返す能力。<a class="term-guide" href="/pages/status/counter.html">詳しくはカウンタガイドへ</a></span></details></li></ul></div>
           </li>
         </ol>
         </div>
@@ -213,7 +278,7 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">行動開始時、1ターンカウンタが最も高い敵の被ダメージを増加。対象防御力が自身より低い場合カウンタ減少。付与ターン2ターン、発動後4回行動終了まで再発動不可。被ダメージ増加とカウンタ減少で1つの弱体効果扱い</p>
+            <p class="original-text-main">行動開始時、カウンタが最も高い敵1体の被ダメージを2ターン10%増加。対象の防御力が自身より低ければカウンタも40%減少。2つで1つの弱体効果。発動後、4回行動終了まで再発動しない。</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/shizu_spring/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
@@ -223,6 +288,12 @@
         </details>
       </article>
 </section>
+    <!-- dedicated-weapon:passive -->
+    <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
+      <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：白雪一点花</h2>
+      <p>専用パッシブ（LR Lv240の参照値）：攻撃力＋18％、防御力＋5％、クリティカル＋10％。</p>
+    </section>
+    <!-- /dedicated-weapon:passive -->
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　自傷後に連撃し、確率で敵のスピードを下げる。</p>
@@ -377,6 +448,83 @@
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=shizu_snow&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
+<section class="box">
+  <h2>グルスの白椿の効果</h2>
+  <p>［雪花の誓い］シズとクラウディアがともにLRになると、<b>物理クリダメ緩和＋10％・耐久力＋3,000が全キャラに適用</b>されます。URまでは構成キャラ2人が対象です。</p>
+  <p>物理クリティカルへの耐性を伸ばしたい場合には有用ですが、限定キャラ2人の育成が必要。アルカナだけを目的にシズを引く優先度は高くありません。</p>
+  <details id="arcana-fold"><summary>段階別の効果（SR〜LR＋10）</summary>
+    <table><thead><tr><th scope="col">2人の段階</th><th scope="col">対象</th><th scope="col">物理クリ<br>ダメ緩和</th><th scope="col">耐久力</th></tr></thead><tbody>
+        <tr><th scope="row">SR</th><td>2人</td><td>＋5％</td><td>―</td></tr>
+        <tr><th scope="row">UR</th><td>2人</td><td>＋10％</td><td>＋3,000</td></tr>
+        <tr class="goal"><th scope="row">LR</th><td>全キャラ</td><td>＋10％</td><td>＋3,000</td></tr>
+        <tr><th scope="row">LR＋5</th><td>全キャラ</td><td>＋10％</td><td>＋3,000</td></tr>
+        <tr><th scope="row">LR＋6</th><td>全キャラ</td><td>＋10.5％</td><td>＋3,100</td></tr>
+        <tr><th scope="row">LR＋7</th><td>全キャラ</td><td>＋11％</td><td>＋3,200</td></tr>
+        <tr><th scope="row">LR＋8</th><td>全キャラ</td><td>＋11.5％</td><td>＋3,300</td></tr>
+        <tr><th scope="row">LR＋9</th><td>全キャラ</td><td>＋12％</td><td>＋3,400</td></tr>
+        <tr><th scope="row">LR＋10</th><td>全キャラ</td><td>＋12.5％</td><td>＋3,500</td></tr>
+      </tbody></table>
+    <p>2人ともLR＋5で構成キャラの進化上限＋1。LR＋6以降は2種類の効果量が伸びます。</p>
+    <p class="hint">2026年12月28日のゲーム内アルカナ詳細画面（SR〜LR＋10）で全9段階の効果・対象・進化上限を確認済み。現行DBと一致しました。</p>
+    <a class="link" href="../../pages/arcana/index.html?character=shizu_snow&amp;scope=named&amp;open=A065#arcana-A065">アルカナの条件を見る ↗</a>
+  </details>
+</section>
+<section class="box" id="test">
+  <div class="k">実戦検証 ／ 外部報告</div>
+  <h2>スキル説明だけでは分からない挙動</h2>
+  <p class="hint">2025年の動画の提供された字幕要約とスキルデータから整理しています。元映像の再確認と当サイトでの再現は未実施です。</p>
+  <h3>S2の2,280％はどんな時に発動する？</h3>
+  <p>同じS2でも、攻撃前の自傷後に敵の現在HPがシズ自身の現在HPより高い場合だけ1,520％から2,280％になります（専用UR以上）。HP割合ではなく数値の比較です。</p>
+  <div class="tint"><b>実戦で確認された制約の報告</b><br>HP1で生き残ったアムレートには高倍率条件が成立しません。ドレインによる自分のHP回復や、味方が先に敵のHPを減らすことでも条件が外れ得ます。そもそもS1で倒し切るとS2を使う場面はありません。<br><a href="#ref2">参考②</a></div>
+  <h3>シールド持ちに強いと言われるのはなぜ？</h3>
+  <p>シールドでHPを高く保つ敵に対して高倍率条件を満たしやすい、と前回復刻の解説では評価されています。シールドを無視したり解除したりする能力ではなく、あくまでHP比較による高火力です。<a href="#ref3">参考③</a></p>
+  <h3>自傷で開幕多重バリアは消費する？</h3>
+  <p>ゲーム内ヘルプの写しでは、自傷は多重バリアの影響を受けないと確認されています。自傷ダメージを受ける一方、バリアは消費しません。初日の動画でも確認報告があります。<a href="#ref1">参考①</a></p>
+  <h3>減速はいつ効く？</h3>
+  <p>1発ごと70％でスピード30％を減少する付与判定。行動順は次のターン開始時に変わります。初手で当てても、そのターンの敵の行動順は変わりません。同じ敵への減速を重ねても30％のままです。70％の判定に加えて、弱体効果の命中と耐性も影響します。相手より先に当てた場合、行動順に影響するのは次の1ターン分と考えられます（ヘルプからの推論・実機未確認）。</p>
+  <details><summary>手足の防具はなぜ重要？</summary><p>S3は増減前の防御力の2倍を攻撃力に加えます。例えば防御力100万なら攻撃力＋200万、150万なら＋300万。戦闘中の防御バフはこの開幕の計算には含めません。S4の防御力比較は戦闘中の防御バフも影響する見込みです（要実機確認）。</p><a href="#skill-3">S3へ</a> ／ <a href="../../equipment-growth.html">防具の育成を見る ↗</a></details>
+  <details><summary>カウンタ対策はどこまでできる？</summary><p>被ダメージ増加とカウンタ減少は一つの弱体効果扱いです。カウンタ減少は相手を防御力で上回る必要があり、弱体付与の成否にも左右されます。防御力が高いオフィーリアに対しては過度に期待できず、挑発も解除できません。カグヤ・モーザのカウンタ変更とは別です。</p><a href="#skill-4">S4へ</a> ／ <a href="../../pages/status/counter.html">カウンタの仕様</a></details>
+</section>
+<section class="box">
+  <h2>初登場時と前回復刻で評価が変わった理由</h2>
+  <h3>2025年2月｜火力は高いが育成と編成に悩む</h3>
+  <p>素のスピード、連撃による多重バリア・遮断への対策、スキル2の高倍率が期待されました。一方で、オフィーリアの挑発、耐久手段の少なさ、装備依存の強さが懸念されていました。</p>
+  <h3>2025年12月｜短期決戦の主力・先鋒という使い道</h3>
+  <p>ルシール、リーベ、アイシェ、フラックなど自傷と相性のよいキャラが増えたことで、紅属性の速攻編成に組み込みやすくなったという評価。自傷回数をためずに初手から攻撃できる特徴もあり、自傷編成に必須というより独自の役割を持つ選択肢です。</p>
+  <p class="hint">前回復刻時の評価の変化を整理したもの。現在の対戦相手の分布が当時と同じとは限りません。</p>
+</section>
+<section class="box">
+  <h2>評価が分かれるところ</h2>
+  <h3>紅に集中する？　汎用速攻でも使う？</h3>
+  <p>こまちんGamesは無微課金ならルシールの速度支援と自傷連携を生かす紅編成に集中する案。ichigo Gamesは、自傷回数で本人の主力火力が制限されないため紅以外の速攻編成でも活躍可能という評価です。</p>
+  <div class="tint"><b>判断の目安は育成先と目的</b><br>手持ちが紅自傷を中心としているなら、その強化を優先。十分育成された速攻編成に組み込むなら、紅属性以外でも本人が先手から火力を出せるかで判断します。<br><a href="#ref3">参考③</a>・<a href="#ref4">④</a></div>
+  <h3>1番手で連撃する？　支援を待つ？</h3>
+  <p>先手で減速とバリア剥がしを行う運用なら先鋒に。リーベやフラックなどの攻撃支援を生かしたい場合は、支援役を先に動かしてからシズが攻撃する選択もあります。相手の速度や反撃で先手を取らなければ倒されるか、先行支援で倒せる敵が増えるかによって調整します。</p>
+</section>
+<section class="box" id="team">
+  <h2>おすすめ編成・代用候補</h2>
+  <h3>紅の自傷速攻｜ルシール・アイシェ・リーベ・シズ</h3>
+  <p>残り1枠はアルトリア、フラックなどが候補。ルシールの専用2で紅属性の味方のスピードを20％上げ、リーベは味方の自傷で全員の攻撃力を上げます。アルトリアは味方の自傷で自身の攻撃力が上がり、開幕にはスピードが最も低い味方の攻撃力も上げます。アイシェは自身の発動条件と行動順を確認。スピード・火力・回復や回避対策のどれを補うかで残り1枠を決めます。</p>
+  <h3>汎用速攻｜ルシール・シズ・［魔法のキャンディ］ケルベロス（候補）</h3>
+  <p>味方の自傷蓄積を待たずにS1を使える強みを生かす案です。紅以外の味方にはルシールの紅属性限定のスピード支援が付かないことに注意。ルシールの攻撃力増加は属性を問わず味方全体に付きます。ケルベロスは隣の味方2体の攻撃力とスピードを各10％上げるため、シズを隣に置きます。前回復刻の動画の字幕要約で提案された編成（<a href="#ref3">参考③</a>）であり、現在の最適編成と断定するものではありません。</p>
+  <h3>代用・比較｜［聖槍の守護騎士］アレクサンドラ、グィネヴィア、アイシェ</h3>
+  <p>紅属性のメイン火力を育てたい場合は、既に所持しているキャラと比較。シズは初手からの連撃と減速が特徴。他キャラには異なる強化条件や役割があり、同じ育成度での火力比較は未確認です。自傷回数を増やすことだけが目的なら、1行動で複数回の自傷を行うキャラも候補になります。</p>
+  <a class="link" href="../../compare-prototype.html">スキル比較DBで候補を比べる ↗</a>
+</section>
+<section class="box">
+  <h2>目的別の参考動画</h2>
+  <a class="link" id="ref1" href="https://www.youtube.com/watch?v=45h8TeqY5pY" target="_blank" rel="noopener">① こまちんGames｜初登場時の育成・多重バリア（2025年2月14日） ↗</a>
+  <a class="link" id="ref2" href="https://www.youtube.com/watch?v=kwE_VEPoDpc" target="_blank" rel="noopener">② あんだぁそん｜S2の2,280％条件・実戦（2025年2月18日） ↗</a>
+  <a class="link" id="ref3" href="https://www.youtube.com/watch?v=by435njO5MA" target="_blank" rel="noopener">③ ichigo Games｜前回復刻の速攻編成・先鋒評価（2025年12月30日） ↗</a>
+  <a class="link" id="ref4" href="https://www.youtube.com/watch?v=CzGb2qxttbk" target="_blank" rel="noopener">④ こまちんGames｜前回復刻の紅自傷編成（2025年12月31日） ↗</a>
+  <details><summary>その他の初日評価・実戦動画</summary>
+    <a class="link" href="https://www.youtube.com/watch?v=xa4rOZ62tZg" target="_blank" rel="noopener">ichigo Games｜初日性能・洞窟比較（2025年2月14日） ↗</a>
+    <a class="link" href="https://www.youtube.com/watch?v=S3OxpDFC1yg" target="_blank" rel="noopener">JOKERチャンネル｜初日性能考察（2025年2月14日） ↗</a>
+    <a class="link" href="https://www.youtube.com/watch?v=usSZRQw_Y5g" target="_blank" rel="noopener">おにへい｜対翠・回避対策（2025年2月14日） ↗</a>
+    <a class="link" href="https://www.youtube.com/watch?v=KP5B7BbQ5NY" target="_blank" rel="noopener">あんだぁそん｜アルトリア併用・洞窟実戦（2025年2月16日） ↗</a>
+  </details>
+  <details><summary>評価更新履歴・確認範囲</summary><p>2026年12月28日 評価を更新。1枚確保と主力育成の価値を分け、専用武器の理論ダメージ比較に更新。必要枚数・装備条件は計算欄に集約。スキル・専用武器は現行DBと仕様資料、実戦は提供された2025年の動画字幕要約をもとに整理。アルカナは同日のゲーム内録画でSR〜LR＋10の全9段階を照合済み。評価動画の元映像・動画内の正確な時刻、現在の対人・通常PvEの同条件比較は未確認です。</p></details>
+</section>
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"

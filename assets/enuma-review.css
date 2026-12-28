@@ -214,3 +214,13 @@ body[data-character-id="enuma_elish"] .box {
 #copies td {
   padding-inline: 4px;
 }
+
+body[data-character-id="enuma_elish"] .box table{table-layout:fixed;width:100%}
+body[data-character-id="enuma_elish"] .box th,body[data-character-id="enuma_elish"] .box td{overflow-wrap:anywhere;white-space:normal}
+body[data-character-id="enuma_elish"] #weapon th:first-child{width:3.8em}
+body[data-character-id="enuma_elish"] #copy-calculator{margin-top:12px}
+body[data-character-id="enuma_elish"] #copy-calculator .tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
+body[data-character-id="enuma_elish"] #copy-calculator button{padding-inline:3px}
+@media(max-width:380px){body[data-character-id="enuma_elish"] #copy-calculator .tabs{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+#weapon th small{white-space:nowrap}

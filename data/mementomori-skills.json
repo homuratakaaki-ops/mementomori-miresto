@@ -2857,10 +2857,12 @@
       "attribute": "紅",
       "weaponType": "ウォーリア",
       "speed": 3582,
-      "availability": "星の導き",
+      "availability": "復刻ピックアップ",
       "gachaStatus": "",
       "roleMemo": "高倍率物理とカウンタ弱体を持つ紅ウォーリア",
       "noteUrl": "https://note.com/musoudc/n/n23691a6537e3",
+      "notePanelHeading": "シズの関連記事",
+      "notePanelSummary": "noteに掲載した評価・運用メモもあわせて確認できます。",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/shizu_spring/",
       "pickupHistory": [
@@ -2886,7 +2888,8 @@
           "endTimeSource": "メメントモリ公式Xの復刻ピックアップ開催告知 https://x.com/mementomori_boi/status/2137420856469115181 （公式投稿の転載本文を2026-12-28 JST確認）。"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 3,
+      "showWeaponPassive": true
     },
     {
       "id": "lucile",
@@ -28419,9 +28422,9 @@
       "multiplierText": "物理520%×6回",
       "duration": "スピード-30% 2T",
       "ct": 4,
-      "condition": "自身に現在HP20%の自傷。70%で2ターン対象のスピード30%減少",
+      "condition": "自身に現在HP20%の自傷。攻撃1回ごとに70%で、対象のスピードを30%減少（2ターン）",
       "exclusiveWeapon": "専用Lv1: 物理攻撃の回数が8回になる。専用Lv3: 物理攻撃が攻撃力×580%になる",
-      "compareMemo": "攻撃力+18% / 防御力+5% / クリティカル+10%",
+      "compareMemo": "専用武器：白雪一点花。",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/shizu_spring/",
@@ -28450,7 +28453,7 @@
           "text": "ランダムな敵に物理520%×6回"
         },
         {
-          "text": "70%の確率で対象のスピードを30%減少(2ターン)"
+          "text": "攻撃1回ごとに70%の確率で対象のスピードを30%減少(2ターン)"
         }
       ],
       "flow": [
@@ -28490,7 +28493,7 @@
               ]
             },
             {
-              "text": "対象のスピードを30%減少",
+              "text": "攻撃1回ごとに対象のスピードを30%減少",
               "chance": "70%",
               "duration": "2ターン"
             }
@@ -28500,7 +28503,8 @@
       "exclusiveIntegrated": [
         1,
         3
-      ]
+      ],
+      "weaponPassive": "攻撃力＋18％、防御力＋5％、クリティカル＋10％。"
     },
     {
       "id": "shizu_snow-s2",
@@ -28598,7 +28602,7 @@
       ],
       "synergyNotes": [
         {
-          "text": "S1の自傷で自分のHPが下がるほど③の条件を満たしやすくなる自己完結型。根拠: 条件が「対象の現在HP＞自身の現在HP」のため"
+          "text": "S1とS2の自傷で自分のHPが下がるほど、相手の現在HPが自身より高いという条件を満たしやすくなる。"
         }
       ],
       "exclusiveIntegrated": [
@@ -28618,19 +28622,19 @@
       "multiplierText": "増減前の防御力200%分攻撃力増加 / 多重バリア1層",
       "duration": "解除不可",
       "ct": null,
-      "condition": "バトル開始時、攻撃力がステータス増減前の防御力200%分増加。多重バリア1層付与。最大HP20%以上のダメージを受けると1層消費して無効化",
+      "condition": "バトル開始時、攻撃力がステータス増減前の防御力200%分増加。多重バリア1層（最大HP20%以上のダメージを1回無効化）を付与。両方とも解除不可。",
       "exclusiveWeapon": "専用武器効果なし",
       "compareMemo": "攻撃力+18% / 防御力+5% / クリティカル+10%",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/shizu_spring/",
-      "plainSummary": "防御の2倍ぶんを攻撃力に上乗せする開幕ブースト。",
+      "plainSummary": "防御力に応じて攻撃力を増加し、開幕多重バリアで自身を守る。",
       "steps": [
         {
           "text": "バトル開始時、攻撃力をステータス増減前の防御力200%分増加(解除不可)"
         },
         {
-          "text": "多重バリア1層を付与(最大HP20%以上のダメージを1回無効化)"
+          "text": "多重バリア1層を付与(最大HP20%以上のダメージを1回無効化・解除不可)"
         }
       ],
       "flow": [
@@ -28645,7 +28649,7 @@
             },
             {
               "text": "多重バリア1層を付与",
-              "note": "最大HP20%以上のダメージを1回無効化",
+              "note": "最大HP20%以上のダメージを1回無効化・解除不可",
               "term": "多重バリア"
             }
           ]
@@ -28660,18 +28664,18 @@
       "skillType": "パッシブ",
       "category": "弱体",
       "majorCategory": "敵弱体",
-      "subCategory": "カウンタ / 防御減少",
+      "subCategory": "カウンタ / 被ダメージ増加",
       "target": "自身 / 敵",
       "multiplierText": "被ダメ+10% / カウンタ-40%",
       "duration": "被ダメージ増加2T",
       "ct": null,
-      "condition": "行動開始時、1ターンカウンタが最も高い敵の被ダメージを増加。対象防御力が自身より低い場合カウンタ減少。付与ターン2ターン、発動後4回行動終了まで再発動不可。被ダメージ増加とカウンタ減少で1つの弱体効果扱い",
+      "condition": "行動開始時、カウンタが最も高い敵1体の被ダメージを2ターン10%増加。対象の防御力が自身より低ければカウンタも40%減少。2つで1つの弱体効果。発動後、4回行動終了まで再発動しない。",
       "exclusiveWeapon": "専用武器効果なし",
       "compareMemo": "攻撃力+18% / 防御力+5% / クリティカル+10%",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/shizu_spring/",
-      "plainSummary": "カウンタの高い敵を狙って弱体化させる対タンク性能。",
+      "plainSummary": "カウンタの高い敵の被ダメージを増やし、条件付きで反撃も弱める。",
       "steps": [
         {
           "text": "行動開始時、カウンタが最も高い敵の被ダメージを10%増加(2ターン)"
@@ -28687,7 +28691,7 @@
         {
           "when": "行動開始時",
           "mode": "simultaneous",
-          "target": "カウンタが最も高い敵",
+          "target": "カウンタが最も高い敵1体",
           "effects": [
             {
               "text": "被ダメージを10%増加",
@@ -28698,7 +28702,8 @@
               "text": "カウンタを40%減少",
               "term": "カウンタ",
               "condition": "対象の防御力が自身より低ければ",
-              "note": "被ダメージ増加と合わせて1つの弱体効果扱い"
+              "note": "被ダメージ増加と合わせて1つの弱体効果扱い",
+              "duration": "2ターン"
             }
           ]
         }
