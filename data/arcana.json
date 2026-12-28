@@ -1,7 +1,7 @@
 {
   "schema": "miresto_arcana_v1",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-28",
   "note": "採用値だけを置く。原文・出典URL・取得日・画像IDは非公開の管理資料にあり、ここには置かない。",
   "arcana": [
     {
@@ -33286,10 +33286,345 @@
               ]
             }
           ]
+        },
+        {
+          "id": "A102:UR",
+          "label": "UR",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "UR",
+            "displayText": "構成キャラ全員UR",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A102:UR:1",
+              "statKey": "physical_magical_penetration",
+              "target": "members",
+              "displayText": "物魔防御貫通 +250",
+              "value": {
+                "mode": "flat",
+                "amount": 250
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:UR:2",
+              "statKey": "accuracy",
+              "target": "members",
+              "displayText": "命中 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A102:LR",
+          "label": "LR",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR",
+            "displayText": "構成キャラ全員LR",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A102:LR:1",
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "displayText": "物魔防御貫通 +250",
+              "value": {
+                "mode": "flat",
+                "amount": 250
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:LR:2",
+              "statKey": "accuracy",
+              "target": "all",
+              "displayText": "命中 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A102:LR+5",
+          "label": "LR+5",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+5",
+            "displayText": "構成キャラ全員LR+5",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A102:LR+5:1",
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "displayText": "物魔防御貫通 +250",
+              "value": {
+                "mode": "flat",
+                "amount": 250
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:LR+5:2",
+              "statKey": "accuracy",
+              "target": "all",
+              "displayText": "命中 +1.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.5
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:LR+5:3",
+              "statKey": "member_awakening_cap",
+              "target": "members",
+              "displayText": "アルカナキャラ進化上限 +1",
+              "value": {
+                "mode": "flat",
+                "amount": 1
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A102:LR+6",
+          "label": "LR+6",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+6",
+            "displayText": "構成キャラ全員LR+6",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A102:LR+6:1",
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "displayText": "物魔防御貫通 +255",
+              "value": {
+                "mode": "flat",
+                "amount": 255
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:LR+6:2",
+              "statKey": "accuracy",
+              "target": "all",
+              "displayText": "命中 +1.6%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.6
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A102:LR+7",
+          "label": "LR+7",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+7",
+            "displayText": "構成キャラ全員LR+7",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A102:LR+7:1",
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "displayText": "物魔防御貫通 +260",
+              "value": {
+                "mode": "flat",
+                "amount": 260
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:LR+7:2",
+              "statKey": "accuracy",
+              "target": "all",
+              "displayText": "命中 +1.7%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.7
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A102:LR+8",
+          "label": "LR+8",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+8",
+            "displayText": "構成キャラ全員LR+8",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A102:LR+8:1",
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "displayText": "物魔防御貫通 +265",
+              "value": {
+                "mode": "flat",
+                "amount": 265
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:LR+8:2",
+              "statKey": "accuracy",
+              "target": "all",
+              "displayText": "命中 +1.8%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.8
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A102:LR+9",
+          "label": "LR+9",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+9",
+            "displayText": "構成キャラ全員LR+9",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A102:LR+9:1",
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "displayText": "物魔防御貫通 +270",
+              "value": {
+                "mode": "flat",
+                "amount": 270
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:LR+9:2",
+              "statKey": "accuracy",
+              "target": "all",
+              "displayText": "命中 +1.9%",
+              "value": {
+                "mode": "percent",
+                "amount": 1.9
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A102:LR+10",
+          "label": "LR+10",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+10",
+            "displayText": "構成キャラ全員LR+10",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A102:LR+10:1",
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "displayText": "物魔防御貫通 +275",
+              "value": {
+                "mode": "flat",
+                "amount": 275
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            },
+            {
+              "id": "A102:LR+10:2",
+              "statKey": "accuracy",
+              "target": "all",
+              "displayText": "命中 +2.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.0
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A102-1228"
+              ]
+            }
+          ]
         }
       ],
       "evidenceIds": [
-        "ev-game-SR-A102-01"
+        "ev-game-SR-A102-01",
+        "ev-game-A102-1228"
       ]
     },
     {
@@ -35130,6 +35465,20 @@
         "A104:LR+8",
         "A104:LR+9",
         "A104:LR+10"
+      ]
+    },
+    {
+      "id": "ev-game-A102-1228",
+      "sourceKind": "game_image_review_record",
+      "covers": [
+        "A102:UR",
+        "A102:LR",
+        "A102:LR+5",
+        "A102:LR+6",
+        "A102:LR+7",
+        "A102:LR+8",
+        "A102:LR+9",
+        "A102:LR+10"
       ]
     }
   ]

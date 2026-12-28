@@ -203,7 +203,8 @@
       "guideUrl": "/pages/status/direct-instant.html"
     },
     "属性耐性": {
-      "text": "付帯者に対して属性相性が有利な敵から受けるダメージを減少させるバフ。"
+      "text": "攻撃する敵が、攻撃を受ける味方に対して属性相性で有利なときに被ダメージを減らすバフ。例：翠の敵から黄の味方への攻撃が対象。",
+      "guideUrl": "/pages/status/attribute-resistance.html"
     }
   }
 }

@@ -15625,6 +15625,164 @@
               "pending": false
             }
           ]
+        },
+        {
+          "label": "UR",
+          "condition": "構成キャラ全員UR",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "physical_magical_penetration",
+              "target": "members",
+              "text": "物魔防御貫通 +250",
+              "pending": false
+            },
+            {
+              "statKey": "accuracy",
+              "target": "members",
+              "text": "命中 +1.5%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR",
+          "condition": "構成キャラ全員LR",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "text": "物魔防御貫通 +250",
+              "pending": false
+            },
+            {
+              "statKey": "accuracy",
+              "target": "all",
+              "text": "命中 +1.5%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+5",
+          "condition": "構成キャラ全員LR+5",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "text": "物魔防御貫通 +250",
+              "pending": false
+            },
+            {
+              "statKey": "accuracy",
+              "target": "all",
+              "text": "命中 +1.5%",
+              "pending": false
+            },
+            {
+              "statKey": "member_awakening_cap",
+              "target": "members",
+              "text": "アルカナキャラ進化上限 +1",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+6",
+          "condition": "構成キャラ全員LR+6",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "text": "物魔防御貫通 +255",
+              "pending": false
+            },
+            {
+              "statKey": "accuracy",
+              "target": "all",
+              "text": "命中 +1.6%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+7",
+          "condition": "構成キャラ全員LR+7",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "text": "物魔防御貫通 +260",
+              "pending": false
+            },
+            {
+              "statKey": "accuracy",
+              "target": "all",
+              "text": "命中 +1.7%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+8",
+          "condition": "構成キャラ全員LR+8",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "text": "物魔防御貫通 +265",
+              "pending": false
+            },
+            {
+              "statKey": "accuracy",
+              "target": "all",
+              "text": "命中 +1.8%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+9",
+          "condition": "構成キャラ全員LR+9",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "text": "物魔防御貫通 +270",
+              "pending": false
+            },
+            {
+              "statKey": "accuracy",
+              "target": "all",
+              "text": "命中 +1.9%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+10",
+          "condition": "構成キャラ全員LR+10",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "physical_magical_penetration",
+              "target": "all",
+              "text": "物魔防御貫通 +275",
+              "pending": false
+            },
+            {
+              "statKey": "accuracy",
+              "target": "all",
+              "text": "命中 +2.0%",
+              "pending": false
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>属性耐性｜バフガイド | ミレストのメメントモリ分析データ室</title>
+  <meta name="description" content="メメントモリの属性耐性が効くのは、攻撃する敵が有利なとき。エヌマ＆エリシュのS3を例に、受ける味方ごとの軽減対象と天・冥の相性を整理します。">
+  <link rel="canonical" href="https://memento.musoudc.com/pages/status/attribute-resistance.html">
+  <!-- OGP。画像は共通のものを使う（ガイドごとの画像生成は未対応） -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:title" content="属性耐性｜バフガイド | ミレストのメメントモリ分析データ室">
+  <meta property="og:description" content="メメントモリの属性耐性が効くのは、攻撃する敵が有利なとき。エヌマ＆エリシュのS3を例に、受ける味方ごとの軽減対象と天・冥の相性を整理します。">
+  <meta property="og:url" content="https://memento.musoudc.com/pages/status/attribute-resistance.html">
+  <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/favicon.ico" sizes="32x32">
+  <link rel="icon" type="image/png" href="../../assets/miresto/miresto-icon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../../assets/miresto/miresto-icon-180.png">
+  <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
+  <link rel="stylesheet" href="../../assets/status-guide.css?v=71746d66">
+  <!-- ga:head -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-BHKBSRGSJF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-BHKBSRGSJF');
+  </script>
+  <!-- /ga:head -->
+  <!-- ad:head -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="/assets/ad-slot.css">
+  <!-- /ad:head -->
+</head>
+<body data-status-guide="attribute-resistance" data-prerendered>
+  <header class="page-header">
+    <div class="header-inner">
+      <a class="top-link" href="/">トップ</a>
+      <a class="top-link" href="./index.html">状態異常・特殊効果ガイドの一覧へ</a>
+      <p class="eyebrow">STATUS GUIDE</p>
+      <h1>属性耐性｜バフガイド</h1>
+      <div class="guide-meta">
+        <span class="tag">最終横断確認 2026-12-28</span>
+      </div>
+      <p class="guide-meta-note">当サイト収録のスキルを対象にしています。ゲーム内の全キャラを網羅するものではありません。</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="guide-list">
+      <section class="guide-card" id="oneline" aria-labelledby="oneline-title">
+        <div class="guide-card-head">
+          <h2 id="oneline-title">ひとことで</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>属性耐性は、味方が苦手な属性の敵から受けるダメージを減らすバフです。たとえば、黄の味方が翠の敵から攻撃されると、エヌマ＆エリシュの属性耐性で被ダメージが15％減ります。</p>
+          <div class="guide-figure-mobile is-only" data-figure-series>
+            <div class="guide-series-track" tabindex="0" role="region" aria-label="図解3枚。横にスクロールして次の図へ">
+              <figure class="guide-figure-panel" aria-label="1 / 3">
+                <a href="../../assets/status/attribute-resistance-m1.jpg?v=12258f9d" aria-label="図1を拡大して開く（3枚中1枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/attribute-resistance-m1.webp?v=ae8c32f4">
+                    <img src="../../assets/status/attribute-resistance-m1.jpg?v=12258f9d" width="1080" height="1350" alt="翠の敵から黄の味方へ。敵が有利なので被ダメージ15％減。" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+              <figure class="guide-figure-panel" aria-label="2 / 3">
+                <a href="../../assets/status/attribute-resistance-m2.jpg?v=94eb1405" aria-label="図2を拡大して開く（3枚中2枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/attribute-resistance-m2.webp?v=1b44bd7b">
+                    <img src="../../assets/status/attribute-resistance-m2.jpg?v=94eb1405" width="1080" height="1350" alt="黄の敵から翠の味方へ。敵は有利ではなく軽減なし。" loading="lazy" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+              <figure class="guide-figure-panel" aria-label="3 / 3">
+                <a href="../../assets/status/attribute-resistance-m3.jpg?v=4f10f2e3" aria-label="図3を拡大して開く（3枚中3枚目）">
+                  <picture>
+                    <source type="image/webp" srcset="../../assets/status/attribute-resistance-m3.webp?v=4d3ee394">
+                    <img src="../../assets/status/attribute-resistance-m3.jpg?v=4f10f2e3" width="1080" height="1350" alt="天と冥は互いに有利。どちらが受けても属性耐性の対象。" loading="lazy" decoding="async">
+                  </picture>
+                </a>
+              </figure>
+            </div>
+            <div class="guide-slides-controls guide-series-controls" hidden>
+              <button type="button" data-series-prev aria-label="前の図へ">‹</button>
+              <span class="guide-slides-dots">
+                <button type="button" data-series-dot="0" aria-label="1枚目へ" aria-current="true"></button>
+                <button type="button" data-series-dot="1" aria-label="2枚目へ"></button>
+                <button type="button" data-series-dot="2" aria-label="3枚目へ"></button>
+              </span>
+              <span class="guide-series-count" aria-live="polite">1 / 3</span>
+              <button type="button" data-series-next aria-label="次の図へ">›</button>
+            </div>
+            <p class="guide-figure-note"><span class="is-narrow">横にスワイプで次の図へ。図をタップすると拡大して開きます。</span><span class="is-wide">‹ › で次の図へ。図をクリックすると拡大して開きます。</span></p>
+          </div>
+        </div>
+      </section>
+      <section class="guide-card" id="mechanism" aria-labelledby="mechanism-title">
+        <div class="guide-card-head">
+          <h2 id="mechanism-title">どの属性からの攻撃が軽減される？</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>攻撃を受ける味方を基準に、相手の属性を確認します。全体攻撃でも味方ごとに判定が変わります。</p>
+          <ul class="guide-bullets">
+            <li>藍の味方：黄の敵から</li>
+            <li>紅の味方：藍の敵から</li>
+            <li>翠の味方：紅の敵から</li>
+            <li>黄の味方：翠の敵から</li>
+            <li>天の味方：冥の敵から</li>
+            <li>冥の味方：天の敵から</li>
+            <li>灯の味方：属性相性の有利・不利がないため対象なし</li>
+          </ul>
+        </div>
+      </section>
+      <section class="guide-card" id="rules" aria-labelledby="rules-title">
+        <div class="guide-card-head">
+          <h2 id="rules-title">翠の敵が黄と藍の味方を同時に攻撃したら</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>黄の味方は軽減の対象です。同じ攻撃を受けた藍の味方には、翠の敵が属性相性で有利ではないため、この軽減は働きません。付与したエヌマ＆エリシュの天属性を基準にするわけではありません。</p>
+          <p>有利属性への与ダメージ増加は25％です。属性耐性の15％は被ダメージを減らす効果です。ほかの補正との計算順は未確認のため、差し引き10％とは断定できません。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="givers" aria-labelledby="givers-title">
+        <div class="guide-card-head">
+          <h2 id="givers-title">属性耐性を付与するキャラ</h2>
+        </div>
+        <div class="guide-card-body">
+          <div class="guide-table-wrap">
+            <table class="guide-table guide-table--wrap">
+              <thead>
+                <tr>
+                  <th scope="col">キャラ／スキル</th>
+                  <th scope="col">いつ・誰に</th>
+                  <th scope="col">効果</th>
+                  <th scope="col">解除</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="../characters/enuma_elish.html#skill-3">[双哭の魔女]エヌマ＆エリシュ S3 私と僕の『どこか』</a></th>
+                  <td data-label="いつ・誰に">バトル開始時に味方全体</td>
+                  <td data-label="効果">属性相性で有利な敵からの被ダメージを15％減少</td>
+                  <td data-label="解除">解除不可</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section class="guide-card" id="users" aria-labelledby="users-title">
+        <div class="guide-card-head">
+          <h2 id="users-title">味方が3属性以上でも使える？</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>属性耐性は3属性以上の編成でも付与されます。2属性以下が条件なのは、同じスキルでクリティカルを受けたときに発動する弱体解除です。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="countermeasures" aria-labelledby="countermeasures-title">
+        <div class="guide-card-head">
+          <h2 id="countermeasures-title">相手に属性耐性が付いていたら</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>同属性など、攻撃側に属性相性の有利がない組み合わせでは、このバフによる軽減はありません。ただし、攻撃側の有利属性によるダメージ増加もありません。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="relationships" aria-labelledby="relationships-title">
+        <div class="guide-card-head">
+          <h2 id="relationships-title">シールドとの違い</h2>
+        </div>
+        <div class="guide-card-body">
+          <p>属性耐性は敵との属性相性に応じてダメージを減らします。エヌマ＆エリシュのS4で付くシールドは、守られる側の攻撃力に応じた量のダメージを吸収します。</p>
+        </div>
+      </section>
+      <section class="guide-card" id="sources" aria-labelledby="sources-title">
+        <div class="guide-card-head">
+          <h2 id="sources-title">出典</h2>
+        </div>
+        <div class="guide-card-body">
+          <p class="guide-source">出典：公式FAQ「キャラの属性相性と属性ボーナスについて」</p>
+          <p class="guide-source">公式FAQでは属性相性と有利な方向を確認できます。属性耐性の対象と軽減率はエヌマ＆エリシュのスキル説明に基づきます。</p>
+          <ul class="guide-bullets guide-source">
+            <li><a href="https://mementomori.zendesk.com/hc/ja/articles/51398873107353" target="_blank" rel="noopener">公式FAQ「キャラの属性相性と属性ボーナスについて」</a></li>
+          </ul>
+        </div>
+      </section>
+    </div>
+    <!-- ad:bottom -->
+    <aside class="ad-slot" aria-label="広告">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6389066329814944"
+           data-ad-slot="6111654373"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+    <!-- /ad:bottom -->
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <span>ミレストのメメントモリ分析データ室 / 非公式ファンサイト</span>
+      <nav class="footer-links" aria-label="サイト内のページ">
+        <a href="/">トップ</a>
+        <a href="../characters/index.html">キャラ一覧</a>
+        <a href="/pages/guide/">このサイトでできること</a>
+        <a href="/privacy.html">プライバシーポリシー</a>
+        <a href="/disclaimer.html">免責事項</a>
+        <a href="/about.html">このサイトについて</a>
+        <a href="/contact.html">お問い合わせ</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="../../js/figure-series.js?v=8b71cecf" defer></script>
+</body>
+</html>

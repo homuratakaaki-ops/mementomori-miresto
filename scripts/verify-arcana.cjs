@@ -100,6 +100,14 @@ const GAME_RECORDS = {
   // 2026-11-16 ゲーム内SR画面で確認。アルヘナの代償は今後解放予定。
   // 2026-11-30 ゲーム内SR画面で確認。アクルックスの幸福は今後解放予定。
   'A103:SR': [['debuff_resistance', 'percent', 1]],
+  'A102:UR': [['physical_magical_penetration', 'flat', 250], ['accuracy', 'percent', 1.5]],
+  'A102:LR': [['physical_magical_penetration', 'flat', 250], ['accuracy', 'percent', 1.5]],
+  'A102:LR+5': [['physical_magical_penetration', 'flat', 250], ['accuracy', 'percent', 1.5], ['member_awakening_cap', 'flat', 1]],
+  'A102:LR+6': [['physical_magical_penetration', 'flat', 255], ['accuracy', 'percent', 1.6]],
+  'A102:LR+7': [['physical_magical_penetration', 'flat', 260], ['accuracy', 'percent', 1.7]],
+  'A102:LR+8': [['physical_magical_penetration', 'flat', 265], ['accuracy', 'percent', 1.8]],
+  'A102:LR+9': [['physical_magical_penetration', 'flat', 270], ['accuracy', 'percent', 1.9]],
+  'A102:LR+10': [['physical_magical_penetration', 'flat', 275], ['accuracy', 'percent', 2.0]],
   'A102:SR': [['physical_magical_penetration', 'flat', 100]],
   'A003:LR': [['evasion', 'flat', 1500], ['defense', 'percent', 1]],
   'A015:LR': [['stamina', 'per_character_level', 30], ['defense', 'per_character_level', 15]],
@@ -260,7 +268,7 @@ function verifyData(arcana, meta, expectFull) {
       if (expected) {
         gameStages++;
         const actual = stageEffects.map(e => JSON.stringify([e.statKey, e.target, e.value?.mode, e.value?.mode === 'per_character_level' ? e.value?.coefficient : e.value?.amount])).sort();
-        const wanted = expected.map(([stat, mode, number]) => JSON.stringify([stat, stat === 'member_awakening_cap' || ['A102:SR', 'A103:SR'].includes(s.id) ? 'members' : 'all', mode, number])).sort();
+        const wanted = expected.map(([stat, mode, number]) => JSON.stringify([stat, stat === 'member_awakening_cap' || ['A102:SR', 'A102:UR', 'A103:SR'].includes(s.id) ? 'members' : 'all', mode, number])).sort();
         if (JSON.stringify(actual) !== JSON.stringify(wanted) || stageEffects.some(e => e.verification !== 'game_record')) fail('D05', `${s.id}: 確認済み効果集合と不一致`);
       }
       for (const e of stageEffects) {

@@ -316,22 +316,21 @@ check("P14", () => {
     const summary = card[2].match(/<div class="arcana-lr">([\s\S]*?)<\/div>/);
     assert.ok(summary, item.id);
     if (item.id === 'A102') {
-      // A102は構成キャラが確定済み。画像で確認したSRのみ、LRの性能を作らない。
-      assert.equal(summary[1], '');
-      assert.deepEqual(item.stages.map(stage => stage.label), ['SR']);
+      assert.deepEqual(item.stages.map(stage => stage.label), ['SR','UR','LR','LR+5','LR+6','LR+7','LR+8','LR+9','LR+10']);
       assert.deepEqual(item.members.map(member => member.characterId), ['lamis','enuma_elish']);
       assert.ok(card[2].includes('構成キャラ全員SR'));
-    } else {
-      assert.equal((summary[1].match(/<h3>構成キャラ全員LR<\/h3>/g) || []).length, 1, item.id);
-      summaries++;
+      assert.ok(summary[1].includes('全キャラ：物魔防御貫通 +250'));
+      assert.ok(summary[1].includes('全キャラ：命中 +1.5%'));
     }
+    assert.equal((summary[1].match(/<h3>構成キャラ全員LR<\/h3>/g) || []).length, 1, item.id);
+    summaries++;
     const details = card[2].slice(card[2].indexOf('<details class="arcana-details">'));
     const headings = [...details.matchAll(/<section class="arcana-stage" data-stage-label="([^"]+)"><h3>([^<]+)<\/h3>/g)];
     assert.deepEqual(headings.map(match => [match[1], match[2]]),
       item.stages.map(stage => [stage.label, `構成キャラ全員${stage.label}`]), item.id);
     stages += headings.length;
   }
-  assert.equal(summaries, 103);
+  assert.equal(summaries, 104);
   assert.equal(stages, source.arcana.reduce((sum, item) => sum + item.stages.length, 0));
   return `条件行0件 / LR概要${summaries}件 / 段階見出し${stages}件が正本と一致（確認中を含む）`;
 });
