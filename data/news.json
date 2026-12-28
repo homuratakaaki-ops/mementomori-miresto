@@ -880,6 +880,13 @@
       "kind": "サイト更新",
       "text": "属性耐性のガイドを追加。黄の味方が翠の敵から攻撃される例で解説します。アルカナ検索にも「アルヘナの代償」のUR以降を反映しました。",
       "url": "pages/status/attribute-resistance.html"
+    },
+    {
+      "id": "2026-12-28-equipment-growth",
+      "date": "2026-12-28",
+      "kind": "サイト更新",
+      "text": "「装備の部位別強化と研磨」を公開。強化秘薬（赤水）の必要数を武器と防具で比べられます。",
+      "url": "equipment-growth.html"
     }
   ]
 }
