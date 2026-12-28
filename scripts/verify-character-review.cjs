@@ -12,6 +12,7 @@ const configs = [
   ["enuma_elish", "enuma", [1, 8, 10, 14, 26], "10枚でUR＋、26枚でLR＋5"],
   ["shizu_snow", "shizu", [1, 4, 8, 20], "4枚と同属性素材でUR＋、20枚でLR＋5"],
   ["rivelia", "rivelia", [1, 10, 14, 26], "10枚でUR＋、26枚でLR＋5"],
+  ["sivi", "sivi", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
 ];
 let count = 0;
 for (const [id, key, expected, ranks] of configs) {
@@ -87,4 +88,39 @@ const totals = ["baseTotal", "exclusiveLv1Total", "exclusiveLv2Total", "exclusiv
 assert.deepEqual(totals, [5950, 7390, 7390, 7740]);
 assert.equal(((totals[1]/totals[0]-1)*100).toFixed(1), "24.2");
 assert.equal(((totals[3]/totals[2]-1)*100).toFixed(1), "4.7");
+const sivi = data.characters.find(c => c.id === "sivi");
+const siviPage = read("pages/characters/sivi.html");
+const siviHistory = [
+  ["2023-05-15","16:30","2023-05-31","PU"],
+  ["2023-11-08","14:30","2023-11-22","復刻"],
+  ["2024-05-08","14:30","2024-05-23","復刻"],
+  ["2024-11-08","14:30","2024-11-29","星の導き"],
+  ["2025-04-15","14:30","2025-05-07","星の導き"],
+  ["2025-10-16","16:30","2025-11-06","星の導き"],
+  ["2026-05-28","16:30","2026-06-23","星の導き"],
+  ["2026-12-21","14:30","2027-01-14","星の導き"]
+];
+assert.equal(sivi.pickupCount, 8);
+assert.deepEqual(sivi.pickupHistory.map(h => [h.date,h.startTime,h.endDate,h.kind]), siviHistory);
+assert.deepEqual(sivi.pickupHistory.map(h => h.round), [1,2,3,4,5,6,7,8]);
+assert(sivi.pickupHistory.every(h => h.endTime === "14:29"));
+const gacha = require("../js/gacha-status.js");
+assert.equal(gacha.gachaStatus(sivi, "2027-01-14T14:29").state, "ongoing");
+assert.equal(gacha.gachaStatus(sivi, "2027-01-14T14:30").state, "waiting");
+assert.equal(sivi.availability, "星の導き");
+assert.equal(sivi.showWeaponPassive, true);
+assert.match(siviPage, /専用武器：ソールブリンガー/);
+assert.match(siviPage, /シヴィを除く4体の中で遅い2体/);
+assert.match(siviPage, /フローレンス（3022）やコルディ（3562）/);
+assert.match(siviPage, /隣のタンクの被弾は主力の回数には入りません/);
+assert.match(siviPage, /同じキャラの同じバフは新しい効果に上書き/);
+assert.match(siviPage, /ゲーム画面未確認/);
+assert.match(read("assets/sivi-review.css"), /body\[data-character-id="sivi"\] #weapon th:first-child\{width:5\.8em\}/);
+assert.match(siviPage, /2024年11月14日/);
+assert.match(siviPage, /2025年6月29日/);
+assert.match(siviPage, /コルウスの吐息の効果/);
+assert(read("index.html").includes("シヴィの評価と育成目安を追加"));
+const sv = [1,2].map(n => data.skills.find(s => s.id === "sivi-s"+n).damage);
+assert.deepEqual(["baseTotal","exclusiveLv1Total","exclusiveLv2Total","exclusiveLv3Total"].map(k => sv[0][k]+sv[1][k]), [2570,2760,2760,3290]);
+assert.deepEqual([25,45,60,70,75].map((x,i)=>((100+[30,54,72,84,90][i])/(100+x)*100-100).toFixed(1)),["4.0","6.2","7.5","8.2","8.6"]);
 console.log("合計 " + count + "件＋構造・生成データ・お知らせ PASS");

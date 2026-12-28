@@ -83,7 +83,7 @@ function writeIfChanged(path, content) {
  * 生成時に埋めてある。
  */
 function characterPageHtml({ pairs, character, metaHtml, skillListHtml, description, ads, analytics, affiliation, weaponPassive }) {
-  const reviewKey = { enuma_elish: "enuma", shizu_snow: "shizu", rivelia: "rivelia" }[character.id];
+  const reviewKey = { enuma_elish: "enuma", shizu_snow: "shizu", rivelia: "rivelia", sivi: "sivi" }[character.id];
   const review = part => readFileSync(join(ROOT, "scripts", reviewKey + "-" + part + ".inc"), "utf8").trim();
   const pageTitle = character.searchTitle || renderer.pageTitle(character);
   const notePanelHeading = character.notePanelHeading || "評価・運用メモはnoteへ";
@@ -151,7 +151,7 @@ ${reviewKey ? review("overview") : '    <h2 id="skillGuide">スキルの説明</
 ${weaponPassive ? `    <!-- dedicated-weapon:passive -->
     <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
       <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：${renderer.escapeHtml(weaponPassive.name)}</h2>
-      <p>専用パッシブ（${["shizu_snow", "rivelia"].includes(character.id) ? "LR Lv240の参照値" : "LR Lv240で確認"}）：${renderer.escapeHtml(weaponPassive.effects)}</p>${character.id === "rivelia" ? `\n      <p class="hint">有志公開のゲーム内データの写しに基づく参照値。ゲーム画面未確認。</p>` : ""}
+      <p>専用パッシブ（${["shizu_snow", "rivelia", "sivi"].includes(character.id) ? "LR Lv240の参照値" : "LR Lv240で確認"}）：${renderer.escapeHtml(weaponPassive.effects)}</p>${["rivelia", "sivi"].includes(character.id) ? `\n      <p class="hint">有志公開のゲーム内データの写しに基づく参照値。ゲーム画面未確認。</p>` : ""}
     </section>
     <!-- /dedicated-weapon:passive -->
 ` : ""}${pairs}${affiliation.html}${reviewKey ? "\n" + review("notes") : ""}
