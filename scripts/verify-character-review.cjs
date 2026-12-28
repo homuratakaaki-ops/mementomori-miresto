@@ -13,6 +13,7 @@ const configs = [
   ["shizu_snow", "shizu", [1, 4, 8, 20], "4枚と同属性素材でUR＋、20枚でLR＋5"],
   ["rivelia", "rivelia", [1, 10, 14, 26], "10枚でUR＋、26枚でLR＋5"],
   ["sivi", "sivi", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
+  ["cerberus", "cerberus", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
 ];
 let count = 0;
 for (const [id, key, expected, ranks] of configs) {
@@ -123,4 +124,29 @@ assert(read("index.html").includes("シヴィの評価と育成目安を追加")
 const sv = [1,2].map(n => data.skills.find(s => s.id === "sivi-s"+n).damage);
 assert.deepEqual(["baseTotal","exclusiveLv1Total","exclusiveLv2Total","exclusiveLv3Total"].map(k => sv[0][k]+sv[1][k]), [2570,2760,2760,3290]);
 assert.deepEqual([25,45,60,70,75].map((x,i)=>((100+[30,54,72,84,90][i])/(100+x)*100-100).toFixed(1)),["4.0","6.2","7.5","8.2","8.6"]);
+
+const cerb = data.characters.find(c => c.id === "cerberus");
+const cerbPage = read("pages/characters/cerberus.html");
+assert.equal(cerb.pickupCount, 9);
+assert.deepEqual(cerb.pickupHistory.map(h => h.round), [1,2,3,4,5,6,7,8,9]);
+assert.deepEqual(cerb.pickupHistory.map(h => h.endDate), ["2023-01-31","2023-05-22","2023-12-07","2024-03-29","2024-09-06","2025-05-07","2025-11-06","2026-06-23","2027-01-14"]);
+assert.equal(cerb.pickupHistory[0].startTime, undefined);
+assert.equal(gacha.gachaStatus(cerb, "2027-01-14T14:29").state, "ongoing");
+assert.equal(gacha.gachaStatus(cerb, "2027-01-14T14:30").state, "waiting");
+assert.equal(cerb.availability, "星の導き");
+assert.equal(cerb.showWeaponPassive, true);
+assert.match(cerbPage, /専用武器：トールハンマー/);
+assert.match(cerbPage, /自身より腕力が低い敵の物理防御力を下げる6連撃/);
+assert.match(cerbPage, /［二人だけの宝物］フェンリル/);
+assert.match(cerbPage, /記憶が15たまった後のS2で、隣の味方のスキルCTも短縮/);
+assert(!cerbPage.includes("黄昏フェンリル"));
+assert(!cerbPage.includes("正本と一致しています。"));
+assert.match(cerbPage, /1ターン目に弱体を受けると、2ターン目は解除だけで無効は付かない/);
+assert.equal(data.skills.find(s=>s.id==="cerberus-s3").flow[0].mode, "conditional");
+assert.match(read("assets/cerberus-review.css"), /\.compact thead th:not\(:first-child\)\{text-align:right\}/);
+assert(read("index.html").includes("ケルベロスの評価と育成目安を追加"));
+const cv=[1,2].map(n=>data.skills.find(s=>s.id==="cerberus-s"+n).damage);
+assert.deepEqual(["baseTotal","exclusiveLv1Total","exclusiveLv2Total","exclusiveLv3Total"].map(k=>cv[0][k]+cv[1][k]),[5520,5520,5520,5520]);
+assert.equal(Math.round(3363*1.2),4036);
+assert.equal(((2.6/2.3-1)*100).toFixed(1),"13.0");
 console.log("合計 " + count + "件＋構造・生成データ・お知らせ PASS");

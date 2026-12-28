@@ -1,7 +1,7 @@
 {
   "schema": "miresto_arcana_v1",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28",
+  "updatedAt": "2026-12-29",
   "note": "採用値だけを置く。原文・出典URL・取得日・画像IDは非公開の管理資料にあり、ここには置かない。",
   "arcana": [
     {
@@ -6847,7 +6847,7 @@
             "kind": "all_members_rarity",
             "rarity": "SR",
             "displayText": "構成キャラ全員SR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -6857,11 +6857,11 @@
               "displayText": "攻撃力 +1.0%",
               "value": {
                 "mode": "percent",
-                "amount": 1.0
+                "amount": 1
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             }
           ]
@@ -6873,7 +6873,7 @@
             "kind": "all_members_rarity",
             "rarity": "UR",
             "displayText": "構成キャラ全員UR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -6883,11 +6883,11 @@
               "displayText": "攻撃力 +2.0%",
               "value": {
                 "mode": "percent",
-                "amount": 2.0
+                "amount": 2
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             },
             {
@@ -6897,11 +6897,11 @@
               "displayText": "物理クリダメ緩和 +10.0%",
               "value": {
                 "mode": "percent",
-                "amount": 10.0
+                "amount": 10
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             }
           ]
@@ -6913,7 +6913,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR",
             "displayText": "構成キャラ全員LR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -6925,9 +6925,9 @@
                 "mode": "percent",
                 "amount": 2
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-agreed-01"
+                "ev-game-A024-1229"
               ]
             },
             {
@@ -6939,9 +6939,9 @@
                 "mode": "percent",
                 "amount": 10
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-agreed-01"
+                "ev-game-A024-1229"
               ]
             }
           ]
@@ -6953,35 +6953,35 @@
             "kind": "all_members_rarity",
             "rarity": "LR+5",
             "displayText": "構成キャラ全員LR+5",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
               "id": "A024:LR+5:1",
               "statKey": "attack",
               "target": "all",
-              "displayText": "攻撃力 +2.1%",
+              "displayText": "攻撃力 +2.0%",
               "value": {
                 "mode": "percent",
-                "amount": 2.1
+                "amount": 2
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             },
             {
               "id": "A024:LR+5:2",
               "statKey": "physical_critical_mitigation",
               "target": "all",
-              "displayText": "物理クリダメ緩和 +10.5%",
+              "displayText": "物理クリダメ緩和 +10.0%",
               "value": {
                 "mode": "percent",
-                "amount": 10.5
+                "amount": 10
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             },
             {
@@ -6993,9 +6993,9 @@
                 "mode": "flat",
                 "amount": 1
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-official-cap-01"
+                "ev-game-A024-1229"
               ]
             }
           ]
@@ -7007,35 +7007,35 @@
             "kind": "all_members_rarity",
             "rarity": "LR+6",
             "displayText": "構成キャラ全員LR+6",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
               "id": "A024:LR+6:1",
               "statKey": "attack",
               "target": "all",
-              "displayText": "攻撃力 +2.2%",
+              "displayText": "攻撃力 +2.1%",
               "value": {
                 "mode": "percent",
-                "amount": 2.2
+                "amount": 2.1
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             },
             {
               "id": "A024:LR+6:2",
               "statKey": "physical_critical_mitigation",
               "target": "all",
-              "displayText": "物理クリダメ緩和 +11.0%",
+              "displayText": "物理クリダメ緩和 +10.5%",
               "value": {
                 "mode": "percent",
-                "amount": 11.0
+                "amount": 10.5
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             }
           ]
@@ -7047,35 +7047,35 @@
             "kind": "all_members_rarity",
             "rarity": "LR+7",
             "displayText": "構成キャラ全員LR+7",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
               "id": "A024:LR+7:1",
               "statKey": "attack",
               "target": "all",
-              "displayText": "攻撃力 +2.3%",
+              "displayText": "攻撃力 +2.2%",
               "value": {
                 "mode": "percent",
-                "amount": 2.3
+                "amount": 2.2
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             },
             {
               "id": "A024:LR+7:2",
               "statKey": "physical_critical_mitigation",
               "target": "all",
-              "displayText": "物理クリダメ緩和 +11.5%",
+              "displayText": "物理クリダメ緩和 +11.0%",
               "value": {
                 "mode": "percent",
-                "amount": 11.5
+                "amount": 11
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             }
           ]
@@ -7087,7 +7087,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+8",
             "displayText": "構成キャラ全員LR+8",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -7099,9 +7099,9 @@
                 "mode": "percent",
                 "amount": 2.3
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
               ]
             },
             {
@@ -7113,18 +7113,96 @@
                 "mode": "percent",
                 "amount": 11.5
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A024-1229"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A024:LR+9",
+          "label": "LR+9",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+9",
+            "displayText": "構成キャラ全員LR+9",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A024:LR+9:1",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.4%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.4
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A024-1229"
+              ]
+            },
+            {
+              "id": "A024:LR+9:2",
+              "statKey": "physical_critical_mitigation",
+              "target": "all",
+              "displayText": "物理クリダメ緩和 +12.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 12
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A024-1229"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A024:LR+10",
+          "label": "LR+10",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+10",
+            "displayText": "構成キャラ全員LR+10",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A024:LR+10:1",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.5
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A024-1229"
+              ]
+            },
+            {
+              "id": "A024:LR+10:2",
+              "statKey": "physical_critical_mitigation",
+              "target": "all",
+              "displayText": "物理クリダメ緩和 +12.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 12.5
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A024-1229"
               ]
             }
           ]
         }
       ],
       "evidenceIds": [
-        "ev-official-cap-01",
-        "ev-ref-agreed-01",
-        "ev-ref-stage-01"
+        "ev-game-A024-1229"
       ]
     },
     {
@@ -34555,7 +34633,6 @@
         "A021:LR+5",
         "A022:LR+5",
         "A023:LR+5",
-        "A024:LR+5",
         "A025:LR+5",
         "A026:LR+5",
         "A027:LR+5",
@@ -34653,7 +34730,6 @@
         "A021:LR",
         "A022:LR",
         "A023:LR",
-        "A024:LR",
         "A025:LR",
         "A026:LR",
         "A027:LR",
@@ -34876,12 +34952,6 @@
         "A023:LR+6",
         "A023:LR+7",
         "A023:LR+8",
-        "A024:SR",
-        "A024:UR",
-        "A024:LR+5",
-        "A024:LR+6",
-        "A024:LR+7",
-        "A024:LR+8",
         "A025:SR",
         "A025:UR",
         "A025:LR+5",
@@ -35479,6 +35549,21 @@
         "A102:LR+8",
         "A102:LR+9",
         "A102:LR+10"
+      ]
+    },
+    {
+      "id": "ev-game-A024-1229",
+      "sourceKind": "game_image_review_record",
+      "covers": [
+        "A024:SR",
+        "A024:UR",
+        "A024:LR",
+        "A024:LR+5",
+        "A024:LR+6",
+        "A024:LR+7",
+        "A024:LR+8",
+        "A024:LR+9",
+        "A024:LR+10"
       ]
     }
   ]
