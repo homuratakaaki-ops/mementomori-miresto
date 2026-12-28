@@ -21,6 +21,8 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/enuma-review.css?v=125be6a8">
+  <script defer src="../../js/enuma-review.js?v=db3b058f"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -58,7 +60,168 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <h2 id="skillGuide">スキルの説明</h2>
+<nav class="review-nav" aria-label="評価と育成">
+  <a href="#rating">評価</a><a href="#copies">必要枚数</a
+  ><a href="#weapon">武器</a><a href="#skillGuide">スキル</a
+  ><a href="#test">検証</a><a href="#team">編成</a>
+</nav>
+<div class="box"><b>キャラLv240以上・スキル最大で評価</b></div>
+<section class="box" id="rating">
+  <div class="k">引くべき？　｜　12月28日 暫定評価</div>
+  <h2>
+    対人で主力を守りたいなら候補。<br />攻略の共鳴だけなら、まずミミで試す
+  </h2>
+  <p>
+    S4「双つで一つ」の開幕シールドは、エヌマ＆エリシュ自身と、自身を除いて攻撃力が最も高い味方1体を守ります。主力が動く前に倒される編成なら、シールドで初撃をしのげるかが判断の目安です。
+  </p>
+  <div class="tint">
+    <b>共鳴を狙うなら行動順を確認</b
+    ><br />初手で主力が先に攻撃すると、その一撃にはエヌマ＆エリシュの共鳴が乗りません。<br /><a
+      href="../../speed-calc.html"
+      >スピード計算で比べる ↗</a
+    >
+  </div>
+  <h3>コンテンツ別評価</h3>
+  <div class="row">
+    対人戦<b>◎</b
+    ><span
+      >バトルリーグの暫定評価。天・黄編成で主力を守りたいときに。レジェンドリーグは未検証。</span
+    >
+  </div>
+  <div class="row">
+    メイン<br />クエスト<b>△</b
+    ><span>共鳴を付けても、元の攻撃が通らないと伸びにくい。</span>
+  </div>
+  <div class="row">
+    無窮の塔<b>△</b><span>敵の防御が壁なら、防御力を下げる役と比較。</span>
+  </div>
+  <div class="row">
+    ギルド<br />レイド<b>―</b
+    ><span
+      >敵1体では共鳴なし。最大LvのS1は750％の2倍で1500％。総ダメージは未検証。</span
+    >
+  </div>
+  <div class="row">
+    属性の塔<b>対象外</b><span>天属性のため出撃できません。</span>
+  </div>
+  <div class="row">
+    ギルド<br />バトル<b>―</b><span>攻撃・防衛別の実戦例が不足。</span>
+  </div>
+  <details>
+    <summary>単体ボスへのS2は何回当たる？</summary>
+    専用LRなし・スキル最大時の3040％は敵2体に計4回当たる場合。敵1体なら760％×2回で1520％と試算しています。実機では未確認です。
+  </details>
+  <div class="hint">
+    ◎ 有力候補　△ 条件次第　― 判断保留<br />動画8本の要約に基づく暫定評価です。対人の実戦例はバトルリーグ中心です。
+  </div>
+</section>
+<section class="box" id="copies">
+  <div class="k">天属性　／　同名SRの累計</div>
+  <h2>何枚まで引く？</h2>
+  <div class="tabs">
+    <button aria-pressed="false">SR<span>1枚</span></button
+    ><button aria-pressed="false">UR<span>8枚</span></button
+    ><button aria-pressed="false">UR＋<span>10枚</span></button
+    ><button aria-pressed="false">LR<span>14枚</span></button
+    ><button aria-pressed="false">LR＋5<span>26枚</span></button>
+  </div>
+  <label
+    >確保済み
+    <input type="number" min="0" max="999" inputmode="numeric" value="0" />
+    枚</label
+  ><output aria-live="polite"></output>
+  <div class="tint" id="result" aria-live="polite"></div>
+  <p class="hint">
+    パックで入手済みの分も含めて入力。進化に使った分も数えます。初登場パックの内容は未確認のため自動加算しません。
+  </p>
+  <table id="targets">
+    <thead>
+      <tr>
+        <th>累計</th>
+        <th>進化</th>
+        <th>目標にする理由</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th>1枚</th>
+        <td>SR</td>
+        <td>開幕シールドと属性耐性を使う。</td>
+      </tr>
+      <tr>
+        <th>8枚</th>
+        <td>UR</td>
+        <td>ラミスもURなら2人の貫通と命中が上昇。</td>
+      </tr>
+      <tr>
+        <th>10枚</th>
+        <td>UR＋</td>
+        <td>基礎ステータスを伸ばす段階。シールド倍率は変わりません。</td>
+      </tr>
+      <tr>
+        <th>14枚</th>
+        <td>LR</td>
+        <td>ラミスもLRならアルカナ効果が全キャラに拡大。</td>
+      </tr>
+      <tr>
+        <th>26枚</th>
+        <td>LR＋5</td>
+        <td>LR武具を装備可能。ラミスもLR＋5なら構成キャラの進化上限＋1。</td>
+      </tr>
+    </tbody>
+  </table>
+  <a class="link" href="../../gacha-calc.html"
+    >必要なダイヤとガチャ回数を計算する ↗</a
+  ><a href="../../dedicated-weapon-guide.html">専用武器の強化条件を見る ↗</a>
+</section>
+<section class="box" id="weapon">
+  <div class="k">専用武器　／　双星の叙事詩</div>
+  <h2>守りを強化するならUR武器</h2>
+  <p>
+    S4「双つで一つ」のシールドを200％から500％にするには、<b>専用武器「双星の叙事詩」をURに強化</b>します。エヌマ＆エリシュ本人をURに進化させても倍率は変わりません。
+  </p>
+  <table>
+    <thead>
+      <tr>
+        <th>武器</th>
+        <th>強化の内容</th>
+        <th>主な条件・累計素材</th>
+      </tr>
+    </thead>
+    <tr>
+      <th>なし</th>
+      <td>共鳴40％<br />シールド200％</td>
+      <td>素材不要</td>
+    </tr>
+    <tr>
+      <th>SSR<br />専用1</th>
+      <td>共鳴50％<br />盾は200％のまま</td>
+      <td>魔水晶24個</td>
+    </tr>
+    <tr class="goal">
+      <th>UR<br />専用2</th>
+      <td><b>シールド500％</b></td>
+      <td>魔水晶84個<br />生命樹の雫15個</td>
+    </tr>
+    <tr>
+      <th>LR<br />専用3</th>
+      <td>S2の1撃が<br />760％→840％<br />倍率約10.5％増</td>
+      <td>
+        URから強化<br />本人LR＋5で装備<br />魔水晶84個<br />生命樹の雫65個
+      </td>
+    </tr>
+  </table>
+
+  <div class="tint">
+    <b>守られる味方の攻撃力が100万なら</b
+    ><br />専用武器なし・SSR武器なら200万、UR・LR武器なら500万のシールド。量は守られる側の攻撃力で決まります。
+  </div>
+  <a href="../../dedicated-weapon-calc.html">専用武器の必要素材を計算する ↗</a>
+</section>
+<h2 id="skillGuide">スキルの説明</h2>
+<p class="hint">
+  弱体解除には2通りあります。<b>S2「双哭の凍風」</b>は最後の攻撃後に発動し、属性数の制限はありません。<b>S3「私と僕の『どこか』」</b>は味方が2属性以下で、エヌマ＆エリシュがクリティカルを受けたときに発動します。どちらも味方全体の弱体効果を1つずつ解除します。
+</p>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
@@ -274,6 +437,166 @@
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=enuma_elish&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
+<section class="box">
+  <h2>アルヘナの代償の効果</h2>
+  <p>
+    ラミスとエヌマ＆エリシュが<b>ともにLRになると、物魔防御貫通＋250と命中＋1.5％が全キャラに適用</b>されます。URではこの2人だけが対象です。
+  </p>
+  <details id="arcana-fold">
+    <summary>段階別の効果（SR〜LR＋10）</summary>
+    <table>
+      <thead>
+        <tr>
+          <th>2人の<br />到達段階</th>
+          <th>対象</th>
+          <th>物魔防御<br />貫通</th>
+          <th>命中</th>
+        </tr>
+      </thead>
+      <tr class="">
+        <th>SR</th>
+        <td>2人</td>
+        <td>＋100</td>
+        <td>―</td>
+      </tr>
+      <tr class="">
+        <th>UR</th>
+        <td>2人</td>
+        <td>＋250</td>
+        <td>＋1.5％</td>
+      </tr>
+      <tr class="goal">
+        <th>LR</th>
+        <td>全キャラ</td>
+        <td>＋250</td>
+        <td>＋1.5％</td>
+      </tr>
+      <tr class="">
+        <th>LR＋5</th>
+        <td>全キャラ</td>
+        <td>＋250</td>
+        <td>＋1.5％</td>
+      </tr>
+      <tr class="">
+        <th>LR＋6</th>
+        <td>全キャラ</td>
+        <td>＋255</td>
+        <td>＋1.6％</td>
+      </tr>
+      <tr class="">
+        <th>LR＋7</th>
+        <td>全キャラ</td>
+        <td>＋260</td>
+        <td>＋1.7％</td>
+      </tr>
+      <tr class="">
+        <th>LR＋8</th>
+        <td>全キャラ</td>
+        <td>＋265</td>
+        <td>＋1.8％</td>
+      </tr>
+      <tr class="">
+        <th>LR＋9</th>
+        <td>全キャラ</td>
+        <td>＋270</td>
+        <td>＋1.9％</td>
+      </tr>
+      <tr class="">
+        <th>LR＋10</th>
+        <td>全キャラ</td>
+        <td>＋275</td>
+        <td>＋2.0％</td>
+      </tr>
+    </table>
+    <p>
+      2人ともLR＋5で、アルカナキャラの進化上限が＋1。LR＋6以降は全キャラの貫通と命中が伸びます。
+    </p>
+    <p class="hint">2026年12月28日 ゲーム内「アルカナ詳細」で確認</p>
+    <a
+      class="link"
+      href="../../pages/arcana/index.html?character=enuma_elish&scope=named&open=A102#arcana-A102"
+      >アルカナの条件を見る ↗</a
+    >
+  </details>
+</section>
+<section class="box" id="test">
+  <div class="k">実戦検証　／　外部報告</div>
+  <h2>スキル説明だけでは分からない挙動</h2>
+  <p class="hint">
+    参考動画の要約をもとに整理しています。元映像の再確認と当サイトでの再現は未実施です。
+  </p>
+  <details open>
+    <summary>ミミと共鳴を重ねると？</summary>
+    <p>
+      同じ敵2体にミミの80％とエヌマ＆エリシュの共鳴50％（専用武器SSR以上）が重なると、合計130％の共鳴ダメージが1回発生したとの報告。対象がずれた場合は別途確認が必要です。
+      <a href="#v1">参考①・②</a>
+    </p>
+  </details>
+  <details>
+    <summary>ルナリンドの沈黙はすぐに消せる？</summary>
+    <p>
+      被クリティカル時の解除判定の後に沈黙が付くため、その攻撃で受ける沈黙は同時に消せないとの報告。エヌマ＆エリシュの生存と味方の属性数にも注意。
+      <a href="#v1">参考①</a>
+    </p>
+  </details>
+  <details>
+    <summary>シールドやバリアで元の攻撃が0なら？</summary>
+    <p>
+      元の攻撃が完全に防がれると、もう一方への共鳴ダメージも0になったとの報告。共有先の被ダメージ減少は共鳴に効かないという訂正もあり、どちらが防いだかを分けて見ます。
+      <a href="#v1">参考①・③</a>
+    </p>
+  </details>
+  <details>
+    <summary>本人が倒れた後も属性耐性は残る？</summary>
+    <p>
+      残るという配信内の報告あり。解除不可の記載だけでは戦闘不能後の持続まで判断できないため保留です。
+      <a href="https://www.youtube.com/watch?v=w5qfmxoAG5Q"
+        >しょーたんの配信 ↗</a
+      >
+    </p>
+  </details>
+</section>
+<section class="box">
+  <h2>評価が分かれるところ</h2>
+  <h3>1枚だけ確保する価値は？</h3>
+  開幕の守りを重視する対人派は前向き。一方、敵の一撃がシールド量を大きく上回る攻略では、攻撃支援を入れた方が進める場合があります。
+  <div class="tint">
+    判断の目安は、シールドを足すことで主力がもう一度行動できるか。500％を想定するときはUR以上の専用武器の準備も確認しましょう。
+  </div>
+  <details>
+    <summary>共鳴のために防衛編成を変える？</summary>
+    <p>
+      初日の予想では対策を重視する声もありました。まずリプレイでエヌマ＆エリシュが動く前に勝負が決まっていないかを確認。共鳴が敗因になっているときにバリアなどを検討します。
+    </p>
+  </details>
+</section>
+<section class="box" id="team">
+  <h2>おすすめ編成・代用候補</h2>
+  <h3>天編成｜［黄昏の約束］フォルティナ</h3>
+  1ターン目の行動開始時から3ターン、献身で味方が受けるダメージの50％を肩代わりします。フォルティナが動く前の攻撃には間に合いません。
+  <h3>黄編成｜交代で失う役割を確認</h3>
+  タマ・黄フェンリル・モワノーが交代候補。味方が3属性以上になると、被クリティカル時の弱体解除は発動しません。
+  <h3>共鳴だけ欲しいなら｜ミミ</h3>
+  ミミは戦闘開始時に共鳴を付与。エヌマ＆エリシュは基礎スピード2691で、掲載126人中これより遅いのは14人。主力を先に動かすなら、行動順に左右されないミミが候補です。併用時は敵の防御力順と、2人が選ぶ対象を確認します。<a
+    class="link"
+    href="../../compare-prototype.html"
+    >スキル比較DBで候補を比べる ↗</a
+  >
+</section>
+<section class="box">
+  <h2>目的別の参考動画</h2>
+  <a class="link" id="v1" href="https://www.youtube.com/watch?v=-jIRkIzweak"
+    >① ichigo Games｜黄編成・共鳴と解除の挙動 ↗</a
+  ><a class="link" href="https://www.youtube.com/watch?v=n498seIfvak"
+    >② ぐりch｜天編成の対戦・ミミとの併用 ↗</a
+  ><a class="link" href="https://www.youtube.com/watch?v=w46QBV6zNqM"
+    >③ こまちんGames｜無凸でのクエスト攻略 ↗</a
+  >
+  <details>
+    <summary>評価更新履歴・確認範囲</summary>
+    2026年12月28日　アルヘナの代償の対象と効果をゲーム画面で確認。天属性の枚数は通常進化の試算で、実機未確認です。UR＋からLRへの基礎ステータス差は同Lv・同装備での比較待ちです。
+  </details>
+</section>
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"
