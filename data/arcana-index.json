@@ -18439,6 +18439,7 @@
       "pickupHistory": [
         {
           "date": "2025-12-25",
+          "endDate": "2026-01-15",
           "kind": "PU",
           "round": 1
         },

@@ -11,6 +11,7 @@ const data = JSON.parse(read("data/mementomori-skills.json"));
 const configs = [
   ["enuma_elish", "enuma", [1, 8, 10, 14, 26], "10枚でUR＋、26枚でLR＋5"],
   ["shizu_snow", "shizu", [1, 4, 8, 20], "4枚と同属性素材でUR＋、20枚でLR＋5"],
+  ["rivelia", "rivelia", [1, 10, 14, 26], "10枚でUR＋、26枚でLR＋5"],
 ];
 let count = 0;
 for (const [id, key, expected, ranks] of configs) {
@@ -67,4 +68,23 @@ assert.equal(data.skills.find(s => s.id === "shizu_snow-s4").subCategory, "カ�
 assert.match(read("pages/characters/shizu_snow.html"), /入手 PU・運命/);
 assert.match(read("pages/characters/shizu_snow.html"), /専用武器：白雪一点花/);
 assert(read("index.html").includes("［雪花の誓い］シズの評価と育成目安を追加"));
+const rivelia = data.characters.find(c => c.id === "rivelia");
+assert.equal(rivelia.pickupHistory[0].endDate, "2026-01-15");
+assert.equal(rivelia.availability, "PU・運命");
+assert.equal(rivelia.showWeaponPassive, true);
+const riveliaPage = read("pages/characters/rivelia.html");
+assert.match(riveliaPage, /専用武器：モチモチ/);
+assert.match(riveliaPage, /S3はシールドより先に発動する仕様/);
+assert.match(riveliaPage, /黄昏フォルティナの献身は本人の行動開始時から/);
+assert.match(riveliaPage, /付与判定後、砂塵が付いている敵のHP割合が70%以上なら/);
+assert.match(riveliaPage, /追加分は弱体効果の命中判定なし・残りターンは延びない/);
+assert.match(riveliaPage, /砂塵4スタックの生存敵がいれば/);
+assert(!riveliaPage.includes("開幕の命中保証"));
+assert(!riveliaPage.includes("進化でスキル自体が変わるわけではありません。"));
+assert(read("index.html").includes("リヴェリアの評価と育成目安を追加"));
+const rv = [1, 2].map(n => data.skills.find(s => s.id === "rivelia-s" + n).damage);
+const totals = ["baseTotal", "exclusiveLv1Total", "exclusiveLv2Total", "exclusiveLv3Total"].map(k => rv[0][k] + rv[1][k]);
+assert.deepEqual(totals, [5950, 7390, 7390, 7740]);
+assert.equal(((totals[1]/totals[0]-1)*100).toFixed(1), "24.2");
+assert.equal(((totals[3]/totals[2]-1)*100).toFixed(1), "4.7");
 console.log("合計 " + count + "件＋構造・生成データ・お知らせ PASS");
