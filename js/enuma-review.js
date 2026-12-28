@@ -1,42 +1,18 @@
+// キャラ評価ページ共通：同名SRの累計枚数計算。
 (() => {
-  const list = document.querySelector("#targets tbody");
-  const field = document.querySelector("#copies input"),
-    buttons = [...document.querySelectorAll("#copies .tabs button")];
+  const root = document.querySelector("#copy-calculator");
+  if (!root) return;
+  const buttons = [...root.querySelectorAll(".tabs button")];
+  const field = root.querySelector("input");
+  const output = root.querySelector("output");
   let idx = 0;
   function draw() {
-    let n = Number(list.rows[idx].cells[0].textContent.replace("枚", "")),
-      t = list.rows[idx].cells[1].textContent;
-    buttons.forEach((b, i) => b.setAttribute("aria-pressed", i === idx));
-    document.querySelector("#copies output").textContent =
-      !field.validity.valid || field.value === ""
-        ? "整数で入力"
-        : field.value >= n
-          ? "達成済み"
-          : "あと " + (n - field.value) + " 枚";
-    Array.from(list.rows).forEach((r, i) =>
-      r.classList.toggle("goal", i === idx),
-    );
-    document.querySelector("#result").innerHTML =
-      "<strong>" +
-      t +
-      "　累計" +
-      n +
-      "枚</strong><br>" +
-      [
-        "主力を守るなら、S4のシールド量を専用武器の表で確認。",
-        "ラミスもUR以上なら、2人に物魔防御貫通＋250・命中＋1.5％。",
-        "守りが目的なら、先にUR武器の条件を確認しましょう。",
-        "ラミスがLR以上なら、全キャラに物魔防御貫通＋250・命中＋1.5％。",
-        "武器は別に強化が必要です。火力より守りを優先するならUR武器が目安です。",
-      ][idx];
+    const n = Number(buttons[idx].dataset.count), value = Number(field.value);
+    buttons.forEach((b, i) => b.setAttribute("aria-pressed", String(i === idx)));
+    const invalid = !field.validity.valid || field.value === "" || !Number.isInteger(value) || value < 0 || value > 999;
+    output.textContent = invalid ? "整数で入力" : value >= n ? "達成済み" : "あと " + (n - value) + " 枚";
   }
-  buttons.forEach(
-    (b, i) =>
-      (b.onclick = () => {
-        idx = i;
-        draw();
-      }),
-  );
-  field.oninput = draw;
+  buttons.forEach((b, i) => b.addEventListener("click", () => { idx = i; draw(); }));
+  field.addEventListener("input", draw);
   draw();
 })();

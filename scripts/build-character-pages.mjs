@@ -83,8 +83,8 @@ function writeIfChanged(path, content) {
  * 生成時に埋めてある。
  */
 function characterPageHtml({ pairs, character, metaHtml, skillListHtml, description, ads, analytics, affiliation, weaponPassive }) {
-  const enuma = character.id === "enuma_elish";
-  const review = part => readFileSync(join(ROOT, "scripts", "enuma-" + part + ".inc"), "utf8").trim();
+  const reviewKey = { enuma_elish: "enuma", shizu_snow: "shizu" }[character.id];
+  const review = part => readFileSync(join(ROOT, "scripts", reviewKey + "-" + part + ".inc"), "utf8").trim();
   const pageTitle = character.searchTitle || renderer.pageTitle(character);
   const notePanelHeading = character.notePanelHeading || "評価・運用メモはnoteへ";
   const notePanelSummary = character.notePanelSummary ||
@@ -124,7 +124,7 @@ function characterPageHtml({ pairs, character, metaHtml, skillListHtml, descript
   <link rel="stylesheet" href="../../${versioned("assets/character-page.css")}">
   <link rel="stylesheet" href="../../${versioned("assets/skill-fold.css")}">${pairs ? `
 <!-- pairs:assets --><link rel="stylesheet" href="../../${versioned("assets/skill-pairs.css")}"><script defer src="../../${versioned("js/skill-pairs.js")}"></script><!-- /pairs:assets -->` : ""}
-${enuma ? `  <link rel="stylesheet" href="../../${versioned("assets/enuma-review.css")}">
+${reviewKey ? `  <link rel="stylesheet" href="../../${versioned("assets/" + reviewKey + "-review.css")}">
   <script defer src="../../${versioned("js/enuma-review.js")}"></script>
 ` : ""}  <script src="../../${versioned("js/gacha-status.js")}" defer></script>
   <script src="../../${versioned("js/render-character.js")}" defer></script>
@@ -146,15 +146,15 @@ ${affiliation.count ? `<!-- arcana:jump --><p class="arcana-jump"><a href="#arca
 
   <main>
 ${notePanel}
-${enuma ? review("overview") : '    <h2 id="skillGuide">スキルの説明</h2>'}
+${reviewKey ? review("overview") : '    <h2 id="skillGuide">スキルの説明</h2>'}
     <section class="skill-list" id="skillList">${skillListHtml}</section>
 ${weaponPassive ? `    <!-- dedicated-weapon:passive -->
     <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
       <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：${renderer.escapeHtml(weaponPassive.name)}</h2>
-      <p>専用パッシブ（LR Lv240で確認）：${renderer.escapeHtml(weaponPassive.effects)}</p>
+      <p>専用パッシブ（${character.id === "shizu_snow" ? "LR Lv240の参照値" : "LR Lv240で確認"}）：${renderer.escapeHtml(weaponPassive.effects)}</p>
     </section>
     <!-- /dedicated-weapon:passive -->
-` : ""}${pairs}${affiliation.html}${enuma ? "\n" + review("notes") : ""}
+` : ""}${pairs}${affiliation.html}${reviewKey ? "\n" + review("notes") : ""}
 ${adRenderer.renderAdSlot(ads, "    ")}
   </main>
 

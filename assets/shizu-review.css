@@ -1,0 +1,221 @@
+body[data-character-id="shizu_snow"] .review-nav {
+  display: flex;
+  justify-content: center;
+  gap: clamp(12px, 4vw, 36px);
+  padding: 11px 0;
+  background: white;
+  border-bottom: 1px solid #dbe2ea;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-weight: 700;
+  font-size: 14px;
+}
+body[data-character-id="shizu_snow"] .review-nav a {
+  text-decoration: none;
+}
+body[data-character-id="shizu_snow"] main [id] {
+  scroll-margin-top: 62px;
+}
+body[data-character-id="shizu_snow"] .box {
+  background: white;
+  border: 1px solid #dce4eb;
+  border-radius: 14px;
+  padding: clamp(14px, 3vw, 24px);
+  margin-bottom: 15px;
+}
+body[data-character-id="shizu_snow"] .box h2,
+body[data-character-id="shizu_snow"] h2#skillGuide {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+  color: #183a56;
+}
+body[data-character-id="shizu_snow"] .box p {
+  margin: 8px 0;
+}
+body[data-character-id="shizu_snow"] .box h3 {
+  font-size: 16px;
+  margin: 16px 0 4px;
+}
+body[data-character-id="shizu_snow"] .k {
+  font-size: 12px;
+  color: #85551f;
+  letter-spacing: 0.09em;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+body[data-character-id="shizu_snow"] .hint {
+  color: #536879;
+  font-size: 13px;
+}
+body[data-character-id="shizu_snow"] .row {
+  display: grid;
+  grid-template-columns: 5em 2em 1fr;
+  align-items: center;
+  border-top: 1px solid #e4eaf0;
+  padding: 11px 0;
+  font-size: 14px;
+}
+body[data-character-id="shizu_snow"] .row b {
+  font-size: 18px;
+  color: #197568;
+  text-align: center;
+}
+body[data-character-id="shizu_snow"] .row span {
+  padding-left: 6px;
+}
+body[data-character-id="shizu_snow"] .tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin: 12px 0;
+}
+body[data-character-id="shizu_snow"] #copies button {
+  font: inherit;
+  cursor: pointer;
+  padding: 8px 0;
+  border: 1px solid #bfccd9;
+  background: white;
+  border-radius: 9px;
+  color: #23465e;
+  font-weight: bold;
+  font-size: 14px;
+}
+body[data-character-id="shizu_snow"] #copies button span {
+  display: block;
+  font-size: 12px;
+}
+body[data-character-id="shizu_snow"] #copies button[aria-pressed="true"] {
+  background: #235473;
+  color: white;
+}
+body[data-character-id="shizu_snow"] .tint {
+  background: #edf5f9;
+  border-radius: 10px;
+  padding: 14px;
+  margin: 10px 0;
+}
+body[data-character-id="shizu_snow"] .tint strong {
+  font-size: 18px;
+  color: #164b6c;
+}
+body[data-character-id="shizu_snow"] input {
+  width: 60px;
+  padding: 6px;
+  border: 1px solid #95adbf;
+  border-radius: 6px;
+  font-size: 16px;
+}
+body[data-character-id="shizu_snow"] output {
+  font-weight: bold;
+  color: #18577a;
+  margin-left: 10px;
+}
+body[data-character-id="shizu_snow"] .box summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #204a69;
+  padding: 9px 0;
+}
+body[data-character-id="shizu_snow"] .box details + details {
+  border-top: 1px solid #dae3ea;
+}
+body[data-character-id="shizu_snow"] .box details p {
+  padding-bottom: 8px;
+}
+body[data-character-id="shizu_snow"] .link {
+  display: block;
+  padding: 7px 0;
+}
+body[data-character-id="shizu_snow"] table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.55;
+}
+body[data-character-id="shizu_snow"] td,
+body[data-character-id="shizu_snow"] th {
+  text-align: left;
+  border-bottom: 1px solid #dce4eb;
+  padding: 10px 5px;
+}
+body[data-character-id="shizu_snow"] th {
+  color: #204a69;
+  white-space: nowrap;
+}
+body[data-character-id="shizu_snow"] thead {
+  background: #edf5f9;
+}
+body[data-character-id="shizu_snow"] tr.goal {
+  background: #e6f6ed;
+}
+body[data-character-id="shizu_snow"] .tabs {
+  grid-template-columns: repeat(4, 1fr);
+}
+body[data-character-id="shizu_snow"] .tabs button {
+  font-size: 13px;
+}
+body[data-character-id="shizu_snow"] .row {
+  grid-template-columns: 5em 3em 1fr;
+}
+body[data-character-id="shizu_snow"] .row b {
+  font-size: 14px;
+}
+body[data-character-id="shizu_snow"] .n {
+  background: #fff5df;
+  border-left: 3px solid #ce983b;
+  padding: 10px;
+  font-size: 14px;
+}
+body[data-character-id="shizu_snow"] .box h3 {
+  margin-bottom: 9px;
+}
+body[data-character-id="shizu_snow"] .review-nav {
+  gap: clamp(10px, 3vw, 24px);
+}
+@media (max-width: 380px) {
+  body[data-character-id="shizu_snow"] .box {
+    padding: 12px;
+  }
+  body[data-character-id="shizu_snow"] table {
+    font-size: 13px;
+  }
+  body[data-character-id="shizu_snow"] td,
+  body[data-character-id="shizu_snow"] th {
+    padding: 9px 3px;
+  }
+  body[data-character-id="shizu_snow"] .review-nav {
+    font-size: 13px;
+  }
+  body[data-character-id="shizu_snow"] .tabs {
+    gap: 3px;
+  }
+}
+body[data-character-id="shizu_snow"] .box {
+  font-size: 15px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+body[data-character-id="shizu_snow"] .review-nav {
+  padding-inline: 4px;
+  flex-wrap: wrap;
+}
+body[data-character-id="shizu_snow"] .review-nav a {
+  color: #215479;
+}
+body[data-character-id="shizu_snow"] #copies .tabs button {
+  min-width: 0;
+}
+body[data-character-id="shizu_snow"] #copies td:nth-child(2) {
+  white-space: nowrap;
+}
+body[data-character-id="shizu_snow"] #copies th,
+body[data-character-id="shizu_snow"] #copies td {
+  padding-inline: 4px;
+}
+
+
+body[data-character-id="shizu_snow"] .review-nav {position:sticky} body[data-character-id="shizu_snow"] .box table{table-layout:fixed; width:100%} body[data-character-id="shizu_snow"] .box td,body[data-character-id="shizu_snow"] .box th{overflow-wrap:anywhere} body[data-character-id="shizu_snow"] .box td:nth-child(2){white-space:normal} body[data-character-id="shizu_snow"] #copies td:nth-child(2){white-space:nowrap} body[data-character-id="shizu_snow"] #weapon th:nth-child(1){width:3.8em} body[data-character-id="shizu_snow"] #copy-calculator{margin-top:12px} body[data-character-id="shizu_snow"] #weapon td{overflow-wrap:anywhere} #copies .tabs button{padding:9px 3px} .box a{overflow-wrap:anywhere}
+
+#weapon th small{white-space:nowrap}
