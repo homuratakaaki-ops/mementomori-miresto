@@ -3,7 +3,7 @@
   "note": "data/mementomori-skills.json の characters から自動生成。直接編集しないこと（scripts/build-character-pages.mjs が上書きする）。",
   "generatedFrom": "data/mementomori-skills.json",
   "updatedAt": "2026-12-25T16:30:00+09:00",
-  "generatedAt": "2026-12-28T20:46:39.329+09:00",
+  "generatedAt": "2026-12-28T21:10:17.050+09:00",
   "statusDate": "2026-12-28",
   "characters": [
     {
@@ -1348,7 +1348,7 @@
       "attribute": "紅",
       "weaponType": "ウォーリア",
       "speed": 3582,
-      "availability": "復刻ピックアップ"
+      "availability": "PU・運命"
     },
     {
       "id": "sivi",

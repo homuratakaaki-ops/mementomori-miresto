@@ -61,10 +61,10 @@ for (const [id, key, expected, ranks] of configs) {
   console.log(id + "：評価・専用Lv・初期閉じ・枚数計算 " + expected.length * 14 + "件 PASS");
 }
 const shizu = data.characters.find(c => c.id === "shizu_snow");
-assert.equal(shizu.availability, "復刻ピックアップ");
+assert.equal(shizu.availability, "PU・運命");
 assert.equal(shizu.showWeaponPassive, true);
 assert.equal(data.skills.find(s => s.id === "shizu_snow-s4").subCategory, "カウンタ / 被ダメージ増加");
-assert.match(read("pages/characters/shizu_snow.html"), /入手 復刻ピックアップ/);
+assert.match(read("pages/characters/shizu_snow.html"), /入手 PU・運命/);
 assert.match(read("pages/characters/shizu_snow.html"), /専用武器：白雪一点花/);
 assert(read("index.html").includes("［雪花の誓い］シズの評価と育成目安を追加"));
 console.log("合計 " + count + "件＋構造・生成データ・お知らせ PASS");
