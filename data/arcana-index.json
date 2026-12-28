@@ -18695,12 +18695,57 @@
       "pickupHistory": [
         {
           "date": "2023-05-15",
+          "endDate": "2023-05-31",
+          "startTime": "16:30",
+          "endTime": "14:29",
           "kind": "PU",
           "round": 1
         },
         {
+          "date": "2023-11-08",
+          "endDate": "2023-11-22",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 2
+        },
+        {
+          "date": "2024-05-08",
+          "endDate": "2024-05-23",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3
+        },
+        {
+          "date": "2024-11-08",
+          "endDate": "2024-11-29",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 4
+        },
+        {
+          "date": "2025-04-15",
+          "endDate": "2025-05-07",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 5
+        },
+        {
+          "date": "2025-10-16",
+          "endDate": "2025-11-06",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 6
+        },
+        {
           "date": "2026-05-28",
           "endDate": "2026-06-23",
+          "startTime": "16:30",
+          "endTime": "14:29",
           "kind": "星の導き",
           "round": 7
         },
