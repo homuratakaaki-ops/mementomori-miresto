@@ -50,6 +50,7 @@ const EXPECTED_AD_PAGES = [
   "speed-calc.html",
   "rune-calc.html",
   "rune-guide.html",
+  "equipment-growth.html",
   "equipment-sets.html",
   "equipment-guide.html",
   "dedicated-weapon-guide.html",
