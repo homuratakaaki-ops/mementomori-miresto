@@ -2877,9 +2877,13 @@
         },
         {
           "date": "2026-12-28",
+          "startTime": "14:30",
           "kind": "復刻",
           "round": 3,
-          "announced": true
+          "announced": true,
+          "endDate": "2027-01-14",
+          "endTime": "14:29",
+          "endTimeSource": "メメントモリ公式Xの復刻ピックアップ開催告知 https://x.com/mementomori_boi/status/2137420856469115181 （公式投稿の転載本文を2026-12-28 JST確認）。"
         }
       ],
       "pickupCount": 3

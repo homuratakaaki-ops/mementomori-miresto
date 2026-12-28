@@ -887,6 +887,17 @@
       "kind": "サイト更新",
       "text": "「装備の部位別強化と研磨」を公開。強化秘薬（赤水）の必要数を武器と防具で比べられます。",
       "url": "equipment-growth.html"
+    },
+    {
+      "id": "2026-12-28-shizu-snow-rerun",
+      "pickupRound": 3,
+      "pickupKind": "復刻",
+      "date": "2026-12-28",
+      "kind": "復刻",
+      "characterId": "shizu_snow",
+      "url": "pages/characters/shizu_snow.html",
+      "text": "［雪花の誓い］シズの復刻ピックアップ開催中。12/28 14:30〜1/14 14:29（日本時間）。",
+      "sourceUrl": "https://x.com/mementomori_boi/status/2137420856469115181"
     }
   ]
 }
