@@ -1,0 +1,154 @@
+{
+  "schema": "miresto_status_guide_v1",
+  "layout": "article",
+  "id": "attribute-resistance",
+  "name": "属性耐性",
+  "label": "バフガイド",
+  "term": "属性耐性",
+  "lastCrossCheck": "2026-12-28",
+  "crossCheckNote": "当サイト収録のスキルを対象にしています。ゲーム内の全キャラを網羅するものではありません。",
+  "description": "メメントモリの属性耐性が効くのは、攻撃する敵が有利なとき。エヌマ＆エリシュのS3を例に、受ける味方ごとの軽減対象と天・冥の相性を整理します。",
+  "summary": "攻撃する敵が有利なときに、味方の被ダメージを軽減。黄の味方なら翠からの攻撃が対象です。",
+  "related": [],
+  "sources": {
+    "official": [
+      "公式FAQ「キャラの属性相性と属性ボーナスについて」"
+    ],
+    "officialLinks": [
+      {
+        "name": "公式FAQ「キャラの属性相性と属性ボーナスについて」",
+        "url": "https://mementomori.zendesk.com/hc/ja/articles/51398873107353"
+      }
+    ],
+    "officialNote": "公式FAQでは属性相性と有利な方向を確認できます。属性耐性の対象と軽減率はエヌマ＆エリシュのスキル説明に基づきます。"
+  },
+  "sections": [
+    {
+      "id": "oneline",
+      "heading": "ひとことで",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "属性耐性は、味方が苦手な属性の敵から受けるダメージを減らすバフです。たとえば、黄の味方が翠の敵から攻撃されると、エヌマ＆エリシュの属性耐性で被ダメージが15％減ります。"
+        },
+        {
+          "type": "figure",
+          "mobile": [
+            {
+              "webp": "assets/status/attribute-resistance-m1.webp",
+              "src": "assets/status/attribute-resistance-m1.jpg",
+              "width": 1080,
+              "height": 1350,
+              "alt": "翠の敵から黄の味方へ。敵が有利なので被ダメージ15％減。"
+            },
+            {
+              "webp": "assets/status/attribute-resistance-m2.webp",
+              "src": "assets/status/attribute-resistance-m2.jpg",
+              "width": 1080,
+              "height": 1350,
+              "alt": "黄の敵から翠の味方へ。敵は有利ではなく軽減なし。"
+            },
+            {
+              "webp": "assets/status/attribute-resistance-m3.webp",
+              "src": "assets/status/attribute-resistance-m3.jpg",
+              "width": 1080,
+              "height": 1350,
+              "alt": "天と冥は互いに有利。どちらが受けても属性耐性の対象。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mechanism",
+      "heading": "どの属性からの攻撃が軽減される？",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "攻撃を受ける味方を基準に、相手の属性を確認します。全体攻撃でも味方ごとに判定が変わります。"
+        },
+        {
+          "type": "list",
+          "items": [
+            "藍の味方：黄の敵から",
+            "紅の味方：藍の敵から",
+            "翠の味方：紅の敵から",
+            "黄の味方：翠の敵から",
+            "天の味方：冥の敵から",
+            "冥の味方：天の敵から",
+            "灯の味方：属性相性の有利・不利がないため対象なし"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rules",
+      "heading": "翠の敵が黄と藍の味方を同時に攻撃したら",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "黄の味方は軽減の対象です。同じ攻撃を受けた藍の味方には、翠の敵が属性相性で有利ではないため、この軽減は働きません。付与したエヌマ＆エリシュの天属性を基準にするわけではありません。"
+        },
+        {
+          "type": "p",
+          "text": "有利属性への与ダメージ増加は25％です。属性耐性の15％は被ダメージを減らす効果です。ほかの補正との計算順は未確認のため、差し引き10％とは断定できません。"
+        }
+      ]
+    },
+    {
+      "id": "givers",
+      "heading": "属性耐性を付与するキャラ",
+      "blocks": [
+        {
+          "type": "skillTable",
+          "head": [
+            "キャラ／スキル",
+            "いつ・誰に",
+            "効果",
+            "解除"
+          ],
+          "rows": [
+            {
+              "skill": "enuma_elish:3",
+              "cells": [
+                "バトル開始時に味方全体",
+                "属性相性で有利な敵からの被ダメージを15％減少",
+                "解除不可"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "users",
+      "heading": "味方が3属性以上でも使える？",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "属性耐性は3属性以上の編成でも付与されます。2属性以下が条件なのは、同じスキルでクリティカルを受けたときに発動する弱体解除です。"
+        }
+      ]
+    },
+    {
+      "id": "countermeasures",
+      "heading": "相手に属性耐性が付いていたら",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "同属性など、攻撃側に属性相性の有利がない組み合わせでは、このバフによる軽減はありません。ただし、攻撃側の有利属性によるダメージ増加もありません。"
+        }
+      ]
+    },
+    {
+      "id": "relationships",
+      "heading": "シールドとの違い",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "属性耐性は敵との属性相性に応じてダメージを減らします。エヌマ＆エリシュのS4で付くシールドは、守られる側の攻撃力に応じた量のダメージを吸収します。"
+        }
+      ]
+    }
+  ]
+}
