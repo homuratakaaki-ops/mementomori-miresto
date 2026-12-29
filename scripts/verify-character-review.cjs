@@ -8,12 +8,15 @@ const root = resolve(__dirname, "..");
 const read = path => readFileSync(resolve(root, path), "utf8");
 const logic = read("js/enuma-review.js");
 const data = JSON.parse(read("data/mementomori-skills.json"));
+const news = JSON.parse(read("data/news.json")).items;
+// トップの更新枠は直近5件。過去の評価は正本のお知らせを検査する。
 const configs = [
   ["enuma_elish", "enuma", [1, 8, 10, 14, 26], "10枚でUR＋、26枚でLR＋5"],
   ["shizu_snow", "shizu", [1, 4, 8, 20], "4枚と同属性素材でUR＋、20枚でLR＋5"],
   ["rivelia", "rivelia", [1, 10, 14, 26], "10枚でUR＋、26枚でLR＋5"],
   ["sivi", "sivi", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
   ["cerberus", "cerberus", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
+  ["aa_dark", "aa", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
 ];
 let count = 0;
 for (const [id, key, expected, ranks] of configs) {
@@ -69,7 +72,7 @@ assert.equal(shizu.showWeaponPassive, true);
 assert.equal(data.skills.find(s => s.id === "shizu_snow-s4").subCategory, "カウンタ / 被ダメージ増加");
 assert.match(read("pages/characters/shizu_snow.html"), /入手 PU・運命/);
 assert.match(read("pages/characters/shizu_snow.html"), /専用武器：白雪一点花/);
-assert(read("index.html").includes("［雪花の誓い］シズの評価と育成目安を追加"));
+assert(news.some(item => item.text.includes("［雪花の誓い］シズの評価と育成目安を追加")));
 const rivelia = data.characters.find(c => c.id === "rivelia");
 assert.equal(rivelia.pickupHistory[0].endDate, "2026-01-15");
 assert.equal(rivelia.availability, "PU・運命");
@@ -83,7 +86,7 @@ assert.match(riveliaPage, /追加分は弱体効果の命中判定なし・残�
 assert.match(riveliaPage, /砂塵4スタックの生存敵がいれば/);
 assert(!riveliaPage.includes("開幕の命中保証"));
 assert(!riveliaPage.includes("進化でスキル自体が変わるわけではありません。"));
-assert(read("index.html").includes("リヴェリアの評価と育成目安を追加"));
+assert(news.some(item => item.text.includes("リヴェリアの評価と育成目安を追加")));
 const rv = [1, 2].map(n => data.skills.find(s => s.id === "rivelia-s" + n).damage);
 const totals = ["baseTotal", "exclusiveLv1Total", "exclusiveLv2Total", "exclusiveLv3Total"].map(k => rv[0][k] + rv[1][k]);
 assert.deepEqual(totals, [5950, 7390, 7390, 7740]);
@@ -120,7 +123,7 @@ assert.match(read("assets/sivi-review.css"), /body\[data-character-id="sivi"\] #
 assert.match(siviPage, /2024年11月14日/);
 assert.match(siviPage, /2025年6月29日/);
 assert.match(siviPage, /コルウスの吐息の効果/);
-assert(read("index.html").includes("シヴィの評価と育成目安を追加"));
+assert(news.some(item => item.text.includes("シヴィの評価と育成目安を追加")));
 const sv = [1,2].map(n => data.skills.find(s => s.id === "sivi-s"+n).damage);
 assert.deepEqual(["baseTotal","exclusiveLv1Total","exclusiveLv2Total","exclusiveLv3Total"].map(k => sv[0][k]+sv[1][k]), [2570,2760,2760,3290]);
 assert.deepEqual([25,45,60,70,75].map((x,i)=>((100+[30,54,72,84,90][i])/(100+x)*100-100).toFixed(1)),["4.0","6.2","7.5","8.2","8.6"]);
@@ -144,9 +147,28 @@ assert(!cerbPage.includes("正本と一致しています。"));
 assert.match(cerbPage, /1ターン目に弱体を受けると、2ターン目は解除だけで無効は付かない/);
 assert.equal(data.skills.find(s=>s.id==="cerberus-s3").flow[0].mode, "conditional");
 assert.match(read("assets/cerberus-review.css"), /\.compact thead th:not\(:first-child\)\{text-align:right\}/);
-assert(read("index.html").includes("ケルベロスの評価と育成目安を追加"));
+assert(news.some(item => item.text.includes("ケルベロスの評価と育成目安を追加")));
 const cv=[1,2].map(n=>data.skills.find(s=>s.id==="cerberus-s"+n).damage);
 assert.deepEqual(["baseTotal","exclusiveLv1Total","exclusiveLv2Total","exclusiveLv3Total"].map(k=>cv[0][k]+cv[1][k]),[5520,5520,5520,5520]);
 assert.equal(Math.round(3363*1.2),4036);
 assert.equal(((2.6/2.3-1)*100).toFixed(1),"13.0");
+const aa = data.characters.find(c => c.id === "aa_dark");
+const aaPage = read("pages/characters/aa_dark.html");
+assert.equal(aa.pickupCount, 9);
+assert.deepEqual(aa.pickupHistory.map(h => [h.round,h.endDate]), [[1,"2023-02-28"],[2,"2023-06-21"],[3,"2024-01-09"],[4,"2024-06-28"],[5,"2024-12-20"],[6,"2025-05-07"],[7,"2025-11-06"],[8,"2026-06-23"],[9,"2027-01-14"]]);
+assert.equal(gacha.gachaStatus(aa, "2027-01-14T14:29").state, "ongoing");
+assert.equal(gacha.gachaStatus(aa, "2027-01-14T14:30").state, "waiting");
+assert.match(aaPage, /魔力420％から890％（LR武器なら450％から980％）/);
+assert.match(aaPage, /URの命中率40％増加は強化前からある効果/);
+assert.match(aaPage, /勝利例が報告されています/);
+assert.match(aaPage, /遮断は毒などの持続ダメージには効きません。<a href="https:\/\/mementomori\.zendesk\.com\/hc\/ja\/articles\/46414238259097"/);
+assert.match(aaPage, /パラデアの専用武器URが必要/);
+assert.equal(data.skills.find(s=>s.id==="aa_dark-s1").plainSummary,"攻撃力参照の4連撃。");
+assert.match(data.skills.find(s=>s.id==="aa_dark-s3").compareMemo,/元の攻撃力100％の攻撃が残るかは未確認/);
+assert.match(read("pages/status/normal-attack-enhancement.html"), /元の攻撃力100％の攻撃が残るかは未確認/);
+const aaS2 = data.skills.find(s=>s.id==="aa_dark-s2").damage;
+assert.deepEqual([aaS2.baseTotal,aaS2.exclusiveLv1Total,aaS2.exclusiveLv2Total,aaS2.exclusiveLv3Total],[3560,3560,3560,3920]);
+assert.equal((.4/.15).toFixed(2),"2.67");
+assert.equal(((980/890-1)*100).toFixed(1),"10.1");
+assert(news.some(item => item.text.includes("A.A.（冥）の評価と育成目安を追加")));
 console.log("合計 " + count + "件＋構造・生成データ・お知らせ PASS");

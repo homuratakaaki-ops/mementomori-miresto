@@ -97,6 +97,34 @@ const RARITY_PATTERN = /^(SR|UR|LR|LR\+[5-9]|LR\+1[0-9])$/;
 const VERIFICATIONS = ['game_record', 'reference_agreed', 'reference_single', 'conflict', 'unknown'];
 const STAT_KEYS = 'attack hp defense physical_defense magical_defense strength dexterity magic stamina critical critical_resistance critical_damage physical_critical_mitigation magical_critical_mitigation accuracy evasion debuff_accuracy debuff_resistance hp_drain counter physical_penetration physical_magical_penetration penetration party_level_cap member_awakening_cap'.split(' ');
 const GAME_RECORDS = {
+  // 2026-12-29 夢爽のゲーム内録画確認（A.A.所属3件）
+  'A040:SR': [["magical_critical_mitigation", "percent", 5]],
+  'A040:UR': [["magic", "per_character_level", 40], ["magical_critical_mitigation", "percent", 10]],
+  'A040:LR': [["magic", "per_character_level", 40], ["magical_critical_mitigation", "percent", 10]],
+  'A040:LR+5': [["magic", "per_character_level", 40], ["magical_critical_mitigation", "percent", 10], ["member_awakening_cap", "flat", 1]],
+  'A040:LR+6': [["magic", "per_character_level", 41], ["magical_critical_mitigation", "percent", 10.5]],
+  'A040:LR+7': [["magic", "per_character_level", 42], ["magical_critical_mitigation", "percent", 11]],
+  'A040:LR+8': [["magic", "per_character_level", 43], ["magical_critical_mitigation", "percent", 11.5]],
+  'A040:LR+9': [["magic", "per_character_level", 44], ["magical_critical_mitigation", "percent", 12]],
+  'A040:LR+10': [["magic", "per_character_level", 45], ["magical_critical_mitigation", "percent", 12.5]],
+  'A070:SR': [["hp_drain", "percent", 2.5]],
+  'A070:UR': [["hp_drain", "percent", 5], ["magical_defense", "percent", 1]],
+  'A070:LR': [["hp_drain", "percent", 5], ["magical_defense", "percent", 1]],
+  'A070:LR+5': [["hp_drain", "percent", 5], ["magical_defense", "percent", 1], ["member_awakening_cap", "flat", 1]],
+  'A070:LR+6': [["hp_drain", "percent", 5.1], ["magical_defense", "percent", 1.1]],
+  'A070:LR+7': [["hp_drain", "percent", 5.2], ["magical_defense", "percent", 1.2]],
+  'A070:LR+8': [["hp_drain", "percent", 5.3], ["magical_defense", "percent", 1.3]],
+  'A070:LR+9': [["hp_drain", "percent", 5.4], ["magical_defense", "percent", 1.4]],
+  'A070:LR+10': [["hp_drain", "percent", 5.5], ["magical_defense", "percent", 1.5]],
+  'A071:SR': [["penetration", "flat", 100]],
+  'A071:UR': [["penetration", "flat", 200], ["physical_critical_mitigation", "percent", 10]],
+  'A071:LR': [["penetration", "flat", 200], ["physical_critical_mitigation", "percent", 10]],
+  'A071:LR+5': [["penetration", "flat", 200], ["physical_critical_mitigation", "percent", 10], ["member_awakening_cap", "flat", 1]],
+  'A071:LR+6': [["penetration", "flat", 205], ["physical_critical_mitigation", "percent", 10.5]],
+  'A071:LR+7': [["penetration", "flat", 210], ["physical_critical_mitigation", "percent", 11]],
+  'A071:LR+8': [["penetration", "flat", 215], ["physical_critical_mitigation", "percent", 11.5]],
+  'A071:LR+9': [["penetration", "flat", 220], ["physical_critical_mitigation", "percent", 12]],
+  'A071:LR+10': [["penetration", "flat", 225], ["physical_critical_mitigation", "percent", 12.5]],
   // 2026-12-29 ゲーム内録画照合：カニス・ミノルの相愛の9段階。
   'A024:SR': [['attack', 'percent', 1]],
   'A024:UR': [['attack', 'percent', 2], ['physical_critical_mitigation', 'percent', 10]],
@@ -269,7 +297,7 @@ function verifyData(arcana, meta, expectFull) {
       if (labels.has(s.label)) fail('D04', `${a.id}: label重複 ${s.label}`);
       labels.add(s.label); stageIds.add(s.id);
       const stageEffects = list(s.effects);
-      const needsConflict = (['A009', 'A010', 'A033'].includes(a.id) && s.label === 'LR+7') || (a.id === 'A071' && s.label === 'LR+5');
+      const needsConflict = (['A009', 'A010', 'A033'].includes(a.id) && s.label === 'LR+7');
       if (needsConflict) {
         conflicts++;
         if (s.condition?.verification !== 'conflict' || stageEffects.some(e => e.verification !== 'conflict')) fail('D04', `${s.id}: 条件と全効果にconflictが必要`);
@@ -278,7 +306,7 @@ function verifyData(arcana, meta, expectFull) {
       if (expected) {
         gameStages++;
         const actual = stageEffects.map(e => JSON.stringify([e.statKey, e.target, e.value?.mode, e.value?.mode === 'per_character_level' ? e.value?.coefficient : e.value?.amount])).sort();
-        const wanted = expected.map(([stat, mode, number]) => JSON.stringify([stat, stat === 'member_awakening_cap' || ['A102:SR', 'A102:UR', 'A103:SR', 'A024:SR', 'A024:UR'].includes(s.id) ? 'members' : 'all', mode, number])).sort();
+        const wanted = expected.map(([stat, mode, number]) => JSON.stringify([stat, stat === 'member_awakening_cap' || ['A102:SR', 'A102:UR', 'A103:SR', 'A024:SR', 'A024:UR', 'A040:SR', 'A040:UR', 'A070:SR', 'A070:UR', 'A071:SR', 'A071:UR'].includes(s.id) ? 'members' : 'all', mode, number])).sort();
         if (JSON.stringify(actual) !== JSON.stringify(wanted) || stageEffects.some(e => e.verification !== 'game_record')) fail('D05', `${s.id}: 確認済み効果集合と不一致`);
       }
       for (const e of stageEffects) {

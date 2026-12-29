@@ -1472,21 +1472,82 @@
       "speed": 2687,
       "availability": "星の導き",
       "gachaStatus": "",
-      "roleMemo": "魔力参照の直接攻撃と通常攻撃強化を持つサブアタッカー",
+      "roleMemo": "耐久型の直接攻撃サブアタッカー",
       "noteUrl": "https://note.com/musoudc/n/n6701e43e0e69",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/aa/",
       "pickupHistory": [
         {
           "date": "2023-02-15",
+          "startTime": "16:30",
           "kind": "PU",
-          "round": 1
+          "round": 1,
+          "endDate": "2023-02-28",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2023-06-07",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 2,
+          "endDate": "2023-06-21",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2023-12-20",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 3,
+          "endDate": "2024-01-09",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-06-07",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 4,
+          "endDate": "2024-06-28",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-11-29",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 5,
+          "endDate": "2024-12-20",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-04-15",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 6,
+          "endDate": "2025-05-07",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-10-16",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 7,
+          "endDate": "2025-11-06",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
         },
         {
           "date": "2026-05-28",
-          "endDate": "2026-06-23",
+          "startTime": "16:30",
           "kind": "星の導き",
-          "round": 8
+          "round": 8,
+          "endDate": "2026-06-23",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
         },
         {
           "date": "2026-12-21",
@@ -1501,9 +1562,10 @@
       ],
       "pickupCount": 9,
       "searchTitle": "A.A.のスキル性能・相性 | ミレストのメメントモリ分析データ室",
-      "searchDescription": "A.A.の直接ダメージと攻撃後の自己回復、スキル発動条件を解説。回復を活かす相性キャラやスキル倍率も確認できます。",
+      "searchDescription": "A.A.（冥）の評価、1枚でできること、専用武器の火力・耐久比較、直接攻撃と回復の仕組み、相性・実戦報告を解説。",
       "notePanelHeading": "このページの内容",
-      "notePanelSummary": "スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。"
+      "notePanelSummary": "ミレストの過去note（2026年6月3日）です。",
+      "showWeaponPassive": true
     },
     {
       "id": "armstrong",
@@ -15896,7 +15958,7 @@
       "ct": 4,
       "condition": "ランダム敵に4回魔法攻撃",
       "exclusiveWeapon": "専用武器効果なし",
-      "compareMemo": "シンプルな魔法連撃",
+      "compareMemo": "専用武器：錆鉄の翼剣。",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/aa/",
@@ -15915,7 +15977,7 @@
         "damageMemo": "条件のない魔法710%×4回",
         "maxStacks": null
       },
-      "plainSummary": "素直な4連撃の主砲。",
+      "plainSummary": "攻撃力参照の4連撃。",
       "steps": [
         {
           "text": "ランダムな敵に魔法710%×4回"
@@ -15935,7 +15997,8 @@
             }
           ]
         }
-      ]
+      ],
+      "weaponPassive": "魔力＋8％、耐久力＋8％、クリティカルダメージ＋35％"
     },
     {
       "id": "aa_dark-s2",
@@ -15971,7 +16034,7 @@
         "damageMemo": "自己回復つき。専用Lv3で火力上昇",
         "maxStacks": null
       },
-      "plainSummary": "防御を素通しする直接攻撃と吸血。",
+      "plainSummary": "敵4体への直接攻撃＋自己回復。",
       "steps": [
         {
           "text": "ランダムな敵4体に自身の魔力890%の直接攻撃"
@@ -16007,7 +16070,8 @@
           "target": "自身",
           "effects": [
             {
-              "text": "総与ダメージの20%をHP回復する"
+              "text": "総与ダメージの20%をHP回復する",
+              "note": "総与ダメージは公式FAQの軽減前の定義に従う"
             }
           ]
         }
@@ -16031,11 +16095,11 @@
       "ct": null,
       "condition": "自身の通常攻撃を強化。通常攻撃時ランダム敵3体に自身の魔力330%の直接攻撃",
       "exclusiveWeapon": "専用武器効果なし",
-      "compareMemo": "通常攻撃を直接攻撃化するパッシブ",
+      "compareMemo": "通常攻撃時に魔力参照の直接攻撃を行う。元の攻撃力100％の攻撃が残るかは未確認",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/aa/",
-      "plainSummary": "通常攻撃にも直接攻撃のおまけが付く。",
+      "plainSummary": "通常攻撃時、敵3体へ魔力参照の直接攻撃。",
       "steps": [
         {
           "text": "自身の通常攻撃を強化"
@@ -16078,7 +16142,7 @@
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/aa/",
-      "plainSummary": "6割遮断の常時装甲。",
+      "plainSummary": "常時60％遮断、専用武器で序盤85％。",
       "steps": [
         {
           "text": "攻撃を受けたとき、ダメージを60%遮断"
@@ -16099,7 +16163,8 @@
                   "text": "4ターン目のターン終了時まで遮断が85%",
                   "hint": "遮断"
                 }
-              ]
+              ],
+              "note": "毒などの持続ダメージは対象外"
             }
           ]
         },
