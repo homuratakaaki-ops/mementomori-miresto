@@ -32,12 +32,6 @@ function formatDate(value, withTime = false) {
   }).format(date);
 }
 
-function futureDateByWeeks(weeks) {
-  const date = getJST();
-  date.setDate(date.getDate() + weeks * 7);
-  return date;
-}
-
 function levelLabel(level) {
   return level === 0 ? '未所持' : `Lv${level}`;
 }
@@ -149,10 +143,11 @@ function weeklyPlanValue() {
 }
 
 function renderGachaPlan() {
+  const now = new Date();
   const plan = weeklyPlanValue();
   const remainingPulls = Math.max(plan - state.weeklyPullCount, 0);
   const result = calcCrystalEV(remainingPulls, state.weeklyPullCount + remainingPulls, state.pullsUntilGuaranteed);
-  const freePulls = Math.min(remainingFreeThisWeek(state.usedTodayFree), remainingPulls);
+  const freePulls = Math.min(remainingFreeThisWeek(state.usedTodayFree, now), remainingPulls);
   const ticketPulls = Math.min(state.gachaTickets, Math.max(remainingPulls - freePulls, 0));
   const paidPulls = Math.max(remainingPulls - freePulls - ticketPulls, 0);
   const guaranteedTotal = result.guaranteed + result.weeklyReward;
@@ -170,13 +165,13 @@ function renderGachaPlan() {
   document.querySelector('#planExpectedTotal').textContent = `${formatNumber(result.total, 2)}個`;
 
   const shortage = Math.max(targetCrystals - state.crystals, 0);
-  const longTermPlan = calcWeeksAndDiamonds(shortage, plan, state.usedTodayFree, state.gachaTickets, state.pullsUntilGuaranteed);
+  const longTermPlan = calcWeeksAndDiamonds(shortage, plan, state.usedTodayFree, state.gachaTickets, state.pullsUntilGuaranteed, state.weeklyPullCount, now);
   const weeksNeeded = longTermPlan?.weeksNeeded || 0;
   const totalPaidPulls = longTermPlan?.paidPulls || 0;
 
   document.querySelector('#shortageCrystals').textContent = `${formatNumber(shortage)}個`;
-  document.querySelector('#weeksNeeded').textContent = `${formatNumber(weeksNeeded)}週`;
-  document.querySelector('#expectedArrivalDate').textContent = weeksNeeded > 0 ? formatDate(futureDateByWeeks(weeksNeeded)) : '到達済み';
+  document.querySelector('#weeksNeeded').textContent = weeksNeeded === 1 ? '今週中' : weeksNeeded > 1 ? `${formatNumber(weeksNeeded)}週目` : '到達済み';
+  document.querySelector('#expectedArrivalDate').textContent = weeksNeeded > 0 ? `${formatDate(longTermPlan.arrivalDate, true)}前` : '到達済み';
   document.querySelector('#estimatedDiamonds').textContent = `${formatNumber(totalPaidPulls * GACHA.DIAMOND_PER_PULL)}個`;
 
   const noPlan = !longTermPlan && shortage > 0;

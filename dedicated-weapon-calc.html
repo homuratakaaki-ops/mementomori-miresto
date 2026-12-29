@@ -152,8 +152,8 @@ button.btn{border:0}.btn.secondary{background:#edf2f9;border:1px solid #bacadb;c
 <div class="form-grid"><label>現在の所持魔水晶<input id="planCurrentCrystals" type="number" inputmode="numeric" min="0" step="1" ></label><label>目標魔水晶<input id="targetCrystals" type="number" inputmode="numeric" min="0" step="1"><span id="targetCrystalsNote" class="note" hidden>武器計算から反映しました。手動変更も可能。</span></label>
 <label>週あたり予定回数<select id="weeklyPlanPreset"><option value="15">15回</option><option value="25">25回</option><option value="35">35回</option><option value="custom">任意</option></select></label><label id="weeklyPlanCustomWrap">任意の週あたり予定回数<input id="weeklyPlanCustom" type="number" inputmode="numeric" min="0" step="1" ></label>
 </div>
-<div class="result-section"><h3>目標までの見込み</h3><div class="plan-grid"><div class="plan-box prominent"><span>不足魔水晶数</span><strong id="shortageCrystals">0</strong></div><div class="plan-box prominent"><span>必要週数（目安）</span><strong id="weeksNeeded">0</strong></div><div class="plan-box prominent"><span>必要ダイヤ（概算）</span><strong id="estimatedDiamonds">0</strong></div><div class="plan-box arrival"><span>予想到達日</span><strong id="expectedArrivalDate">0</strong></div></div>
-<p id="noPlanWarning" class="alert warning" role="status" hidden>魔水晶が不足しています。週あたりの予定回数と入手見込みを確認してください。</p></div>
+<div class="result-section"><h3>目標までの見込み</h3><div class="plan-grid"><div class="plan-box prominent"><span>不足魔水晶数</span><strong id="shortageCrystals">0</strong></div><div class="plan-box prominent"><span>到達する週（目安）</span><strong id="weeksNeeded">0</strong></div><div class="plan-box prominent"><span>必要ダイヤ（概算）</span><strong id="estimatedDiamonds">0</strong></div><div class="plan-box arrival"><span>到達週のリセット</span><strong id="expectedArrivalDate">0</strong></div></div>
+<p class="note">今週の残り回数・無料分・週間報酬から計算し、次週以降は毎週予定回数まで引く場合の概算です。目標に早く届けば、実際の必要回数やダイヤは少なくなります。到達週は期待値による目安で、確定ではありません。</p><p id="noPlanWarning" class="alert warning" role="status" hidden>魔水晶が不足しています。週あたりの予定回数と入手見込みを確認してください。</p></div>
 <div class="result-section"><h3>今週のガチャ計画</h3><div class="plan-grid"><div class="plan-box "><span>今週残りの予定回数</span><strong id="planRemainingPulls">0</strong></div><div class="plan-box "><span>チケット利用見込み</span><strong id="planTicketPulls">0</strong></div><div class="plan-box "><span>必要有料回数</span><strong id="planPaidPulls">0</strong></div><div class="plan-box "><span>必要ダイヤ（今週概算）</span><strong id="planDiamonds">0</strong></div></div></div>
 <div class="result-section"><h3>今週の魔水晶獲得見込み</h3><div class="plan-grid"><div class="plan-box confirmed"><span class="value-label">確定</span><span>確定枠・週間報酬</span><strong id="planGuaranteed">0</strong></div><div class="plan-box expected"><span class="value-label">期待値</span><span>通常抽選</span><strong id="planExpected">0</strong></div><div class="plan-box total-ev expected"><span class="value-label">期待値</span><span>合計</span><strong id="planExpectedTotal">0</strong></div></div><p class="note">実際の獲得数は抽選結果により前後します。通常抽選は保証されず、期待値ぎりぎりでは届かない可能性があります。必要ダイヤは無料分により変動する概算です。</p></div>
 <details class="settings"><summary>その他報酬の期待値</summary><div class="details-inner"><ul id="otherRewards" class="other-rewards"></ul></div></details>
@@ -188,8 +188,8 @@ button.btn{border:0}.btn.secondary{background:#edf2f9;border:1px solid #bacadb;c
     </footer>
 </div>
   <script src="js/dedicated-weapon-costs.js"></script>
-  <script src="js/dedicated-weapon-logic.js"></script>
+  <script src="js/dedicated-weapon-logic.js?v=7198285a"></script>
   <script src="js/dedicated-weapon-storage.js"></script>
-  <script src="js/dedicated-weapon-main.js"></script>
+  <script src="js/dedicated-weapon-main.js?v=502c36fd"></script>
 </body>
 </html>
