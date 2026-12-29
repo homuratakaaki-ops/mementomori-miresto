@@ -940,6 +940,13 @@
       "kind": "サイト更新",
       "text": "A.A.（冥）の評価と育成目安を追加。直接攻撃と自己回復、専用武器の火力・耐久、アルカナ3件の段階別効果を整理しました。",
       "url": "pages/characters/aa_dark.html"
+    },
+    {
+      "id": "2026-12-29-dedicated-weapon-forecast-fix",
+      "date": "2026-12-29",
+      "kind": "サイト更新",
+      "text": "専用武器計算のガチャ見込みを修正。今週の進捗・残り無料分・週間報酬を含めた費用と到達時期の目安を表示します。",
+      "url": "dedicated-weapon-calc.html"
     }
   ]
 }
