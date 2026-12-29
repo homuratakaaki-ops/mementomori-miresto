@@ -73,8 +73,10 @@ document.oninput=e=>{if(e.target.id!='kind')run()}
 function plan(a,h){
 let need=zero(),left=h.slice(),mix=zero(),buy=zero(),t=0,g=0,d=0
 a.forEach(i=>need[i]++)
-for(let i=15;i;i--){let n=Math.max(0,need[i]-h[i]);left[i]=Math.max(0,h[i]-need[i]);if(i==1){t=n*2;buy[i]=n}else{mix[i]=n;need[i-1]+=2*n;if(i>=13)d+=n*(i-12)*100;else g+=n*[0,0,5,10,25,50,100,175,250,375,500,625,750][i]*1000}}
+for(let i=15;i;i--){let n=Math.max(0,need[i]-h[i]);left[i]=Math.max(0,h[i]-need[i]);if(i==1){t=n*2;buy[i]=n}else{mix[i]=n;need[i-1]+=2*n}}
 for(let i=1;i<9;i++){let n=Math.min(Math.floor(buy[i]/2),mix[i+1]);buy[i]-=2*n;buy[i+1]+=n;mix[i+1]-=n}
+// 直接交換への置換後、実際に行う合成だけの費用を数える。
+for(let i=2;i<=15;i++){if(i>=13)d+=mix[i]*(i-12)*100;else g+=mix[i]*[0,0,5,10,25,50,100,175,250,375,500,625,750][i]*1000}
 return {a,t,g,d,left,buy,mix,v:a.reduce((s,i)=>s+data[i-1][k],0)}
 }
 function run(){
