@@ -5582,16 +5582,16 @@
           "pending": false,
           "effects": [
             {
+              "statKey": "magic",
+              "target": "all",
+              "text": "魔力 +キャラLv×40",
+              "pending": false
+            },
+            {
               "statKey": "magical_critical_mitigation",
               "target": "all",
               "text": "魔法クリダメ緩和 +10.0%",
               "pending": false
-            },
-            {
-              "statKey": "magic",
-              "target": "all",
-              "text": "魔力（確認中）",
-              "pending": true
             }
           ]
         },
@@ -5603,13 +5603,13 @@
             {
               "statKey": "magic",
               "target": "all",
-              "text": "魔力（確認中）",
-              "pending": true
+              "text": "魔力 +キャラLv×40",
+              "pending": false
             },
             {
               "statKey": "magical_critical_mitigation",
               "target": "all",
-              "text": "魔法クリダメ緩和 +10.5%",
+              "text": "魔法クリダメ緩和 +10.0%",
               "pending": false
             },
             {
@@ -5628,8 +5628,27 @@
             {
               "statKey": "magic",
               "target": "all",
-              "text": "魔力（確認中）",
-              "pending": true
+              "text": "魔力 +キャラLv×41",
+              "pending": false
+            },
+            {
+              "statKey": "magical_critical_mitigation",
+              "target": "all",
+              "text": "魔法クリダメ緩和 +10.5%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+7",
+          "condition": "構成キャラ全員LR+7",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "magic",
+              "target": "all",
+              "text": "魔力 +キャラLv×42",
+              "pending": false
             },
             {
               "statKey": "magical_critical_mitigation",
@@ -5647,13 +5666,51 @@
             {
               "statKey": "magic",
               "target": "all",
-              "text": "魔力（確認中）",
-              "pending": true
+              "text": "魔力 +キャラLv×43",
+              "pending": false
             },
             {
               "statKey": "magical_critical_mitigation",
               "target": "all",
               "text": "魔法クリダメ緩和 +11.5%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+9",
+          "condition": "構成キャラ全員LR+9",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "magic",
+              "target": "all",
+              "text": "魔力 +キャラLv×44",
+              "pending": false
+            },
+            {
+              "statKey": "magical_critical_mitigation",
+              "target": "all",
+              "text": "魔法クリダメ緩和 +12.0%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+10",
+          "condition": "構成キャラ全員LR+10",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "magic",
+              "target": "all",
+              "text": "魔力 +キャラLv×45",
+              "pending": false
+            },
+            {
+              "statKey": "magical_critical_mitigation",
+              "target": "all",
+              "text": "魔法クリダメ緩和 +12.5%",
               "pending": false
             }
           ]
@@ -10368,15 +10425,15 @@
           "pending": false,
           "effects": [
             {
-              "statKey": "physical_critical_mitigation",
-              "target": "all",
-              "text": "物理クリダメ緩和 +10.0%",
-              "pending": false
-            },
-            {
               "statKey": "penetration",
               "target": "all",
               "text": "防御貫通 +200",
+              "pending": false
+            },
+            {
+              "statKey": "physical_critical_mitigation",
+              "target": "all",
+              "text": "物理クリダメ緩和 +10.0%",
               "pending": false
             }
           ]
@@ -10384,19 +10441,44 @@
         {
           "label": "LR+5",
           "condition": "構成キャラ全員LR+5",
-          "pending": true,
+          "pending": false,
           "effects": [
             {
               "statKey": "penetration",
               "target": "all",
-              "text": "防御貫通（確認中）",
-              "pending": true
+              "text": "防御貫通 +200",
+              "pending": false
             },
             {
               "statKey": "physical_critical_mitigation",
               "target": "all",
-              "text": "物理クリダメ緩和（確認中）",
-              "pending": true
+              "text": "物理クリダメ緩和 +10.0%",
+              "pending": false
+            },
+            {
+              "statKey": "member_awakening_cap",
+              "target": "members",
+              "text": "アルカナキャラ進化上限 +1",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+6",
+          "condition": "構成キャラ全員LR+6",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "penetration",
+              "target": "all",
+              "text": "防御貫通 +205",
+              "pending": false
+            },
+            {
+              "statKey": "physical_critical_mitigation",
+              "target": "all",
+              "text": "物理クリダメ緩和 +10.5%",
+              "pending": false
             }
           ]
         },
@@ -16201,12 +16283,65 @@
       "pickupHistory": [
         {
           "date": "2023-02-15",
+          "endDate": "2023-02-28",
+          "startTime": "16:30",
+          "endTime": "14:29",
           "kind": "PU",
           "round": 1
         },
         {
+          "date": "2023-06-07",
+          "endDate": "2023-06-21",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 2
+        },
+        {
+          "date": "2023-12-20",
+          "endDate": "2024-01-09",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3
+        },
+        {
+          "date": "2024-06-07",
+          "endDate": "2024-06-28",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 4
+        },
+        {
+          "date": "2024-11-29",
+          "endDate": "2024-12-20",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 5
+        },
+        {
+          "date": "2025-04-15",
+          "endDate": "2025-05-07",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 6
+        },
+        {
+          "date": "2025-10-16",
+          "endDate": "2025-11-06",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 7
+        },
+        {
           "date": "2026-05-28",
           "endDate": "2026-06-23",
+          "startTime": "16:30",
+          "endTime": "14:29",
           "kind": "星の導き",
           "round": 8
         },

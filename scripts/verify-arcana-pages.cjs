@@ -112,13 +112,13 @@ check("P05", () => {
   const stages = source.arcana.flatMap(item => item.stages);
   const pendingEffects = stages.flatMap(stage => stage.effects).filter(effect => ["conflict", "unknown"].includes(effect.verification));
   const hidden = stages.filter(stage => stage.condition.verification === "conflict");
-  assert.equal(pendingLines, 57);
-  assert.equal(pendingStages, 4);
-  assert.equal(hidden.length, 4);
-  assert.equal(hidden.flatMap(stage => stage.effects).length, 8);
+  assert.equal(pendingLines, 53);
+  assert.equal(pendingStages, 3);
+  assert.equal(hidden.length, 3);
+  assert.equal(hidden.flatMap(stage => stage.effects).length, 6);
   assert.ok(hidden.flatMap(stage => stage.effects).every(effect => ["conflict", "unknown"].includes(effect.verification)));
-  assert.equal(pendingEffects.length, 65);
-  return "段階詳細で確認中57行 / 確認中段階4件 / 非表示8効果 / 正本65＝57＋8（LR概要は除外）";
+  assert.equal(pendingEffects.length, 59);
+  return "段階詳細で確認中53行 / 確認中段階3件 / 非表示6効果 / 正本59＝53＋6（LR概要は除外）";
 });
 check("P06", () => {
   const bytes = Buffer.byteLength(json), gzipBytes = gzipSync(json).length;

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>A.A.のスキル性能・相性 | ミレストのメメントモリ分析データ室</title>
-  <meta name="description" content="A.A.の直接ダメージと攻撃後の自己回復、スキル発動条件を解説。回復を活かす相性キャラやスキル倍率も確認できます。">
+  <meta name="description" content="A.A.（冥）の評価、1枚でできること、専用武器の火力・耐久比較、直接攻撃と回復の仕組み、相性・実戦報告を解説。">
   <link rel="canonical" href="https://memento.musoudc.com/pages/characters/aa_dark.html">
   <!-- OGP。画像は共通のものを使う（キャラごとの画像生成は未対応） -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="A.A.のスキル性能・相性 | ミレストのメメントモリ分析データ室">
-  <meta property="og:description" content="A.A.の直接ダメージと攻撃後の自己回復、スキル発動条件を解説。回復を活かす相性キャラやスキル倍率も確認できます。">
+  <meta property="og:description" content="A.A.（冥）の評価、1枚でできること、専用武器の火力・耐久比較、直接攻撃と回復の仕組み、相性・実戦報告を解説。">
   <meta property="og:url" content="https://memento.musoudc.com/pages/characters/aa_dark.html">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,6 +21,8 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/aa-review.css?v=9eb82d28">
+  <script defer src="../../js/enuma-review.js?v=763e10b6"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -47,7 +49,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">A.A.</h1>
       <p class="role" id="roleMemo">直接ダメージを持つ冥属性サブアタッカー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">冥</span><span class="badge">ソーサラー</span><span class="badge">スピード 2687</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">星の導き開催中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回（日付収録3回）：1回目 2023\u002f2\u002f15 \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回（日付収録3回）：1回目 2023/2/15 / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></details></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">冥</span><span class="badge">ソーサラー</span><span class="badge">スピード 2687</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">星の導き開催中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回：1回目 2023\u002f2\u002f15〜2\u002f28（終了） \u002f 2回目 2023\u002f6\u002f7〜6\u002f21（終了） \u002f 3回目 2023\u002f12\u002f20〜1\u002f9（終了） \u002f 4回目（星の導き） 2024\u002f6\u002f7〜6\u002f28（終了） \u002f 5回目（星の導き） 2024\u002f11\u002f29〜12\u002f20（終了） \u002f 6回目（星の導き） 2025\u002f4\u002f15〜5\u002f7（終了） \u002f 7回目（星の導き） 2025\u002f10\u002f16〜11\u002f6（終了） \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回：1回目 2023/2/15〜2/28（終了） / 2回目 2023/6/7〜6/21（終了） / 3回目 2023/12/20〜1/9（終了） / 4回目（星の導き） 2024/6/7〜6/28（終了） / 5回目（星の導き） 2024/11/29〜12/20（終了） / 6回目（星の導き） 2025/4/15〜5/7（終了） / 7回目（星の導き） 2025/10/16〜11/6（終了） / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（3件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -55,16 +57,56 @@
   <main>
     <section class="note-panel" id="notePanel">
       <strong>このページの内容</strong><br>
-      スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。<br>
+      ミレストの過去note（2026年6月3日）です。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n6701e43e0e69" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <h2 id="skillGuide">スキルの説明</h2>
+<nav class="review-nav" aria-label="評価と育成"><a href="#rating">評価</a><a href="#copies">1枚・凸</a><a href="#weapon">武器</a><a href="#skillGuide">スキル</a><a href="#test">検証</a><a href="#team">編成</a></nav>
+<div class="box"><b>キャラLv240以上・スキル最大で評価</b></div>
+<section class="box" id="rating"><div class="k">引くべき？　｜　12月29日 暫定評価</div>
+<h2 class="review-title">耐久型の直接攻撃サブ火力。<br>今から主力として育てる優先度は低め</h2>
+<p>A.A.（冥）は、魔力参照の直接攻撃と自己回復、常時60％のダメージ遮断が特徴。S2・S3は防御力・物理防御力・魔法防御力を無視して攻撃するため、貫通ルーンや武器の攻撃力への投資を抑えて運用できます。ただしS1には通常の魔法攻撃の計算が適用されます。</p>
+<div class="tint"><b>引く前の判断</b><br>既に育てているなら、持久戦やギルドバトルの複数部隊のサブ火力として活用する候補。魔力と耐久を伸ばせる装備・編成が重要です。一から冥属性の主力を高凸で作るなら、他のアタッカーと比較して慎重に判断したいです。</div>
+<h3>コンテンツ別評価</h3>
+<div class="row">対人戦<b>△</b><span>耐久編成で削る役。沈黙中でも通常攻撃できるが、先手の行動阻害に注意。</span></div>
+<div class="row">メイン<br>クエスト<b>△</b><span>防御の高い敵への直接攻撃。現仕様での高難易度攻略比較は未確認。</span></div>
+<div class="row">無窮の塔<b>△</b><span>耐久・直接攻撃を活かす候補。敵の行動阻害や回避が課題。</span></div>
+<div class="row">ギルド<br>レイド<b>△</b><span>単体相手ではS2・S3の複数対象を活かしにくく、主力としての優先度は低い。</span></div>
+<div class="row">冥の塔<b>△</b><span>冥の耐久サブ火力候補。現仕様での高階層比較は未確認。</span></div>
+<div class="row">ギルド<br>バトル<b>△</b><span>既育成・高リンクなら省リソース運用の候補。評価動画による提案で、直接の実戦比較は未確認。</span></div>
+<p class="hint">◎ 有力候補　△ 条件次第　― 判断保留。仕様と外部実戦報告に基づく暫定判断です。</p></section>
+<section class="box" id="copies"><h2>1枚だけでも使える？</h2>
+<h3>1枚確保｜耐久・直接攻撃は機能するが、支援目的には向かない</h3>
+<p>SR1枚・専用武器なしでも60％遮断、S2の自己回復、S2・S3の直接攻撃は使えます。ただし自身の魔力・HPに依存し、味方に固定バフなどを与えるスキルはありません。低育成のまま耐えて削る役としての実用性は限定的です。</p>
+<h3>凸する価値｜魔力と耐久を伸ばして、長く削る</h3>
+<p>魔力が増えるほどS2・S3の火力とS2の回復量が伸び、HP・耐久も底上げできます。既育成個体を複数部隊で使うのと、今から高凸まで目指すのは別の判断です。専用武器SSR・URには別途装備条件・投資が必要です。</p>
+<details id="copy-calculator"><summary>必要枚数を確認する（同名SRの累計）</summary>
+<p class="hint">冥属性：本体込み10枚でUR＋、14枚でLR、26枚でLR＋5。LR＋5でメタトロン武具の装備条件を満たします。専用武器SSR・URはレベル等の装備条件を満たせばSRでも装備可能です。</p>
+<div class="tabs"><button type="button" data-count="1" data-rank="SR" aria-pressed="false">SR<span>1枚</span></button><button type="button" data-count="10" data-rank="UR＋" aria-pressed="false">UR＋<span>10枚</span></button><button type="button" data-count="14" data-rank="LR" aria-pressed="false">LR<span>14枚</span></button><button type="button" data-count="26" data-rank="LR＋5" aria-pressed="false">LR＋5<span>26枚</span></button></div>
+<label>確保済み <input type="number" min="0" max="999" step="1" inputmode="numeric" value="0"> 枚</label><output aria-live="polite"></output><p class="hint">本体・進化に使った分・パック入手分を含む累計です。</p>
+<a class="link" href="../../evolution-guide.html">進化素材・枚数の根拠を見る ↗</a><a class="link" href="../../gacha-calc.html">必要なダイヤとガチャ回数を計算する ↗</a></details></section>
+<section class="box" id="weapon"><div class="k">専用武器　錆鉄の翼剣</div><h2>SSRで耐久、URで命中。LRは火力約10％増</h2>
+<p>SSRで4ターン目終了まで遮断が85％になり、URで命中率が40ポイント増加します。LRはS2の倍率を890％から980％に強化します。</p>
+<table class="damage" id="damage-table"><thead><tr><th scope="col">武器</th><th scope="col">S2 1体</th><th scope="col">S2 4体合計</th><th scope="col">自己回復</th></tr></thead><tbody>
+<tr><th scope="row">なし</th><td>3,560万</td><td>1億4,240万</td><td>2,848万</td></tr>
+<tr><th scope="row">SSR<br><small>専用Lv1</small></th><td>3,560万</td><td>1億4,240万</td><td>2,848万</td></tr>
+<tr class="goal"><th scope="row">UR<br><small>専用Lv2</small></th><td>3,560万</td><td>1億4,240万</td><td>2,848万</td></tr>
+<tr><th scope="row">LR<br><small>専用Lv3</small></th><td>3,920万</td><td>1億5,680万</td><td>3,136万</td></tr></tbody></table>
+<p class="hint">魔力400万固定・4体全命中、クリティカルや与／被ダメージ補正等を除く理論値。回復は最大HP・不治等の制約前。専用パッシブ・武器基礎効果・セット補正による魔力差は含みません。</p>
+<table id="weapon-effects"><thead><tr><th scope="col">武器</th><th scope="col">1〜4T 被ダメ残り</th><th scope="col">5T以降</th><th scope="col">命中率増加</th></tr></thead><tbody>
+<tr><th scope="row">なし</th><td>40％</td><td>40％</td><td>―</td></tr>
+<tr><th scope="row">SSR</th><td>15％</td><td>40％</td><td>―</td></tr>
+<tr class="goal"><th scope="row">UR</th><td>15％</td><td>40％</td><td>＋40pt</td></tr>
+<tr><th scope="row">LR</th><td>15％</td><td>40％</td><td>＋40pt</td></tr></tbody></table>
+<div class="tint"><b>どこまで強化する？</b><br>SSRで序盤の被ダメージが武器なし比62.5％減（同条件の耐久余力は約2.67倍）。URは回避されにくくする効果があり、必中にはなりません。LRは同じ魔力ならS2の火力・回復が約10.1％増。UR＋から本人LR＋5にするにはさらに16枚必要なので、LR武器を無理に追うよりSSR・URを優先する選択肢があります。</div>
+<details><summary>専用パッシブの参照値</summary><table class="passive"><thead><tr><th scope="col">段階</th><th scope="col">魔力</th><th scope="col">耐久力</th><th scope="col">クリダメ</th></tr></thead><tbody><tr><th scope="row">SSR Lv180</th><td>＋5.5％</td><td>―</td><td>―</td></tr><tr><th scope="row">SSR Lv200</th><td>＋6％</td><td>＋6％</td><td>―</td></tr><tr><th scope="row">SSR Lv220</th><td>＋6.5％</td><td>＋6.5％</td><td>＋26％</td></tr><tr><th scope="row">SSR Lv240</th><td>＋7％</td><td>＋7％</td><td>＋29％</td></tr><tr><th scope="row">UR</th><td>＋7.5％</td><td>＋7.5％</td><td>＋32％</td></tr><tr><th scope="row">LR</th><td>＋8％</td><td>＋8％</td><td>＋35％</td></tr></tbody></table><p class="hint">有志データの写しによる参照値、ゲーム画面未確認。上の倍率比較とは別です。</p></details>
+<a class="link" href="../../dedicated-weapon-guide.html">専用武器の装備・覚醒条件を見る ↗</a><a class="link" href="../../dedicated-weapon-calc.html">必要素材を計算する ↗</a></section>
+<h2 id="skillGuide">スキルの説明</h2><p class="hint">S1は攻撃力参照の魔法攻撃、S2・S3は魔力参照の直接攻撃です。</p>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S1</span> 錆鉄の剣閃 <small>アクティブ · CT 4</small></h2>
-          <span class="summary">素直な4連撃の主砲。</span>
+          <span class="summary">攻撃力参照の4連撃。</span>
 
         </summary>
         <div class="skill-body">
@@ -101,7 +143,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S2</span> リミッター解除 <small>アクティブ · CT 4</small></h2>
-          <span class="summary">防御を素通しする直接攻撃と吸血。</span>
+          <span class="summary">敵4体への直接攻撃＋自己回復。</span>
 <span class="weapon-hint">専用武器　Lv3 直接攻撃</span>
         </summary>
         <div class="skill-body">
@@ -116,7 +158,7 @@
 
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの20%をHP回復する</li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>総与ダメージの20%をHP回復する<span class="flow-note">総与ダメージは公式FAQの軽減前の定義に従う</span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -143,7 +185,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S3</span> 最高傑作 <small>パッシブ</small></h2>
-          <span class="summary">通常攻撃にも直接攻撃のおまけが付く。</span>
+          <span class="summary">通常攻撃時、敵3体へ魔力参照の直接攻撃。</span>
 
         </summary>
         <div class="skill-body">
@@ -180,7 +222,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S4</span> 愛の天使 <small>パッシブ</small></h2>
-          <span class="summary">6割遮断の常時装甲。</span>
+          <span class="summary">常時60％遮断、専用武器で序盤85％。</span>
 <span class="weapon-hint">専用武器　Lv1 遮断 ／ Lv2 効果追加</span>
         </summary>
         <div class="skill-body">
@@ -190,7 +232,7 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>ダメージを60%遮断<span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">4ターン目のターン終了時まで遮断が85%に変更</span></span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>ダメージを60%遮断<span class="flow-note">毒などの持続ダメージは対象外</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">4ターン目のターン終了時まで遮断が85%に変更</span></span></li></ul></div>
           </li>
 
           <li class="flow-block flow-block-excl">
@@ -218,6 +260,13 @@
         </details>
       </article>
 </section>
+    <!-- dedicated-weapon:passive -->
+    <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
+      <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：錆鉄の翼剣</h2>
+      <p>専用パッシブ（LR Lv240の参照値）：魔力＋8％、耐久力＋8％、クリティカルダメージ＋35％</p>
+      <p class="hint">有志公開のゲーム内データの写しに基づく参照値。ゲーム画面未確認。</p>
+    </section>
+    <!-- /dedicated-weapon:passive -->
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S2　直接攻撃後に総与ダメージに応じて自己回復。</p>
@@ -317,12 +366,45 @@
 <!-- arcana:affiliation -->
 <section class="arcana-affiliation" id="arcana">
 <h2>所属アルカナ</h2>
-<ul class="arcana-affiliation-list"><li class="arcana-affiliation-item"><h3><a href="../arcana/index.html?character=aa_dark&amp;scope=named&amp;open=A040#arcana-A040">ウルサ・ミノルの心根</a></h3><p class="arcana-affiliation-lr">LR（構成キャラ全員LR）</p><ul class="arcana-effects"><li>全キャラ：魔法クリダメ緩和 +10.0%</li><li class="arcana-pending">全キャラ：魔力（確認中）</li></ul><p class="arcana-affiliation-members">構成キャラ：A.A.（このキャラ）／<a href="./mertillier.html">メルティーユ</a></p></li>
+<ul class="arcana-affiliation-list"><li class="arcana-affiliation-item"><h3><a href="../arcana/index.html?character=aa_dark&amp;scope=named&amp;open=A040#arcana-A040">ウルサ・ミノルの心根</a></h3><p class="arcana-affiliation-lr">LR（構成キャラ全員LR）</p><ul class="arcana-effects"><li>全キャラ：魔力 +キャラLv×40</li><li>全キャラ：魔法クリダメ緩和 +10.0%</li></ul><p class="arcana-affiliation-members">構成キャラ：A.A.（このキャラ）／<a href="./mertillier.html">メルティーユ</a></p></li>
 <li class="arcana-affiliation-item"><h3><a href="../arcana/index.html?character=aa_dark&amp;scope=named&amp;open=A070#arcana-A070">オクタンスの残火</a></h3><p class="arcana-affiliation-lr">LR（構成キャラ全員LR）</p><ul class="arcana-effects"><li>全キャラ：HPドレイン +5.0%</li><li>全キャラ：魔法防御力 +1.0%</li></ul><p class="arcana-affiliation-members">構成キャラ：<a href="./dd.html">D.D.</a>／A.A.（このキャラ）</p></li>
-<li class="arcana-affiliation-item"><h3><a href="../arcana/index.html?character=aa_dark&amp;scope=named&amp;open=A071#arcana-A071">ポラリスの愛情</a></h3><p class="arcana-affiliation-lr">LR（構成キャラ全員LR）</p><ul class="arcana-effects"><li>全キャラ：物理クリダメ緩和 +10.0%</li><li>全キャラ：防御貫通 +200</li></ul><p class="arcana-affiliation-members">構成キャラ：<a href="./aa_rusted_sky.html">[錆鉄の空]A.A.</a>／A.A.（このキャラ）／<a href="./mertillier.html">メルティーユ</a></p></li></ul>
+<li class="arcana-affiliation-item"><h3><a href="../arcana/index.html?character=aa_dark&amp;scope=named&amp;open=A071#arcana-A071">ポラリスの愛情</a></h3><p class="arcana-affiliation-lr">LR（構成キャラ全員LR）</p><ul class="arcana-effects"><li>全キャラ：防御貫通 +200</li><li>全キャラ：物理クリダメ緩和 +10.0%</li></ul><p class="arcana-affiliation-members">構成キャラ：<a href="./aa_rusted_sky.html">[錆鉄の空]A.A.</a>／A.A.（このキャラ）／<a href="./mertillier.html">メルティーユ</a></p></li></ul>
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=aa_dark&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
+<section class="box" id="arcana-fold"><h2>アルカナの効果</h2><p>3種類のアルカナに所属します。LR解放で効果対象が全キャラになり、LR＋5で構成キャラの進化上限が＋1になります。2026年12月29日のゲーム内録画で全27段階確認。</p><details><summary>ウルサ・ミノルの心根（メルティーユ）</summary><table class="compact"><thead><tr><th scope="col">段階</th><th scope="col">対象</th><th scope="col">魔力</th><th scope="col">魔法クリダメ緩和</th></tr></thead><tbody><tr><th scope="row">SR</th><td>構成キャラ</td><td>―</td><td>5％</td></tr><tr><th scope="row">UR</th><td>構成キャラ</td><td>Lv×40</td><td>10％</td></tr><tr class="goal"><th scope="row">LR</th><td>全員</td><td>Lv×40</td><td>10％</td></tr><tr><th scope="row">LR＋5</th><td>全員</td><td>Lv×40</td><td>10％</td></tr><tr><th scope="row">LR＋6</th><td>全員</td><td>Lv×41</td><td>10.5％</td></tr><tr><th scope="row">LR＋7</th><td>全員</td><td>Lv×42</td><td>11％</td></tr><tr><th scope="row">LR＋8</th><td>全員</td><td>Lv×43</td><td>11.5％</td></tr><tr><th scope="row">LR＋9</th><td>全員</td><td>Lv×44</td><td>12％</td></tr><tr><th scope="row">LR＋10</th><td>全員</td><td>Lv×45</td><td>12.5％</td></tr></tbody></table></details><details><summary>オクタンスの残火（D.D.）</summary><table class="compact"><thead><tr><th scope="col">段階</th><th scope="col">対象</th><th scope="col">HPドレイン</th><th scope="col">魔法防御力</th></tr></thead><tbody><tr><th scope="row">SR</th><td>構成キャラ</td><td>2.5％</td><td>―</td></tr><tr><th scope="row">UR</th><td>構成キャラ</td><td>5％</td><td>1％</td></tr><tr class="goal"><th scope="row">LR</th><td>全員</td><td>5％</td><td>1％</td></tr><tr><th scope="row">LR＋5</th><td>全員</td><td>5％</td><td>1％</td></tr><tr><th scope="row">LR＋6</th><td>全員</td><td>5.1％</td><td>1.1％</td></tr><tr><th scope="row">LR＋7</th><td>全員</td><td>5.2％</td><td>1.2％</td></tr><tr><th scope="row">LR＋8</th><td>全員</td><td>5.3％</td><td>1.3％</td></tr><tr><th scope="row">LR＋9</th><td>全員</td><td>5.4％</td><td>1.4％</td></tr><tr><th scope="row">LR＋10</th><td>全員</td><td>5.5％</td><td>1.5％</td></tr></tbody></table></details><details><summary>ポラリスの愛情（天A.A.・メルティーユ）</summary><table class="compact"><thead><tr><th scope="col">段階</th><th scope="col">対象</th><th scope="col">防御貫通</th><th scope="col">物理クリダメ緩和</th></tr></thead><tbody><tr><th scope="row">SR</th><td>構成キャラ</td><td>100</td><td>―</td></tr><tr><th scope="row">UR</th><td>構成キャラ</td><td>200</td><td>10％</td></tr><tr class="goal"><th scope="row">LR</th><td>全員</td><td>200</td><td>10％</td></tr><tr><th scope="row">LR＋5</th><td>全員</td><td>200</td><td>10％</td></tr><tr><th scope="row">LR＋6</th><td>全員</td><td>205</td><td>10.5％</td></tr><tr><th scope="row">LR＋7</th><td>全員</td><td>210</td><td>11％</td></tr><tr><th scope="row">LR＋8</th><td>全員</td><td>215</td><td>11.5％</td></tr><tr><th scope="row">LR＋9</th><td>全員</td><td>220</td><td>12％</td></tr><tr><th scope="row">LR＋10</th><td>全員</td><td>225</td><td>12.5％</td></tr></tbody></table></details></section>
+<section class="box" id="test"><div class="k">実戦検証 ／ 外部報告</div><h2>A.A.を活かす条件</h2>
+<h3>直接攻撃：防御を無視するが、全ての防御効果は無視しない</h3>
+<p>S2は敵4体それぞれに魔力890％（LR武器980％）、S3は通常攻撃時に敵3体それぞれに魔力330％の直接攻撃。防御力・物理／魔法防御力を無視しますが、シールド・多重バリア・ダメージ無効・遮断などは適用されます。必中・確定クリティカルでもありません。</p>
+<p>魔力参照のため、攻撃力だけを変えるバフ・デバフや貫通ルーンはS2・S3の基礎倍率に影響しないと考えられます。一方、S1は攻撃力710％×4回の通常の魔法攻撃なので影響を受けます。与ダメージ増減など別の効果は無視しません。</p>
+<h3>自己回復：実際に減った敵HPの20％ではない</h3>
+<p><a href="https://mementomori.zendesk.com/hc/ja/articles/46414238259097" target="_blank" rel="noopener">公式FAQ（その他の効果）</a>では、与ダメージはシールド・多重バリア・無効・遮断などによる軽減前の値で、過剰ダメージも含むと定義されています。S2はその総与ダメージの20％を回復します。敵数や命中結果、最大HP、不治・回復量減少などに注意が必要です。</p>
+<table><thead><tr><th scope="col">命中した敵数</th><th scope="col">理論火力（魔力400万）</th><th scope="col">自己回復</th></tr></thead><tbody><tr><th scope="row">1体</th><td>3,560万</td><td>712万</td></tr><tr><th scope="row">2体</th><td>7,120万</td><td>1,424万</td></tr><tr><th scope="row">3体</th><td>1億680万</td><td>2,136万</td></tr><tr><th scope="row">4体</th><td>1億4,240万</td><td>2,848万</td></tr></tbody></table>
+<p class="hint">UR以下の武器を想定。補正なしの理論値で、A.A.個別での回復仕様の実測は未確認。</p>
+<h3>遮断と通常攻撃で長く戦う</h3>
+<p>沈黙中でも通常攻撃が可能ならS3で削れます。一方、気絶・睡眠・金縛りなどで行動や通常攻撃を止められると発動できません。S4の遮断は毒などの持続ダメージには効きません。<a href="https://mementomori.zendesk.com/hc/ja/articles/46414238259097" target="_blank" rel="noopener">公式FAQ（その他の効果）</a></p>
+<p>2025年4月26日の星5冥A.A.編成では、沈黙中の通常攻撃と勝利2例が報告されています。2025年11月20日にはLv481のA.A.が、Lv466の相手との対戦で初撃を耐え、S2の回復、通常攻撃を経て勝利した例が報告されています。<a href="#ref3">参考③</a>・<a href="#ref4">④</a></p>
+<p>2026年5月30日の星4冥A.A.＋パラデア等の編成では、S2でルサールカへ約5,200万（非クリティカル）、フローレンスへ約9,700万（クリティカル）のダメージを与え、6ターン目まで生存した勝利例が報告されています。他キャラの効果・育成差もあるため、遮断だけの成果や一般的な勝率とは扱いません。<a href="#ref6">参考⑥</a></p>
+<details><summary>未確認の挙動</summary><p>S3が通常攻撃の元の100％を置き換えるか、別に発生するかは未確認。上記の比較では元の通常攻撃分を加えていません。S2の回復定義は現行公式FAQを優先し、旧動画にあったバリアで回復が止まるという見解は採用しません。</p></details></section>
+<section class="box" id="difference"><h2>評価が変わった理由</h2>
+<h3>2023年2月｜初登場時</h3><p>序盤の耐久に特徴がある一方、当時は遮断が2ターンで終了し、火力不足・冥属性の育成負担が課題でした。</p>
+<h3>2025年4月｜スキルアップグレード</h3><p><a href="https://boi.jp/news/250415o.html" target="_blank" rel="noopener">公式の強化告知</a>を境に、S2は魔力420％から890％（LR武器なら450％から980％）、S3は敵1体・魔力220％から敵3体・330％に強化。遮断は「2ターン目まで55％」から「常時60％」になり、SSRの85％も4ターン目終了まで延びました。URの命中率40％増加は強化前からある効果です。<a href="#ref1">参考①</a>・<a href="#ref2">②</a></p>
+<h3>2026年12月｜星の導きでの再評価</h3><p>単体性能が弱くなったわけではありません。冥エルフリンデなど後発の冥属性アタッカーとの編成枠の競合で、新規の高凸投資は慎重に。既育成なら、貫通ルーンや武器の攻撃力への投資を抑えながら複数部隊で使える点が評価されています。<a href="#ref5">参考⑤</a>・<a href="#ref7">⑦</a>・<a href="#ref8">⑧</a></p></section>
+<section class="box" id="team"><h2>相性の良いキャラ・編成</h2>
+<h3>耐久を活かす｜パラデア</h3><p><a href="./paladea.html">パラデア</a>などの保護と組み合わせ、本人が行動できるターン数を増やす運用。開幕からほかの冥の味方に多重バリア2層を付けるには、パラデアの専用武器URが必要です。2026年5月の対人戦で勝利例が報告されています。遮断と多重バリアの両方による耐久が期待できますが、単体での効果比較ではありません。<a href="#ref6">参考⑥</a></p>
+<h3>耐久編成への混成｜マーリン・ルスティカ・リシェス・タマ</h3><p>2025年11月の実戦では、<a href="./merlin.html">マーリン</a>、<a href="./rustica.html">ルスティカ</a>、<a href="./rishess.html">リシェス</a>、<a href="./tama.html">タマ</a>との編成で勝利した例が報告されています。回復・保護などでA.A.が繰り返し動ければ、長期戦で直接攻撃を活かせます。<a href="#ref4">参考④</a></p>
+<h3>火力支援｜魔力と攻撃力を区別</h3><p><a href="./lamis.html">ラミス</a>や<a href="./nebra.html">ネブラ</a>の攻撃力増加はS1への支援候補です。魔力参照のS2・S3に攻撃力バフが直接乗るとは扱いません。<a href="./elfriede_superbia.html">冥エルフリンデ</a>などの与ダメージ増加は条件を満たす場合の候補です。</p>
+<h3>苦手な相手・注意点</h3><p>素の速度2687と遅めで、先手の行動阻害、不治、持続ダメージ、回避、シールドや多重バリアに注意。長期戦での火力は生存と行動回数に依存します。</p></section>
+<section class="box"><h2>目的別の参考動画</h2><p class="hint">提供された字幕・映像確認の調査報告を整理。原動画を当サイトで独立再視聴したものではありません。</p>
+<a class="link" id="ref1" href="https://www.youtube.com/watch?v=IVJMDB9Cexs" target="_blank" rel="noopener">① こまちんGames｜2025/4/15 強化直後の評価（04:20〜）</a>
+<a class="link" id="ref2" href="https://www.youtube.com/watch?v=epGPL7M3apo" target="_blank" rel="noopener">② ichigo Games｜2025/4/16 強化と省リソース運用（05:38〜）</a>
+<a class="link" id="ref3" href="https://www.youtube.com/watch?v=TrzN_KDA-1c" target="_blank" rel="noopener">③ あんだぁそん｜2025/4/26 強化後対人戦（00:00〜07:35）</a>
+<a class="link" id="ref4" href="https://www.youtube.com/watch?v=vsDmBKKYVYg" target="_blank" rel="noopener">④ あんだぁそん｜2025/11/20 耐久編成の対人戦（00:08〜00:59）</a>
+<a class="link" id="ref5" href="https://www.youtube.com/watch?v=O0bxFqHOkys" target="_blank" rel="noopener">⑤ へも｜2026/5/27 ギルドバトル運用（10:20〜12:20）</a>
+<a class="link" id="ref6" href="https://www.youtube.com/watch?v=5KkqVg0asGo" target="_blank" rel="noopener">⑥ あんだぁそん｜2026/5/30 パラデア併用実戦（06:26〜10:50）</a>
+<a class="link" id="ref7" href="https://www.youtube.com/watch?v=EdsbE7F8f7A" target="_blank" rel="noopener">⑦ こまちんGames｜2026/12/19 星の導き評価（03:10〜04:28）</a>
+<a class="link" id="ref8" href="https://www.youtube.com/watch?v=HP_UGqjx9fs" target="_blank" rel="noopener">⑧ ichigo Games｜2026/12/21 星の導き評価（09:06〜09:52）</a>
+<details><summary>その他の参考資料・更新履歴</summary><a class="link" href="https://github.com/moonheart/mementomori-masterbook">有志公開データの写し（現行参照版4a8d436、強化前後31ba958・f9aff56）</a><p>2026年12月29日：評価追加。1枚／凸、武器の火力と耐久、強化前後の評価、相性と実戦報告、アルカナ3件を整理。</p></details><p class="hint">確認範囲：現行ゲームデータの写し・公式FAQと外部調査。現仕様のギルドバトル・高難易度PvEの同条件比較、本人のSR装備画面は未確認。</p></section>
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"

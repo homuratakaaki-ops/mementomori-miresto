@@ -71,8 +71,9 @@ check('E03 確認中の段階は一致しない', () => {
   assert.deepEqual(api.availableEffectKeys(fixture), []);
 });
 check('E06 LR+5のみの効果も一致・指定件数', () => {
-  assert.equal(rows({ effect: ['member_awakening_cap'] }).length, 99);
+  assert.equal(rows({ effect: ['member_awakening_cap'] }).length, 100);
   assert.deepEqual(rows({effect: ['member_awakening_cap'], character: 'enuma_elish'}).map(a => [a.id, a.matchedStages]), [['A102', ['LR+5']]]);
+  assert.deepEqual(rows({effect: ['member_awakening_cap'], character: 'aa_dark'}).map(a => [a.id, a.matchedStages]), [['A040', ['LR+5']], ['A070', ['LR+5']], ['A071', ['LR+5']]]);
   for (const effect of ['physical_magical_penetration', 'accuracy']) includes({effect: [effect], character: 'lamis'}, 'A102');
   for (const [effect, id, count] of [['hp', 'A022', 16], ['debuff_accuracy', 'A035', 11], ['magical_defense', 'A035', 9]]) {
     const result = rows({ effect: [effect] });
