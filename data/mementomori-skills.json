@@ -969,20 +969,80 @@
       "availability": "星の導き",
       "gachaStatus": "",
       "roleMemo": "高回数物理攻撃と弱体解除、即時戦闘不能条件を持つ速攻型ウォーリア",
-      "noteUrl": "",
+      "noteUrl": "https://note.com/musoudc/n/n239fa8374d60",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/cerberus/",
       "pickupHistory": [
         {
           "date": "2023-01-17",
           "kind": "PU",
-          "round": 1
+          "round": 1,
+          "endDate": "2023-01-31",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2023-05-08",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 2,
+          "endDate": "2023-05-22",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2023-11-22",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 3,
+          "endDate": "2023-12-07",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-03-14",
+          "startTime": "17:30",
+          "kind": "星の導き",
+          "round": 4,
+          "endDate": "2024-03-29",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-08-16",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 5,
+          "endDate": "2024-09-06",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-04-15",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 6,
+          "endDate": "2025-05-07",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-10-16",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 7,
+          "endDate": "2025-11-06",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
         },
         {
           "date": "2026-05-28",
-          "endDate": "2026-06-23",
+          "startTime": "16:30",
           "kind": "星の導き",
-          "round": 8
+          "round": 8,
+          "endDate": "2026-06-23",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
         },
         {
           "date": "2026-12-21",
@@ -998,8 +1058,9 @@
       "pickupCount": 9,
       "searchTitle": "ケルベロスのスキル性能・相性 | ミレストのメメントモリ分析データ室",
       "searchDescription": "ケルベロスの高回数物理攻撃・弱体解除・即時戦闘不能の条件を解説。2ターン目開始時の弱体解除と、条件付きの弱体効果無効も確認できます。",
-      "notePanelHeading": "このページの内容",
-      "notePanelSummary": "スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。"
+      "notePanelHeading": "ケルベロスの関連記事",
+      "notePanelSummary": "ミレストの過去note（2026年6月11日）です。",
+      "showWeaponPassive": true
     },
     {
       "id": "rusalka",
@@ -12208,7 +12269,7 @@
       "ct": 4,
       "condition": "対象の腕力が自身より低い場合、1ターン物理防御力50%減少",
       "exclusiveWeapon": "専用Lv1: このスキルで敵を戦闘不能にした場合、2ターンの間自身のクリダメ強化を30%増加させる。専用Lv3: クリダメ強化の増加量が60%になる",
-      "compareMemo": "高回数連撃。専用武器は火力倍率ではなく撃破後の自己強化",
+      "compareMemo": "専用武器：トールハンマー。",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/cerberus/",
@@ -12227,7 +12288,7 @@
         "damageMemo": "物防減少とクリダメ強化は別評価",
         "maxStacks": null
       },
-      "plainSummary": "格下の物防を剥がしながらの6連撃。",
+      "plainSummary": "自身より腕力が低い敵の物理防御力を下げる6連撃。",
       "steps": [
         {
           "text": "ランダムな敵に物理520%×6回"
@@ -12281,7 +12342,8 @@
       "exclusiveIntegrated": [
         1,
         3
-      ]
+      ],
+      "weaponPassive": "耐久力+8% / 攻撃力+18% / 命中+10%"
     },
     {
       "id": "cerberus-s2",
@@ -12317,7 +12379,7 @@
         "damageMemo": "即時戦闘不能条件は火力外評価",
         "maxStacks": null
       },
-      "plainSummary": "弱った敵に「処刑」判定のある5連撃。",
+      "plainSummary": "低HPの敵を狙い、条件付き即時戦闘不能の5連撃。",
       "steps": [
         {
           "text": "HP割合が最も低い敵に物理480%×5回"
@@ -12374,7 +12436,7 @@
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/cerberus/",
-      "plainSummary": "2ターン目に自分の弱体を一掃。きれいなら弱体無効に。",
+      "plainSummary": "2ターン目開始時、自己弱体解除または弱体効果無効。",
       "steps": [
         {
           "text": "2ターン目開始時、自身の弱体効果を全解除"
@@ -12386,7 +12448,7 @@
       "flow": [
         {
           "when": "2ターン目開始時",
-          "mode": "simultaneous",
+          "mode": "conditional",
           "target": "自身",
           "effects": [
             {
@@ -12421,7 +12483,7 @@
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/cerberus/",
-      "plainSummary": "攻撃力とクリ率の常時ブースト。",
+      "plainSummary": "攻撃力・クリティカル率を常時強化。",
       "steps": [
         {
           "text": "自身の攻撃力+40%・クリティカル率+20%(解除不可)"

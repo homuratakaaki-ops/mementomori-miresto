@@ -97,6 +97,16 @@ const RARITY_PATTERN = /^(SR|UR|LR|LR\+[5-9]|LR\+1[0-9])$/;
 const VERIFICATIONS = ['game_record', 'reference_agreed', 'reference_single', 'conflict', 'unknown'];
 const STAT_KEYS = 'attack hp defense physical_defense magical_defense strength dexterity magic stamina critical critical_resistance critical_damage physical_critical_mitigation magical_critical_mitigation accuracy evasion debuff_accuracy debuff_resistance hp_drain counter physical_penetration physical_magical_penetration penetration party_level_cap member_awakening_cap'.split(' ');
 const GAME_RECORDS = {
+  // 2026-12-29 ゲーム内録画照合：カニス・ミノルの相愛の9段階。
+  'A024:SR': [['attack', 'percent', 1]],
+  'A024:UR': [['attack', 'percent', 2], ['physical_critical_mitigation', 'percent', 10]],
+  'A024:LR': [['attack', 'percent', 2], ['physical_critical_mitigation', 'percent', 10]],
+  'A024:LR+5': [['attack', 'percent', 2], ['physical_critical_mitigation', 'percent', 10], ['member_awakening_cap', 'flat', 1]],
+  'A024:LR+6': [['attack', 'percent', 2.1], ['physical_critical_mitigation', 'percent', 10.5]],
+  'A024:LR+7': [['attack', 'percent', 2.2], ['physical_critical_mitigation', 'percent', 11]],
+  'A024:LR+8': [['attack', 'percent', 2.3], ['physical_critical_mitigation', 'percent', 11.5]],
+  'A024:LR+9': [['attack', 'percent', 2.4], ['physical_critical_mitigation', 'percent', 12]],
+  'A024:LR+10': [['attack', 'percent', 2.5], ['physical_critical_mitigation', 'percent', 12.5]],
   // 2026-11-16 ゲーム内SR画面で確認。アルヘナの代償は今後解放予定。
   // 2026-11-30 ゲーム内SR画面で確認。アクルックスの幸福は今後解放予定。
   'A103:SR': [['debuff_resistance', 'percent', 1]],
@@ -268,7 +278,7 @@ function verifyData(arcana, meta, expectFull) {
       if (expected) {
         gameStages++;
         const actual = stageEffects.map(e => JSON.stringify([e.statKey, e.target, e.value?.mode, e.value?.mode === 'per_character_level' ? e.value?.coefficient : e.value?.amount])).sort();
-        const wanted = expected.map(([stat, mode, number]) => JSON.stringify([stat, stat === 'member_awakening_cap' || ['A102:SR', 'A102:UR', 'A103:SR'].includes(s.id) ? 'members' : 'all', mode, number])).sort();
+        const wanted = expected.map(([stat, mode, number]) => JSON.stringify([stat, stat === 'member_awakening_cap' || ['A102:SR', 'A102:UR', 'A103:SR', 'A024:SR', 'A024:UR'].includes(s.id) ? 'members' : 'all', mode, number])).sort();
         if (JSON.stringify(actual) !== JSON.stringify(wanted) || stageEffects.some(e => e.verification !== 'game_record')) fail('D05', `${s.id}: 確認済み効果集合と不一致`);
       }
       for (const e of stageEffects) {
