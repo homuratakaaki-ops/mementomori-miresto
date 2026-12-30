@@ -1,7 +1,7 @@
 {
   "schema": "miresto_arcana_v1",
   "schemaVersion": 1,
-  "updatedAt": "2026-12-29",
+  "updatedAt": "2026-12-30",
   "note": "採用値だけを置く。原文・出典URL・取得日・画像IDは非公開の管理資料にあり、ここには置かない。",
   "arcana": [
     {
@@ -11289,7 +11289,7 @@
             "kind": "all_members_rarity",
             "rarity": "SR",
             "displayText": "構成キャラ全員SR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -11301,9 +11301,9 @@
                 "mode": "percent",
                 "amount": 2.0
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             }
           ]
@@ -11315,7 +11315,7 @@
             "kind": "all_members_rarity",
             "rarity": "UR",
             "displayText": "構成キャラ全員UR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -11327,9 +11327,9 @@
                 "mode": "percent",
                 "amount": 5.0
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             },
             {
@@ -11341,9 +11341,9 @@
                 "mode": "percent",
                 "amount": 2.0
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             }
           ]
@@ -11355,7 +11355,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR",
             "displayText": "構成キャラ全員LR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -11367,9 +11367,9 @@
                 "mode": "percent",
                 "amount": 5
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-agreed-01"
+                "ev-game-A038-1229"
               ]
             },
             {
@@ -11381,9 +11381,9 @@
                 "mode": "percent",
                 "amount": 2
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-agreed-01"
+                "ev-game-A038-1229"
               ]
             }
           ]
@@ -11395,7 +11395,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+5",
             "displayText": "構成キャラ全員LR+5",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -11407,9 +11407,9 @@
                 "mode": "percent",
                 "amount": 5.0
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             },
             {
@@ -11421,9 +11421,9 @@
                 "mode": "percent",
                 "amount": 2.0
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             },
             {
@@ -11435,9 +11435,9 @@
                 "mode": "flat",
                 "amount": 1
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-official-cap-01"
+                "ev-game-A038-1229"
               ]
             }
           ]
@@ -11449,7 +11449,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+6",
             "displayText": "構成キャラ全員LR+6",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -11461,9 +11461,9 @@
                 "mode": "percent",
                 "amount": 5.5
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             },
             {
@@ -11475,9 +11475,9 @@
                 "mode": "percent",
                 "amount": 2.1
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             }
           ]
@@ -11489,7 +11489,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+7",
             "displayText": "構成キャラ全員LR+7",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -11501,9 +11501,9 @@
                 "mode": "percent",
                 "amount": 6.0
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             },
             {
@@ -11515,9 +11515,9 @@
                 "mode": "percent",
                 "amount": 2.2
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             }
           ]
@@ -11529,7 +11529,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+8",
             "displayText": "構成キャラ全員LR+8",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -11541,9 +11541,9 @@
                 "mode": "percent",
                 "amount": 6.5
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
               ]
             },
             {
@@ -11555,18 +11555,96 @@
                 "mode": "percent",
                 "amount": 2.3
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A038-1229"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A038:LR+9",
+          "label": "LR+9",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+9",
+            "displayText": "構成キャラ全員LR+9",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A038:LR+9:1",
+              "statKey": "hp",
+              "target": "all",
+              "displayText": "HP +7.0%",
+              "value": {
+                "mode": "percent",
+                "amount": 7
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A038-1229"
+              ]
+            },
+            {
+              "id": "A038:LR+9:2",
+              "statKey": "physical_defense",
+              "target": "all",
+              "displayText": "物理防御力 +2.4%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.4
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A038-1229"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A038:LR+10",
+          "label": "LR+10",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+10",
+            "displayText": "構成キャラ全員LR+10",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A038:LR+10:1",
+              "statKey": "hp",
+              "target": "all",
+              "displayText": "HP +7.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 7.5
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A038-1229"
+              ]
+            },
+            {
+              "id": "A038:LR+10:2",
+              "statKey": "physical_defense",
+              "target": "all",
+              "displayText": "物理防御力 +2.5%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.5
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A038-1229"
               ]
             }
           ]
         }
       ],
       "evidenceIds": [
-        "ev-official-cap-01",
-        "ev-ref-agreed-01",
-        "ev-ref-stage-01"
+        "ev-game-A038-1229"
       ]
     },
     {
@@ -35843,6 +35921,21 @@
         "A011:LR+8",
         "A011:LR+9",
         "A011:LR+10"
+      ]
+    },
+    {
+      "id": "ev-game-A038-1229",
+      "sourceKind": "game_image_review_record",
+      "covers": [
+        "A038:SR",
+        "A038:UR",
+        "A038:LR",
+        "A038:LR+5",
+        "A038:LR+6",
+        "A038:LR+7",
+        "A038:LR+8",
+        "A038:LR+9",
+        "A038:LR+10"
       ]
     }
   ]
