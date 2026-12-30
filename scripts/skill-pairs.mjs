@@ -76,7 +76,7 @@ ${n===7?orderCheck:''}
      rows.push({key,y,g,effect,reason,summary,html:`<strong class="sp-order">${escape(order)}</strong>
 <p><b>${name(a)} ${i?'S'+i:'属性・タイプ'}</b>　${escape(left)}。</p>
 <p><b>${name(b)} ${j?'S'+j:'属性・タイプ'}</b>　${escape(right)}。</p>
-<p class="sp-limit"><b>条件・注意</b>　${escape(note)}</p>
+<p class="sp-limit"><b>条件・注意</b>　${escape(note+(id==="rea"&&a==="irene"&&b==="rea"?" レアがアイリーン以外で最も遅い味方の場合のみ。通常は対象になりにくい。":""))}</p>
 <details><summary>根拠のスキルを見る</summary>${skill(a,i)}${skill(b,j)}</details>
 <a href="${href(y)}#${key}">${name(y)}の相性へ →</a>`});
    }

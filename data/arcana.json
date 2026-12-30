@@ -3460,7 +3460,7 @@
             "kind": "all_members_rarity",
             "rarity": "SR",
             "displayText": "構成キャラ全員SR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -3472,9 +3472,9 @@
                 "mode": "per_character_level",
                 "coefficient": 15
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             }
           ]
@@ -3486,7 +3486,7 @@
             "kind": "all_members_rarity",
             "rarity": "UR",
             "displayText": "構成キャラ全員UR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -3498,9 +3498,9 @@
                 "mode": "per_character_level",
                 "coefficient": 30
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             },
             {
@@ -3512,9 +3512,9 @@
                 "mode": "percent",
                 "amount": 1.6
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             }
           ]
@@ -3526,7 +3526,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR",
             "displayText": "構成キャラ全員LR",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -3538,9 +3538,9 @@
                 "mode": "percent",
                 "amount": 1.6
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-agreed-01"
+                "ev-game-A012-1229"
               ]
             },
             {
@@ -3552,9 +3552,9 @@
                 "mode": "per_character_level",
                 "coefficient": 30
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-agreed-01"
+                "ev-game-A012-1229"
               ]
             }
           ]
@@ -3566,7 +3566,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+5",
             "displayText": "構成キャラ全員LR+5",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -3578,9 +3578,9 @@
                 "mode": "per_character_level",
                 "coefficient": 30
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             },
             {
@@ -3592,9 +3592,9 @@
                 "mode": "percent",
                 "amount": 1.6
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             },
             {
@@ -3606,9 +3606,9 @@
                 "mode": "flat",
                 "amount": 1
               },
-              "verification": "reference_agreed",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-official-cap-01"
+                "ev-game-A012-1229"
               ]
             }
           ]
@@ -3620,7 +3620,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+6",
             "displayText": "構成キャラ全員LR+6",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -3632,9 +3632,9 @@
                 "mode": "per_character_level",
                 "coefficient": 31
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             },
             {
@@ -3646,9 +3646,9 @@
                 "mode": "percent",
                 "amount": 1.8
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             }
           ]
@@ -3660,7 +3660,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+7",
             "displayText": "構成キャラ全員LR+7",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -3672,9 +3672,9 @@
                 "mode": "per_character_level",
                 "coefficient": 32
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             },
             {
@@ -3686,9 +3686,9 @@
                 "mode": "percent",
                 "amount": 2.0
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             }
           ]
@@ -3700,7 +3700,7 @@
             "kind": "all_members_rarity",
             "rarity": "LR+8",
             "displayText": "構成キャラ全員LR+8",
-            "verification": "reference_agreed"
+            "verification": "game_record"
           },
           "effects": [
             {
@@ -3712,9 +3712,9 @@
                 "mode": "per_character_level",
                 "coefficient": 33
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
               ]
             },
             {
@@ -3726,18 +3726,96 @@
                 "mode": "percent",
                 "amount": 2.2
               },
-              "verification": "reference_single",
+              "verification": "game_record",
               "evidenceIds": [
-                "ev-ref-stage-01"
+                "ev-game-A012-1229"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A012:LR+9",
+          "label": "LR+9",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+9",
+            "displayText": "構成キャラ全員LR+9",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A012:LR+9:1",
+              "statKey": "dexterity",
+              "target": "all",
+              "displayText": "技力 +キャラLv×34",
+              "value": {
+                "mode": "per_character_level",
+                "coefficient": 34
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A012-1229"
+              ]
+            },
+            {
+              "id": "A012:LR+9:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.4%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.4
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A012-1229"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "A012:LR+10",
+          "label": "LR+10",
+          "condition": {
+            "kind": "all_members_rarity",
+            "rarity": "LR+10",
+            "displayText": "構成キャラ全員LR+10",
+            "verification": "game_record"
+          },
+          "effects": [
+            {
+              "id": "A012:LR+10:1",
+              "statKey": "dexterity",
+              "target": "all",
+              "displayText": "技力 +キャラLv×35",
+              "value": {
+                "mode": "per_character_level",
+                "coefficient": 35
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A012-1229"
+              ]
+            },
+            {
+              "id": "A012:LR+10:2",
+              "statKey": "attack",
+              "target": "all",
+              "displayText": "攻撃力 +2.6%",
+              "value": {
+                "mode": "percent",
+                "amount": 2.6
+              },
+              "verification": "game_record",
+              "evidenceIds": [
+                "ev-game-A012-1229"
               ]
             }
           ]
         }
       ],
       "evidenceIds": [
-        "ev-official-cap-01",
-        "ev-ref-agreed-01",
-        "ev-ref-stage-01"
+        "ev-game-A012-1229"
       ]
     },
     {
@@ -35936,6 +36014,21 @@
         "A038:LR+8",
         "A038:LR+9",
         "A038:LR+10"
+      ]
+    },
+    {
+      "id": "ev-game-A012-1229",
+      "sourceKind": "game_image_review_record",
+      "covers": [
+        "A012:SR",
+        "A012:UR",
+        "A012:LR",
+        "A012:LR+5",
+        "A012:LR+6",
+        "A012:LR+7",
+        "A012:LR+8",
+        "A012:LR+9",
+        "A012:LR+10"
       ]
     }
   ]
