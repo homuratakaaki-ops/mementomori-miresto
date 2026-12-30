@@ -18,6 +18,7 @@ const configs = [
   ["cerberus", "cerberus", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
   ["aa_dark", "aa", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
   ["wheeler", "wheeler", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
+  ["sophia", "sophia", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
 ];
 let count = 0;
 for (const [id, key, expected, ranks] of configs) {
@@ -201,4 +202,24 @@ assert.equal(((1920/1720-1)*100).toFixed(1),"11.6");
 assert.equal(((1680/1520-1)*100).toFixed(1),"10.5");
 assert.equal(((3600/3440-1)*100).toFixed(1),"4.7");
 assert(news.some(item=>item.text.includes("ウィーラの評価と育成目安を追加")));
+const sophia = data.characters.find(c => c.id === "sophia");
+assert.equal(sophia.pickupCount, 9);
+assert.deepEqual(sophia.pickupHistory.map(h=>h.round),[1,2,3,4,5,6,7,8,9]);
+const sophiaPage = read("pages/characters/sophia.html");
+assert.match(sophiaPage,/専用武器：紅潔の細剣/);
+const ss = [1,2].map(n=>data.skills.find(s=>s.id==="sophia-s"+n).damage);
+assert.deepEqual(["baseTotal","exclusiveLv1Total","exclusiveLv2Total","exclusiveLv3Total"].map(k=>ss[0][k]+ss[1][k]),[4770,4770,4770,5130]);
+assert.equal(4770*1.3,6201);assert.equal(5130*1.3,6669);
+assert.equal((2520*1.3*.35).toFixed(1),"1146.6");assert.equal((2880*1.3*.35).toFixed(1),"1310.4");
+assert(news.some(item=>item.text.includes("ソフィアの評価と育成目安を追加") && item.url==="pages/characters/sophia.html"));
+for (const expected of [
+  "カウンタ役は挑発も持つ","被ダメージ減少も付く","の『結界』で受けるダメージを減らす考察",
+  "アイリーンの対象は自身以外で最もスピードが低い味方、天ロザリーは隣の味方です。",
+  "無理に引かなくてよいとする意見もありました。","しかし当時の環境の主力としては",
+  "S2の回復量<br>（攻撃力比）","働くのは1ターン目と、2ターン目に自分が行動を終えるまで。次は5ターン目が目安です。",
+  "挑発には引き付けられない。","ただし回復は、攻撃後に自身のHPが60%未満のときだけ。通常は2・6・10ターン目が目安。",
+  "最後の攻撃後に自身のHPを判定するため","味方の弱体は短縮も解除もできません。"
+]) assert(sophiaPage.includes(expected),expected);
+assert.match(sophiaPage,/assets\/character-page\.css\?v=/);
+assert.match(read("assets/character-page.css"),/@import[^;]*attribute-palette\.css/);
 console.log("合計 " + count + "件＋構造・生成データ・お知らせ PASS");

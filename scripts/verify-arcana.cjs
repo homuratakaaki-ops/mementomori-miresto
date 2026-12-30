@@ -97,6 +97,15 @@ const RARITY_PATTERN = /^(SR|UR|LR|LR\+[5-9]|LR\+1[0-9])$/;
 const VERIFICATIONS = ['game_record', 'reference_agreed', 'reference_single', 'conflict', 'unknown'];
 const STAT_KEYS = 'attack hp defense physical_defense magical_defense strength dexterity magic stamina critical critical_resistance critical_damage physical_critical_mitigation magical_critical_mitigation accuracy evasion debuff_accuracy debuff_resistance hp_drain counter physical_penetration physical_magical_penetration penetration party_level_cap member_awakening_cap'.split(' ');
 const GAME_RECORDS = {
+  'A038:SR': [["hp", "percent", 2]],
+  'A038:UR': [["hp", "percent", 5], ["physical_defense", "percent", 2]],
+  'A038:LR': [["hp", "percent", 5], ["physical_defense", "percent", 2]],
+  'A038:LR+5': [["hp", "percent", 5], ["physical_defense", "percent", 2], ["member_awakening_cap", "flat", 1]],
+  'A038:LR+6': [["hp", "percent", 5.5], ["physical_defense", "percent", 2.1]],
+  'A038:LR+7': [["hp", "percent", 6], ["physical_defense", "percent", 2.2]],
+  'A038:LR+8': [["hp", "percent", 6.5], ["physical_defense", "percent", 2.3]],
+  'A038:LR+9': [["hp", "percent", 7], ["physical_defense", "percent", 2.4]],
+  'A038:LR+10': [["hp", "percent", 7.5], ["physical_defense", "percent", 2.5]],
   // 2026-12-29 夢爽のゲーム内録画確認（ピスケスの愛護）
   'A011:SR': [["debuff_accuracy", "per_character_level", 30]],
   'A011:UR': [["debuff_accuracy", "per_character_level", 70], ["magical_critical_mitigation", "percent", 15]],
@@ -316,7 +325,7 @@ function verifyData(arcana, meta, expectFull) {
       if (expected) {
         gameStages++;
         const actual = stageEffects.map(e => JSON.stringify([e.statKey, e.target, e.value?.mode, e.value?.mode === 'per_character_level' ? e.value?.coefficient : e.value?.amount])).sort();
-        const wanted = expected.map(([stat, mode, number]) => JSON.stringify([stat, stat === 'member_awakening_cap' || ['A011:SR', 'A011:UR', 'A102:SR', 'A102:UR', 'A103:SR', 'A024:SR', 'A024:UR', 'A040:SR', 'A040:UR', 'A070:SR', 'A070:UR', 'A071:SR', 'A071:UR'].includes(s.id) ? 'members' : 'all', mode, number])).sort();
+        const wanted = expected.map(([stat, mode, number]) => JSON.stringify([stat, stat === 'member_awakening_cap' || ['A038:SR', 'A038:UR', 'A011:SR', 'A011:UR', 'A102:SR', 'A102:UR', 'A103:SR', 'A024:SR', 'A024:UR', 'A040:SR', 'A040:UR', 'A070:SR', 'A070:UR', 'A071:SR', 'A071:UR'].includes(s.id) ? 'members' : 'all', mode, number])).sort();
         if (JSON.stringify(actual) !== JSON.stringify(wanted) || stageEffects.some(e => e.verification !== 'game_record')) fail('D05', `${s.id}: 確認済み効果集合と不一致`);
       }
       for (const e of stageEffects) {

@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ソフィアのスキル性能・相性 | ミレストのメメントモリ分析データ室</title>
-  <meta name="description" content="ソフィアの多段攻撃と、HP条件で発動する全体回復を解説。回復発動を活かす相性キャラやスキルごとの条件も確認できます。">
+  <title>ソフィアの評価・スキル性能・相性 | ミレストのメメントモリ分析データ室</title>
+  <meta name="description" content="ソフィアは引くべき？ 低HP狙いの連撃、条件付き全体回復、弱体短縮と専用武器の比較、1枚運用と編成・相性を解説。">
   <link rel="canonical" href="https://memento.musoudc.com/pages/characters/sophia.html">
   <!-- OGP。画像は共通のものを使う（キャラごとの画像生成は未対応） -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="ソフィアのスキル性能・相性 | ミレストのメメントモリ分析データ室">
-  <meta property="og:description" content="ソフィアの多段攻撃と、HP条件で発動する全体回復を解説。回復発動を活かす相性キャラやスキルごとの条件も確認できます。">
+  <meta property="og:title" content="ソフィアの評価・スキル性能・相性 | ミレストのメメントモリ分析データ室">
+  <meta property="og:description" content="ソフィアは引くべき？ 低HP狙いの連撃、条件付き全体回復、弱体短縮と専用武器の比較、1枚運用と編成・相性を解説。">
   <meta property="og:url" content="https://memento.musoudc.com/pages/characters/sophia.html">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,6 +21,8 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/sophia-review.css?v=e84437d9">
+  <script defer src="../../js/enuma-review.js?v=763e10b6"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -47,7 +49,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">ソフィア</h1>
       <p class="role" id="roleMemo">HP割合が低い敵を狙い、多段攻撃で仕留める紅属性ウォーリア。</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">紅</span><span class="badge">ウォーリア</span><span class="badge">スピード 2935</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">星の導き開催中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回（日付収録3回）：1回目 2023\u002f1\u002f31 \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回（日付収録3回）：1回目 2023/1/31 / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></details></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">紅</span><span class="badge">ウォーリア</span><span class="badge">スピード 2935</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">星の導き開催中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回：1回目 2023\u002f1\u002f31〜2\u002f15（終了） \u002f 2回目 2023\u002f4\u002f7〜4\u002f21（終了） \u002f 3回目 2023\u002f10\u002f24〜11\u002f8（終了） \u002f 4回目（星の導き） 2024\u002f3\u002f14〜3\u002f29（終了） \u002f 5回目（星の導き） 2024\u002f8\u002f16〜9\u002f6（終了） \u002f 6回目（星の導き） 2025\u002f4\u002f15〜5\u002f7（終了） \u002f 7回目（星の導き） 2025\u002f10\u002f16〜11\u002f6（終了） \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回：1回目 2023/1/31〜2/15（終了） / 2回目 2023/4/7〜4/21（終了） / 3回目 2023/10/24〜11/8（終了） / 4回目（星の導き） 2024/3/14〜3/29（終了） / 5回目（星の導き） 2024/8/16〜9/6（終了） / 6回目（星の導き） 2025/4/15〜5/7（終了） / 7回目（星の導き） 2025/10/16〜11/6（終了） / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -55,10 +57,50 @@
   <main>
     <section class="note-panel" id="notePanel">
       <strong>このページの内容</strong><br>
-      スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。<br>
+      評価・育成・スキル効果と相性を掲載しています。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n4ff2cbef61c7" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <h2 id="skillGuide">スキルの説明</h2>
+<nav class="review-nav" aria-label="評価と育成"><a href="#rating">評価</a><a href="#copies">1枚・凸</a><a href="#weapon">武器</a><a href="#skillGuide">スキル</a><a href="#test">検証</a><a href="#team">編成</a></nav>
+<div class="box"><b>キャラLv240以上・スキル最大で評価</b></div>
+<section class="box" id="rating"><div class="k">引くべき？　｜　12月30日 暫定評価</div>
+<h2 class="review-title">弱った敵を仕留める紅の連撃役。<br>今から主力として育てる優先度は低め</h2>
+<p>ソフィアはHP割合が低い敵を狙う5連撃と、条件付きで味方全体を回復する7連撃が特徴です。専用武器でカウンタや攻撃力低下も得られますが、自身に被ダメージを遮断する効果や挑発はなく、火力と生存の両方に育成が必要です。</p>
+<div class="tint"><b>引く前の判断</b><br>紅の塔で手持ちの火力役が足りない場合や、すでに育成済みで高耐久の編成・多部隊ギルドバトルの控えを増やしたい場合は候補。性能だけを目的に新たに高凸するなら、他のアタッカーや専門の支援役を優先しやすいです。<a href="#difference">初登場時からの評価の変化を見る</a></div>
+<h3>コンテンツ別評価</h3>
+<div class="row">対人戦<b>△</b><span>味方が削った敵のとどめ役。相手の弱体に反応できるが、即死・不死身・共鳴などに注意。</span></div>
+<div class="row">メイン<br>クエスト<b>△</b><span>連撃で多重バリアを剥がし、低HPの敵を狙える。敵としての厄介さと自軍評価は別。</span></div>
+<div class="row">無窮の塔<b>△</b><span>連撃・回復が条件を満たせば役立つ。現環境の同条件比較は未確認。</span></div>
+<div class="row">ギルド<br>レイド<b>―</b><span>単体相手なら連撃を集められるが、専門の火力役より優先する根拠は未確認。</span></div>
+<div class="row">紅の塔<b>△</b><span>高凸で長期戦の突破例あり。紅の手持ちが少ない場合や育成済みなら候補。</span></div>
+<div class="row">ギルド<br>バトル<b>△</b><span>高レベル帯で一撃を耐えられる場合、反撃と低HP狙いが活きるという報告。具体的な比較は未確認。</span></div>
+<p class="hint">◎ 有力候補　△ 条件次第　― 判断保留。仕様と外部実戦報告に基づく暫定判断です。</p></section>
+<section class="box" id="copies"><h2>1枚だけでも使える？</h2>
+<h3>1枚確保｜弱体短縮は機能するが、火力・回復・耐久が不足しやすい</h3>
+<p>SR1枚・専用武器なしでも、レベルリンクでLv240以上なら低HP狙いの連撃、条件付き全体回復、自身の弱体短縮と付与者の弱体効果命中率低下を使えます。ただし短縮は本人に限られ、回復は自身がHP60％未満でS2を使い、ダメージを出せた場合だけです。</p>
+<p>低育成ではS2の前に倒されたり、回復量が不足したりします。専用武器のカウンタ・攻撃力低下も1枚確保だけで働く効果ではありません。現環境でSR1枚のまま戦力として十分活躍した実戦報告は確認できていません。</p>
+<h3>凸する価値｜攻撃と回復、本人の生存を伸ばす</h3>
+<p>凸で腕力・HPなどを伸ばせば攻撃と回復の両方が伸び、反撃を活かせる場面も増えます。一方、自己弱体短縮の2ターンやクリティカル耐性率30％など固定効果は増えません。低凸の支援役で済むキャラではなく、本人を育てて使うタイプです。</p>
+<details><summary>育成による能力値の比較例（Lv240・装備なし）</summary><table class="compact"><thead><tr><th scope="col">進化</th><th scope="col">腕力</th><th scope="col">HP</th><th scope="col">S4込みHP</th></tr></thead><tbody><tr><th scope="row">SR</th><td>約34.7万</td><td>約242万</td><td>約314万</td></tr><tr><th scope="row">UR＋</th><td>約60.5万</td><td>約422万</td><td>約548万</td></tr><tr><th scope="row">LR</th><td>約69.5万</td><td>約484万</td><td>約630万</td></tr><tr><th scope="row">LR＋5</th><td>約80.0万</td><td>約557万</td><td>約724万</td></tr></tbody></table><p class="hint">有志データの写しからの計算例。装備・ルーン・研磨などは含みません。低育成のSRはLRと比べて腕力・HPが約半分です。</p></details>
+<details id="copy-calculator"><summary>必要枚数を確認する（同名SRの累計）</summary>
+<p class="hint">紅属性：本体込み4枚でUR＋、8枚でLR、20枚でLR＋5（別途同属性素材が必要）。LR＋5でメタトロン武具の装備条件を満たします。</p>
+<div class="tabs"><button type="button" data-count="1" data-rank="SR" aria-pressed="false">SR<span>1枚</span></button><button type="button" data-count="4" data-rank="UR＋" aria-pressed="false">UR＋<span>4枚</span></button><button type="button" data-count="8" data-rank="LR" aria-pressed="false">LR<span>8枚</span></button><button type="button" data-count="20" data-rank="LR＋5" aria-pressed="false">LR＋5<span>20枚</span></button></div>
+<label>確保済み <input type="number" min="0" max="999" step="1" inputmode="numeric" value="0"> 枚</label><output aria-live="polite"></output><p class="hint">本体・進化に使った分・パック入手分を含む累計です。</p>
+<a class="link" href="../../evolution-guide.html">進化素材・枚数の根拠を見る ↗</a><a class="link" href="../../gacha-calc.html">必要なダイヤとガチャ回数を計算する ↗</a></details></section>
+<section class="box" id="weapon"><div class="k">専用武器　紅潔の細剣</div><h2>SSR・URで反撃と弱体を追加。LRは連撃が1回増える</h2>
+<p>SSRでカウンタ55％、URでアクティブの弱体効果を付与した敵の攻撃力40％低下（S3発動時）、LRでS2を7回→8回に強化します。</p>
+<table class="damage" id="damage-table"><thead><tr><th scope="col">武器</th><th scope="col">S1<br>合計</th><th scope="col">S2<br>合計</th><th scope="col">S1＋S2</th></tr></thead><tbody>
+<tr><th scope="row">なし</th><td>2,250％</td><td>2,520％</td><td>4,770％</td></tr>
+<tr class="goal"><th scope="row">SSR<br><small>専用Lv1</small></th><td>2,250％</td><td>2,520％</td><td>4,770％</td></tr>
+<tr><th scope="row">UR<br><small>専用Lv2</small></th><td>2,250％</td><td>2,520％</td><td>4,770％</td></tr>
+<tr><th scope="row">LR<br><small>専用Lv3</small></th><td>2,250％</td><td>2,880％</td><td>5,130％</td></tr></tbody></table>
+<p class="hint">同じ攻撃力・全発命中・S1バフなしで比較した基礎倍率。反撃・防御・貫通・クリティカル・専用パッシブ・武具の基礎効果等は含みません。実ダメージではありません。</p>
+<table class="effects" id="weapon-effects"><thead><tr><th scope="col">武器</th><th scope="col">S1バフ込み<br>S1＋S2</th><th scope="col">S2の回復量<br>（攻撃力比）</th></tr></thead><tbody>
+<tr><th scope="row">なし</th><td>6,201％</td><td>1,146.6％</td></tr><tr><th scope="row">SSR</th><td>6,201％</td><td>1,146.6％</td></tr><tr><th scope="row">UR</th><td>6,201％</td><td>1,146.6％</td></tr><tr><th scope="row">LR</th><td>6,669％</td><td>1,310.4％</td></tr></tbody></table>
+<p class="hint">S1の攻撃力30％増加がS2まで残り、全発命中するとした理論。S2の回復は最後の攻撃後に自身のHP60％未満のときのみ。実際の回復量は与ダメージ等で変わります。</p>
+<div class="tint"><b>どこまで強化する？</b><br>反撃目的ならSSRが節目ですが、致死ダメージで倒される場合は活かせません。URは特定の弱体を受けたときに攻撃力を下げられます。LRはS2単体で約14.3％、2スキル合計は約7.5％増。本人LR＋5の装備条件を満たすため、UR＋からなら追加16枚が必要です。専用パッシブ・装備の差は別に考え、連撃1回増のために無理にLRへ進める優先度は低めです。</div>
+<details><summary>専用パッシブの参照値</summary><table class="passive"><thead><tr><th scope="col">段階</th><th scope="col">攻撃力</th><th scope="col">クリティカル</th><th scope="col">耐久力</th></tr></thead><tbody><tr><th scope="row">SSR Lv180</th><td>＋12％</td><td>―</td><td>―</td></tr><tr><th scope="row">SSR Lv200</th><td>＋13％</td><td>＋6％</td><td>―</td></tr><tr><th scope="row">SSR Lv220</th><td>＋14％</td><td>＋7％</td><td>＋6.5％</td></tr><tr><th scope="row">SSR Lv240</th><td>＋15％</td><td>＋8％</td><td>＋7％</td></tr><tr><th scope="row">UR</th><td>＋16％</td><td>＋9％</td><td>＋7.5％</td></tr><tr><th scope="row">LR</th><td>＋18％</td><td>＋10％</td><td>＋8％</td></tr></tbody></table><p class="hint">有志公開ゲームデータの写しによる参照値。ゲーム画面未確認。</p></details>
+<a class="link" href="../../dedicated-weapon-guide.html">専用武器の装備・覚醒条件を見る ↗</a><a class="link" href="../../dedicated-weapon-calc.html">必要素材を計算する ↗</a></section>
+<h2 id="skillGuide">スキルの説明</h2><p class="hint">S1の自己攻撃力増加は通常次の行動終了まで残る扱い。S2回復は2・6・10ターン目などが目安で、本人HP60％未満が条件。S3は解除ではなく短縮で、敵への弱体も同じ再発動制限を受けます。</p>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
@@ -74,12 +116,12 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を30%増加<span class="flow-chip">1ターン</span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>攻撃力を30%増加<span class="flow-chip">1ターン</span><span class="flow-note">通常は次の行動終了まで残るため、2ターン目のS2にも有効。</span></li></ul></div>
           </li>
 
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>HP割合が最も低い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">450%</span>×5回</span><span class="flow-total">倍率合計 2250%（5回分）</span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">450%</span>×5回</span><span class="flow-total">倍率合計 2250%（5回分）</span><span class="flow-note">各発で対象を選び直す。HP割合同率なら並び順の上を優先し、挑発には引き付けられない。</span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -92,7 +134,7 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">1ターン自身の攻撃力30%増加後、低HP敵へ攻撃</p>
+            <p class="original-text-main">自身の攻撃力を30%増加させた後、HP割合最低の敵へ攻撃。自己バフは通常次の行動終了まで残る。</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sophia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
@@ -106,7 +148,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S2</span> 教育的指導！ <small>アクティブ · CT 4</small></h2>
-          <span class="summary">7連撃の与ダメージが、ピンチ時は全員の回復に変わる。</span>
+          <span class="summary">7連撃の後、自分のHPが60%未満なら味方全体を回復。</span>
 <span class="weapon-hint">専用武器　Lv3 攻撃倍率</span>
         </summary>
         <div class="skill-body">
@@ -120,7 +162,7 @@
           </li>
 
           <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span></p>
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 最後の攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>味方全体</span></span></p>
             <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">自身のHPが60%未満なら</span>総与ダメージ35%ぶん回復</li></ul></div>
           </li>
         </ol>
@@ -132,6 +174,11 @@
           回復はアクティブスキル由来のため、回復回数を数える味方のスタック源になる。
           <br><span class="reason">根拠: アクティブスキルによる回復のため</span>
         </li>
+
+        <li>
+          ただし回復は、攻撃後に自身のHPが60%未満のときだけ。通常は2・6・10ターン目が目安。
+          <br><span class="reason">根拠: 最後の攻撃後に自身のHPを判定するため</span>
+        </li>
       </ul></div>
 
 
@@ -139,7 +186,7 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">攻撃後、HP60%未満なら味方全体のHPを総与ダメージ35%回復</p>
+            <p class="original-text-main">最後の攻撃後、自身のHPが60%未満なら味方全体のHPを総与ダメージ35%回復</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sophia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
@@ -153,7 +200,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S3</span> 教導の精神 <small>パッシブ</small></h2>
-          <span class="summary">弱体を受けたら寿命を縮め、撃った相手のデバフ命中も削り返す。</span>
+          <span class="summary">アクティブスキルで受けた弱体を2ターン短縮し、付与した敵の弱体命中率を下げる。4回行動に1度。</span>
 <span class="weapon-hint">専用武器　Lv1 効果追加 ／ Lv2 攻撃力減少追加</span>
         </summary>
         <div class="skill-body">
@@ -163,17 +210,17 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身がアクティブスキルで弱体効果を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>自身の全弱体効果の<span class="term-word">ターン</span>数を2短縮<span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></summary><span class="term-box">ここでのターンは、バフ・弱体効果の残り時間です。通常は効果を持つキャラの行動終了時に減り、スキルで延長・短縮される場合もあります。残りが0以下になると解除されます。一般の操作と解除不可効果の固有処理は区別します。バトルの「○ターン目」とは別です。<a class="term-guide" href="/pages/status/turn-duration.html">詳しくはターンガイドへ</a></span></details></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>自身の全弱体効果の<span class="term-word">ターン</span>数を2短縮<span class="flow-note">発動後、4回行動が終わるまで再発動しない（短縮・下の敵への弱体と共通）</span></summary><span class="term-box">ここでのターンは、バフ・弱体効果の残り時間です。通常は効果を持つキャラの行動終了時に減り、スキルで延長・短縮される場合もあります。残りが0以下になると解除されます。一般の操作と解除不可効果の固有処理は区別します。バトルの「○ターン目」とは別です。<a class="term-guide" href="/pages/status/turn-duration.html">詳しくはターンガイドへ</a></span></details></li></ul></div>
           </li>
 
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">自身がアクティブスキルで弱体効果を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>弱体を付与してきた敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>弱体効果命中率を50%減少<span class="flow-chip">1ターン</span></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-body">攻撃力を40%減少<span class="flow-chip">1ターン</span></span><span class="flow-excl-tail">を追加</span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>弱体効果命中率を50%減少<span class="flow-chip">1ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない（上の短縮・専用Lv2と共通）</span></li><li class="flow-excl-line"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-body"><span class="flow-chip cond">短縮・弱体命中率低下と同じ再発動制限</span>攻撃力を40%減少<span class="flow-chip">1ターン</span></span><span class="flow-excl-tail">を追加</span></li></ul></div>
           </li>
 
           <li class="flow-block flow-block-excl">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">ターン開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode"><span class="flow-chip excl">専用Lv1</span>この枠ごと追加</span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">カウンタ</span>を55%増加<span class="flow-chip">2ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></summary><span class="term-box">敵から受けたダメージに応じて、攻撃してきた敵へダメージを返す能力。<a class="term-guide" href="/pages/status/counter.html">詳しくはカウンタガイドへ</a></span></details></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">カウンタ</span>を55%増加<span class="flow-chip">2ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない（弱体短縮とは独立）</span></summary><span class="term-box">敵から受けたダメージに応じて、攻撃してきた敵へダメージを返す能力。<a class="term-guide" href="/pages/status/counter.html">詳しくはカウンタガイドへ</a></span></details></li></ul></div>
           </li>
         </ol>
         </div>
@@ -186,7 +233,7 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">アクティブスキルで弱体効果を受けたとき、自身の全弱体効果のターン数を2短縮。発動後4回行動終了まで再発動不可。付与者の弱体効果命中率を50%減少(1ターン)</p>
+            <p class="original-text-main">アクティブスキルで弱体効果を受けたとき、自身の全弱体効果のターン数を2短縮し、付与者の弱体効果命中率を50%減少(1ターン)。いずれも発動後4回行動終了まで再発動不可。</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/sophia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
@@ -233,6 +280,13 @@
         </details>
       </article>
 </section>
+    <!-- dedicated-weapon:passive -->
+    <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
+      <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：紅潔の細剣</h2>
+      <p>専用パッシブ（LR Lv240の参照値）：攻撃力＋18％、クリティカル＋10％、耐久力＋8％</p>
+      <p class="hint">有志公開のゲーム内データの写しに基づく参照値。ゲーム画面未確認。</p>
+    </section>
+    <!-- /dedicated-weapon:passive -->
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S2　攻撃後に自身のHPが60%未満なら全員を回復。</p>
@@ -328,6 +382,55 @@
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=sophia&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
+<section class="box" id="arcana-fold"><h2>アルカナの効果</h2><p>キルキヌスの教導（ソフィア・オリヴィエ）。LR解放で効果対象が全キャラになり、LR＋5で構成キャラの進化上限が＋1になります。2026年12月29日のゲーム画面で全9段階を確認。</p>
+<details><summary>キルキヌスの教導（オリヴィエ）</summary><table class="compact"><thead><tr><th scope="col">段階</th><th scope="col">対象</th><th scope="col">HP</th><th scope="col">物理防御力</th></tr></thead><tbody>
+<tr><th scope="row">SR</th><td>構成キャラ</td><td>2％</td><td>―</td></tr><tr><th scope="row">UR</th><td>構成キャラ</td><td>5％</td><td>2％</td></tr><tr class="goal"><th scope="row">LR</th><td>全員</td><td>5％</td><td>2％</td></tr><tr><th scope="row">LR＋5</th><td>全員</td><td>5％</td><td>2％</td></tr><tr><th scope="row">LR＋6</th><td>全員</td><td>5.5％</td><td>2.1％</td></tr><tr><th scope="row">LR＋7</th><td>全員</td><td>6％</td><td>2.2％</td></tr><tr><th scope="row">LR＋8</th><td>全員</td><td>6.5％</td><td>2.3％</td></tr><tr><th scope="row">LR＋9</th><td>全員</td><td>7％</td><td>2.4％</td></tr><tr><th scope="row">LR＋10</th><td>全員</td><td>7.5％</td><td>2.5％</td></tr>
+</tbody></table></details></section>
+<section class="box" id="test"><div class="k">実戦検証 ／ 外部報告</div><h2>ソフィアを活かす条件</h2>
+<h3>S1｜低HPを狙う連撃。攻撃力増加はS2にも乗る</h3>
+<p>攻撃力30％増加を付与した後、HP割合が最低の敵に5連撃。ゲーム内ヘルプの写しでは、自分の行動中の1ターンの自己バフは次の行動終了まで残るため、通常の1ターン目S1→2ターン目S2にも乗ります。<a href="#ref5">参考⑤</a></p>
+<p>各発で対象を選び直し、撃破すれば次に低い敵へ。HP割合が同じ場合は並び順の上の敵を優先し、挑発には引き付けられません。不死身でHPが低いまま残る敵に攻撃が吸われる場合があります。ステルス等の対象外効果や行動阻害は別の条件です。</p>
+<h3>S2｜全体回復は生存とHP条件の両方が必要</h3>
+<p>ランダム7連撃（専用LRで8連撃）を終えた時点で自身のHPが60％未満なら、味方全体を総与ダメージの35％回復。60％ちょうどでは発動しません。通常2ターン目と6・10ターン目以降が目安です。</p>
+<p>ヘルプの写しでは総与ダメージはシールド・多重バリア・遮断などで減る前の値で、残りHP超過分も含む扱い。ただし個別の回復量計算、反撃やHPドレインが絡む場合、回復発動回数の数え方は未検証です。回復を続ける専任ヒーラーとしては不安定です。</p>
+<h3>S3｜弱体2ターン短縮と反撃デバフの回数に制約</h3>
+<p>アクティブスキルで弱体を受けたとき、本人の短縮可能な全弱体の残りターンを2減らし、付与者の弱体効果命中率を50％下げます。専用URで付与者の攻撃力40％低下も追加。いずれも発動後4回行動終了まで再発動しません。残り2ターン以下なら消える場合がありますが、解除不可の弱体は別です。味方の弱体は短縮も解除もできません。</p>
+<p>パッシブ付与だけでは起動せず、その後のアクティブ弱体で既存の短縮可能な弱体も短縮できると実戦報告があります。反撃デバフは敵の耐性・弱体無効等の影響を受けます。気絶時に同じターン行動できるか、攻撃力減少が連撃の途中から反映されるかなどは未確認です。</p>
+<h3>専用SSR｜カウンタ55％を活かすには一撃を耐える</h3>
+<p>ターン開始時に2ターンのカウンタ55％を付与し、発動後4回行動終了まで再発動しません。S3の弱体短縮・敵への弱体とは独立した制限です。働くのは1ターン目と、2ターン目に自分が行動を終えるまで。次は5ターン目が目安です。（ヘルプからの推論）挑発を持たず、致死ダメージで倒されたときに反撃できないと報告されています。被ダメージがない場合やカウンタを解除・奪取された場合も十分な反撃を期待できません。<a href="#ref1">参考①</a></p>
+<h3>実戦①｜2023年2月2日、対人戦</h3>
+<p>JOKERチャンネルの実戦報告（UR・Lv323、HP約2341万、攻撃力約313万、耐久装備）では、攻撃を耐え反撃する場面があったものの、他の味方への攻撃で敵がHPドレイン回復し、また共鳴でソフィアが早期脱落するケースもありました。火力と耐久を両立する育成の難しさが見える例です。<a href="#ref3">参考③</a></p>
+<h3>実戦②｜2024年8月18日、紅の塔734階</h3>
+<p>輪島龍壱の実戦報告。味方Lv410（ソフィアLR＋6）、敵Lv415〜416。プリシラ・シフォン・ディアン・モルガナ・ソフィアで22ターンの長期戦を突破。</p>
+<div class="battle-results"><div><span>与ダメージ</span><strong>4.84億</strong></div><div><span>HP回復量</span><strong>1.82億</strong></div><div><span>勝利ターン</span><strong>22</strong></div></div>
+<p>10・14ターン目に本人HP60％未満で味方全体を回復したと報告されています。専用武器・ルーンは未確認。ソフィア単独の成果ではなく、高凸、仲間の火力・耐久・回復と長期戦で条件を満たした一例です。<a href="#ref4">参考④</a></p>
+<h3>実戦③｜2026年5月30日、対人戦での弱体短縮</h3>
+<p>あんだぁそんの対人リプレイ解説（アモール2体・ナターシャ・アイネ・ソフィア）では、ルシール由来のパッシブ弱体でS3が起動せず、その後ルークのアクティブ弱体を受けた時に両方の弱体を2ターン短縮し、ルークへ命中・攻撃力低下を返したと報告されています。装備・進化段階などは未確認。<a href="#ref7">参考⑦</a></p>
+<details><summary>未確認の挙動・検証範囲</summary><p>初登場時の気絶を短縮できないとの発言と、沈黙が短縮されたとの後年の説明は別の効果であり、行動不能全般を一括断定しません。S1の次ターンのバフ・同率対象、S2回復量・満HP・撃破/反撃/ドレイン・スタックの実測、S3の気絶時行動、URの連撃中判定、最新の高レベルギルバト映像、同条件武器比較は未確認。実戦は外部調査報告で、当サイト独自の対戦検証ではありません。</p></details></section>
+<section class="box" id="difference"><h2>評価が変わった理由</h2>
+<h3>2023年1〜2月｜初登場時</h3><p>紅のとどめ役、高いカウンタ倍率や敵攻撃力低下に期待する意見がありました。一方、スピード2935の遅さ、即死時のカウンタ不発、S2の条件、育成負担から慎重な評価も多く、無理に引かなくてよいとする意見もありました。<a href="#ref1">参考①</a>・<a href="#ref2">②</a></p>
+<h3>2024〜2025年｜長期戦と耐久の差</h3><p>高凸で紅の塔を突破する実戦報告があり、連撃と回復を両立できる場面は残りました。しかし当時の環境の主力としては耐久が足りず、挑発なしのカウンタ・弱体短縮には限界があるとの解説。<a href="#ref4">参考④</a>・<a href="#ref5">⑤</a></p>
+<h3>2026年12月｜星の導きでの再評価</h3><p>2023年8月〜2026年6月の有志データの写し10時点では数値の強化が確認できませんでした。後発の耐久・弱体対策・紅の火力役が増えたため、性能目的で新しく高凸する優先度は下がっています。一方、ぐりchは一撃で倒されない高レベル帯ギルバトで対コルディ・フローレンスに効く場面を見たと報告。具体的な育成やリプレイは未確認で、条件限定の見解として扱います。<a href="#ref6">参考⑥</a>・<a href="#ref8">⑧</a>・<a href="#ref9">⑨</a>・<a href="#ref10">⑩</a></p><p class="hint">上方修正の公式告知全件や実装直後のゲームデータは未確認。本人が下方修正されたという意味ではありません。</p></section>
+<section class="box" id="team"><h2>相性の良いキャラ・編成</h2>
+<h3>紅の長期戦｜プリシラ・シフォン・ディアン・モルガナ</h3><p><a href="./priscilla.html">プリシラ</a>・<a href="./chiffon.html">シフォン</a>で耐久、<a href="./dian.html">ディアン</a>・<a href="./morgana.html">モルガナ</a>と火力を分担し、ソフィアの低HP狙いと回復を活かした紅の塔734階の実戦例があります。<a href="#ref4">参考④</a></p>
+<h3>とどめ役を後押し｜アルトリア・ルシール</h3><p><a href="./artoria.html">アルトリア</a>は自身以外の最もスピードが低い味方を攻撃力強化するため、ソフィアが条件を満たすと候補。<a href="./lucile.html">ルシール</a>は味方の攻撃力を強化し、専用武器で紅の速度支援もできます。実際の順番や自己バフとの関係を確認して使う候補で、同条件実戦は未確認です。</p>
+<h3>回復連動・被弾を補う編成</h3><p><a href="./aine.html">アイネ</a>のシールドと組む対人報告や、<a href="./irene.html">アイリーン</a>・<a href="./rosalie_caritas.html">天ロザリー</a>の『結界』で受けるダメージを減らす考察がありました。アイリーンの対象は自身以外で最もスピードが低い味方、天ロザリーは隣の味方です。生存を補えますが、受けるダメージを減らすとカウンタやS2のHP条件に影響する場合もあります。実用性は各スキルの付与対象・速度・装備次第です。既存の回復相性一覧は効果条件に基づく候補で、9件中8件が翠属性、S2の回復頻度と属性編成に注意が必要です。<a href="#ref6">参考⑥</a>・<a href="#ref7">⑦</a></p>
+<h3>代用・対策</h3><p>低HPを処理するなら<a href="./belle.html">ベル</a>や低HP狙いの後発キャラ、弱体対策は<a href="./priscilla.html">プリシラ</a>、カウンタ役は挑発も持つ<a href="./ophelia.html">オフィーリア</a>や、被ダメージ減少も付く<a href="./amour.html">アモール</a>など、それぞれの用途を比較します。ソフィアは先に倒される、共鳴・不死身・バフ解除を利用される、軽い弱体でS3を消費させられるなどで活かしにくくなります。</p></section>
+<section class="box"><h2>目的別の参考動画</h2><p class="hint">提供された字幕・一部映像確認の調査報告を整理。原動画を当サイトで独立再視聴したものではありません。</p>
+<a class="link" id="ref1" href="https://www.youtube.com/watch?v=xi5EeIl7-lQ" target="_blank" rel="noopener">① JOKERチャンネル｜2023/1/31 初登場・反撃と弱体検証（02:47〜05:35）</a>
+<a class="link" id="ref2" href="https://www.youtube.com/watch?v=AU4lc-5iaP4" target="_blank" rel="noopener">② コゲ｜2023/2/1 武器・回復の評価（03:39〜04:58、08:02〜08:50）</a>
+<a class="link" id="ref3" href="https://www.youtube.com/watch?v=tda2z0YveuA" target="_blank" rel="noopener">③ JOKERチャンネル｜2023/2/2 UR実戦・ドレイン・共鳴（00:52〜02:55）</a>
+<a class="link" id="ref4" href="https://www.youtube.com/watch?v=dPpH1HxyfTI" target="_blank" rel="noopener">④ 輪島龍壱｜2024/8/18 紅の塔734階・LR＋6（00:00の戦闘結果、03:22・04:10）</a>
+<a class="link" id="ref5" href="https://www.youtube.com/watch?v=36vFjyYZOgs" target="_blank" rel="noopener">⑤ ichigo Games｜2025/4/17 バフ持続・耐久の課題（00:45〜00:52、01:51〜03:12）</a>
+<a class="link" id="ref6" href="https://www.youtube.com/watch?v=O0bxFqHOkys" target="_blank" rel="noopener">⑥ へもchannel｜2026/5/27 復刻評価・結界による被弾対策案（12:24〜14:53）</a>
+<a class="link" id="ref7" href="https://www.youtube.com/watch?v=5KkqVg0asGo" target="_blank" rel="noopener">⑦ あんだぁそん｜2026/5/30 特殊編成と弱体短縮（10:50〜16:37）</a>
+<a class="link" id="ref8" href="https://www.youtube.com/watch?v=EdsbE7F8f7A" target="_blank" rel="noopener">⑧ こまちんGames｜2026/12/19 星の導き評価（04:59〜05:45）</a>
+<a class="link" id="ref9" href="https://www.youtube.com/watch?v=HP_UGqjx9fs" target="_blank" rel="noopener">⑨ ichigo Games｜2026/12/21 星の導き評価（11:23〜12:08）</a>
+<a class="link" id="ref10" href="https://www.youtube.com/watch?v=8SMTBqut9Us" target="_blank" rel="noopener">⑩ ぐりch｜2026/12/21 高レベル帯ギルバトの報告（20:35〜21:42）</a>
+<details><summary>その他の参考資料・更新履歴</summary>
+<a class="link" href="https://www.youtube.com/watch?v=KAwVs5qLLi4" target="_blank" rel="noopener">夜月 蒼｜2023/1/31 初日評価</a><a class="link" href="https://www.youtube.com/watch?v=4im6F9Fk1mw" target="_blank" rel="noopener">夫婦10万円生活ひろジロー｜2023/1/31 初日評価</a><a class="link" href="https://www.youtube.com/watch?v=Oyv7grtv_u4" target="_blank" rel="noopener">コゲ｜2023/2/2 紅の塔と対翠の考察</a><a class="link" href="https://www.youtube.com/watch?v=Xu4XJkHBx0E" target="_blank" rel="noopener">ulu趣味動画｜2023/2/3 専用武器と育成</a><a class="link" href="https://www.youtube.com/watch?v=BjMwv7Apx-M" target="_blank" rel="noopener">こまちんGames｜2026/6/3 後発キャラとの耐久比較</a>
+<a class="link" href="https://ichigogames.net/mementomori/sophia/" target="_blank" rel="noopener">ichigo Games｜ソフィア性能・仕様解説</a><a class="link" href="https://github.com/moonheart/mementomori-masterbook" target="_blank" rel="noopener">有志公開データの写し（参照版4a8d436）</a>
+<p>2026年12月30日：評価追加。1枚・凸、専用武器比較、実戦報告・評価差分、アルカナ全9段階、開催履歴を整理。</p></details><p class="hint">確認範囲：現行スキルDB・有志公開データの写し・アルカナゲーム画面と外部調査。初回開始時刻は写しの日時欄（17:30）を採用。管理用メモ（16:30）と不一致、公式告知原文は未確認。動画原典、個別の実機挙動、スマホ実機は未確認。</p></section>
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"
