@@ -1,0 +1,266 @@
+body[data-character-id="rea"] .review-nav {
+  display: flex;
+  justify-content: center;
+  gap: clamp(12px, 4vw, 36px);
+  padding: 11px 0;
+  background: white;
+  border-bottom: 1px solid #dbe2ea;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-weight: 700;
+  font-size: 14px;
+}
+body[data-character-id="rea"] .review-nav a {
+  text-decoration: none;
+}
+body[data-character-id="rea"] main [id] {
+  scroll-margin-top: 62px;
+}
+body[data-character-id="rea"] .box {
+  background: white;
+  border: 1px solid #dce4eb;
+  border-radius: 14px;
+  padding: clamp(14px, 3vw, 24px);
+  margin-bottom: 15px;
+}
+body[data-character-id="rea"] .box h2,
+body[data-character-id="rea"] h2#skillGuide {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+  color: #183a56;
+}
+body[data-character-id="rea"] .box p {
+  margin: 8px 0;
+}
+body[data-character-id="rea"] .box h3 {
+  font-size: 16px;
+  margin: 16px 0 4px;
+}
+body[data-character-id="rea"] .k {
+  font-size: 12px;
+  color: #85551f;
+  letter-spacing: 0.09em;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+body[data-character-id="rea"] .hint {
+  color: #536879;
+  font-size: 13px;
+}
+body[data-character-id="rea"] .row {
+  display: grid;
+  grid-template-columns: 5em 2em 1fr;
+  align-items: center;
+  border-top: 1px solid #e4eaf0;
+  padding: 11px 0;
+  font-size: 14px;
+}
+body[data-character-id="rea"] .row b {
+  font-size: 18px;
+  color: #197568;
+  text-align: center;
+}
+body[data-character-id="rea"] .row span {
+  padding-left: 6px;
+}
+body[data-character-id="rea"] .tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin: 12px 0;
+}
+body[data-character-id="rea"] #copies button {
+  font: inherit;
+  cursor: pointer;
+  padding: 8px 0;
+  border: 1px solid #bfccd9;
+  background: white;
+  border-radius: 9px;
+  color: #23465e;
+  font-weight: bold;
+  font-size: 14px;
+}
+body[data-character-id="rea"] #copies button span {
+  display: block;
+  font-size: 12px;
+}
+body[data-character-id="rea"] #copies button[aria-pressed="true"] {
+  background: #235473;
+  color: white;
+}
+body[data-character-id="rea"] .tint {
+  background: #edf5f9;
+  border-radius: 10px;
+  padding: 14px;
+  margin: 10px 0;
+}
+body[data-character-id="rea"] .tint strong {
+  font-size: 18px;
+  color: #164b6c;
+}
+body[data-character-id="rea"] input {
+  width: 60px;
+  padding: 6px;
+  border: 1px solid #95adbf;
+  border-radius: 6px;
+  font-size: 16px;
+}
+body[data-character-id="rea"] output {
+  font-weight: bold;
+  color: #18577a;
+  margin-left: 10px;
+}
+body[data-character-id="rea"] .box summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #204a69;
+  padding: 9px 0;
+}
+body[data-character-id="rea"] .box details + details {
+  border-top: 1px solid #dae3ea;
+}
+body[data-character-id="rea"] .box details p {
+  padding-bottom: 8px;
+}
+body[data-character-id="rea"] .link {
+  display: block;
+  padding: 7px 0;
+}
+body[data-character-id="rea"] table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.55;
+}
+body[data-character-id="rea"] td,
+body[data-character-id="rea"] th {
+  text-align: left;
+  border-bottom: 1px solid #dce4eb;
+  padding: 10px 5px;
+}
+body[data-character-id="rea"] th {
+  color: #204a69;
+  white-space: nowrap;
+}
+body[data-character-id="rea"] thead {
+  background: #edf5f9;
+}
+body[data-character-id="rea"] tr.goal {
+  background: #e6f6ed;
+}
+body[data-character-id="rea"] .tabs {
+  grid-template-columns: repeat(4, 1fr);
+}
+body[data-character-id="rea"] .tabs button {
+  font-size: 13px;
+}
+body[data-character-id="rea"] .row {
+  grid-template-columns: 5em 3em 1fr;
+}
+body[data-character-id="rea"] .row b {
+  font-size: 14px;
+}
+body[data-character-id="rea"] .n {
+  background: #fff5df;
+  border-left: 3px solid #ce983b;
+  padding: 10px;
+  font-size: 14px;
+}
+body[data-character-id="rea"] .box h3 {
+  margin-bottom: 9px;
+}
+body[data-character-id="rea"] .review-nav {
+  gap: clamp(10px, 3vw, 24px);
+}
+@media (max-width: 380px) {
+  body[data-character-id="rea"] .box {
+    padding: 12px;
+  }
+  body[data-character-id="rea"] table {
+    font-size: 13px;
+  }
+  body[data-character-id="rea"] td,
+  body[data-character-id="rea"] th {
+    padding: 9px 3px;
+  }
+  body[data-character-id="rea"] .review-nav {
+    font-size: 13px;
+  }
+  body[data-character-id="rea"] .tabs {
+    gap: 3px;
+  }
+}
+body[data-character-id="rea"] .box {
+  font-size: 15px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+body[data-character-id="rea"] .review-nav {
+  padding-inline: 4px;
+  flex-wrap: wrap;
+}
+body[data-character-id="rea"] .review-nav a {
+  color: #215479;
+}
+body[data-character-id="rea"] #copies .tabs button {
+  min-width: 0;
+}
+body[data-character-id="rea"] #copies td:nth-child(2) {
+  white-space: nowrap;
+}
+body[data-character-id="rea"] #copies th,
+body[data-character-id="rea"] #copies td {
+  padding-inline: 4px;
+}
+
+
+body[data-character-id="rea"] .review-nav {position:sticky} body[data-character-id="rea"] .box table{table-layout:fixed; width:100%} body[data-character-id="rea"] .box td,body[data-character-id="rea"] .box th{overflow-wrap:anywhere} body[data-character-id="rea"] .box td:nth-child(2){white-space:normal} body[data-character-id="rea"] #copies td:nth-child(2){white-space:nowrap} body[data-character-id="rea"] #weapon th:nth-child(1){width:3.8em} body[data-character-id="rea"] #copy-calculator{margin-top:12px} body[data-character-id="rea"] #weapon td{overflow-wrap:anywhere} #copies .tabs button{padding:9px 3px} .box a{overflow-wrap:anywhere}
+
+#weapon th small{white-space:nowrap}
+
+#weapon th small{white-space:nowrap} #weapon td,#weapon th{padding-inline:3px} #weapon th:first-child{width:4.1em} #arcana-fold th:first-child{width:4.3em} #arcana-fold th,#arcana-fold td{white-space:normal;overflow-wrap:anywhere} #arcana-fold th[scope=row]{white-space:nowrap} .box table{font-variant-numeric:tabular-nums} .box .row span{min-width:0} .box .row b{overflow-wrap:normal} .pickup-history ol{padding-left:1.8em;margin:8px 0;color:#183a56;font-size:13px;line-height:1.7} .pickup-history li{overflow-wrap:anywhere} @media(max-width:360px){#weapon table,#arcana-fold table{font-size:12px} #weapon th:first-child{width:4.3em}}
+
+body[data-character-id="rea"] #weapon th:first-child{width:5.8em}
+
+body[data-character-id="rea"] .box table th {white-space:normal;overflow-wrap:anywhere}
+body[data-character-id="rea"] .box table th[scope=row]{white-space:nowrap}
+body[data-character-id="rea"] #weapon .damage th:first-child{width:5.3em}
+body[data-character-id="rea"] #weapon .passive th:first-child{width:6.2em}
+body[data-character-id="rea"] #copies th:first-child{width:5.3em}
+body[data-character-id="rea"] #weapon th small{white-space:nowrap}
+body[data-character-id="rea"] #arcana-fold th:first-child{width:5em}
+body[data-character-id="rea"] .box .compact td,body[data-character-id="rea"] .box .compact th{padding-inline:4px}
+body[data-character-id="rea"] .box .compact td{text-align:right;font-variant-numeric:tabular-nums}
+body[data-character-id="rea"] .box .compact thead th:not(:first-child){text-align:right}
+body[data-character-id="rea"] .box .row b{color:#8d6320}
+body[data-character-id="rea"] .box .row span{min-width:0}
+body[data-character-id="rea"] .box .review-title{font-size:21px}
+body[data-character-id="rea"] .note-panel{margin-bottom:15px}
+@media(max-width:380px){body[data-character-id="rea"] #weapon table,body[data-character-id="rea"] #arcana-fold table{font-size:12px}}
+
+/* Same review layout; compact target/ratio tables at phone widths. */
+body[data-character-id="rea"] #weapon .damage th:first-child{width:4.8em}
+body[data-character-id="rea"] #weapon .passive th:first-child{width:6.4em}
+body[data-character-id="rea"] #weapon .effects th:first-child{width:4.8em}
+body[data-character-id="rea"] .preview-notice{border-left:3px solid #ad7828;background:#fff6df;padding:10px 14px;margin-bottom:12px;font-size:13px}
+body[data-character-id="rea"] #arcana-fold .compact th:first-child{width:4.8em}
+@media(max-width:390px){body[data-character-id="rea"] #weapon table,body[data-character-id="rea"] #arcana-fold table{font-size:12px}body[data-character-id="rea"] #weapon th,body[data-character-id="rea"] #weapon td{padding-inline:3px}}
+
+body[data-character-id="rea"] .battle-results{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0}
+body[data-character-id="rea"] .battle-results>div{background:#edf5f9;border-radius:10px;padding:12px 6px;text-align:center}
+body[data-character-id="rea"] .battle-results span{display:block;font-size:12px;color:#536879}
+body[data-character-id="rea"] .battle-results strong{display:block;color:#18577a;font-size:clamp(19px,4vw,26px);font-variant-numeric:tabular-nums}
+body[data-character-id="rea"] #copies .compact th:first-child{width:4.4em}
+body[data-character-id="rea"] #copies .compact td{white-space:normal;font-variant-numeric:tabular-nums}
+@media(max-width:380px){body[data-character-id="rea"] #copies .compact{font-size:12px}}
+body[data-character-id="rea"] #weapon .damage th:first-child{width:4.6em}
+body[data-character-id="rea"] #weapon .damage th,body[data-character-id="rea"] #weapon .damage td{text-align:center}
+body[data-character-id="rea"] #weapon #s1-s2-total th:first-child{width:6em}
+body[data-character-id="rea"] #arcana-fold .compact th:first-child{width:4.8em}
+body[data-character-id="rea"] #arcana-fold .compact td{text-align:center}
+body[data-character-id="rea"] .box .branch{display:grid;gap:8px;margin:12px 0}
+body[data-character-id="rea"] .box .branch>div{background:#edf5f9;border-radius:9px;padding:10px 12px;display:flex;gap:8px;justify-content:space-between;align-items:center}
+body[data-character-id="rea"] .box .branch strong{font-variant-numeric:tabular-nums;color:#18577a;white-space:nowrap}
+@media(max-width:390px){body[data-character-id="rea"] #weapon .damage th:first-child{width:4.5em}body[data-character-id="rea"] #weapon .damage th,body[data-character-id="rea"] #weapon .damage td{font-size:12px;padding:7px 1px}body[data-character-id="rea"] #weapon .damage th small{font-size:10px}}

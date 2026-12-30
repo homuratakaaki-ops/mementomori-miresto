@@ -3524,21 +3524,82 @@
       "speed": 3571,
       "availability": "星の導き",
       "gachaStatus": "",
-      "roleMemo": "回避率減少と気絶で押す高火力スナイパー",
+      "roleMemo": "先手で最高攻撃力の敵を気絶で止めるか、必中追撃で削る翠スナイパー",
       "noteUrl": "https://note.com/musoudc/n/n99696d9f8c8c",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/lea/",
       "pickupHistory": [
         {
           "date": "2023-03-31",
+          "startTime": "17:30",
           "kind": "PU",
-          "round": 1
+          "round": 1,
+          "endDate": "2023-04-14",
+          "endTime": "14:29",
+          "endTimeSource": "BOI公式告知 https://boi.jp/news/230331o.html（2026-12-30、シオン・ひなた確認）。"
+        },
+        {
+          "date": "2023-08-07",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 2,
+          "endDate": "2023-08-22",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-30照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-02-15",
+          "startTime": "16:30",
+          "kind": "復刻",
+          "round": 3,
+          "endDate": "2024-02-29",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-30照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-07-23",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 4,
+          "endDate": "2024-08-16",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-30照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-02-07",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 5,
+          "endDate": "2025-02-28",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-30照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-04-15",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 6,
+          "endDate": "2025-05-07",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-30照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-10-16",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 7,
+          "endDate": "2025-11-06",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-30照合）。公式告知原文は未確認。"
         },
         {
           "date": "2026-05-28",
-          "endDate": "2026-06-23",
+          "startTime": "16:30",
           "kind": "星の導き",
-          "round": 8
+          "round": 8,
+          "endDate": "2026-06-23",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-30照合）。公式告知原文は未確認。"
         },
         {
           "date": "2026-12-21",
@@ -3552,10 +3613,11 @@
         }
       ],
       "pickupCount": 9,
-      "searchTitle": "レアのスキル性能・相性 | ミレストのメメントモリ分析データ室",
-      "searchDescription": "レアの回避率低下・気絶・攻撃力トップを狙う攻撃を解説。回避への対策や、低HP条件を支えるキャラとの相性も確認できます。",
+      "searchTitle": "レアの評価・スキル性能・相性 | ミレストのメメントモリ分析データ室",
+      "searchDescription": "レアは引くべき？ 高速の最高攻撃力狙いと気絶・必中追撃、SR1枚の価値、専用武器比較、実戦報告と編成を解説。",
       "notePanelHeading": "このページの内容",
-      "notePanelSummary": "スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。"
+      "notePanelSummary": "評価・育成・スキル効果と相性を掲載しています。",
+      "showWeaponPassive": true
     },
     {
       "id": "sabrina_cool_breeze",
@@ -32005,7 +32067,7 @@
       "ct": 4,
       "condition": "攻撃力最高敵に2ターン回避率30%減少後、物理700%。その後80%で1ターン気絶。気絶していない場合、必ず命中する物理900%を追加(対象が戦闘不能なら発動しない)。戦闘不能にできなければ1回再発動。専用Lv1で回避率50%、専用Lv3で3ターン",
       "exclusiveWeapon": "専用Lv1: 回避率の減少量が50%になる。専用Lv3: 回避率減少のターン数が3ターンになる",
-      "compareMemo": "技力+8% / 攻撃力+18% / クリティカル+10%",
+      "compareMemo": "専用武器：シリアルナイフ。",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/lea/",
@@ -32017,14 +32079,14 @@
         "exclusiveLv2Total": 700,
         "exclusiveLv3Total": 700,
         "conditionMaxTotal": 3200,
-        "conditionMaxNote": "overlay の baseTotal=1600 は条件付きの追加900%を含んでいて誤り。base の条件MAX=900 も誤り(気絶なし1600×再発動2回=3200)",
+        "conditionMaxNote": "2回とも気絶せず、全弾命中し、途中撃破なしで再発動する場合（700%＋900%）×2＝3200%。",
         "powerType": "通常攻撃倍率",
         "maxStacks": null,
         "realityRank": "中",
         "rankingTarget": "条件込み",
         "damageMemo": "火力だけでなく、回避率減少と気絶で相手エースを止めるのが主目的"
       },
-      "plainSummary": "敵エースを気絶させにいき、外れたら必中の追撃を重ねる。",
+      "plainSummary": "攻撃力が最も高い敵を気絶させにいき、気絶しなければ必中で追撃。",
       "steps": [
         {
           "text": "攻撃力が最も高い敵の回避率を30%減少(2ターン)"
@@ -32062,7 +32124,8 @@
                   "kind": "change",
                   "duration": "3ターン"
                 }
-              ]
+              ],
+              "note": "バフ・弱体込みの攻撃力で選択。挑発には引き付けられない。対象外になる効果は別。"
             }
           ]
         },
@@ -32103,7 +32166,7 @@
               "condition": "戦闘不能にできなければ",
               "multiplier": "物理1600%×2回",
               "damageTotal": "conditionMax",
-              "note": "700%と900%を合わせた1600%を、2発動ぶん"
+              "note": "2回とも気絶しなかった場合の理論最大。初回で気絶なら1400%、2回目で気絶なら2300%（全弾命中・途中撃破なし）。"
             }
           ]
         }
@@ -32111,7 +32174,8 @@
       "exclusiveIntegrated": [
         1,
         3
-      ]
+      ],
+      "weaponPassive": "攻撃力＋18％、クリティカル＋10％、技力＋8％"
     },
     {
       "id": "rea-s2",
@@ -32137,17 +32201,17 @@
         "hitCount": 1,
         "baseTotal": 800,
         "exclusiveLv1Total": 800,
-        "exclusiveLv2Total": 1800,
-        "exclusiveLv3Total": 1800,
+        "exclusiveLv2Total": 800,
+        "exclusiveLv3Total": 800,
         "conditionMaxTotal": 1600,
-        "conditionMaxNote": "自身のHP割合が低いほど上昇し最大1600%（専用武器なし・スキルLv最大。専用Lv2なら1800%）",
+        "conditionMaxNote": "回避率減少なし（必中）では自身のHP割合が低いほど最大1600%（専用UR・LRは1800%）。回避率減少時の1.5倍と低HP上限の計算順は未確認。",
         "powerType": "通常攻撃倍率",
         "maxStacks": null,
         "realityRank": "中",
         "rankingTarget": "条件込み",
-        "damageMemo": "スキル1で回避率減少を入れてから撃つと火力が伸びる。必中効果もあり、回避型に強い"
+        "damageMemo": "回避率減少中なら1.5倍で必中なし、それ以外は必中。自身のHP割合が低いほど火力増加。"
       },
-      "plainSummary": "回避を削った敵に1.5倍、自分が瀕死ならさらに伸びる。",
+      "plainSummary": "回避率減少中の敵には1.5倍、それ以外には必中。自分のHPが低いほど強い。",
       "steps": [
         {
           "text": "攻撃力が最も高い敵に物理800%"
@@ -32176,7 +32240,8 @@
             },
             {
               "text": "ダメージが1.5倍になる",
-              "condition": "対象が回避率減少中なら"
+              "condition": "対象が回避率減少中なら",
+              "note": "回避率減少中は必中ではない。1.5倍と低HP時の最大倍率の関係は未確認。"
             },
             {
               "text": "必ず命中する",
@@ -32201,7 +32266,7 @@
       ],
       "synergyNotes": [
         {
-          "text": "S1の回避率減少が②の条件そのもの。S1からS2の順で回す自己完結設計。根拠: 倍率条件が「回避率減少中」のため"
+          "text": "S1の回避率減少が②の条件。S2まで同じ敵に残る場合は1.5倍、解除・対象変更・行動順で消失すれば必中に切り替わる。"
         }
       ],
       "exclusiveIntegrated": [
@@ -32266,7 +32331,7 @@
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/lea/",
-      "plainSummary": "開幕は姿を隠し、大ダメージを受けたら被ダメカットが入る。",
+      "plainSummary": "自分の2ターン目の行動終了までステルス。大ダメージを受けた後から軽減。",
       "steps": [
         {
           "text": "バトル開始時、ステルスを2ターン付与"
@@ -32287,7 +32352,8 @@
             {
               "text": "ステルスを付与",
               "duration": "2ターン",
-              "term": "ステルス"
+              "term": "ステルス",
+              "note": "自身2ターン目の行動終了まで。正面・隣接や複数体攻撃などは対象外にならない。"
             }
           ]
         },
@@ -32299,7 +32365,7 @@
             {
               "text": "被ダメージ15%減少を付与",
               "duration": "2ターン",
-              "note": "発動後、4回行動が終わるまで再発動しない"
+              "note": "きっかけの攻撃は軽減しない。発動後4回行動終了まで被ダメージ減少は再発動しない。開幕ステルスは再付与されない。"
             }
           ]
         }

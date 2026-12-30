@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>レアのスキル性能・相性 | ミレストのメメントモリ分析データ室</title>
-  <meta name="description" content="レアの回避率低下・気絶・攻撃力トップを狙う攻撃を解説。回避への対策や、低HP条件を支えるキャラとの相性も確認できます。">
+  <title>レアの評価・スキル性能・相性 | ミレストのメメントモリ分析データ室</title>
+  <meta name="description" content="レアは引くべき？ 高速の最高攻撃力狙いと気絶・必中追撃、SR1枚の価値、専用武器比較、実戦報告と編成を解説。">
   <link rel="canonical" href="https://memento.musoudc.com/pages/characters/rea.html">
   <!-- OGP。画像は共通のものを使う（キャラごとの画像生成は未対応） -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="レアのスキル性能・相性 | ミレストのメメントモリ分析データ室">
-  <meta property="og:description" content="レアの回避率低下・気絶・攻撃力トップを狙う攻撃を解説。回避への対策や、低HP条件を支えるキャラとの相性も確認できます。">
+  <meta property="og:title" content="レアの評価・スキル性能・相性 | ミレストのメメントモリ分析データ室">
+  <meta property="og:description" content="レアは引くべき？ 高速の最高攻撃力狙いと気絶・必中追撃、SR1枚の価値、専用武器比較、実戦報告と編成を解説。">
   <meta property="og:url" content="https://memento.musoudc.com/pages/characters/rea.html">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,6 +21,8 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/rea-review.css?v=024c6cef">
+  <script defer src="../../js/enuma-review.js?v=763e10b6"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -47,7 +49,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">レア</h1>
       <p class="role" id="roleMemo">回避率減少と気絶で高攻撃力エースを止める翠のスナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">スナイパー</span><span class="badge">スピード 3571</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">星の導き開催中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回（日付収録3回）：1回目 2023\u002f3\u002f31 \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回（日付収録3回）：1回目 2023/3/31 / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></details></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">スナイパー</span><span class="badge">スピード 3571</span><span class="badge">入手 星の導き</span><span class="badge active" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;&quot;,&quot;cls&quot;:&quot;badge active&quot;}]">星の導き開催中（〜1/14 14:29）</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge" data-gacha-timeline="[{&quot;at&quot;:&quot;2027-01-14T14:30:00+09:00&quot;,&quot;text&quot;:&quot;PU履歴 全9回：1回目 2023\u002f3\u002f31〜4\u002f14（終了） \u002f 2回目 2023\u002f8\u002f7〜8\u002f22（終了） \u002f 3回目 2024\u002f2\u002f15〜2\u002f29（終了） \u002f 4回目（星の導き） 2024\u002f7\u002f23〜8\u002f16（終了） \u002f 5回目（星の導き） 2025\u002f2\u002f7〜2\u002f28（終了） \u002f 6回目（星の導き） 2025\u002f4\u002f15〜5\u002f7（終了） \u002f 7回目（星の導き） 2025\u002f10\u002f16〜11\u002f6（終了） \u002f 8回目（星の導き） 2026\u002f5\u002f28〜6\u002f23（終了） \u002f 9回目（星の導き） 2026\u002f12\u002f21〜1\u002f14（終了）&quot;,&quot;cls&quot;:&quot;badge&quot;}]">PU履歴 全9回：1回目 2023/3/31〜4/14（終了） / 2回目 2023/8/7〜8/22（終了） / 3回目 2024/2/15〜2/29（終了） / 4回目（星の導き） 2024/7/23〜8/16（終了） / 5回目（星の導き） 2025/2/7〜2/28（終了） / 6回目（星の導き） 2025/4/15〜5/7（終了） / 7回目（星の導き） 2025/10/16〜11/6（終了） / 8回目（星の導き） 2026/5/28〜6/23（終了） / 9回目（星の導き） 2026/12/21〜1/14（開催中〜1/14 14:29）</span></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -55,16 +57,58 @@
   <main>
     <section class="note-panel" id="notePanel">
       <strong>このページの内容</strong><br>
-      スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。<br>
+      評価・育成・スキル効果と相性を掲載しています。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n99696d9f8c8c" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <h2 id="skillGuide">スキルの説明</h2>
+<nav class="review-nav" aria-label="評価と育成"><a href="#rating">評価</a><a href="#copies">1枚・凸</a><a href="#weapon">武器</a><a href="#skillGuide">スキル</a><a href="#test">検証</a><a href="#team">編成</a></nav>
+<div class="box"><b>キャラLv240以上・スキル最大で評価</b></div>
+<section class="box" id="rating"><div class="k">引くべき？　｜　12月30日 暫定評価</div>
+<h2 class="review-title">先手で敵の主力を止める単体特攻役。<br>新規主力としての育成優先度は低め</h2>
+<p>レアは素のスピード3571から、攻撃力が最も高い敵に回避率減少と気絶を狙う翠のスナイパーです。気絶しなければ必中追撃で大きく削れます。一方で、弱体無効・多重バリア・複数のアタッカーや速度バフ持ちには強みを活かしにくく、耐久も低めです。</p>
+<div class="tint"><b>引く前の判断</b><br>相手が単一エースで、先手を取って気絶を通せる場合や、多部隊ギルドバトルの妨害役を増やしたい場合は候補。新規に高凸して汎用のメイン火力を任せるなら、他の候補を優先しやすいです。<a href="#difference">初登場時からの評価の変化を見る</a></div>
+<h3>コンテンツ別評価</h3>
+<div class="row">対人戦<b>△</b><span>先手で高攻撃力の敵1体を止める。弱体無効や複数火力に弱く、相手を見て選べる攻め向き。</span></div>
+<div class="row">メイン<br>クエスト<b>△</b><span>危険な敵1体を抑える候補。殲滅力は低く、狙う敵が一致するか注意。</span></div>
+<div class="row">無窮の塔<b>△</b><span>単体妨害・火力が必要な階層で候補。敵レアの実戦と自軍の適性は別。</span></div>
+<div class="row">ギルド<br>レイド<b>―</b><span>単体相手で気絶が通らなければ追撃が出るが、専業火力より優先する実戦根拠は未確認。</span></div>
+<div class="row">翠の塔<b>△</b><span>翠縛りで単体妨害が必要な場合。耐久を補う編成が必要。</span></div>
+<div class="row">ギルド<br>バトル<b>△</b><span>複数部隊の中で敵1エースを止める役として候補。SR1枚の成功実戦は未確認。</span></div>
+<p class="hint">◎ 有力候補　△ 条件次第　― 判断保留。仕様と外部報告に基づく暫定判断です。</p></section>
+<section class="box" id="copies"><h2>1枚だけでも使える？</h2>
+<h3>1枚確保｜先手の気絶・回避率減少は機能する</h3>
+<p>SR1枚・専用武器なしでも、レベルリンクでLv240以上なら回避率30％減少・80％判定の気絶、必中追撃、再発動、開幕ステルスが使えます。素のスピードは同じなので、相手の主力が1人の多部隊戦などで足止めを狙えます。</p>
+<p>ただし低育成では魔力（弱体効果命中）や技力・火力・HPが低く、気絶が通らなかったり先に倒されたりします。現環境のSR1枚で有効だった実戦は未確認。1枚の妨害目的に絞る場合でも手持ちの代替を考えましょう。</p>
+<h3>凸する価値｜主力を倒す火力と妨害の安定性</h3>
+<p>相手を止めるだけでなく削り切るなら、火力・弱体効果命中と生存を伸ばしたいところ。凸で気絶の表示確率や対象数が増えるわけではありません。装備なしLv240のSRとLRでは技力・HPが約2倍違います。</p>
+<details><summary>育成による能力値の比較例（Lv240・装備なし）</summary><table class="compact"><thead><tr><th scope="col">進化</th><th scope="col">技力</th><th scope="col">HP</th></tr></thead><tbody><tr><th scope="row">SR</th><td>約36.5万</td><td>約197万</td></tr><tr><th scope="row">UR＋</th><td>約63.8万</td><td>約344万</td></tr><tr><th scope="row">LR</th><td>約73.2万</td><td>約395万</td></tr><tr><th scope="row">LR＋5</th><td>約84.3万</td><td>約455万</td></tr></tbody></table><p class="hint">有志データの写しによる計算例。実機未確認。装備・ルーン・研磨などは含みません。</p></details>
+<details id="copy-calculator"><summary>必要枚数を確認する（同名SRの累計）</summary>
+<p class="hint">翠属性：本体込み4枚でUR＋、8枚でLR、20枚でLR＋5（別途同属性素材が必要）。LR＋5でメタトロン武具の装備条件を満たします。</p>
+<div class="tabs"><button type="button" data-count="1" data-rank="SR" aria-pressed="false">SR<span>1枚</span></button><button type="button" data-count="4" data-rank="UR＋" aria-pressed="false">UR＋<span>4枚</span></button><button type="button" data-count="8" data-rank="LR" aria-pressed="false">LR<span>8枚</span></button><button type="button" data-count="20" data-rank="LR＋5" aria-pressed="false">LR＋5<span>20枚</span></button></div>
+<label>確保済み <input type="number" min="0" max="999" step="1" inputmode="numeric" value="0"> 枚</label><output aria-live="polite"></output><p class="hint">本体・進化に使った分・パック入手分を含む累計です。</p>
+<a class="link" href="../../evolution-guide.html">進化素材・枚数の根拠を見る ↗</a><a class="link" href="../../gacha-calc.html">必要なダイヤとガチャ回数を計算する ↗</a></details></section>
+<section class="box" id="weapon"><div class="k">専用武器　シリアルナイフ</div><h2>回避対策ならSSR。URは低HP火力、LRは持続延長</h2>
+<p>専用SSRで回避率減少が30％→50％、URでS2の低HP時の最大倍率が1600％→1800％、LRで回避率減少が2→3ターンになります。</p>
+<table class="damage" id="damage-table"><thead><tr><th scope="col">武器</th><th scope="col">S1回避率<br>減少</th><th scope="col">S2<br>HP満タン<br>必中／1.5倍</th><th scope="col">S2低HP<br>最大・必中</th></tr></thead><tbody>
+<tr><th scope="row">なし</th><td>30％<br>2T</td><td>800％<br>1,200％</td><td>1,600％</td></tr>
+<tr class="goal"><th scope="row">SSR<br><small>専用Lv1</small></th><td>50％<br>2T</td><td>800％<br>1,200％</td><td>1,600％</td></tr>
+<tr><th scope="row">UR<br><small>専用Lv2</small></th><td>50％<br>2T</td><td>800％<br>1,200％</td><td>1,800％</td></tr>
+<tr><th scope="row">LR<br><small>専用Lv3</small></th><td>50％<br>3T</td><td>800％<br>1,200％</td><td>1,800％</td></tr></tbody></table>
+<p class="hint">同じ攻撃力で比較したスキル倍率。回避率減少なしなら必中、減少ありなら1.5倍（必中なし）。低HPの最大値と1.5倍の関係・HP割合ごとの式は未確認です。防御・貫通・クリティカル・実際の装備能力などは含みません。</p>
+<h3>S1＋S2の倍率比較（HP満タン・全弾命中）</h3>
+<table class="compact" id="s1-s2-total"><thead><tr><th scope="col">S1の結果</th><th scope="col">S1</th><th scope="col">S2</th><th scope="col">合計</th></tr></thead><tbody>
+<tr><th scope="row">初回気絶</th><td>1,400％</td><td>1,200％</td><td>2,600％</td></tr><tr><th scope="row">2回目気絶</th><td>2,300％</td><td>1,200％</td><td>3,500％</td></tr><tr><th scope="row">気絶なし</th><td>3,200％</td><td>1,200％</td><td>4,400％</td></tr><tr><th scope="row">弱体全無効</th><td>3,200％</td><td>800％</td><td>4,000％</td></tr></tbody></table>
+<p class="hint">S1で倒し切らず、S2まで回避率減少が残る場合（弱体全無効の行を除く）。全武器同じ倍率です。対象や行動順・解除・命中・生存で実ダメージは変動します。</p>
+<div class="tint"><b>どこまで強化する？</b><br>回避対策の節目はSSR。URは低HPの最大倍率が12.5％増えるだけで、HP満タンでは変わりません。LRはスキル倍率が増えず、回避率減少がS2まで残りやすくなります。本人LR＋5の装備条件までUR＋から追加16枚が必要なので、持続延長のためだけに進める優先度は低め。専用パッシブ・武器の能力差は別に考えます。</div>
+<details><summary>専用パッシブの参照値</summary><table class="passive"><thead><tr><th scope="col">段階</th><th scope="col">攻撃力</th><th scope="col">クリティカル</th><th scope="col">技力</th></tr></thead><tbody>
+<tr><th scope="row">SSR Lv180</th><td>＋12％</td><td>―</td><td>―</td></tr><tr><th scope="row">SSR Lv200</th><td>＋13％</td><td>＋6％</td><td>―</td></tr><tr><th scope="row">SSR Lv220</th><td>＋14％</td><td>＋7％</td><td>＋6.5％</td></tr><tr><th scope="row">SSR Lv240</th><td>＋15％</td><td>＋8％</td><td>＋7％</td></tr><tr><th scope="row">UR</th><td>＋16％</td><td>＋9％</td><td>＋7.5％</td></tr><tr><th scope="row">LR</th><td>＋18％</td><td>＋10％</td><td>＋8％</td></tr></tbody></table><p class="hint">有志公開ゲームデータの写しによる参照値。ゲーム画面未確認。</p></details>
+<a class="link" href="../../dedicated-weapon-guide.html">専用武器の装備・覚醒条件を見る ↗</a><a class="link" href="../../dedicated-weapon-calc.html">必要素材を計算する ↗</a></section>
+<h2 id="skillGuide">スキルの説明</h2><p class="hint">S1の追撃は気絶していない敵に発動。S2は回避率減少中の敵に1.5倍、それ以外は必中。S4のステルスは自分の2ターン目の行動終了までです。</p>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S1</span> 黙れ黙れ黙れぇっ！ <small>アクティブ · CT 4</small></h2>
-          <span class="summary">敵エースを気絶させにいき、外れたら必中の追撃を重ねる。</span>
+          <span class="summary">攻撃力が最も高い敵を気絶させにいき、気絶しなければ必中で追撃。</span>
 <span class="weapon-hint">専用武器　Lv1 回避率 ／ Lv3 継続時間</span>
         </summary>
         <div class="skill-body">
@@ -74,7 +118,7 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃前</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>回避率を30%減少<span class="flow-chip">2ターン</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">回避率の減少が50%に変更</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">継続が2ターン → 3ターンに変更</span></span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>回避率を30%減少<span class="flow-chip">2ターン</span><span class="flow-note">バフ・弱体込みの攻撃力で選択。挑発には引き付けられない。対象外になる効果は別。</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">回避率の減少が50%に変更</span></span><span class="flow-excl"><span class="flow-chip excl">専用Lv3</span><span class="flow-excl-text">継続が2ターン → 3ターンに変更</span></span></li></ul></div>
           </li>
 
           <li class="flow-block">
@@ -84,7 +128,7 @@
 
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">③ 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">戦闘不能にできなければ</span>このスキルを1回再発動<span class="flow-chip num">物理<span class="ratio">1600%</span>×2回</span><span class="flow-total">条件時：倍率合計 3200%</span><span class="flow-note">700%と900%を合わせた1600%を、2発動ぶん</span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li class="flow-cond-line"><span class="flow-chip cond">戦闘不能にできなければ</span>このスキルを1回再発動<span class="flow-chip num">物理<span class="ratio">1600%</span>×2回</span><span class="flow-total">条件時：倍率合計 3200%</span><span class="flow-note">2回とも気絶しなかった場合の理論最大。初回で気絶なら1400%、2回目で気絶なら2300%（全弾命中・途中撃破なし）。</span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -111,7 +155,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S2</span> 見るな笑うなぁっ！ <small>アクティブ · CT 4</small></h2>
-          <span class="summary">回避を削った敵に1.5倍、自分が瀕死ならさらに伸びる。</span>
+          <span class="summary">回避率減少中の敵には1.5倍、それ以外には必中。自分のHPが低いほど強い。</span>
 <span class="weapon-hint">専用武器　Lv2 攻撃倍率</span>
         </summary>
         <div class="skill-body">
@@ -121,7 +165,7 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">800%</span></span><span class="flow-total">倍率合計 800%</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象が回避率減少中なら</span>ダメージが1.5倍になる</li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が回避率減少中でなければ</span><span class="term-word">必ず命中</span>する</summary><span class="term-box">攻撃が必ず命中する効果です。攻撃側の命中率と相手の回避率に左右されません。弱体効果の付与は別の判定です。<a class="term-guide" href="/pages/status/hit-critical.html">詳しくは必ず命中ガイドへ</a></span></details></li><li class="flow-cond-line"><span class="flow-chip cond">自身のHP割合が低いほど</span>ダメージが上がり、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">1600%</span></span><span class="flow-total">条件時：倍率合計 1600%</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">物理<span class="ratio">1600%</span> → 物理<span class="ratio">1800%</span>に変更</span></span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">800%</span></span><span class="flow-total">倍率合計 800%</span></li><li class="flow-cond-line"><span class="flow-chip cond">対象が回避率減少中なら</span>ダメージが1.5倍になる<span class="flow-note">回避率減少中は必中ではない。1.5倍と低HP時の最大倍率の関係は未確認。</span></li><li class="flow-cond-line"><details class="term"><summary><span class="flow-chip cond">対象が回避率減少中でなければ</span><span class="term-word">必ず命中</span>する</summary><span class="term-box">攻撃が必ず命中する効果です。攻撃側の命中率と相手の回避率に左右されません。弱体効果の付与は別の判定です。<a class="term-guide" href="/pages/status/hit-critical.html">詳しくは必ず命中ガイドへ</a></span></details></li><li class="flow-cond-line"><span class="flow-chip cond">自身のHP割合が低いほど</span>ダメージが上がり、最大でこの倍率に変わる<span class="flow-chip num">物理<span class="ratio">1600%</span></span><span class="flow-total">条件時：倍率合計 1600%</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">物理<span class="ratio">1600%</span> → 物理<span class="ratio">1800%</span>に変更</span></span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -129,7 +173,7 @@
 
           <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
         <li>
-          S1の回避率減少が②の条件そのもの。S1からS2の順で回す自己完結設計。根拠: 倍率条件が「回避率減少中」のため
+          S1の回避率減少が②の条件。S2まで同じ敵に残る場合は1.5倍、解除・対象変更・行動順で消失すれば必中に切り替わる。
 
         </li>
       </ul></div>
@@ -190,7 +234,7 @@
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S4</span> 被害妄想 <small>パッシブ</small></h2>
-          <span class="summary">開幕は姿を隠し、大ダメージを受けたら被ダメカットが入る。</span>
+          <span class="summary">自分の2ターン目の行動終了までステルス。大ダメージを受けた後から軽減。</span>
 
         </summary>
         <div class="skill-body">
@@ -200,12 +244,12 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">バトル開始時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">ステルス</span>を付与<span class="flow-chip">2ターン</span></summary><span class="term-box">敵の対象が1体の攻撃・スキルから選ばれなくするバフ。正面・隣接や複数対象などの例外があり、ダメージ無効ではない。<a class="term-guide" href="/pages/status/stealth.html">詳しくはステルスガイドへ</a></span></details></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">ステルス</span>を付与<span class="flow-chip">2ターン</span><span class="flow-note">自身2ターン目の行動終了まで。正面・隣接や複数体攻撃などは対象外にならない。</span></summary><span class="term-box">敵の対象が1体の攻撃・スキルから選ばれなくするバフ。正面・隣接や複数対象などの例外があり、ダメージ無効ではない。<a class="term-guide" href="/pages/status/stealth.html">詳しくはステルスガイドへ</a></span></details></li></ul></div>
           </li>
 
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">最大HP25%を超えるダメージを受けたとき</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージ15%減少を付与<span class="flow-chip">2ターン</span><span class="flow-note">発動後、4回行動が終わるまで再発動しない</span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>被ダメージ15%減少を付与<span class="flow-chip">2ターン</span><span class="flow-note">きっかけの攻撃は軽減しない。発動後4回行動終了まで被ダメージ減少は再発動しない。開幕ステルスは再付与されない。</span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -228,6 +272,13 @@
         </details>
       </article>
 </section>
+    <!-- dedicated-weapon:passive -->
+    <section class="note-panel" id="dedicated-weapon" aria-labelledby="dedicatedWeaponHeading">
+      <h2 class="block-title" id="dedicatedWeaponHeading">専用武器：シリアルナイフ</h2>
+      <p>専用パッシブ（LR Lv240の参照値）：攻撃力＋18％、クリティカル＋10％、技力＋8％</p>
+      <p class="hint">有志公開のゲーム内データの写しに基づく参照値。ゲーム画面未確認。</p>
+    </section>
+    <!-- /dedicated-weapon:passive -->
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S1　攻撃力トップの回避率を先に下げ、気絶しなければ必中の追加攻撃。</p>
@@ -248,7 +299,7 @@
 <div class="sp-card"><strong class="sp-order">保護が有効な間に低HP条件を判定</strong>
 <p><b>アイリーン S4</b>　ターン開始時、自身以外で最も遅い味方に結界を付与。</p>
 <p><b>レア S2</b>　自身のHP割合が低いほど攻撃力トップへの物理攻撃の倍率が上がる。</p>
-<p class="sp-limit"><b>条件・注意</b>　HPを戻さずに被ダメージを抑え、低HP時の効果を維持しやすくする。先に保護するとHP条件まで下がらないこともある。</p>
+<p class="sp-limit"><b>条件・注意</b>　HPを戻さずに被ダメージを抑え、低HP時の効果を維持しやすくする。先に保護するとHP条件まで下がらないこともある。 レアがアイリーン以外で最も遅い味方の場合のみ。通常は対象になりにくい。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./irene.html#skill-4">アイリーン S4　頑張る姿を応援するよ</a><a href="#skill-2">レア S2　見るな笑うなぁっ！</a></details>
 <a href="./irene.html#pair-irene-4-rea-2">アイリーンの相性へ →</a></div></details></details>
 <details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>残り香のスタック</b><small>1人</small></summary>
@@ -340,6 +391,62 @@
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=rea&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
+<section class="box" id="arcana-fold"><h2>アルカナの効果</h2><p>サーペンスの愛執（レア・アモール・アイビー）。LR解放で効果対象が全キャラになり、LR＋5で構成キャラの進化上限が＋1になります。2026年12月29日のゲーム画面で全9段階を確認。</p>
+<details><summary>サーペンスの愛執（アモール・アイビー）</summary><table class="compact"><thead><tr><th scope="col">段階</th><th scope="col">対象</th><th scope="col">技力</th><th scope="col">攻撃力</th></tr></thead><tbody>
+<tr><th scope="row">SR</th><td>構成キャラ</td><td>Lv×15</td><td>―</td></tr><tr><th scope="row">UR</th><td>構成キャラ</td><td>Lv×30</td><td>1.6％</td></tr><tr class="goal"><th scope="row">LR</th><td>全員</td><td>Lv×30</td><td>1.6％</td></tr><tr><th scope="row">LR＋5</th><td>全員</td><td>Lv×30</td><td>1.6％</td></tr><tr><th scope="row">LR＋6</th><td>全員</td><td>Lv×31</td><td>1.8％</td></tr><tr><th scope="row">LR＋7</th><td>全員</td><td>Lv×32</td><td>2.0％</td></tr><tr><th scope="row">LR＋8</th><td>全員</td><td>Lv×33</td><td>2.2％</td></tr><tr><th scope="row">LR＋9</th><td>全員</td><td>Lv×34</td><td>2.4％</td></tr><tr><th scope="row">LR＋10</th><td>全員</td><td>Lv×35</td><td>2.6％</td></tr>
+</tbody></table></details></section>
+<section class="box" id="test"><div class="k">実戦検証 ／ 外部報告</div><h2>レアを活かす条件</h2>
+<h3>S1｜気絶で止めるか、追撃で削るか</h3>
+<p>攻撃力が最も高い敵（バフ・弱体込み）を狙うため、挑発より優先されます。ステルスなどの対象外条件は別です。回避率減少を付与して700％攻撃、気絶を判定し、気絶していなければ必中900％追撃。倒せなければ1回再発動します。攻撃を外したら追撃するのではありません。</p>
+<div class="branch"><div><span>1回目で気絶<br><small>700＋700</small></span><strong>1,400％</strong></div><div><span>2回目で気絶<br><small>700＋900＋700</small></span><strong>2,300％</strong></div><div><span>2回とも気絶しない<br><small>（700＋900）×2</small></span><strong>3,200％</strong></div></div>
+<p class="hint">全弾命中し途中で倒れず、初回気絶が再発動中も残る前提の理論値。700％は必中ではありません。気絶80％は表示確率であり、弱体効果命中・耐性にも左右されます。対象再選択や初撃回避時の気絶判定は実機未確認。</p>
+<p>通常版<a href="./cordie.html">コルディ</a>は3ターンの弱体効果無効を開幕から繰り返し付けるため、気絶も回避率減少もほぼ通りません。その分、気絶していない状態の必中追撃は狙えます。行動阻害無効と弱体効果無効は別。必中でも多重バリア・シールド・遮断を無視できません。</p>
+<details><summary>気絶判定の理論値（実戦確率ではない）</summary><p>各判定が独立し、2回とも判定でき、各80％の成功率を仮定した場合、少なくとも1回の気絶成功は96％、S1の期待倍率は1616％。実際は弱体命中・耐性・途中撃破・回避等で変わります。</p></details>
+<h3>S2｜回避率減少の有無で必中と1.5倍が切り替わる</h3>
+<p>HP満タンなら回避率減少なしの敵には800％必中、回避率減少中なら1200％ですが必中ではありません。自身のHPが低いほど最大1600％（専用UR1800％）まで上がります。1.5倍と最大値の計算順は未確認なので、2400％・2700％とは断定しません。</p>
+<p>S1とS2の対象はその都度選びます。相手が同じでも、1ターン目はレアが先、2ターン目に敵が先に動くと、2ターンの弱体が切れる可能性があります。専用LRの3ターンなら残りやすくなりますが、解除や対象変更は防げません。他の味方の回避率減少も条件を満たすと読めますが実機未確認です。</p>
+<h3>S3・S4｜自己火力強化と耐久の限界</h3>
+<p>S3は攻撃力・クリダメ強化35％（解除不可）で、クリティカル率ではありません。S4のステルスは自身の2ターン目行動終了まで。対象1体の攻撃を避ける効果で、正面・隣接、複数体・全体攻撃には弱く、味方全員がステルス等のときも対象外にならない場合があります。ランダム連撃の挙動は報告差があり未確認です。</p>
+<p>最大HP25％超のダメージを受けてから被ダメージ15％減少が2ターン付くため、きっかけの初撃は軽減しません。4回行動の再発動制限は軽減のみで、ステルスは開幕1回。連撃途中の適用・致死被弾時は未確認。自ら低HPを狙うより、生存を優先したいキャラです。</p>
+<h3>実戦例｜敵としての塔での強さと、耐久補助の対人運用</h3>
+<p>2023〜2024年の属性塔では敵レアの単体攻撃が主力を倒すケースや、気絶・耐久・蘇生で対策して勝つ映像が報告されています。敵版の実戦であり、自軍のレアで塔を攻略できることの実証ではありません。<a href="#ref10">参考⑩</a>〜<a href="#ref13">⑬</a>。</p>
+<p>2023年4月のステルス検証はLv61で1ターンのため、先行して行動した後に被弾した結果をLv240の2ターンステルスにそのまま当てはめられません。<a href="#ref5">参考⑤</a>。</p>
+<p>2025年4月の対人戦解説ではレア／ポーラ／フィアー／天ロザリー／ミラで耐久を補い、フローレンスとプリマヴェーラを撃破したものの最終的に敗北したと報告されています。字幕確認のみで映像・凸・武器・ルーンは未確認です。<a href="#ref17">参考⑰</a>。</p></section>
+<section class="box" id="difference"><h2>初登場時からの評価の変化</h2>
+<h3>2023年3月｜高速・必中・挑発対策への期待</h3><p>素の速度で通常コルディを上回る（3571対3562）、最高攻撃力狙いと回避率減少、条件付き必中追撃が注目されました。単体エースを倒す役として期待された一方、耐久・殲滅力の低さに慎重な意見もありました。<a href="#ref1">参考①</a>・<a href="#ref4">④</a>・<a href="#ref6">⑥</a>・<a href="#ref7">⑦</a>。</p>
+<h3>2023年後半〜2024年｜エース1体への妨害</h3><p>回避編成相手のSSRや低凸確保の価値が検討され、属性塔の敵版は対策を要しました。一方で、先に倒される・気絶の通り方・ステルスの制約が課題です。<a href="#ref9">参考⑨</a>〜<a href="#ref13">⑬</a>。</p>
+<h3>2025〜2026年｜汎用主力よりも相手を選ぶ対策枠</h3><p>速度バフを持つキャラ、複数アタッカー、多重バリア、複数対象攻撃、別の妨害手段が増えたことで、単体エース特化の用途が狭まりました。対ニーナ等を評価する見方もあり、ギルドバトル多部隊戦では手持ちを広げる目的で肯定する意見もあります。新規に高凸する主力としての評価とは分けます。<a href="#ref14">参考⑭</a>〜<a href="#ref19">⑲</a>、<a href="#ref21">㉑</a>・<a href="#ref22">㉒</a>。</p>
+<p class="hint">2023年8月〜2026年6月のゲームデータの写し10時点で数値変更は見つかっていません。初登場時のデータ、今回の公式原文は未確認。一方、攻略サイトには、初期にクリダメ強化や被ダメージ減少が正しく働かない不具合の修正があったとの記載があります。当時の実戦は現在と条件が違う場合があり、環境の変化だけが理由とは言い切れません。</p></section>
+<section class="box" id="team"><h2>相性の良いキャラ・編成</h2>
+<h3>先手と妨害を通す編成</h3><p><a href="./primavera.html">プリマヴェーラ</a>の味方の速度補助、<a href="./elfriede.html">エルフリンデ</a>の弱体効果命中補助、<a href="./merlin.html">マーリン</a>の隣接クリティカル率補助、<a href="./mimi.html">ミミ</a>の共鳴（対象は防御力が最も高い敵と最も低い敵）などが候補。相手を止めて別の火力役で倒すか、レア本人を主力にするかで選びます。相手の弱体無効や速度順に注意。</p>
+<h3>脆さを補う編成</h3><p><a href="./rosalie_caritas.html">天ロザリー</a>の隣接結界、<a href="./fortina_twilight.html">黄昏フォルティナ</a>のダメージ肩代わりなどで生存を補う候補。<a href="./irene.html">アイリーン</a>の結界は自身以外で最も遅い味方が対象なので、レアがその条件を満たす場合に限ります。最速に近いレアは通常対象になりにくいです。相性欄の候補は実戦保証ではありません。</p>
+<h3>代用・対策</h3><p>他の妨害役として<a href="./lily.html">リリー</a>・<a href="./liebe.html">リーベ</a>・<a href="./sabrina_cool_breeze.html">夏サブリナ</a>など。それぞれ範囲・属性・発動条件が異なります。レア対策は弱体無効や解除、速度バフで先手を取る、多重バリアや複数火力で受け切るなど。回避対策は<a href="./nina.html">ニーナ</a>等の高回避キャラが攻撃力最高の敵である場合に有効です。</p></section>
+<section class="box"><h2>目的別の参考動画</h2><p class="hint">提供された調査報告22本を整理。映像確認5本、実戦解説字幕1本を含みます。当サイトで各原動画を独立再視聴したものではありません。</p>
+<a class="link" id="ref1" href="https://www.youtube.com/watch?v=isC4J5qjXX4" target="_blank" rel="noopener">① JOKERチャンネル（2023-03-31）｜初登場・慎重な評価（06:08〜08:23）</a>
+<a class="link" id="ref2" href="https://www.youtube.com/watch?v=rBLWrQpJass" target="_blank" rel="noopener">② 【解説・攻略】夜月 蒼（2023-03-31）｜初登場・S2の必中条件に誤読あり（02:27〜03:07）</a>
+<a class="link" id="ref3" href="https://www.youtube.com/watch?v=4V9aW9VPoIk" target="_blank" rel="noopener">③ 夫婦10万円生活ひろジロー（2023-03-31）｜初登場・気絶時火力（05:30〜07:42）</a>
+<a class="link" id="ref4" href="https://www.youtube.com/watch?v=Ybv-pEgD93A" target="_blank" rel="noopener">④ 柳澤アテナ（2023-03-31）｜初登場・速度とエース対策（02:55〜06:18）</a>
+<a class="link" id="ref5" href="https://www.youtube.com/watch?v=KSitXZGHX74" target="_blank" rel="noopener">⑤ 夫婦10万円生活ひろジロー（2023-04-01・実戦検証）｜Lv61ステルス検証・実戦映像（02:34〜02:59）</a>
+<a class="link" id="ref6" href="https://www.youtube.com/watch?v=ml6Y02-QlAM" target="_blank" rel="noopener">⑥ 九十九怜（2023-04-01・配信アーカイブ）｜連撃・弱体命中（09:13〜12:00、21:06〜29:45）</a>
+<a class="link" id="ref7" href="https://www.youtube.com/watch?v=tTYodrJSA0Q" target="_blank" rel="noopener">⑦ ulu趣味動画（2023-04-02）｜必中と専用パッシブ（09:55〜12:10）</a>
+<details><summary>その他の実戦・復刻動画（15本）</summary>
+<a class="link" id="ref8" href="https://www.youtube.com/watch?v=6glN0b9DyV8" target="_blank" rel="noopener">⑧ 【解説・攻略】夜月 蒼（2023-05-18）｜対人特化・SSR（02:23〜04:32）</a>
+<a class="link" id="ref9" href="https://www.youtube.com/watch?v=4D3MzEh5FiM" target="_blank" rel="noopener">⑨ こまちんGames（2023-08-05・第1回復刻直前）｜弱体命中と1〜2枚考察（04:10〜08:38）</a>
+<a class="link" id="ref10" href="https://www.youtube.com/watch?v=p_w0WWck2s0" target="_blank" rel="noopener">⑩ Mizuha Sempu（2023-10-29・藍の塔252階実戦映像）｜敵レア・藍の塔252階（実戦映像）</a>
+<a class="link" id="ref11" href="https://www.youtube.com/watch?v=Swz4O8p4WOs" target="_blank" rel="noopener">⑪ Mizuha Sempu（2023-11-03・黄の塔261階実戦映像）｜敵レア・黄の塔261階（実戦映像）</a>
+<a class="link" id="ref12" href="https://www.youtube.com/watch?v=lh9IY9sfRCY" target="_blank" rel="noopener">⑫ Mizuha Sempu（2023-12-09・翠の塔270階実戦映像）｜敵レア・翠の塔270階（実戦映像）</a>
+<a class="link" id="ref13" href="https://www.youtube.com/watch?v=UlVMQEpO4Wc" target="_blank" rel="noopener">⑬ Mizuha Sempu（2024-01-23・紅の塔261階実戦映像）｜敵レア・紅の塔261階（実戦映像）</a>
+<a class="link" id="ref14" href="https://www.youtube.com/watch?v=UXJE8GlfWpw" target="_blank" rel="noopener">⑭ ichigo Games（2025-02-06）｜復刻・耐久とSR1枚（06:41〜09:30）</a>
+<a class="link" id="ref15" href="https://www.youtube.com/watch?v=CLmwwImAovU" target="_blank" rel="noopener">⑮ あんだぁそん（2025-02-08）｜復刻・対高回避の考察（00:39〜02:20）</a>
+<a class="link" id="ref16" href="https://www.youtube.com/watch?v=DPmQJc1o16o" target="_blank" rel="noopener">⑯ JOKERチャンネル（2025-02-11）｜復刻・速度バフと代替（02:10〜06:53）</a>
+<a class="link" id="ref17" href="https://www.youtube.com/watch?v=KG3KrpN9ehU" target="_blank" rel="noopener">⑰ あんだぁそん（2025-04-19・レジェリ実戦解説）｜耐久編成の対人戦（07:10〜10:19、字幕のみ）</a>
+<a class="link" id="ref18" href="https://www.youtube.com/watch?v=O0bxFqHOkys" target="_blank" rel="noopener">⑱ へもchannel（2026-05-27）｜ギルドバトル多部隊（22:18〜23:43）</a>
+<a class="link" id="ref19" href="https://www.youtube.com/watch?v=BjMwv7Apx-M" target="_blank" rel="noopener">⑲ こまちんGames（2026-06-03）｜現在の主力運用の難しさ（16:50〜23:25）</a>
+<a class="link" id="ref20" href="https://www.youtube.com/watch?v=EdsbE7F8f7A" target="_blank" rel="noopener">⑳ こまちんGames（2026-12-19）｜星の導き・アルカナのみ（06:31〜07:08、本体評価の根拠外）</a>
+<a class="link" id="ref21" href="https://www.youtube.com/watch?v=HP_UGqjx9fs" target="_blank" rel="noopener">㉑ ichigo Games（2026-12-21）｜星の導き・耐久（12:08〜12:44）</a>
+<a class="link" id="ref22" href="https://www.youtube.com/watch?v=8SMTBqut9Us" target="_blank" rel="noopener">㉒ ぐりch（2026-12-21）｜ギルドバトル妨害役（21:55〜22:35、24:49〜26:19）</a>
+</details>
+<details><summary>その他の参考資料・更新履歴</summary><a class="link" href="https://gameline.jp/mementomori/kyara-kouryaku-itiran/kyara/sr/lea/" target="_blank" rel="noopener">ゲームライン（2025-07-28）</a><a class="link" href="https://kamigame.jp/mememori/page/257041341740008907.html" target="_blank" rel="noopener">神ゲー攻略</a><a class="link" href="https://ichigogames.net/mementomori/lea/" target="_blank" rel="noopener">ichigo Games｜レアの性能</a><a class="link" href="https://github.com/moonheart/mementomori-masterbook" target="_blank" rel="noopener">有志公開データの写し（参照版4a8d436）</a><p>2026年12月30日：評価、1枚・凸、専用武器比較、実戦報告・評価差分、アルカナ全9段階、開催履歴を整理。</p></details><p class="hint">確認範囲：現行DB・有志公開ゲームデータの写し・アルカナゲーム画面と外部調査。2回目以降の開催履歴の公式告知原文、動画原典の独立視聴、個別実戦挙動、スマホ実機は未確認。</p></section>
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"

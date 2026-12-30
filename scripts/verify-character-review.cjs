@@ -19,6 +19,7 @@ const configs = [
   ["aa_dark", "aa", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
   ["wheeler", "wheeler", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
   ["sophia", "sophia", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
+  ["rea", "rea", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
 ];
 let count = 0;
 for (const [id, key, expected, ranks] of configs) {
@@ -223,3 +224,22 @@ for (const expected of [
 assert.match(sophiaPage,/assets\/character-page\.css\?v=/);
 assert.match(read("assets/character-page.css"),/@import[^;]*attribute-palette\.css/);
 console.log("合計 " + count + "件＋構造・生成データ・お知らせ PASS");
+
+const rea=data.characters.find(c=>c.id==="rea");
+assert.equal(rea.pickupCount,9);
+assert.deepEqual(rea.pickupHistory.map(h=>h.round),[1,2,3,4,5,6,7,8,9]);
+const r1=data.skills.find(s=>s.id==="rea-s1"),r2=data.skills.find(s=>s.id==="rea-s2");
+assert.equal(r1.damage.conditionMaxTotal,(700+900)*2);
+assert.deepEqual([r2.damage.baseTotal,r2.damage.exclusiveLv1Total,r2.damage.exclusiveLv2Total,r2.damage.exclusiveLv3Total],[800,800,800,800]);
+assert.equal((1800/1600-1)*100,12.5);
+const reaPage=read("pages/characters/rea.html");
+assert.match(reaPage,/専用武器：シリアルナイフ/);
+assert.match(reaPage,/レアがアイリーン以外で最も遅い味方の場合のみ/);
+assert.equal((reaPage.match(/www.youtube.com\/watch\?v=/g)||[]).length,22);
+assert.match(reaPage,/は3ターンの弱体効果無効を開幕から繰り返し付けるため、気絶も回避率減少もほぼ通りません。/);
+assert.match(reaPage,/当時の実戦は現在と条件が違う場合があり、環境の変化だけが理由とは言い切れません。/);
+assert.match(reaPage,/ミミ<\/a>の共鳴（対象は防御力が最も高い敵と最も低い敵）などが候補。/);
+assert.match(reaPage,/2回目以降の開催履歴の公式告知原文、/);
+assert.match(rea.pickupHistory[0].endTimeSource,/https:\/\/boi\.jp\/news\/230331o\.html/);
+assert(news.some(item=>item.text.includes("レアの評価と育成目安を追加")&&item.url==="pages/characters/rea.html"));
+console.log("レア：開催履歴・武器倍率・相性・動画・更新情報 PASS");
