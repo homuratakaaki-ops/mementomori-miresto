@@ -1,6 +1,6 @@
 <nav class="review-nav" aria-label="評価と育成"><a href="#rating">評価</a><a href="#copies">1枚・凸</a><a href="#weapon">武器</a><a href="#skillGuide">スキル</a><a href="#test">検証</a><a href="#team">編成</a></nav>
 <div class="box"><b>キャラLv240以上・スキル最大で評価</b></div>
-<section class="box" id="rating"><div class="k">引くべき？　｜　12月29日 暫定評価</div>
+<section class="box" id="rating"><div class="k">引くべき？　｜　12月30日 暫定評価</div>
 <h2 class="review-title">初手の攻撃力35％低下が持ち味。<br>今から主力として育てる優先度は低め</h2>
 <p>ウィーラは素のスピード3654を活かし、相手より先に攻撃力を下げて味方を守る妨害役です。命中率と弱体効果命中率をそれぞれ40％増加するパッシブも備えています。ただし自身にスピード増加はなく、相手の速度支援・ルーン・行動順の変動によっては後手になります。</p>
 <div class="tint"><b>引く前の判断</b><br>初手の攻撃力低下が必要な編成や、多部隊ギルドバトルの補助役として、手持ちのウィーラを活用する候補。今から黄属性の主力アタッカーとして高凸するより、他の火力・耐久・支援キャラとの優先度を比較したいです。<a href="#difference">初登場時からの評価の変化を見る</a></div>
