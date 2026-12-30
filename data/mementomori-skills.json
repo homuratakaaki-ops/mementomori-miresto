@@ -2100,21 +2100,82 @@
       "speed": 3654,
       "availability": "星の導き",
       "gachaStatus": "",
-      "roleMemo": "高速で攻撃力減少を付与する黄ソーサラー",
+      "roleMemo": "素のスピード3654で先手を狙う攻撃力低下・減速役",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/veela/",
       "pickupHistory": [
         {
           "date": "2023-03-16",
+          "startTime": "17:30",
           "kind": "PU",
-          "round": 1
+          "round": 1,
+          "endDate": "2023-03-31",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2023-06-21",
+          "startTime": "14:30",
+          "kind": "復刻",
+          "round": 2,
+          "endDate": "2023-07-07",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-01-15",
+          "startTime": "16:30",
+          "kind": "復刻",
+          "round": 3,
+          "endDate": "2024-01-29",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-06-07",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 4,
+          "endDate": "2024-06-28",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2024-11-29",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 5,
+          "endDate": "2024-12-20",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-04-15",
+          "startTime": "14:30",
+          "kind": "星の導き",
+          "round": 6,
+          "endDate": "2025-05-07",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
+        },
+        {
+          "date": "2025-10-16",
+          "startTime": "16:30",
+          "kind": "星の導き",
+          "round": 7,
+          "endDate": "2025-11-06",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
         },
         {
           "date": "2026-05-28",
-          "endDate": "2026-06-23",
+          "startTime": "16:30",
           "kind": "星の導き",
-          "round": 8
+          "round": 8,
+          "endDate": "2026-06-23",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開のゲーム内データの写し（参照版4a8d436、2026-12-29照合）。公式告知原文は未確認。"
         },
         {
           "date": "2026-12-21",
@@ -2129,9 +2190,10 @@
       ],
       "pickupCount": 9,
       "searchTitle": "ウィーラのスキル性能・相性 | ミレストのメメントモリ分析データ室",
-      "searchDescription": "ウィーラの先手デバフ、スピード低下、攻撃力低下を解説。減速を活かす相性キャラや、スタックの条件も確認できます。",
+      "searchDescription": "ウィーラの評価・1枚運用と凸の価値・専用武器の妨害範囲と火力比較・攻撃力低下や減速の使い方・実戦報告を解説。",
       "notePanelHeading": "このページの内容",
-      "notePanelSummary": "スキル効果や発動条件、相乗効果・対策になるキャラを掲載。評価・運用メモはnote記事で補足しています。"
+      "notePanelSummary": "評価・育成・スキル効果と相性を掲載しています。",
+      "showWeaponPassive": true
     },
     {
       "id": "rishess",
@@ -20752,7 +20814,7 @@
       "ct": 4,
       "condition": "100%で1ターン攻撃力35%減少。対象の魔力が自身より低い場合2ターン",
       "exclusiveWeapon": "専用Lv1: 魔法攻撃の対象がランダムな敵4体になる。専用Lv2: 魔法攻撃が攻撃力×480%になる",
-      "compareMemo": "攻撃力+18% / 弱体効果命中+10% / クリティカル耐性+10%",
+      "compareMemo": "専用武器：おさかなさん。",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/veela/",
@@ -20771,7 +20833,7 @@
         "rankingTarget": "基本",
         "damageMemo": "デバフ目的。火力は専用Lv2以降で1920%"
       },
-      "plainSummary": "確定で敵の攻撃力を35%削る妨害魔法。",
+      "plainSummary": "敵の攻撃力を35%下げる妨害魔法。",
       "steps": [
         {
           "text": "ランダムな敵3体に魔法430%"
@@ -20825,7 +20887,8 @@
       "exclusiveIntegrated": [
         1,
         2
-      ]
+      ],
+      "weaponPassive": "攻撃力＋18％、弱体効果命中＋10％、クリティカル耐性＋10％"
     },
     {
       "id": "wheeler-s2",
@@ -20861,7 +20924,7 @@
         "rankingTarget": "条件込み",
         "damageMemo": "基本は380%×4回。条件MAXはスピード減少が入っている前提"
       },
-      "plainSummary": "減速を重ねるほど1.5倍が乗る吸血連撃。",
+      "plainSummary": "減速中の敵には1.5倍になる吸血連撃。",
       "steps": [
         {
           "text": "ランダムな敵に魔法380%×4回"
