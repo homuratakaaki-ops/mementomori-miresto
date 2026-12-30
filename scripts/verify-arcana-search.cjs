@@ -87,7 +87,8 @@ check('E07 A008の防御力：確認中の効果は一致しない', () => {
 check('E04 確認中効果', () => {
   excludes({ effect: ['strength'] }, 'A009');
   includes({ effect: ['counter'] }, 'A101');
-  excludes({ effect: ['strength'] }, 'A101');
+  includes({ effect: ['strength'] }, 'A101');
+  assert.deepEqual(rows({ effect: ['strength'] }).find(a => a.id === 'A101').matchedStages, ['LR', 'LR+5', 'LR+6', 'LR+7', 'LR+8', 'LR+9', 'LR+10']);
 });
 check('C01 読みで通常版と別衣装', () => {
   const candidates = api.matchCharacters(index, 'ふぃあー', deps);
