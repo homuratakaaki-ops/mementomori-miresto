@@ -17,6 +17,7 @@ const configs = [
   ["sivi", "sivi", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
   ["cerberus", "cerberus", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
   ["aa_dark", "aa", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
+  ["wheeler", "wheeler", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
 ];
 let count = 0;
 for (const [id, key, expected, ranks] of configs) {
@@ -171,4 +172,33 @@ assert.deepEqual([aaS2.baseTotal,aaS2.exclusiveLv1Total,aaS2.exclusiveLv2Total,a
 assert.equal((.4/.15).toFixed(2),"2.67");
 assert.equal(((980/890-1)*100).toFixed(1),"10.1");
 assert(news.some(item => item.text.includes("A.A.（冥）の評価と育成目安を追加")));
+
+const wheeler = data.characters.find(c => c.id === "wheeler");
+const wheelerPage = read("pages/characters/wheeler.html");
+assert.equal(wheeler.showWeaponPassive, true);
+assert.equal(wheeler.pickupCount, 9);
+assert.deepEqual(wheeler.pickupHistory.map(h=>[h.round,h.date,h.startTime,h.endDate,h.endTime,h.kind]),[
+  [1,"2023-03-16","17:30","2023-03-31","14:29","PU"],
+  [2,"2023-06-21","14:30","2023-07-07","14:29","復刻"],
+  [3,"2024-01-15","16:30","2024-01-29","14:29","復刻"],
+  [4,"2024-06-07","14:30","2024-06-28","14:29","星の導き"],
+  [5,"2024-11-29","16:30","2024-12-20","14:29","星の導き"],
+  [6,"2025-04-15","14:30","2025-05-07","14:29","星の導き"],
+  [7,"2025-10-16","16:30","2025-11-06","14:29","星の導き"],
+  [8,"2026-05-28","16:30","2026-06-23","14:29","星の導き"],
+  [9,"2026-12-21","14:30","2027-01-14","14:29","星の導き"]
+]);
+assert.match(wheelerPage, /専用武器：おさかなさん/);
+assert.match(wheelerPage, /装備なしのLRどうしなら、ウィーラより魔力が低いのは125人中27人で、全員がウォーリアかスナイパーです。同じ条件でソーサラーには勝てません。/);
+assert.match(wheelerPage, /UR＋<\/th><td>約50.1万<\/td>/);
+assert.match(wheelerPage, /本人以外の味方4体が生存していれば15％増加。/);
+assert.match(wheelerPage, /ウィーラは味方を直接守る効果を持たないため、別の保護役と組ませます。/);
+assert.match(read("assets/wheeler-review.css"), /#weapon \.passive th:first-child\{width:6\.4em\}/);
+const ws = [1,2].map(n=>data.skills.find(s=>s.id==="wheeler-s"+n).damage);
+const wt = ["baseTotal","exclusiveLv1Total","exclusiveLv2Total","exclusiveLv3Total"].map(k=>ws[0][k]+ws[1][k]);
+assert.deepEqual(wt,[2810,3240,3440,3600]);
+assert.equal(((1920/1720-1)*100).toFixed(1),"11.6");
+assert.equal(((1680/1520-1)*100).toFixed(1),"10.5");
+assert.equal(((3600/3440-1)*100).toFixed(1),"4.7");
+assert(news.some(item=>item.text.includes("ウィーラの評価と育成目安を追加")));
 console.log("合計 " + count + "件＋構造・生成データ・お知らせ PASS");

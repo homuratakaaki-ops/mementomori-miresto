@@ -1563,6 +1563,44 @@
               "pending": false
             }
           ]
+        },
+        {
+          "label": "LR+9",
+          "condition": "構成キャラ全員LR+9",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "debuff_accuracy",
+              "target": "all",
+              "text": "弱体効果命中 +キャラLv×90",
+              "pending": false
+            },
+            {
+              "statKey": "magical_critical_mitigation",
+              "target": "all",
+              "text": "魔法クリダメ緩和 +19.0%",
+              "pending": false
+            }
+          ]
+        },
+        {
+          "label": "LR+10",
+          "condition": "構成キャラ全員LR+10",
+          "pending": false,
+          "effects": [
+            {
+              "statKey": "debuff_accuracy",
+              "target": "all",
+              "text": "弱体効果命中 +キャラLv×95",
+              "pending": false
+            },
+            {
+              "statKey": "magical_critical_mitigation",
+              "target": "all",
+              "text": "魔法クリダメ緩和 +20.0%",
+              "pending": false
+            }
+          ]
         }
       ]
     },
@@ -19462,12 +19500,65 @@
       "pickupHistory": [
         {
           "date": "2023-03-16",
+          "endDate": "2023-03-31",
+          "startTime": "17:30",
+          "endTime": "14:29",
           "kind": "PU",
           "round": 1
         },
         {
+          "date": "2023-06-21",
+          "endDate": "2023-07-07",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 2
+        },
+        {
+          "date": "2024-01-15",
+          "endDate": "2024-01-29",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 3
+        },
+        {
+          "date": "2024-06-07",
+          "endDate": "2024-06-28",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 4
+        },
+        {
+          "date": "2024-11-29",
+          "endDate": "2024-12-20",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 5
+        },
+        {
+          "date": "2025-04-15",
+          "endDate": "2025-05-07",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 6
+        },
+        {
+          "date": "2025-10-16",
+          "endDate": "2025-11-06",
+          "startTime": "16:30",
+          "endTime": "14:29",
+          "kind": "星の導き",
+          "round": 7
+        },
+        {
           "date": "2026-05-28",
           "endDate": "2026-06-23",
+          "startTime": "16:30",
+          "endTime": "14:29",
           "kind": "星の導き",
           "round": 8
         },
