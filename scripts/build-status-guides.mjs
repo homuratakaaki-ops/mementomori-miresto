@@ -1651,7 +1651,7 @@ function countermeasuresPageHtml(data, characterById, skillById, ads) {
   }
   basics.push("          </dl>");
   basics.push("          <h3 class=\"guide-sub\">装備で耐性を上げる</h3>");
-  basics.push("          <p>武具は部位ごとに、基礎効果で上がるステータスが決まっています。<strong>胸アクセサリーの基礎効果は「弱体効果耐性」</strong>で、ほかの部位にはありません。弱体効果を受けにくくしたいキャラは、胸アクセサリーの強化が直接の対策になります。</p>");
+  basics.push("          <p>武具は部位ごとに、基礎効果で上がるステータスが決まっています。<strong>アクセサリーの基礎効果は「弱体効果耐性」</strong>で、ほかの部位にはありません。弱体効果を受けにくくしたいキャラは、アクセサリーの強化が直接の対策になります。</p>");
   basics.push("          <p>キャラによっては、専用武器の専用パッシブ効果でも弱体効果耐性が上がります。</p>");
   basics.push('          <p>毒や沈黙など、効果ごとの仕組みは<a href="./index.html">状態異常・特殊効果ガイド</a>で解説しています。</p>');
 
