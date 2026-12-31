@@ -31,6 +31,7 @@
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6389066329814944" crossorigin="anonymous"></script>
   <link rel="stylesheet" href="/assets/ad-slot.css">
   <!-- /ad:head -->
+<script defer src="js/numeric-select.js?v=20261231"></script>
 </head><body><main>
 <a href="./index.html">← トップ</a>
 <header><small>◇　MIRESTO　 /　メメントモリ</small><h1>ルーン合成ノート</h1>合成する前に、3部位の合計を比べよう。</header>
@@ -108,6 +109,6 @@ if(!m){r+='<h2>次の1回だけ合成したら？</h2>';let lines=levels.filter(
 else r+='<details><summary>ほかの候補</summary>'+ (all.slice(1,5).map(q=>'<div class=line>'+fmt(q.a)+'　'+N(m==2?vel(q.v):q.v)+'<br>'+cash(q)+'</div>').join('')||'なし')+'</details>'
 o.innerHTML=r
 }
-document.addEventListener("click",({target})=>{if(target.matches("input[type=number]") && target.value!=="") target.select()})
+
 preset(1)
 </script></body></html>

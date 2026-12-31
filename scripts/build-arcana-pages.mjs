@@ -171,7 +171,7 @@ ${index.arcana.map(item => renderCard(item, index.characters, summaries)).join("
       </nav>
     </div>
   </footer>
-${["gacha-status", "search-normalize", "render-arcana", "arcana-search"].map(name => `  <script defer src="../../${versioned(`js/${name}.js`)}"></script>`).join("\n")}
+${["numeric-select", "gacha-status", "search-normalize", "render-arcana", "arcana-search"].map(name => `  <script defer src="../../${versioned(`js/${name}.js`)}"></script>`).join("\n")}
 </body>
 </html>
 `;
