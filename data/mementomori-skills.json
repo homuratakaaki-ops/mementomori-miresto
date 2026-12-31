@@ -3696,30 +3696,84 @@
       "reading": {
         "name": "ふぃあー"
       },
-      "catchcopy": "隣接HP支援と被弾カウンターで耐久戦を作る翠属性ウォーリア",
+      "catchcopy": "両隣の最大HPを増やし、耐えた分を直接攻撃で返す",
       "attribute": "翠",
       "weaponType": "ウォーリア",
       "speed": 2645,
       "availability": "星の導き",
       "gachaStatus": "",
-      "roleMemo": "HP増加と被弾回復を持つ耐久ウォーリア",
+      "roleMemo": "両隣の最大HPを増やし、耐えた分を直接攻撃で返す",
       "noteUrl": "https://note.com/musoudc/n/n6a0fd6e907c5",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/fia/",
       "pickupHistory": [
         {
           "date": "2023-07-31",
+          "startTime": "17:30",
+          "endDate": "2023-09-04",
+          "endTime": "14:29",
+          "endTimeSource": "公式X https://x.com/mementomori_boi/status/1685931563316555776",
           "kind": "PU",
           "round": 1
         },
         {
+          "date": "2024-02-07",
+          "startTime": "17:30",
+          "endDate": "2024-02-22",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン https://gameline.jp/mementomori/gatya/kikangentei/pickup/pick-fia/",
+          "kind": "復刻",
+          "round": 2
+        },
+        {
+          "date": "2024-08-07",
+          "startTime": "14:30",
+          "endDate": "2024-08-23",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン https://gameline.jp/mementomori/gatya/kikangentei/pickup/pick-fia/",
+          "kind": "復刻",
+          "round": 3
+        },
+        {
+          "date": "2024-12-20",
+          "startTime": "14:30",
+          "endDate": "2025-01-15",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームデータの写し（有志公開・非公式） https://github.com/moonheart/mementomori-masterbook 2026-12-31確認",
+          "kind": "星の導き",
+          "round": 4
+        },
+        {
+          "date": "2025-08-07",
+          "startTime": "16:00",
+          "endDate": "2025-08-28",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームデータの写し（有志公開・非公式） https://github.com/moonheart/mementomori-masterbook 2026-12-31確認",
+          "kind": "星の導き",
+          "round": 5
+        },
+        {
+          "date": "2026-02-05",
+          "startTime": "16:00",
+          "endDate": "2026-02-26",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームデータの写し（有志公開・非公式） https://github.com/moonheart/mementomori-masterbook 2026-12-31確認",
+          "kind": "星の導き",
+          "round": 6
+        },
+        {
           "date": "2026-09-24",
+          "startTime": "14:30",
           "endDate": "2026-10-15",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームデータの写し（有志公開・非公式） https://github.com/moonheart/mementomori-masterbook 2026-12-31確認",
           "kind": "星の導き",
           "round": 7
         }
       ],
-      "pickupCount": 7
+      "pickupCount": 7,
+      "searchTitle": "フィアーの評価・最大HPとカウンターグリム計算機｜ミレスト",
+      "searchDescription": "翠フィアーの隣接HP支援、カウンターグリムの基準ダメージ、被弾回復を試算。専用武器UR・LRの違い、必要枚数、ユルディズとの組み方を解説。"
     },
     {
       "id": "claudia",
@@ -32966,22 +33020,19 @@
       "multiplierText": "回復 / カウンタ増加",
       "duration": "カウンタ増加2ターン",
       "ct": null,
-      "condition": "ターン開始時、スピード最低の味方のカウンタを10%増加。攻撃を受けた時、被ダメージ20%回復(最大で自身最大HP10%まで。その攻撃で自身が戦闘不能になった場合は発動しない)。再発動制限4回行動",
+      "condition": "ターン開始時、最も遅い味方1人のカウンタを2ターン10%増加（自身なら30%）。再発動は4回行動後。この制限はカウンタ増加だけに適用。別に、自身が攻撃を受けて生き残ると被ダメージの20%を回復（最大HPの10%まで）。",
       "exclusiveWeapon": "専用Lv3: HP回復量が受けたダメージ×30%になり、回復量の上限が自身の最大HP×15%になる",
       "compareMemo": "耐久力+8% / 攻撃力+18% / 防御力+5%",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/fia/",
-      "plainSummary": "遅い味方のカウンタを支援しつつ、被弾の2割を自動回復。",
+      "plainSummary": "最低速の味方にカウンタを付与。本人は攻撃を耐えると回復。",
       "steps": [
         {
-          "text": "ターン開始時、スピードが最も低い味方のカウンタを10%増加(2ターン。対象が自身の場合は30%)"
+          "text": "ターン開始時、スピードが最も低い味方のカウンタを10%増加(2ターン。対象が自身の場合は30%)。このカウンタ増加のみ、発動後4回行動まで再発動しない"
         },
         {
           "text": "攻撃を受けたとき、被ダメージの20%をHP回復(最大で自身の最大HP10%まで。その攻撃で戦闘不能になった場合は発動しない)"
-        },
-        {
-          "text": "発動後4回行動まで再発動しない"
         }
       ],
       "flow": [

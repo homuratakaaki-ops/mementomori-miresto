@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>フィアー | ミレストのメメントモリ分析データ室</title>
-  <meta name="description" content="フィアー(翠属性・ウォーリア)のスキル4種を効果の順番・対象・倍率で分解。S1 ライフスティール、S2 カウンターグリムほか。">
+  <title>フィアーの評価・最大HPとカウンターグリム計算機｜ミレスト</title>
+  <meta name="description" content="翠フィアーの隣接HP支援、カウンターグリムの基準ダメージ、被弾回復を試算。専用武器UR・LRの違い、必要枚数、ユルディズとの組み方を解説。">
   <link rel="canonical" href="https://memento.musoudc.com/pages/characters/fia.html">
   <!-- OGP。画像は共通のものを使う（キャラごとの画像生成は未対応） -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="フィアー | ミレストのメメントモリ分析データ室">
-  <meta property="og:description" content="フィアー(翠属性・ウォーリア)のスキル4種を効果の順番・対象・倍率で分解。S1 ライフスティール、S2 カウンターグリムほか。">
+  <meta property="og:title" content="フィアーの評価・最大HPとカウンターグリム計算機｜ミレスト">
+  <meta property="og:description" content="翠フィアーの隣接HP支援、カウンターグリムの基準ダメージ、被弾回復を試算。専用武器UR・LRの違い、必要枚数、ユルディズとの組み方を解説。">
   <meta property="og:url" content="https://memento.musoudc.com/pages/characters/fia.html">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,6 +21,10 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/fia-review.css?v=2dc12958">
+  <script defer src="../../js/numeric-select.js?v=e47270a2"></script>
+  <script defer src="../../js/enuma-review.js?v=763e10b6"></script>
+  <script defer src="../../js/fia-review.js?v=93a80728"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -45,8 +49,8 @@
       <a class="top-link" href="./index.html">キャラ一覧へ戻る</a>
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">フィアー</h1>
-      <p class="role" id="roleMemo">隣接HP支援と被弾カウンターで耐久戦を作る翠属性ウォーリア</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">ウォーリア</span><span class="badge">スピード 2645</span><span class="badge">入手 星の導き</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全7回（日付収録2回）：1回目 2023/7/31 / 7回目（星の導き） 2026/9/24〜10/15（終了）</span></details></div>
+      <p class="role" id="roleMemo">両隣の最大HPを増やし、耐えた分を直接攻撃で返す</p>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">ウォーリア</span><span class="badge">スピード 2645</span><span class="badge">入手 星の導き</span><details class="pickup-history"><summary>PU履歴（全7回）</summary><ol><li>初登場　2023/7/31 17:30〜9/4 14:29</li><li>復刻　2024/2/7 17:30〜2/22 14:29</li><li>復刻　2024/8/7 14:30〜8/23 14:29</li><li>星の導き　2024/12/20 14:30〜1/15 14:29</li><li>星の導き　2025/8/7 16:00〜8/28 14:29</li><li>星の導き　2026/2/5 16:00〜2/26 14:29</li><li>星の導き　2026/9/24 14:30〜10/15 14:29</li></ol><small>日本時間。第4・5回は有志公開データのみ。第6回の開始日と第7回の日付は攻略サイトでも確認。第4〜7回の時刻は有志公開データを参照。</small></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（2件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -57,7 +61,45 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="https://note.com/musoudc/n/n6a0fd6e907c5" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <h2 id="skillGuide">スキルの説明</h2>
+<nav class="review-nav"><a href="#rating">評価</a><a href="#copies">育成</a><a href="#weapon">武器</a><a href="#test">計算機</a><a href="#skillGuide">スキル</a><a href="#team">編成</a></nav>
+<section class="box" id="rating"><div class="k">翠・ウォーリア　｜　2026.12.31 評価</div>
+<h2 class="review-title">主力が初撃で倒れるなら、フィアーを隣に置こう</h2>
+<p>フィアーの最大HPが2億なら、専用武器URで両隣に<b>それぞれ1億</b>を上乗せできます。守りたい2人の間に置くと、両方に届きます。</p>
+<p class="tint">戦闘開始時にフィアー自身のHPも2倍になります。味方に配る量は、倍になる前のHPで決まります。</p>
+<h3>誰が倒れるかで育成を決める</h3>
+<p><b>味方が倒れる</b>　専用URとフィアーのHPを優先。<br/><b>本人が倒れる</b>　まず一撃を耐えるHPを確保。本人をLR＋5にできるなら、専用LRで被弾後の回復も強化。<br/><b>時間切れになる</b>　S2までにどれだけダメージを受けたかを確認しましょう。</p>
+<a class="link" href="#test">自分のHPで3種類の試算をする ↓</a>
+<details><summary>用途別の使いどころ</summary><p>対人・ギルド防衛では、主力を初撃から守る配置が有効。フィアーを避けて攻撃されると反撃は伸びません。</p><p>メイン・無窮の塔・翠の塔では、攻撃を受けて回復できる長期戦が得意。短期決戦では被ダメージがたまらず、単体ボスではS2が1体にしか当たりません。他の火力役も候補です。ボスは仕組みからの目安です。</p></details></section>
+<section class="box" id="copies"><div class="k">Lv240以上・スキル最大で評価</div><h2>1枚でも使える？</h2>
+<p>レベルリンクで条件を満たせばSR1枚でもHP支援が働きます。本人のHPが低いと配れる量も小さいので、まずは手持ちの装備で試しましょう。</p>
+<p>LRはアムレートと組むアルカナも育成の目安。本人を壁役にして高難度を進めたい場合は、メタトロン装備を使えるLR＋5まで検討できます。</p>
+<details><summary>HPを伸ばす装備の考え方</summary><p>靴の魔装、HPルーン、研磨の耐久力を確認。装備例はサタン2部位＋ラファエル2部位、さらに伸ばすならミカエル4部位＋サタン2部位。実際に装備を替え、ステータス画面のHPを比較しましょう。</p></details><details id="copy-calculator"><summary>必要枚数を確認する（同名SRの累計）</summary>
+<p class="hint">翠属性：本体込み4枚でUR＋、8枚でLR、20枚でLR＋5（別途同属性素材が必要）。LR＋5でメタトロン武具の装備条件を満たします。</p>
+<div class="tabs"><button aria-pressed="false" data-count="1" data-rank="SR" type="button">SR<span>1枚</span></button><button aria-pressed="false" data-count="4" data-rank="UR＋" type="button">UR＋<span>4枚</span></button><button aria-pressed="false" data-count="8" data-rank="LR" type="button">LR<span>8枚</span></button><button aria-pressed="false" data-count="20" data-rank="LR＋5" type="button">LR＋5<span>20枚</span></button></div>
+<label>確保済み <input inputmode="numeric" max="999" min="0" step="1" type="number" value="0"/> 枚</label><output aria-live="polite"></output><p class="hint">本体・進化に使った分・パック入手分を含む累計です。</p>
+<a class="link" href="../../evolution-guide.html">進化素材・枚数の根拠を見る ↗</a><a class="link" href="../../gacha-calc.html">必要なダイヤとガチャ回数を計算する ↗</a></details></section>
+<section class="box" id="weapon"><div class="k">専用武器　愚鈍の鉄塊</div><h2>隣を守るならUR、自分の回復を伸ばすならLR</h2>
+<table><thead><tr><th scope="col">段階</th><th scope="col">変わる効果</th></tr></thead><tbody><tr><td>SSR・Lv1</td><td>S1の対象が3体から5体へ</td></tr><tr><td>UR・Lv2</td><td>隣へのHP加算が20%から50%へ</td></tr><tr><td>LR・Lv3</td><td>被弾回復が20%から30%へ。上限も最大HPの10%から15%へ</td></tr></tbody></table>
+<p>被弾回復が30%になる条件は専用武器LRです。LR武器を装備できるのは本人LR＋5（同名SR累計20枚）から。キャラをLR＋5にしただけでは変わりません。</p>
+<details><summary>専用パッシブの段階表</summary><table><thead><tr><th scope="col">段階</th><th scope="col">攻撃力</th><th scope="col">防御力</th><th scope="col">耐久力</th></tr></thead><tbody><tr><td>SSR180</td><td>12%</td><td>—</td><td>—</td></tr><tr><td>SSR200</td><td>13%</td><td>3%</td><td>—</td></tr><tr><td>SSR220</td><td>14%</td><td>3.5%</td><td>6.5%</td></tr><tr><td>SSR240</td><td>15%</td><td>4%</td><td>7%</td></tr><tr><td>UR</td><td>16%</td><td>4.5%</td><td>7.5%</td></tr><tr><td>LR</td><td>18%</td><td>5%</td><td>8%</td></tr></tbody></table></details></section>
+<section class="box" id="test"><div class="k">フィアーの計算機</div><h2>守れるHPと、反撃の目安を知る</h2>
+<p>各計算は独立しています。<b>1億は10000万</b>と入力。小数第4位まで入力でき、結果は1HP未満を切り捨てた目安です。</p>
+<a href="#hpbox">① HP支援</a>　<a href="#s2box">② S2火力</a>　<a href="#healbox">③ 被弾回復</a>
+<div class="fpanel" id="hpbox"><h3>① 両隣にいくら配れる？</h3>
+<label>フィアーの倍増前HP（万）<input id="hp" inputmode="decimal" max="99999999" min="0" step="0.0001" type="number" value="20000"/></label><label>隣の味方1人の元のHP（万）<input id="ally" inputmode="decimal" max="99999999" min="0" step="0.0001" type="number" value="8000"/></label>
+<label>専用武器<select id="wep"><option value="20">なし・SSR</option><option selected="" value="50">UR・LR</option></select></label>
+<output aria-live="polite"></output><small>本人のHP×20%または50%を隣の各人に加算。その後、本人は100%増加。他の開幕強化や端配置での2人目は含めません。</small><button type="button">この例に戻す</button></div>
+<div class="fpanel" id="s2box"><h3>② カウンターグリムの基準ダメージ</h3>
+<label>過去20ターンの総被ダメージ（万）<input id="taken" inputmode="decimal" max="99999999" min="0" step="0.0001" type="number" value="50000"/></label>
+<label>命中する敵の数<select id="enemies"><option>1</option><option>2</option><option selected="">3</option></select></label>
+<output aria-live="polite"></output><small>軽減後に受けた合計×20%が1体分。各対象に同額を使います。クリティカル・属性・敵の軽減などは含みません。</small><button type="button">この例に戻す</button></div>
+<details><summary>何を被ダメージに含める？</summary><p>シールドやバリアなどで防いだ分、残りHPを超えた分は除きます。回復分は差し引かず、S2を使っても0に戻らない前提です。持続ダメージ・自傷・カウンタ・20ターンの境目は未確認です。</p><p>敵1体に基準値で1億を返したいなら、合計5億の被ダメージが必要です。一度に受ける必要はありません。</p></details>
+<div class="fpanel" id="healbox"><h3>③ 一撃を受けたあとの回復量</h3>
+<label>戦闘中の最大HP（倍増後・万）<input id="maxhp" inputmode="decimal" max="99999999" min="0" step="0.0001" type="number" value="20000"/></label><label>攻撃直前の残りHP（万）<input id="left" inputmode="decimal" max="99999999" min="0" step="0.0001" type="number" value="20000"/></label><label>今回の被ダメージ（軽減後）（万）<input id="hit" inputmode="decimal" max="99999999" min="0" step="0.0001" type="number" value="10000"/></label>
+<label>専用武器<select id="lr"><option value="20">なし・SSR・UR</option><option value="30">LR</option></select></label>
+<output aria-live="polite"></output><small>被ダメージの20%（専用LRは30%）。上限は最大HPの10%（同15%）。回復妨害なしで1回発動する場合。連撃の判定単位は未確認です。</small><button type="button">この例に戻す</button></div>
+</section>
+<h2 id="skillGuide">スキルの説明</h2>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
@@ -98,7 +140,7 @@
         </details>
 
         </div>
-        </details>
+        <p class="tint">HPドレインの増加は次のS2にも続きます。</p></details>
       </article>
 
       <article class="skill-card" id="skill-2">
@@ -140,7 +182,7 @@
         </details>
 
         </div>
-        </details>
+        <p class="tint">防御力を無視する直接攻撃です。攻撃力を上げてもこの基準値は増えません。回避や多重バリアには注意。</p></details>
       </article>
 
       <article class="skill-card" id="skill-3">
@@ -182,14 +224,14 @@
         </details>
 
         </div>
-        </details>
+        <p class="tint">隣の味方のHPではなく、フィアー自身が倍増する前のHPを参照します。端は隣が1人だけ。もう1人の選ばれ方は未確認です。</p></details>
       </article>
 
       <article class="skill-card" id="skill-4">
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S4</span> 遺された力 <small>パッシブ</small></h2>
-          <span class="summary">遅い味方のカウンタを支援しつつ、被弾の2割を自動回復。</span>
+          <span class="summary">最低速の味方にカウンタを付与。本人は攻撃を耐えると回復。</span>
 <span class="weapon-hint">専用武器　Lv3 HP回復</span>
         </summary>
         <div class="skill-body">
@@ -217,14 +259,14 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">ターン開始時、スピード最低の味方のカウンタを10%増加。攻撃を受けた時、被ダメージ20%回復(最大で自身最大HP10%まで。その攻撃で自身が戦闘不能になった場合は発動しない)。再発動制限4回行動</p>
+            <p class="original-text-main">ターン開始時、最も遅い味方1人のカウンタを2ターン10%増加（自身なら30%）。再発動は4回行動後。この制限はカウンタ増加だけに適用。別に、自身が攻撃を受けて生き残ると被ダメージの20%を回復（最大HPの10%まで）。</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/fia/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
         </details>
 
         </div>
-        </details>
+        <p class="tint">自分に30%を付けたい場合に最低速を狙います。隣へのHP支援と被弾回復は速度に関係なく働きます。</p></details>
       </article>
 </section>
 <!-- pairs:start --><section class="sp" id="matchups">
@@ -298,6 +340,20 @@
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=fia&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
+<section class="box"><h2>アルカナの育成目安</h2><p>サジテリアスの逆光はフィアーとアムレートの両方がLRで全キャラのカウンタが3%増加します。フィアー単独では解放できません。</p>
+<details><summary>LR＋5以降の参考値と確認状況</summary><p>有志データではLR＋5で3.1%、＋9で3.5%、＋10で3.6%。サイトのアルカナ一覧では＋5の効果が異なり、＋9・＋10は未収録です。ゲーム画面で確認できるまで参考値とします。</p></details></section>
+<section class="box" id="team"><div class="k">編成と配置</div><h2>ユルディズを入れた方がいい？</h2>
+<p><b>最初の攻撃で倒れるなら</b>、ユルディズの防御支援でS2まで生き残れるかを優先。フィアーを守りたい2人の間に置き、攻撃力順も確認しましょう。</p>
+<p><b>最後まで残るのに勝てないなら</b>、防御支援を減らす余地があります。同じ回数の攻撃を受けても、合計5億から3億に被ダメージが減ると、反撃の基準値は1億から6,000万に下がります。</p>
+<p class="tint">無窮の塔2469階では、時間切れを避けるためユルディズを外したという動画報告があります。敵の攻撃を耐えられることが前提の一例です。</p>
+<details><summary>回復役と組む場合・苦手な相手</summary><p>ミラの再生やイディーネのHP支援も候補です。他の開幕HP強化がフィアーの配る量に含まれるかは未確認。ディアンの自傷は強化後の最大HPを参照するとの報告があります。</p><p>回復妨害は粘りを削ります。敵がシールド・多重バリア・遮断を持つと、S2の一撃が通らないこともあります。</p></details></section>
+<section class="box"><h2>LRで止めるか、LR＋5まで育てるか</h2>
+<p>隣の主力を守る目的なら、まず専用URで支援量を確認しましょう。塔やメインでフィアー本人が繰り返し攻撃を受けるなら、装備更新と専用LRの回復強化が効いてきます。</p>
+<details><summary>同じ装備でHPはどれだけ増えた？</summary>
+<p>へもchannelの比較動画では、ミカエル4部位のままLRからLR＋5にすると、HPは約1億9,458万から約2億1,539万へ（約11%増）。さらにメタトロン4部位に替えると約2億3,589万（最初から約21%増）。装備変更分も含む伸びを凸だけの効果と混同しないようにしましょう。</p><p>動画の字幕・概要欄に基づく個別の育成例です。計算機の固定倍率には使っていません。</p></details>
+<details><summary>参考資料・動画・更新履歴</summary><a class="link" href="https://www.youtube.com/watch?v=TZeOZiuMYnM" rel="noopener" target="_blank">こまちんGames｜HPの伸ばし方 ↗</a><a class="link" href="https://www.youtube.com/watch?v=pShFSowsloI" rel="noopener" target="_blank">こまちんGames｜星の導きの評価 ↗</a><a class="link" href="https://www.youtube.com/watch?v=I56XZb7Zexg" rel="noopener" target="_blank">おにへい｜無課金での育成判断 ↗</a><a class="link" href="https://www.youtube.com/watch?v=SMrdOIZ-P2w" rel="noopener" target="_blank">へもchannel｜復刻時の評価 ↗</a><a class="link" href="https://www.youtube.com/watch?v=Rs7AgQnd6aQ" rel="noopener" target="_blank">へもchannel｜LRとLR＋5の比較 ↗</a>
+<a class="link" href="https://x.com/mementomori_boi/status/1685931563316555776" rel="noopener" target="_blank">公式X｜初登場 ↗</a><a class="link" href="https://gameline.jp/mementomori/gatya/kikangentei/pickup/pick-fia/" rel="noopener" target="_blank">ゲームライン｜復刻履歴 ↗</a><a class="link" href="https://github.com/moonheart/mementomori-masterbook" rel="noopener" target="_blank">有志公開データ（非公式） ↗</a>
+<a class="link" href="https://altema.jp/mememori/gachaschedule" target="_blank" rel="noopener">アルテマ｜第6回の開始日 ↗</a><a class="link" href="https://ichigogames.net/mementomori/history/" target="_blank" rel="noopener">ichigo Games｜第7回の日付 ↗</a><a class="link" href="https://note.com/wazu_019/n/n5d301db3d5b4" target="_blank" rel="noopener">ワーズ｜ディアンの自傷量 ↗</a><p>2026年12月31日　評価・3種類の試算・開催履歴を整理。カウンタの再発動制限と被弾回復の説明を分けました。</p></details></section>
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"
