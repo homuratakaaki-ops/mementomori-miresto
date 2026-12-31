@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>[花束の魔女]ナターシャ | ミレストのメメントモリ分析データ室</title>
-  <meta name="description" content="[花束の魔女]ナターシャ(冥属性・スナイパー)のスキル4種を効果の順番・対象・倍率で分解。S1 フラワーギフト、S2 花束をあなたにほか。">
+  <title>［花束の魔女］ナターシャの評価・花と毒の計算機｜ミレスト</title>
+  <meta name="description" content="冥ナターシャの心に咲く花をS1からS2まで試算。毒と劇化の上限、必要枚数、専用武器、編成と対策を解説。">
   <link rel="canonical" href="https://memento.musoudc.com/pages/characters/natasha_bouquet.html">
   <!-- OGP。画像は共通のものを使う（キャラごとの画像生成は未対応） -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="[花束の魔女]ナターシャ | ミレストのメメントモリ分析データ室">
-  <meta property="og:description" content="[花束の魔女]ナターシャ(冥属性・スナイパー)のスキル4種を効果の順番・対象・倍率で分解。S1 フラワーギフト、S2 花束をあなたにほか。">
+  <meta property="og:title" content="［花束の魔女］ナターシャの評価・花と毒の計算機｜ミレスト">
+  <meta property="og:description" content="冥ナターシャの心に咲く花をS1からS2まで試算。毒と劇化の上限、必要枚数、専用武器、編成と対策を解説。">
   <meta property="og:url" content="https://memento.musoudc.com/pages/characters/natasha_bouquet.html">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,6 +21,10 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=4c8e3c93"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/bouquet-review.css?v=aead6e5b">
+  <script defer src="../../js/numeric-select.js?v=e47270a2"></script>
+  <script defer src="../../js/enuma-review.js?v=763e10b6"></script>
+  <script defer src="../../js/bouquet-review.js?v=d2117ba2"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -46,7 +50,7 @@
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">[花束の魔女]ナターシャ</h1>
       <p class="role" id="roleMemo">心に咲く花を消費して再発動する冥属性スナイパー</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">冥</span><span class="badge">スナイパー</span><span class="badge">スピード 2601</span><span class="badge">入手 星の導き</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全4回（日付収録2回）：1回目 2024/10/31 / 4回目（星の導き） 2026/8/6〜8/31（終了）</span></details></div>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">冥</span><span class="badge">スナイパー</span><span class="badge">スピード 2601</span><span class="badge">入手 星の導き</span><details class="pickup-history"><summary>PU履歴（全4回）</summary><ol><li>初登場　2024/10/31 16:30〜11/29 14:29</li><li>復刻　2025/6/9 14:30〜6/23 14:29</li><li>復刻　2025/10/23 14:30〜11/6 14:29</li><li>星の導き　2026/8/6 14:30〜8/31 14:29</li></ol><small>日本時間。第3回の開始時刻と第4回の時刻は有志公開データの参照値。下部に出典を掲載。</small></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -57,13 +61,52 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <h2 id="skillGuide">スキルの説明</h2>
+<nav class="bn"><a href="#rating">評価</a><a href="#grow">育成</a><a href="#weapon">武器</a><a href="#flower">花</a><a href="#poison">毒</a><a href="#skillGuide">スキル</a><a href="#team">編成</a></nav>
+<section class="bouquet" id="rating">
+<small>ミレスト評価　2027.01.01 ｜ Lv240以上・スキル最大</small>
+<h2>引くべき？　先に殴られても、動ける編成なら有力</h2>
+<p>冥の主力を探していて、相手の初撃をしのいでから反撃したい人に向いています。攻撃を受けると「心に咲く花」がたまり、<b>花が5個あれば、最初の攻撃が2連発から3連発に。</b>上限の10個まで待つ必要はありません。</p>
+<p>迷ったら、負けた試合で最初の行動までを見てください。攻撃を受けて倒れるなら、80％遮断が役立つ可能性があります。沈黙でスキルを使えない、出血で倒れる、という負け方なら、先に弱体対策を考えましょう。</p>
+<div class="tip"><b>花9個と10個で何が違う？</b><br>1回目のスキルで5個使うと、残るのは4個と5個。次の攻撃までに花が増えなければ、2回目も強化できるのは10個で始めた方です。<br><a href="#flower">9個からあと1個増やしてみる ↓</a></div>
+<h3>どこで使う？</h3>
+<dl><dt>◎ 対人戦</dt><dd>先手を取られても反撃を狙える。相手の攻撃力上位3体を狙うS2で、後ろに残った火力役にも毒を狙えます。</dd>
+<dt>△ ギルドバトル</dt><dd>専用URの開幕バリアで初撃に備えられます。小さな連撃で3層を先に消費する相手には注意。</dd>
+<dt>△ メインクエスト・無窮の塔</dt><dd>敵が3体以上いて、最初の行動まで耐えられる場面で。敵が1体まで減ると複数対象の強みが薄れます。特定階の突破例は未確認です。</dd>
+<dt>― 属性の塔・ギルドレイド</dt><dd>出撃条件に合う塔での実績と、単体ボスへの毒の通り方は未確認。3体分の倍率をボス1体に当てはめないでください。</dd></dl>
+<small>◎ 有力候補　△ 条件次第　― 判断保留</small></section>
+<section class="bouquet" id="grow"><small>1枚でできること</small><h2>味方の支援は1枚から。主力なら耐えた後の火力を見る</h2>
+<p>レベルリンクで条件を満たせば、SR1枚でも開幕に味方全体の攻撃力と最大HPを各10％上げ、自身の命中率を50％上げます。味方への上昇量はナターシャ本人のHPに左右されません。遮断と花も使えます。</p>
+<p>一方で、同じ80％遮断でも残ったダメージに耐えられるかは本人のHP次第。まず行動できるか、次に強化したS1で倒し切れるかを確認しましょう。1枚で格上に勝てるという実測はありません。</p>
+<details><summary>必要枚数を確認する（同名SRの累計）</summary>
+<p>進化に使用した分と本体も含めます。別素材は含みません。</p><label>確保済みの枚数<input id="owned" type="number" inputmode="numeric" min="0" max="999" value="1"></label><output id="copies"></output></details></section>
+<section class="bouquet" id="weapon"><small>専用武器　祝福の花束</small><h2>火力はSSR、初動の守りはURが節目</h2>
+<table><thead><tr><th>段階</th><th>S1の1発</th><th>変わるところ</th></tr></thead><tbody>
+<tr><td>なし</td><td>380%</td><td>毒は現在HPの4%</td></tr>
+<tr><td>SSR・Lv1</td><td>680%</td><td>1発の倍率が約1.79倍</td></tr>
+<tr><td>UR・Lv2</td><td>680%</td><td>開幕に解除不可の多重バリア3層</td></tr>
+<tr><td>LR・Lv3</td><td>680%</td><td>毒が4%から5%に</td></tr></tbody></table>
+<p>相手が3体以上で花が5個以上なら、S1は3体×3回。全弾の倍率合計が3,420％から6,120％に上がります。URは小さなダメージでもバリアを1層消費します。</p>
+<p>専用LRの装備には本人LR＋5（累計26枚）が必要です。毒がすでに上限に届く相手なら、4％と5％で差がつかないことも。毒だけが目的ならURで一度止めて比較しましょう。</p>
+<details><summary>専用パッシブの数値を比較する</summary><table><tr><th>武器</th><th>攻撃力</th><th>物魔防御貫通</th><th>防御貫通</th></tr>
+<tr><td>SSR 180</td><td>12%</td><td>―</td><td>―</td></tr><tr><td>SSR 200</td><td>13%</td><td>5,000</td><td>―</td></tr><tr><td>SSR 220</td><td>14%</td><td>5,500</td><td>5,500</td></tr><tr><td>SSR 240</td><td>15%</td><td>6,000</td><td>6,000</td></tr><tr><td>UR</td><td>16%</td><td>6,500</td><td>6,500</td></tr><tr><td>LR</td><td>18%</td><td>7,000</td><td>7,000</td></tr></table><small>SSRの数字は武具Lv。下の倍率試算には含めません。</small></details></section>
+<section class="bouquet" id="flower"><small>心に咲く花 ｜ S1 → S2</small><h2>次の攻撃にも花が足りる？</h2>
+<div class="buttons"><button data-f="4,0">4個</button><button data-f="5,0">5個</button><button data-f="9,0">9個</button><button data-f="9,1">9個＋1個</button><button data-f="10,0">10個</button></div>
+<div class="fields"><label>S1直前の花<input type="number" id="start" min="0" max="10" value="9" inputmode="numeric"></label><label>S2までに増える花<input type="number" id="gain" min="0" max="10" value="0" inputmode="numeric"></label><label>残っている敵<select id="enemies"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option></select></label><label>専用武器（毒と連動）<select id="gear"><option>なし</option><option>SSR</option><option selected>UR</option><option>LR</option></select></label></div>
+<output id="chain"></output>
+<p>花は各0〜10個。攻撃直前に5個以上なら強化し、攻撃終了後に5個だけ消費します。S1の再発動はまとめて1行動。花1個ごとに、増減前の自身の防御貫通の3％を加算します。10個で敵の防御を30％無視できるわけではありません。</p>
+<small>全弾命中し、敵数は途中で変わらない想定。敵が3体未満なら残った人数に各回1発ずつと仮定。再発動で対象が変わる場合があります。倍率は全対象の合計で、実ダメージや単体への倍率とは異なります。回避では花は増えません。バリア・連撃・カウンタでの増加や全弾ミス時の消費は実機未確認のため、実際に増えた数を入力してください。</small></section>
+<section class="bouquet" id="poison"><small>花束をあなたに ｜ 毒の試算</small><h2>毒を強化しても、上限に届くと差は縮む</h2>
+<p>入力は万単位です。現在HPが2億なら20000、攻撃力が1000万なら1000と入力します。</p><div class="fields"><label>毒を受ける敵の現在HP（万）<input type="number" inputmode="numeric" min="1" max="99999999" id="hp" value="20000"></label><label>その敵の攻撃力（万）<input type="number" inputmode="numeric" min="1" max="99999999" id="atk" value="1000"></label><label>敵の劇化<select id="amp"><option selected>あり（1.5倍）</option><option>なし</option></select></label><label>専用武器（花と連動）<select id="gear2"><option>なし</option><option>SSR</option><option selected>UR</option><option>LR</option></select></label></div>
+<output id="ticks"></output>
+<p>敵の行動開始ごとに、現在HPの4％（専用LRは5％）に劇化の倍率を掛け、毒を受ける側の攻撃力を上限にした試算です。1回目の毒を引いた残りHPで2回目を計算します。</p>
+<small>入力は1〜99,999,999万の整数。2回とも毒が残り劇化の条件が同じで、他の攻撃・回復がない場合。端数処理や上限の適用順は実機未確認。劇化自体は解除不可で耐性・弱体効果無効を通りますが、毒は防がれたり解除されたりします。</small></section>
+<h2 id="skillGuide">スキルの説明</h2>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S1</span> フラワーギフト <small>アクティブ · CT 4</small></h2>
-          <span class="summary">必ず2連発、「心に咲く花」が満タンなら3連発になる。</span>
+          <span class="summary">通常は2連発。「心に咲く花」が5個以上なら3連発。</span>
 <span class="weapon-hint">専用武器　Lv1 攻撃倍率</span>
         </summary>
         <div class="skill-body">
@@ -98,14 +141,14 @@
         </details>
 
         </div>
-        </details>
+        <p class="hint">再発動も含め、最後の攻撃後に5個消費します（強化時のみ）。</p></details>
       </article>
 
       <article class="skill-card" id="skill-2">
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S2</span> 花束をあなたに <small>アクティブ · CT 4</small></h2>
-          <span class="summary">毒付きの高倍率。花が満タンなら1.5倍。</span>
+          <span class="summary">花が5個以上なら物理倍率が1.5倍。毒の割合は同じ。</span>
 <span class="weapon-hint">専用武器　Lv3 毒</span>
         </summary>
         <div class="skill-body">
@@ -135,7 +178,7 @@
         </details>
 
         </div>
-        </details>
+        <p class="hint">毒の上限は毒を受けた側の攻撃力です。</p></details>
       </article>
 
       <article class="skill-card" id="skill-3">
@@ -166,12 +209,12 @@
           </li>
 
           <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span><span class="flow-mode">常時</span></p>
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">劇化が付いているとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
             <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>受ける持続ダメージが100%増加</li></ul></div>
           </li>
 
           <li class="flow-block">
-            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">常時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が高い敵3体</span></span><span class="flow-mode">常時</span></p>
+            <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">劇化が付いているとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が高い敵3体</span></span></p>
             <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>受ける持続ダメージが50%増加</li></ul></div>
           </li>
         </ol>
@@ -197,14 +240,14 @@
         </details>
 
         </div>
-        </details>
+        <p class="hint">解除不可の劇化が付いても、毒は防がれることがあります。</p></details>
       </article>
 
       <article class="skill-card" id="skill-4">
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S4</span> 心に咲く花 <small>パッシブ</small></h2>
-          <span class="summary">8割遮断で受けながら、被弾のたび「花」と貫通が積もる。</span>
+          <span class="summary">攻撃を80％遮断。回避では花は増えず、毒・出血は遮断できない。</span>
 <span class="weapon-hint">専用武器　Lv2 効果追加</span>
         </summary>
         <div class="skill-body">
@@ -214,7 +257,7 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃を受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>ダメージを80%遮断</li><li><details class="term"><summary>心に咲く花を1<span class="term-word">スタック</span>付与<span class="flow-note">最大10スタック、1スタックにつき防御貫通+3%、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>ダメージを80%遮断</li><li><details class="term"><summary>心に咲く花を1<span class="term-word">スタック</span>付与<span class="flow-note">最大10スタック、1スタックにつき自身の防御貫通+3%、解除不可</span></summary><span class="term-box">重ねるたびに効果が大きくなるバフ・弱体効果。重ねられる数には上限があり、解除されるとスタック数は0になる。<a class="term-guide" href="/pages/status/stack.html">詳しくはスタックガイドへ</a></span></details></li></ul></div>
           </li>
 
           <li class="flow-block flow-block-excl">
@@ -239,13 +282,13 @@
         </details>
 
         </div>
-        </details>
+        <p class="hint">持続ダメージと、攻撃前の沈黙・気絶に注意。</p></details>
       </article>
 </section>
 <!-- pairs:start --><section class="sp" id="matchups">
 <div class="sp-row"><h2>スキルで見る相性</h2><a href="#skillGuide">スキル説明へ ↑</a></div>
 <p>S2　攻撃力上位3人に毒を2ターン付与。</p>
-<p class="sp-stack"><strong>スタック</strong>　S4 攻撃を受けると心に咲く花＋1。5以上でS1の再発動が最大2回に。上限は10。 <a href="../status/stack.html">仕組みを見る</a></p>
+<p class="sp-stack"><strong>スタック</strong>　S4 攻撃を受けると心に咲く花＋1。5以上でS1は最大2回再発動、S2は物理倍率1.5倍。強化したスキルごとに5消費。上限10。 <a href="../status/stack.html">仕組みを見る</a></p>
 <div class="sp-tabs" hidden><button type="button" aria-pressed="true" data-filter="-1">すべて 13</button><button type="button" aria-pressed="false" data-filter="0">相乗効果 8</button><button type="button" aria-pressed="false" data-filter="2">苦手 5</button></div>
 <div class="sortHint">各効果の中で　<b>冥（同属性）</b> → 天 → その他</div>
 <div class="sp-grid"><details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>毒の付帯</b><small>2人</small></summary>
@@ -387,6 +430,21 @@
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=natasha_bouquet&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
+<section class="bouquet" id="team"><small>編成と対策</small><h2>攻撃を受ける前に、何を防ぐか</h2>
+<h3>冥編成で最初の行動まで守る</h3><p>パラデアは専用URなら、開幕に他の冥の味方へ多重バリアを2層付けられます（最大HPの20％以上のダメージで消費）。ルナリンドはS1のクリティカル時に沈黙を付け、危険なスキルを止める候補です。バリアで防いだ分まで花が増える前提で行動順を組むのは避けましょう。</p>
+<h3>混成で持続ダメージを重ねる</h3><p>開幕の攻撃力・最大HP支援は属性を問いません。モーザなどの毒を使う場合は、劇化が付いた攻撃力上位3体と毒の対象が重なるかを確認。同種の毒は上書きされるため、単純に2人分を足せません。</p>
+<h3>苦手な相手は？</h3><p>毒・火傷・出血・浸食は80％遮断で軽減できず、自身に劇化が付いていると受ける持続ダメージは2倍。先に沈黙を受けると通常攻撃しかできず、気絶では行動できません。どちらも、ためた花を使えません。メリアのように多重バリアが厚い相手には、先に連撃役で層を減らす方法があります。</p>
+<details><summary>LRで止める？　LR＋5まで育てる？</summary><p>2025年6月のichigo Gamesは混成での使いやすさを評価。2026年8月のへもchannelは、防御の硬い相手が増えた環境でもLRで戦える面を挙げています。同月のichigo Gamesは冥の主力ならLR＋5も候補とし、単独の耐久役にはアーティを評価しています。</p><p>まず手持ちのLRで一巡して攻撃できるかを確認。耐久や基礎火力があと少しなら追加育成、行動阻害や持続ダメージが原因なら編成の調整を先に。アーティとの同条件比較や初登場時の動画は未確認です。</p></details></section>
+<section class="bouquet"><h2>ヴェラの花束の対象</h2><p>通常ナターシャ（天）との2人組。2人ともLRで効果対象が全員に広がります。</p><details><summary>ヴェラの花束の段階別効果を見る</summary><p>クリダメ強化 ／ 防御力（サイト収録値）</p><p>構成2人のみ　SR 5% ／ ―、UR 10% ／ 1%</p><p>全員　LR〜LR＋5 10% ／ 1%（LR＋5で構成2人の進化上限＋1）<br>LR＋6 10.5% ／ 1.5%<br>LR＋7 11% ／ 2%<br>LR＋8 11.5% ／ 2.5%<br>LR＋9 12% ／ 3%</p></details></section>
+<section class="bouquet"><h2>参考資料と確認範囲</h2><p>2027年1月1日　評価・試算を追加。スキル要約の強化条件と開催履歴を修正。日本版の2026年末までの調査に基づきます。</p>
+<p><a href="https://github.com/moonheart/mementomori-masterbook/tree/01fa52b">有志公開のデータ・ヘルプの写し</a> ／ <a href="https://ichigogames.net/mementomori/natasha_blossoms/">性能資料</a> ／ <a href="https://note.com/wazu_019/n/n0ac45e2b8af4">ワーズさんの運用例</a></p>
+<details><summary>登場履歴と根拠（日本時間・全4回）</summary>
+<p>① 2024/10/31 16:30〜11/29 14:29　<a href="https://boi.jp/241031o/">初登場</a>・<a href="https://gamebiz.jp/news/394924">開始時刻</a></p>
+<p>② 2025/6/9 14:30〜6/23 14:29　<a href="https://x.com/mementomori_boi/status/1931946870630494601">復刻告知</a></p>
+<p>③ 2025/10/23 14:30〜11/6 14:29　<a href="https://x.com/mementomori_boi/status/1980469146321363300">復刻予告</a>・<a href="https://altema.jp/mememori/natashameigacha">期間</a>。開始時刻はデータの写し。</p>
+<p>④ 2026/8/6 14:30〜8/31 14:29　<a href="https://ichigogames.net/mementomori/history/">星の導き</a>。時刻はデータの写し。</p></details>
+<details><summary>参考動画3本（字幕・概要欄に基づく調査）</summary>
+<p><a href="https://www.youtube.com/watch?v=tUR1xzYeyZ8">ichigo Games｜混成と弱点（2025/6/8）</a></p><p><a href="https://www.youtube.com/watch?v=9zLaUpPst70&amp;t=336s">へもchannel｜復刻時の育成判断（2026/8/4）</a></p><p><a href="https://www.youtube.com/watch?v=zHkp-FSOZZ8">ichigo Games｜冥編成での評価（2026/8/7）</a></p><small>投稿者の見解です。映像のスタック推移やダメージを独自に計測したものではありません。</small></details></section>
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"
