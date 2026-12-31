@@ -68,8 +68,8 @@ check("P03", () => {
     assert.ok(/^(?:https:\/\/|\/(?!\/)|\.\.\/)/.test(match[1]) || match[1] === "#arcana-results", "許可されない参照形式");
   }
   const scripts = [...withoutAnalytics.matchAll(/<script\b[^>]*>[\s\S]*?<\/script>/g)].map(match => match[0]);
-  assert.equal(scripts.length, 4);
-  ["gacha-status", "search-normalize", "render-arcana", "arcana-search"].forEach((name, i) => {
+  assert.equal(scripts.length, 5);
+  ["numeric-select", "gacha-status", "search-normalize", "render-arcana", "arcana-search"].forEach((name, i) => {
     assert.match(scripts[i], new RegExp(`^<script defer src="\\.\\./\\.\\./js/${name}\\.js\\?v=[0-9a-f]{8}"></script>$`));
   });
   assert.equal((html.match(/<!-- ad:bottom -->/g) || []).length, 1);
