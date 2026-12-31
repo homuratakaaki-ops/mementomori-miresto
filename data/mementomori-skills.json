@@ -1772,17 +1772,44 @@
       "pickupHistory": [
         {
           "date": "2024-10-31",
+          "startTime": "16:30",
+          "endDate": "2024-11-29",
+          "endTime": "14:29",
+          "endTimeSource": "https://boi.jp/241031o/",
           "kind": "PU",
           "round": 1
         },
         {
+          "date": "2025-06-09",
+          "startTime": "14:30",
+          "endDate": "2025-06-23",
+          "endTime": "14:29",
+          "endTimeSource": "https://x.com/mementomori_boi/status/1931946870630494601",
+          "kind": "復刻",
+          "round": 2
+        },
+        {
+          "date": "2025-10-23",
+          "startTime": "14:30",
+          "endDate": "2025-11-06",
+          "endTime": "14:29",
+          "endTimeSource": "https://altema.jp/mememori/natashameigacha",
+          "kind": "復刻",
+          "round": 3
+        },
+        {
           "date": "2026-08-06",
+          "startTime": "14:30",
           "endDate": "2026-08-31",
+          "endTime": "14:29",
+          "endTimeSource": "有志公開の写し https://github.com/moonheart/mementomori-masterbook （01fa52b、2026-12-29）",
           "kind": "星の導き",
           "round": 4
         }
       ],
-      "pickupCount": 4
+      "pickupCount": 4,
+      "searchTitle": "［花束の魔女］ナターシャの評価・花と毒の計算機｜ミレスト",
+      "searchDescription": "冥ナターシャの心に咲く花をS1からS2まで試算。毒と劇化の上限、必要枚数、専用武器、編成と対策を解説。"
     },
     {
       "id": "nebra",
@@ -17751,7 +17778,7 @@
         "rankingTarget": "条件込み",
         "damageMemo": "条件MAXはスタック5以上と再発動2回前提"
       },
-      "plainSummary": "必ず2連発、「心に咲く花」が満タンなら3連発になる。",
+      "plainSummary": "通常は2連発。「心に咲く花」が5個以上なら3連発。",
       "steps": [
         {
           "text": "ランダムな敵3体に物理380%"
@@ -17843,7 +17870,7 @@
         "rankingTarget": "条件込み",
         "damageMemo": "毒の割合ダメージは別評価"
       },
-      "plainSummary": "毒付きの高倍率。花が満タンなら1.5倍。",
+      "plainSummary": "花が5個以上なら物理倍率が1.5倍。毒の割合は同じ。",
       "steps": [
         {
           "text": "攻撃力が高い敵3体に物理1320%"
@@ -17964,7 +17991,7 @@
           ]
         },
         {
-          "when": "常時",
+          "when": "劇化が付いているとき",
           "mode": "passive",
           "target": "自身",
           "effects": [
@@ -17974,7 +18001,7 @@
           ]
         },
         {
-          "when": "常時",
+          "when": "劇化が付いているとき",
           "mode": "passive",
           "target": "攻撃力が高い敵3体",
           "effects": [
@@ -18009,7 +18036,7 @@
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/natasha_blossoms/",
-      "plainSummary": "8割遮断で受けながら、被弾のたび「花」と貫通が積もる。",
+      "plainSummary": "攻撃を80％遮断。回避では花は増えず、毒・出血は遮断できない。",
       "steps": [
         {
           "text": "攻撃を受けたとき、ダメージを80%遮断"
@@ -18030,7 +18057,7 @@
             },
             {
               "text": "心に咲く花を1スタック付与",
-              "note": "最大10スタック、1スタックにつき防御貫通+3%、解除不可",
+              "note": "最大10スタック、1スタックにつき自身の防御貫通+3%、解除不可",
               "term": "スタック"
             }
           ]
