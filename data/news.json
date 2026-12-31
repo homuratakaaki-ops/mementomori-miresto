@@ -2,6 +2,13 @@
   "schema": "miresto_news_v1",
   "items": [
     {
+      "id": "2027-01-01-cerberus-candy-review",
+      "date": "2027-01-01",
+      "kind": "サイト更新",
+      "characterId": "cerberus_candy",
+      "text": "［魔法のキャンディ］ケルベロスの評価と、多重バリア追撃・遮断・速度の計算機を追加しました。"
+    },
+    {
       "id": "2026-08-06-cordie-ringmaster-fukkoku",
       "date": "2026-08-06",
       "endDate": "2026-08-24",
