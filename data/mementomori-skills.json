@@ -17992,7 +17992,7 @@
         },
         {
           "when": "劇化が付いているとき",
-          "mode": "passive",
+          "mode": "conditional",
           "target": "自身",
           "effects": [
             {
@@ -18002,7 +18002,7 @@
         },
         {
           "when": "劇化が付いているとき",
-          "mode": "passive",
+          "mode": "conditional",
           "target": "攻撃力が高い敵3体",
           "effects": [
             {

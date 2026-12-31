@@ -30,3 +30,4 @@
 .fields{padding:10px}
 
 .bouquet button[aria-pressed="true"]{background:#532870;color:white;border-color:#532870;font-weight:bold}
+.skill-fold>.hint{margin:0;padding:12px 16px;background:#f5eff9;font-size:14px;line-height:1.7}
