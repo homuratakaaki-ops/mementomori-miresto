@@ -71,7 +71,7 @@ ${n===7?orderCheck:''}
      // Prefer the hand-written card and its existing fragment on both pages.
      if(rows.some(r=>r.y===y&&r.g===g&&r.effect===effect))continue;
      const key=(stack?'pair-stack-':'pair-')+a+'-'+i+'-'+b+'-'+j;
-     let pairNote = note;
+     let pairNote = note;\n     if (effect === "多重バリア" && (a === "cerberus_candy" || b === "cerberus_candy")) {\n       pairNote = "同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。";\n     }
      if (b === "yurdiz" && j === 4 && effect === "アクティブ回復") {
        pairNote = note.replace("反復回復の加算回数や満HP時の挙動は要検証。",
          "満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。");
