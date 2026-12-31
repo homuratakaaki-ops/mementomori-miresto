@@ -1,6 +1,6 @@
 <nav class="review-nav" aria-label="評価と育成"><a href="#rating">評価</a><a href="#copies">1枚・凸</a><a href="#weapon">武器</a><a href="#skillGuide">スキル</a><a href="#test">検証</a><a href="#team">編成</a></nav>
 <div class="box"><b>キャラLv240以上・スキル最大で評価</b></div>
-<section class="box" id="rating"><div class="k">引くべき？　｜　12月30日 暫定評価</div>
+<section class="box" id="rating"><div class="k">引くべき？　｜　12月31日 暫定評価</div>
 <h2 class="review-title">硬く残り、味方の火力も伸ばす。<br>長期戦で真価を発揮するアタッカー兼サポーター</h2>
 <p>冥エルフリンデは毎ターン、自身と攻撃力の高い味方2体に「傲慢の悪魔」を配ります。最大10スタックで自身の攻撃が強化され、腕力を基準とする直接攻撃で多重バリアやダメージ無効を突破できます。被ダメージ減少と遮断で粘り強い反面、素のスピードは2949と速くなく、序盤に決める編成には不向きです。</p>
 <div class="tint"><b>引く前の判断</b><br>長期戦を得意とする主力がいる人、ルスティカやフィアーで無窮の塔を進めている人には有力候補。支援目的なら1枚でも役割があります。自身を主力にするなら腕力、HP、専用武器への投資が重要。速攻中心で手持ちに耐久補助が少ないなら優先度は下がります。初回PUは終了しています。<a href="#difference">初登場時からの評価の変化を見る</a></div>
