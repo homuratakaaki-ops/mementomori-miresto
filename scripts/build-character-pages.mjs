@@ -83,28 +83,28 @@ function writeIfChanged(path, content) {
  * 生成時に埋めてある。
  */
 function characterPageHtml({ pairs, character, metaHtml, skillListHtml, description, ads, analytics, affiliation, weaponPassive }) {
-  const reviewKey = { enuma_elish: "enuma", shizu_snow: "shizu", rivelia: "rivelia", sivi: "sivi", cerberus: "cerberus", aa_dark: "aa", wheeler: "wheeler", sophia: "sophia", rea: "rea", elfriede_superbia: "elfriede-superbia", yurdiz: "yurdiz" }[character.id];
+  const reviewKey = { enuma_elish: "enuma", shizu_snow: "shizu", rivelia: "rivelia", sivi: "sivi", cerberus: "cerberus", aa_dark: "aa", wheeler: "wheeler", sophia: "sophia", rea: "rea", elfriede_superbia: "elfriede-superbia", yurdiz: "yurdiz", paladea: "paladea" }[character.id];
   const review = part => readFileSync(join(ROOT, "scripts", reviewKey + "-" + part + ".inc"), "utf8").trim();
-  if (reviewKey === "yurdiz") {
+  if (reviewKey === "yurdiz" || reviewKey === "paladea") {
     // 新しい開催が追加されたら、予告・切替にも対応する共通履歴に戻す。
     const history = character.pickupHistory;
-    if (history.length === 3 && history.every(item => item.startTime && item.endTime && item.endDate) &&
+    if (history.length === (reviewKey === "paladea" ? 6 : 3) && history.every(item => item.startTime && item.endTime && item.endDate) &&
         !metaHtml.includes("data-gacha-timeline=")) {
       const shortDate = date => date.split("-").map(Number).join("/");
       const items = history.map(item => {
         const start = shortDate(item.date);
         const end = shortDate(item.endDate).split("/").slice(1).join("/");
-        const label = item.round === 1 ? "初登場" : "復刻";
+        const label = item.round === 1 ? "初登場" : item.kind === "星の導き" ? "星の導き" : "復刻";
         return `<li>${label}　${start} ${renderer.escapeHtml(item.startTime)}〜${end} ${renderer.escapeHtml(item.endTime)}</li>`;
       });
-      const detail = `<details class="pickup-history"><summary>PU履歴（全3回）</summary><ol>${items.join("")}</ol>` +
-        "<small>日本時間。初回の開始時刻は報道とゲームデータの写し、第2回の時刻・終了日は有志公開データを参照。</small></details>";
+      const detail = `<details class="pickup-history"><summary>PU履歴（全${history.length}回）</summary><ol>${items.join("")}</ol>` +
+        (reviewKey === "paladea" ? "<small>日本時間。第4回は有志公開データのみ。第1回の終了時刻と第5回の時刻も同資料を参照。</small></details>" : "<small>日本時間。初回の開始時刻は報道とゲームデータの写し、第2回の時刻・終了日は有志公開データを参照。</small></details>");
       metaHtml = metaHtml.replace(/<details class="pickup-history">.*?<\/details>/, detail);
     }
     const hints = review("hints").split("\n");
     let index = 0;
     skillListHtml = skillListHtml.replace(/<\/details>\s*<\/article>/g, end => hints[index++] + end);
-    if (index !== 4 || hints.length !== 4) throw new Error("ユルディズのスキル補足位置を確認してください");
+    if (index !== 4 || hints.length !== 4) throw new Error("キャラのスキル補足位置を確認してください");
   }
   const pageTitle = character.searchTitle || renderer.pageTitle(character);
   const notePanelHeading = character.notePanelHeading || "評価・運用メモはnoteへ";
@@ -146,8 +146,8 @@ function characterPageHtml({ pairs, character, metaHtml, skillListHtml, descript
   <link rel="stylesheet" href="../../${versioned("assets/skill-fold.css")}">${pairs ? `
 <!-- pairs:assets --><link rel="stylesheet" href="../../${versioned("assets/skill-pairs.css")}"><script defer src="../../${versioned("js/skill-pairs.js")}"></script><!-- /pairs:assets -->` : ""}
 ${reviewKey ? `  <link rel="stylesheet" href="../../${versioned("assets/" + reviewKey + "-review.css")}">
-  <script defer src="../../${versioned("js/enuma-review.js")}"></script>${reviewKey === "yurdiz" ? `
-  <script defer src="../../${versioned("js/yurdiz-review.js")}"></script>` : ""}
+  <script defer src="../../${versioned("js/enuma-review.js")}"></script>${["yurdiz", "paladea"].includes(reviewKey) ? `
+  <script defer src="../../${versioned("js/" + reviewKey + "-review.js")}"></script>` : ""}
 ` : ""}  <script src="../../${versioned("js/gacha-status.js")}" defer></script>
   <script src="../../${versioned("js/render-character.js")}" defer></script>
   <script src="../../${versioned("js/character-page.js")}" defer></script>${metaHtml.includes(" data-gacha-timeline=") ? `\n  <script src="../../${versioned("js/gacha-switch.js")}" defer></script>` : ""}

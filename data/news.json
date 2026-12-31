@@ -982,6 +982,13 @@
       "kind": "サイト更新",
       "text": "ユルディズの評価と育成目安を追加。専用URの効果と、2ターン目の「狼と人の絆」を試算できます。",
       "url": "pages/characters/yurdiz.html"
+    },
+    {
+      "id": "2026-12-31-paladea-review",
+      "date": "2026-12-31",
+      "kind": "サイト更新",
+      "text": "パラデアの評価とブラックバレット発動確率計算機を追加しました。",
+      "url": "pages/characters/paladea.html"
     }
   ]
 }
