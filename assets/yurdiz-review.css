@@ -1,0 +1,240 @@
+body[data-character-id="yurdiz"] .review-nav {
+  display: flex;
+  justify-content: center;
+  gap: clamp(12px, 4vw, 36px);
+  padding: 11px 0;
+  background: white;
+  border-bottom: 1px solid #dbe2ea;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  font-weight: 700;
+  font-size: 14px;
+}
+body[data-character-id="yurdiz"] .review-nav a {
+  text-decoration: none;
+}
+body[data-character-id="yurdiz"] main [id] {
+  scroll-margin-top: 62px;
+}
+body[data-character-id="yurdiz"] .box {
+  background: white;
+  border: 1px solid #dce4eb;
+  border-radius: 14px;
+  padding: clamp(14px, 3vw, 24px);
+  margin-bottom: 15px;
+}
+body[data-character-id="yurdiz"] .box h2,
+body[data-character-id="yurdiz"] h2#skillGuide {
+  font-size: 20px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+  color: #183a56;
+}
+body[data-character-id="yurdiz"] .box p {
+  margin: 8px 0;
+}
+body[data-character-id="yurdiz"] .box h3 {
+  font-size: 16px;
+  margin: 16px 0 4px;
+}
+body[data-character-id="yurdiz"] .k {
+  font-size: 12px;
+  color: #85551f;
+  letter-spacing: 0.09em;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+body[data-character-id="yurdiz"] .hint {
+  color: #536879;
+  font-size: 13px;
+}
+body[data-character-id="yurdiz"] .row {
+  display: grid;
+  grid-template-columns: 5em 2em 1fr;
+  align-items: center;
+  border-top: 1px solid #e4eaf0;
+  padding: 11px 0;
+  font-size: 14px;
+}
+body[data-character-id="yurdiz"] .row b {
+  font-size: 18px;
+  color: #197568;
+  text-align: center;
+}
+body[data-character-id="yurdiz"] .row span {
+  padding-left: 6px;
+}
+body[data-character-id="yurdiz"] .tabs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 5px;
+  margin: 12px 0;
+}
+body[data-character-id="yurdiz"] #copies button {
+  font: inherit;
+  cursor: pointer;
+  padding: 8px 0;
+  border: 1px solid #bfccd9;
+  background: white;
+  border-radius: 9px;
+  color: #23465e;
+  font-weight: bold;
+  font-size: 14px;
+}
+body[data-character-id="yurdiz"] #copies button span {
+  display: block;
+  font-size: 12px;
+}
+body[data-character-id="yurdiz"] #copies button[aria-pressed="true"] {
+  background: #235473;
+  color: white;
+}
+body[data-character-id="yurdiz"] .tint {
+  background: #edf5f9;
+  border-radius: 10px;
+  padding: 14px;
+  margin: 10px 0;
+}
+body[data-character-id="yurdiz"] .tint strong {
+  font-size: 18px;
+  color: #164b6c;
+}
+body[data-character-id="yurdiz"] input {
+  width: 60px;
+  padding: 6px;
+  border: 1px solid #95adbf;
+  border-radius: 6px;
+  font-size: 16px;
+}
+body[data-character-id="yurdiz"] output {
+  font-weight: bold;
+  color: #18577a;
+  margin-left: 10px;
+}
+body[data-character-id="yurdiz"] .box summary {
+  cursor: pointer;
+  font-weight: bold;
+  color: #204a69;
+  padding: 9px 0;
+}
+body[data-character-id="yurdiz"] .box details + details {
+  border-top: 1px solid #dae3ea;
+}
+body[data-character-id="yurdiz"] .box details p {
+  padding-bottom: 8px;
+}
+body[data-character-id="yurdiz"] .link {
+  display: block;
+  padding: 7px 0;
+}
+body[data-character-id="yurdiz"] table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+  line-height: 1.55;
+}
+body[data-character-id="yurdiz"] td,
+body[data-character-id="yurdiz"] th {
+  text-align: left;
+  border-bottom: 1px solid #dce4eb;
+  padding: 10px 5px;
+}
+body[data-character-id="yurdiz"] th {
+  color: #204a69;
+  white-space: nowrap;
+}
+body[data-character-id="yurdiz"] thead {
+  background: #edf5f9;
+}
+body[data-character-id="yurdiz"] tr.goal {
+  background: #e6f6ed;
+}
+body[data-character-id="yurdiz"] .tabs {
+  grid-template-columns: repeat(4, 1fr);
+}
+body[data-character-id="yurdiz"] .tabs button {
+  font-size: 13px;
+}
+body[data-character-id="yurdiz"] .row {
+  grid-template-columns: 5em 3em 1fr;
+}
+body[data-character-id="yurdiz"] .row b {
+  font-size: 14px;
+}
+body[data-character-id="yurdiz"] .n {
+  background: #fff5df;
+  border-left: 3px solid #ce983b;
+  padding: 10px;
+  font-size: 14px;
+}
+body[data-character-id="yurdiz"] .box h3 {
+  margin-bottom: 9px;
+}
+body[data-character-id="yurdiz"] .review-nav {
+  gap: clamp(10px, 3vw, 24px);
+}
+@media (max-width: 380px) {
+  body[data-character-id="yurdiz"] .box {
+    padding: 12px;
+  }
+  body[data-character-id="yurdiz"] table {
+    font-size: 13px;
+  }
+  body[data-character-id="yurdiz"] td,
+  body[data-character-id="yurdiz"] th {
+    padding: 9px 3px;
+  }
+  body[data-character-id="yurdiz"] .review-nav {
+    font-size: 13px;
+  }
+  body[data-character-id="yurdiz"] .tabs {
+    gap: 3px;
+  }
+}
+body[data-character-id="yurdiz"] .box {
+  font-size: 15px;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+body[data-character-id="yurdiz"] .review-nav {
+  padding-inline: 4px;
+  flex-wrap: wrap;
+}
+body[data-character-id="yurdiz"] .review-nav a {
+  color: #215479;
+}
+body[data-character-id="yurdiz"] #copies .tabs button {
+  min-width: 0;
+}
+body[data-character-id="yurdiz"] #copies td:nth-child(2) {
+  white-space: nowrap;
+}
+body[data-character-id="yurdiz"] #copies th,
+body[data-character-id="yurdiz"] #copies td {
+  padding-inline: 4px;
+}
+
+
+body[data-character-id="yurdiz"] .review-nav {position:sticky} body[data-character-id="yurdiz"] .box table{table-layout:fixed; width:100%} body[data-character-id="yurdiz"] .box td,body[data-character-id="yurdiz"] .box th{overflow-wrap:anywhere} body[data-character-id="yurdiz"] .box td:nth-child(2){white-space:normal} body[data-character-id="yurdiz"] #copies td:nth-child(2){white-space:nowrap} body[data-character-id="yurdiz"] #weapon th:nth-child(1){width:3.8em} body[data-character-id="yurdiz"] #copy-calculator{margin-top:12px} body[data-character-id="yurdiz"] #weapon td{overflow-wrap:anywhere} #copies .tabs button{padding:9px 3px} .box a{overflow-wrap:anywhere}
+
+#weapon th small{white-space:nowrap}
+
+#weapon th small{white-space:nowrap} #weapon td,#weapon th{padding-inline:3px} #weapon th:first-child{width:4.1em} #arcana-fold th:first-child{width:4.3em} #arcana-fold th,#arcana-fold td{white-space:normal;overflow-wrap:anywhere} #arcana-fold th[scope=row]{white-space:nowrap} .box table{font-variant-numeric:tabular-nums} .box .row span{min-width:0} .box .row b{overflow-wrap:normal} .pickup-history ol{padding-left:1.8em;margin:8px 0;color:#183a56;font-size:13px;line-height:1.7} .pickup-history li{overflow-wrap:anywhere} @media(max-width:360px){#weapon table,#arcana-fold table{font-size:12px} #weapon th:first-child{width:4.3em}}
+
+body[data-character-id="yurdiz"] #weapon th:first-child{width:5.8em}
+
+body[data-character-id="yurdiz"] .box table th {white-space:normal;overflow-wrap:anywhere}
+body[data-character-id="yurdiz"] .box table th[scope=row]{white-space:nowrap}
+body[data-character-id=yurdiz] .review-nav{gap:clamp(8px,3vw,32px);font-size:clamp(12px,3.5vw,15px)}
+body[data-character-id=yurdiz] .box .k,.review-nav a{color:#146657}
+body[data-character-id=yurdiz] .box .tint,#sim{background:#edf8f3;color:#183e39;border-radius:12px;padding:14px}
+.box h3{font-size:1.02rem;margin:20px 0 6px}.box p,.box li{line-height:1.8}.box li+li{margin-top:6px}.box ul{padding-left:1.3em}
+#sim label{display:block;padding:6px 0;cursor:pointer}#sim input{accent-color:#167362;width:17px;height:17px;vertical-align:middle}
+#sim output{font-weight:bold;display:block;padding:10px 0 4px;color:#105547}
+#sim progress{width:100%;height:18px;accent-color:#167362}
+body[data-character-id=yurdiz] #sim p{font-size:14px;margin:6px 0}
+body[data-character-id=yurdiz] .box td,body[data-character-id=yurdiz] .box th{white-space:normal;overflow-wrap:anywhere}
+body[data-character-id=yurdiz] .box .row{grid-template-columns:5em 2em 1fr}
+body[data-character-id=yurdiz] .box .link{display:block;margin:6px 0}
+@media(max-width:360px){body[data-character-id=yurdiz] .review-nav{gap:8px}.box .row{font-size:13px}}

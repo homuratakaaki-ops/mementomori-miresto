@@ -975,6 +975,13 @@
       "kind": "サイト更新",
       "text": "［スペルビアの眷属］エルフリンデの評価と育成目安を追加。傲慢の悪魔、1枚での支援、専用武器比較、アルカナの段階別効果を整理しました。",
       "url": "pages/characters/elfriede_superbia.html"
+    },
+    {
+      "id": "2026-12-31-yurdiz-review",
+      "date": "2026-12-31",
+      "kind": "サイト更新",
+      "text": "ユルディズの評価と育成目安を追加。専用URの効果と、2ターン目の「狼と人の絆」を試算できます。",
+      "url": "pages/characters/yurdiz.html"
     }
   ]
 }

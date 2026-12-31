@@ -3984,24 +3984,42 @@
       "speed": 3146,
       "availability": "PU・運命",
       "gachaStatus": "",
-      "roleMemo": "狼と人の絆で味方と自身を強化するウォーリア",
+      "roleMemo": "翠の主力を守り、回復のたびに攻撃力と命中率を伸ばす",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/yildiz/",
       "pickupHistory": [
         {
           "date": "2025-08-14",
+          "startTime": "16:30",
+          "endDate": "2025-08-28",
+          "endTime": "14:29",
+          "endTimeSource": "BOI https://boi.jp/250814o2/ 開始時刻は https://gamebiz.jp/news/410780",
           "kind": "PU",
           "round": 1
         },
         {
+          "date": "2026-03-09",
+          "startTime": "14:30",
+          "endDate": "2026-03-24",
+          "endTime": "14:29",
+          "endTimeSource": "開始日は公式X https://x.com/mementomori_boi/status/2030116434995773847 時刻・終了日は有志公開のゲームデータの写し（01fa52b）",
+          "kind": "復刻",
+          "round": 2
+        },
+        {
           "date": "2026-08-31",
+          "startTime": "16:30",
           "endDate": "2026-09-15",
+          "endTime": "14:29",
+          "endTimeSource": "公式X https://x.com/mementomori_boi/status/2094327624952844676",
           "kind": "復刻",
           "round": 3
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 3,
+      "searchTitle": "ユルディズの評価・専用武器と狼と人の絆の使い方｜ミレスト",
+      "searchDescription": "ユルディズは1枚で使える？ 翠の主力を守る専用URの効果、回復で絆が増える条件、2ターン目のS2に間に合う行動順を試算できます。"
     },
     {
       "id": "stella_holy_dark_star",
@@ -35465,7 +35483,7 @@
       "multiplierText": "物理280%×4回",
       "duration": "",
       "ct": 4,
-      "condition": "自身HPを最大HP5%回復。攻撃前、狼と人の絆が10スタックなら物理1120%",
+      "condition": "自身HPを最大HP5%回復。攻撃前、狼と人の絆が10スタックなら物理1120%×4回（合計4480%）",
       "exclusiveWeapon": "専用武器効果なし",
       "compareMemo": "攻撃力+18% / HP+22% / 弱体効果命中+10%",
       "noteUrl": "",
@@ -35478,8 +35496,8 @@
         "exclusiveLv1Total": 1120,
         "exclusiveLv2Total": 1120,
         "exclusiveLv3Total": 1120,
-        "conditionMaxTotal": 1120,
-        "conditionMaxNote": "",
+        "conditionMaxTotal": 4480,
+        "conditionMaxNote": "攻撃前に「狼と人の絆」が10スタックなら1120%×4回",
         "powerType": "通常攻撃倍率",
         "maxStacks": null,
         "realityRank": "中",
@@ -35495,7 +35513,7 @@
           "text": "攻撃力が最も高い敵に物理280%×4回"
         },
         {
-          "text": "攻撃前に「狼と人の絆」が10スタックなら物理1120%"
+          "text": "攻撃前に「狼と人の絆」が10スタックなら物理1120%×4回（合計4480%）"
         }
       ],
       "flow": [
@@ -35524,7 +35542,8 @@
             {
               "text": "物理攻撃のダメージが変わる",
               "condition": "攻撃前に「狼と人の絆」が10スタックなら",
-              "multiplier": "物理1120%"
+              "multiplier": "物理1120%×4回",
+              "damageTotal": "conditionMax"
             }
           ]
         }
@@ -35614,7 +35633,7 @@
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/yildiz/",
-      "plainSummary": "回復が発動するたび攻撃力と命中が積み上がるエンジン。",
+      "plainSummary": "回復が発動するたび、自身と味方1人の攻撃力・命中率が上昇。",
       "steps": [
         {
           "text": "自身か味方のアクティブスキルでHP回復効果が発動するたび、自身と自身以外の攻撃力が最も高い味方に「狼と人の絆」を1スタック付与(最大10スタック、解除不可)",
@@ -35650,7 +35669,7 @@
       ],
       "synergyNotes": [
         {
-          "text": "アクティブ回復を多く供給する味方(例: コベルの3回連続回復、イディーネの3回回復)がいるとS2の解禁条件(10スタック)に早く届く。",
+          "text": "コベルやイディーネのS2は3回回復。各回が絆に数えられれば、ユルディズのS2を早く強化できます。",
           "reason": "スタック付与条件がアクティブスキルによるHP回復効果の発動時のため"
         }
       ]

@@ -71,12 +71,21 @@ ${n===7?orderCheck:''}
      // Prefer the hand-written card and its existing fragment on both pages.
      if(rows.some(r=>r.y===y&&r.g===g&&r.effect===effect))continue;
      const key=(stack?'pair-stack-':'pair-')+a+'-'+i+'-'+b+'-'+j;
+     let pairNote = note;
+     if (b === "yurdiz" && j === 4 && effect === "アクティブ回復") {
+       pairNote = note.replace("反復回復の加算回数や満HP時の挙動は要検証。",
+         "満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。");
+     }
+     if (b === "yurdiz" && j === 1 && effect === "回復妨害") {
+       pairNote = note.replace("回復発動に連動する効果まで止まるかは未確認。",
+         "不治でも「狼と人の絆」は増えるとの検証報告があり、絆を止める目的には向かない。");
+     }
      const reason=escape(id===a?right:left);
      const summary='S'+(id===a?i:j)+'　'+escape(id===a?left:right)+'。';
      rows.push({key,y,g,effect,reason,summary,html:`<strong class="sp-order">${escape(order)}</strong>
 <p><b>${name(a)} ${i?'S'+i:'属性・タイプ'}</b>　${escape(left)}。</p>
 <p><b>${name(b)} ${j?'S'+j:'属性・タイプ'}</b>　${escape(right)}。</p>
-<p class="sp-limit"><b>条件・注意</b>　${escape(note+(id==="rea"&&a==="irene"&&b==="rea"?" レアがアイリーン以外で最も遅い味方の場合のみ。通常は対象になりにくい。":""))}</p>
+<p class="sp-limit"><b>条件・注意</b>　${escape(pairNote+(id==="rea"&&a==="irene"&&b==="rea"?" レアがアイリーン以外で最も遅い味方の場合のみ。通常は対象になりにくい。":""))}</p>
 <details><summary>根拠のスキルを見る</summary>${skill(a,i)}${skill(b,j)}</details>
 <a href="${href(y)}#${key}">${name(y)}の相性へ →</a>`});
    }
