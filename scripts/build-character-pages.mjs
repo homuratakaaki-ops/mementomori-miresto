@@ -83,12 +83,12 @@ function writeIfChanged(path, content) {
  * 生成時に埋めてある。
  */
 function characterPageHtml({ pairs, character, metaHtml, skillListHtml, description, ads, analytics, affiliation, weaponPassive }) {
-  const reviewKey = { enuma_elish: "enuma", shizu_snow: "shizu", rivelia: "rivelia", sivi: "sivi", cerberus: "cerberus", aa_dark: "aa", wheeler: "wheeler", sophia: "sophia", rea: "rea", elfriede_superbia: "elfriede-superbia", yurdiz: "yurdiz", paladea: "paladea", fia: "fia", natasha_bouquet: "bouquet" }[character.id];
+  const reviewKey = { enuma_elish: "enuma", shizu_snow: "shizu", rivelia: "rivelia", sivi: "sivi", cerberus: "cerberus", cerberus_candy: "cerberus-candy", aa_dark: "aa", wheeler: "wheeler", sophia: "sophia", rea: "rea", elfriede_superbia: "elfriede-superbia", yurdiz: "yurdiz", paladea: "paladea", fia: "fia", natasha_bouquet: "bouquet" }[character.id];
   const review = part => readFileSync(join(ROOT, "scripts", reviewKey + "-" + part + ".inc"), "utf8").trim();
-  if (["yurdiz", "paladea", "fia", "bouquet"].includes(reviewKey)) {
+  if (["yurdiz", "paladea", "fia", "bouquet", "cerberus-candy"].includes(reviewKey)) {
     // 新しい開催が追加されたら、予告・切替にも対応する共通履歴に戻す。
     const history = character.pickupHistory;
-    if (history.length === ({ bouquet: 4, fia: 7, paladea: 6, yurdiz: 3 })[reviewKey] && history.every(item => item.startTime && item.endTime && item.endDate) &&
+    if (history.length === ({ "cerberus-candy": 3, bouquet: 4, fia: 7, paladea: 6, yurdiz: 3 })[reviewKey] && history.every(item => item.startTime && item.endTime && item.endDate) &&
         !metaHtml.includes("data-gacha-timeline=")) {
       const shortDate = date => date.split("-").map(Number).join("/");
       const items = history.map(item => {
@@ -98,7 +98,7 @@ function characterPageHtml({ pairs, character, metaHtml, skillListHtml, descript
         return `<li>${label}　${start} ${renderer.escapeHtml(item.startTime)}〜${end} ${renderer.escapeHtml(item.endTime)}</li>`;
       });
       const detail = `<details class="pickup-history"><summary>PU履歴（全${history.length}回）</summary><ol>${items.join("")}</ol>` +
-        (reviewKey === "bouquet" ? "<small>日本時間。第3回の開始時刻と第4回の時刻は有志公開データの参照値。下部に出典を掲載。</small></details>" : reviewKey === "fia" ? "<small>日本時間。第4・5回は有志公開データのみ。第6回の開始日と第7回の日付は攻略サイトでも確認。第4〜7回の時刻は有志公開データを参照。</small></details>" :
+        (reviewKey === "cerberus-candy" ? "<small>日本時間。第1回の開始・終了は運営発表、第2回の終了日は有志記録との照合、第3回の終了日は攻略サイトを参照。</small></details>" : reviewKey === "bouquet" ? "<small>日本時間。第3回の開始時刻と第4回の時刻は有志公開データの参照値。下部に出典を掲載。</small></details>" : reviewKey === "fia" ? "<small>日本時間。第4・5回は有志公開データのみ。第6回の開始日と第7回の日付は攻略サイトでも確認。第4〜7回の時刻は有志公開データを参照。</small></details>" :
          reviewKey === "paladea" ? "<small>日本時間。第4回は有志公開データのみ。第1回の終了時刻と第5回の時刻も同資料を参照。</small></details>" : "<small>日本時間。初回の開始時刻は報道とゲームデータの写し、第2回の時刻・終了日は有志公開データを参照。</small></details>");
       metaHtml = metaHtml.replace(/<details class="pickup-history">.*?<\/details>/, detail);
     }
