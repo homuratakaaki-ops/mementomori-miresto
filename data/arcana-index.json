@@ -15712,8 +15712,8 @@
             {
               "statKey": "strength",
               "target": "all",
-              "text": "腕力（確認中）",
-              "pending": true
+              "text": "腕力 +キャラLv×70",
+              "pending": false
             }
           ]
         },
@@ -15725,8 +15725,8 @@
             {
               "statKey": "strength",
               "target": "all",
-              "text": "腕力（確認中）",
-              "pending": true
+              "text": "腕力 +キャラLv×70",
+              "pending": false
             },
             {
               "statKey": "counter",
@@ -15750,8 +15750,8 @@
             {
               "statKey": "strength",
               "target": "all",
-              "text": "腕力（確認中）",
-              "pending": true
+              "text": "腕力 +キャラLv×71",
+              "pending": false
             },
             {
               "statKey": "counter",
@@ -15769,8 +15769,8 @@
             {
               "statKey": "strength",
               "target": "all",
-              "text": "腕力（確認中）",
-              "pending": true
+              "text": "腕力 +キャラLv×72",
+              "pending": false
             },
             {
               "statKey": "counter",
@@ -15788,8 +15788,8 @@
             {
               "statKey": "strength",
               "target": "all",
-              "text": "腕力（確認中）",
-              "pending": true
+              "text": "腕力 +キャラLv×73",
+              "pending": false
             },
             {
               "statKey": "counter",
@@ -15807,8 +15807,8 @@
             {
               "statKey": "strength",
               "target": "all",
-              "text": "腕力（確認中）",
-              "pending": true
+              "text": "腕力 +キャラLv×74",
+              "pending": false
             },
             {
               "statKey": "counter",
@@ -15826,8 +15826,8 @@
             {
               "statKey": "strength",
               "target": "all",
-              "text": "腕力（確認中）",
-              "pending": true
+              "text": "腕力 +キャラLv×75",
+              "pending": false
             },
             {
               "statKey": "counter",

@@ -20,6 +20,7 @@ const configs = [
   ["wheeler", "wheeler", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
   ["sophia", "sophia", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
   ["rea", "rea", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
+  ["elfriede_superbia", "elfriede-superbia", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
 ];
 let count = 0;
 for (const [id, key, expected, ranks] of configs) {
@@ -243,3 +244,35 @@ assert.match(reaPage,/2回目以降の開催履歴の公式告知原文、/);
 assert.match(rea.pickupHistory[0].endTimeSource,/https:\/\/boi\.jp\/news\/230331o\.html/);
 assert(news.some(item=>item.text.includes("レアの評価と育成目安を追加")&&item.url==="pages/characters/rea.html"));
 console.log("レア：開催履歴・武器倍率・相性・動画・更新情報 PASS");
+const elfPage = read("pages/characters/elfriede_superbia.html");
+const elf = data.characters.find(c => c.id === "elfriede_superbia");
+assert.equal(elf.showWeaponPassive,true);
+assert.equal(elf.pickupHistory[0].endDate,"2026-11-30");
+assert.equal(elf.pickupHistory[0].endTime,"14:29");
+assert.match(elfPage,/専用武器：運命の槍/);
+const ed1 = data.skills.find(s => s.id === "elfriede_superbia-s1").damage;
+const ed2 = data.skills.find(s => s.id === "elfriede_superbia-s2").damage;
+assert.deepEqual([ed1.baseTotal,ed1.exclusiveLv1Total,ed1.conditionMaxTotal,ed2.baseTotal,ed2.conditionMaxTotal],[1360,2040,2040,2900,4350]);
+const elfRows = [...elfPage.match(/<table class="damage" id="damage-table">([\s\S]*?)<\/table>/)[1].matchAll(/<td>([\d,]+)％<\/td>/g)].map(m=>Number(m[1].replaceAll(",","")));
+assert.deepEqual(elfRows,[2040,3060,3060,3060].flatMap((m,i)=>[m,4350,4500].map(n=>Math.round(n*(i<2?1.2:1.5)))));
+assert.match(elfPage,/与ダメージ増加が2％→5％/);
+assert.match(elfPage,/武器なしなら1スタックにつき与ダメージ2％、最大20％/);
+assert.match(elfPage,/6ターン目までに4回以上50％以上/);
+assert.match(elfPage,/ヴェナティキの回生/);
+assert.match(elfPage,/ボーテスの贖罪/);
+console.log("冥エルフリンデ：枚数・武器・倍率・開催履歴・スタック・アルカナ PASS");
+// 第1稿の独立検収：指定文・リンク・幅の再発防止。
+for (const phrase of [
+  "弱体や行動阻害を受けやすい相手には、レアリティRのアイリスが候補。攻撃力が最も高い味方に多重バリアを付け、残っている間は弱体効果無効にします。冥エルフリンデを守るには、攻撃力を味方の中で最も高くします。",
+  "ミラ</a>は味方全体に再生と最大HP増加、",
+  "イディーネ</a>は専用SSR以上で味方全体に再生、",
+  "フィアー</a>は隣に置いた味方の最大HPを増やします。",
+  "エレイン</a>の回復はHP30％以下になった後なので、50％を保つより立て直す役です。",
+  "ルスティカのシールドは、本人以外でバフの数が最も多い味方に付きます。",
+  "ルスティカやフィアーで無窮の塔を進めている人には有力候補",
+  "約11.05億（記事の表記は約11億）という計算例です。"
+]) assert(elfPage.includes(phrase),phrase);
+assert(!elfPage.includes("弱体効果耐性・無効が問題になる相手との戦いではRアイリス"));
+assert.match(elfPage, /<table class="compact" id="s1-target-count">/);
+assert.match(read("assets/elfriede-superbia-review.css"), /#s1-target-count th:first-child\{width:7\.6em\}/);
+console.log("冥エルフリンデ：第1稿検収の指定6件 PASS");

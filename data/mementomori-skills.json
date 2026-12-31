@@ -4447,7 +4447,7 @@
       "weaponType": "ウォーリア",
       "availability": "ピックアップ",
       "roleMemo": "「傲慢の悪魔」で自身と味方を強化し、スタック数に応じた攻撃とダメージ遮断を持つ冥属性ウォーリア",
-      "noteUrl": "",
+      "noteUrl": "https://note.com/musoudc/n/n8e10c1ccbf01",
       "imageUrl": "",
       "sourceUrl": "https://x.com/mementomori_boi/status/2115708777081303515",
       "pickupHistory": [
@@ -4456,13 +4456,16 @@
           "startTime": "16:30",
           "endDate": "2026-11-30",
           "endTime": "14:29",
-          "endTimeSource": "公式Xの登場告知（https://x.com/mementomori_boi/status/2115708777081303515、2026-10-29確認）",
+          "endTimeSource": "BOI公式告知 https://boi.jp/news/261029o.html（2026-12-30確認、終了14:29）。開始16:30は現行記録・公式X告知文の調査報告による。",
           "kind": "PU",
           "round": 1
         }
       ],
       "pickupCount": 1,
-      "speed": 2949
+      "speed": 2949,
+      "notePanelHeading": "このページの内容",
+      "notePanelSummary": "評価・育成・スキル効果と相性を掲載しています。初登場時の記事もnoteで確認できます。",
+      "showWeaponPassive": true
     },
     {
       "id": "lamis",
@@ -40069,7 +40072,7 @@
       "ct": 4,
       "condition": "攻撃力が高い敵2体に物理680%。物理攻撃前に自身の「傲慢の悪魔」が10スタックの場合、物理1020%に変わる。専用Lv1は対象が3体になり、物理攻撃前の敵生存数が2体なら物理ダメージ1.5倍、1体なら3倍。",
       "exclusiveWeapon": "専用Lv1: 対象が攻撃力が高い敵3体になる。物理攻撃前に敵の生存数が2体なら物理攻撃のダメージ1.5倍、1体なら3倍になる",
-      "compareMemo": "攻撃前の自身のスタック数を参照する。専用Lv1の敵生存数条件とは分けて読む",
+      "compareMemo": "専用武器：運命の槍。",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "",
@@ -40143,7 +40146,8 @@
       ],
       "exclusiveRest": {
         "1": "合計倍率の内訳：敵3体なら通常680%×3体=2040%、物理攻撃前に自身の「傲慢の悪魔」が10スタックなら1020%×3体=3060%。敵2体では1.5倍×2体、敵1体では3倍×1体となり、同じスタック条件での合計は変わらない（1体あたりの倍率は異なる）。"
-      }
+      },
+      "weaponPassive": "攻撃力＋18％、防御貫通＋7,000、物魔防御貫通＋7,000"
     },
     {
       "id": "elfriede_superbia-s2",
