@@ -1606,30 +1606,65 @@
       "reading": {
         "name": "ぱらであ"
       },
-      "catchcopy": "正義の魔女バフと多重バリアで攻防を支える冥属性スナイパー",
+      "catchcopy": "冥の味方を多重バリアで守り、クリティカル20回で反撃",
       "attribute": "冥",
       "weaponType": "スナイパー",
       "speed": 3065,
       "availability": "星の導き",
       "gachaStatus": "",
-      "roleMemo": "高倍率攻撃、クリティカル率スタック、多重バリアを扱うスナイパー",
+      "roleMemo": "冥の味方を多重バリアで守り、クリティカル20回で反撃",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/paladea/",
       "pickupHistory": [
         {
           "date": "2024-03-14",
+          "startTime": "17:30",
+          "endDate": "2024-03-29",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン https://gameline.jp/mementomori/gatya/kikangentei/pickup/pick-paladea/",
           "kind": "PU",
           "round": 1
         },
         {
+          "date": "2024-09-30",
+          "startTime": "16:30",
+          "endDate": "2024-10-18",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン https://gameline.jp/mementomori/gatya/kikangentei/pickup/pick-paladea/",
+          "kind": "復刻",
+          "round": 2
+        },
+        {
+          "date": "2025-03-24",
+          "startTime": "14:30",
+          "endDate": "2025-04-07",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームライン https://gameline.jp/mementomori/gatya/kikangentei/pickup/pick-paladea/",
+          "kind": "復刻",
+          "round": 3
+        },
+        {
+          "date": "2025-11-06",
+          "startTime": "14:30",
+          "endDate": "2025-11-27",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームデータの写し（有志公開・非公式） https://github.com/moonheart/mementomori-masterbook/tree/01fa52b 2026-12-31確認",
+          "kind": "星の導き",
+          "round": 4
+        },
+        {
           "date": "2026-04-15",
+          "startTime": "16:30",
           "endDate": "2026-05-07",
+          "endTime": "14:29",
+          "endTimeSource": "ゲームデータの写し（有志公開・非公式） https://github.com/moonheart/mementomori-masterbook/tree/01fa52b 2026-12-31確認",
           "kind": "星の導き",
           "round": 5
         },
         {
           "date": "2026-10-15",
+          "startTime": "16:30",
           "endDate": "2026-11-09",
           "endTime": "14:29",
           "endTimeSource": "ゲーム内告知（夢爽提供のイベント画面、2026-10-15）",
@@ -1637,7 +1672,9 @@
           "round": 6
         }
       ],
-      "pickupCount": 6
+      "pickupCount": 6,
+      "searchTitle": "パラデアの評価とブラックバレット発動確率計算機｜ミレスト",
+      "searchDescription": "パラデアの多重バリアと専用URの効果、冥編成での育成目安を解説。攻撃回数・命中率・クリティカル率からブラックバレットの発動確率を試算できます。"
     },
     {
       "id": "ophelia",
@@ -16958,13 +16995,13 @@
       "multiplierText": "多重バリア3層 / 追加2層",
       "duration": "解除不可",
       "ct": null,
-      "condition": "バトル開始時、自身に多重バリア3層。自身の最大HP20%以上のダメージを受けると1層消費して無効化。自身が攻撃してクリティカルヒットした場合、1回の攻撃の中でクリティカルヒットが2回発生するごとに攻撃力が高い味方3体に多重バリア1層付与",
+      "condition": "開幕に自身へ多重バリア3層（最大HP20%以上で1層消費）。自身の1回の攻撃でクリティカル2回ごとに、本人を含む冥属性のうち攻撃力が高い3体へ1層追加（最大2層、最大HP10%以上で1層消費）。いずれも解除不可。",
       "exclusiveWeapon": "専用Lv2: バトル開始時、さらに自身以外の冥属性の味方全体に多重バリアを2層付与する。最大HP20%以上のダメージを受けると1層消費して無効化する",
       "compareMemo": "自身と味方に多重バリアを配る耐久支援",
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/paladea/",
-      "plainSummary": "開幕3層バリア。クリティカルするたび冥属性の味方にもバリアを配る。",
+      "plainSummary": "開幕に自身を守り、自分の1回の攻撃でクリティカル2回ごとに冥の味方へバリアを追加。",
       "steps": [
         {
           "text": "バトル開始時、自身に多重バリア3層(最大HP20%以上の被弾で1層消費、解除不可)"
