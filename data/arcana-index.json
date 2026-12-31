@@ -19790,12 +19790,25 @@
       "pickupHistory": [
         {
           "date": "2025-08-14",
+          "endDate": "2025-08-28",
+          "startTime": "16:30",
+          "endTime": "14:29",
           "kind": "PU",
           "round": 1
         },
         {
+          "date": "2026-03-09",
+          "endDate": "2026-03-24",
+          "startTime": "14:30",
+          "endTime": "14:29",
+          "kind": "復刻",
+          "round": 2
+        },
+        {
           "date": "2026-08-31",
           "endDate": "2026-09-15",
+          "startTime": "16:30",
+          "endTime": "14:29",
           "kind": "復刻",
           "round": 3
         }

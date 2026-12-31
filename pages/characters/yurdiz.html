@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ユルディズ | ミレストのメメントモリ分析データ室</title>
-  <meta name="description" content="ユルディズ(翠属性・ウォーリア)のスキル4種を効果の順番・対象・倍率で分解。S1 不屈の牙、S2 星狼の爪撃ほか。">
+  <title>ユルディズの評価・専用武器と狼と人の絆の使い方｜ミレスト</title>
+  <meta name="description" content="ユルディズは1枚で使える？ 翠の主力を守る専用URの効果、回復で絆が増える条件、2ターン目のS2に間に合う行動順を試算できます。">
   <link rel="canonical" href="https://memento.musoudc.com/pages/characters/yurdiz.html">
   <!-- OGP。画像は共通のものを使う（キャラごとの画像生成は未対応） -->
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
   <meta property="og:locale" content="ja_JP">
-  <meta property="og:title" content="ユルディズ | ミレストのメメントモリ分析データ室">
-  <meta property="og:description" content="ユルディズ(翠属性・ウォーリア)のスキル4種を効果の順番・対象・倍率で分解。S1 不屈の牙、S2 星狼の爪撃ほか。">
+  <meta property="og:title" content="ユルディズの評価・専用武器と狼と人の絆の使い方｜ミレスト">
+  <meta property="og:description" content="ユルディズは1枚で使える？ 翠の主力を守る専用URの効果、回復で絆が増える条件、2ターン目のS2に間に合う行動順を試算できます。">
   <meta property="og:url" content="https://memento.musoudc.com/pages/characters/yurdiz.html">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,6 +21,9 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=1519f82e"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
+  <link rel="stylesheet" href="../../assets/yurdiz-review.css?v=d70f5165">
+  <script defer src="../../js/enuma-review.js?v=763e10b6"></script>
+  <script defer src="../../js/yurdiz-review.js?v=fbf2976f"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -45,8 +48,8 @@
       <a class="top-link" href="./index.html">キャラ一覧へ戻る</a>
       <p class="eyebrow">CHARACTER SKILL DATA</p>
       <h1 id="characterName">ユルディズ</h1>
-      <p class="role" id="roleMemo">狼と人の絆で味方と自身を強化するウォーリア</p>
-      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">ウォーリア</span><span class="badge">スピード 3146</span><span class="badge">入手 PU・運命</span><details class="pickup-history"><summary>PU履歴</summary><span class="badge">PU履歴 全3回（日付収録2回）：1回目 2025/8/14 / 3回目 2026/8/31〜9/15（終了）</span></details></div>
+      <p class="role" id="roleMemo">翠の主力を守り、回復のたびに攻撃力と命中率を伸ばす</p>
+      <div class="meta-row" id="characterMeta"><span class="badge attribute">翠</span><span class="badge">ウォーリア</span><span class="badge">スピード 3146</span><span class="badge">入手 PU・運命</span><details class="pickup-history"><summary>PU履歴（全3回）</summary><ol><li>初登場　2025/8/14 16:30〜8/28 14:29</li><li>復刻　2026/3/9 14:30〜3/24 14:29</li><li>復刻　2026/8/31 16:30〜9/15 14:29</li></ol><small>日本時間。初回の開始時刻は報道とゲームデータの写し、第2回の時刻・終了日は有志公開データを参照。</small></details></div>
 <!-- arcana:jump --><p class="arcana-jump"><a href="#arcana">所属アルカナ（1件）へ</a></p><!-- /arcana:jump -->
     </div>
   </header>
@@ -57,7 +60,32 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <h2 id="skillGuide">スキルの説明</h2>
+<nav aria-label="評価と育成" class="review-nav"><a href="#rating">評価</a><a href="#copies">1枚・凸</a><a href="#weapon">武器</a><a href="#skillGuide">スキル</a><a href="#test">検証</a><a href="#team">編成</a></nav>
+<div class="box"><b>キャラLv240以上・スキル最大で評価</b></div>
+<section class="box" id="rating"><div class="k">引くべき？　｜　12月31日 暫定評価</div>
+<h2 class="review-title">翠の主力があと一撃を耐えれば勝てるなら、まずは1枚</h2>
+<p>ユルディズは戦闘開始時に、自分と、自分以外で攻撃力が最も高い味方1人の防御を強化します。コルディやフィアーを守りたいなら、まず編成画面でそのキャラの攻撃力がほかの味方を上回っているか確認しましょう。</p>
+<div class="tint"><b>最初の目標は、SR1枚＋専用武器UR。</b><br/>翠の味方への防御力・物理防御力の強化が各20%から各80%に。開幕から効くので、守るだけなら回復役を増やす必要はありません。</div>
+<p>逆に、主力だけ生き残り、ほかの4人が倒れて負けるなら優先度は下がります。味方全体を守りたい場合は、ミラなど全体の生存を支えられるキャラも候補です。</p>
+<p>攻撃面は回復の回数次第。「狼と人の絆」が重なると、攻撃力と命中率が最大で各80%上がります。<a href="#test">2ターン目までに何回積めるか試す</a></p>
+<h3>どこで使う？</h3><div class="row">対人戦<b>◎</b><span>物理攻撃で主力を倒されるときに。先に動ければ、敵の攻撃役への新しい強化も70%で妨げられます（耐性で変動）。</span></div><div class="row">メイン<b>○</b><span>主力があと一撃を耐えれば勝てる場面に。支援役が先に全滅するなら、味方全体を守る手段を優先。</span></div><div class="row">無窮の塔<b>◎</b><span>フィアーやコルディを長く生かし、次のスキルまでつなぐ編成に。敵の強化を止めたい階ではS1も有効です。</span></div><div class="row">翠の塔<b>◎</b><span>守る味方が必ず翠になるため、専用URの追加効果を活かしやすい場所です。</span></div><div class="row">ギルド戦<b>○</b><span>物理攻撃が中心の相手に。魔法攻撃には物理防御力と物理クリダメ緩和が効きません。</span></div><div class="row">レイド<b>△</b><span>長期戦で攻撃力と命中率を伸ばせます。命中が足りているなら、ほかの火力支援役と総ダメージを比較。</span></div><p class="hint">◎は特に向く場面、○は相手や編成次第、△はほかの候補と比較したい場面です。</p></section>
+<section class="box" id="copies"><h2>1枚だけでも使える？</h2>
+<p><b>レベルリンクでLv240以上にできれば、SR1枚でも支援倍率は同じです。</b> 開幕の防御強化、回復に連動する絆、S1のバフ無効が使えます。</p>
+<div class="tint"><b>凸するかは、誰が先に倒れるかで判断。</b><br/>守りたい主力が倒れるなら、まず主力の防具とユルディズの専用URを確認。ユルディズが先に倒れて絆が増えなくなるなら、本人の耐久を上げる意味があります。</div>
+<p>本人のS2で敵を倒したい場合も凸が候補です。10スタックでも攻撃倍率の元になるのは本人の攻撃力。支援役として1枚確保する場合と、火力役まで任せる場合で育成の目標を分けましょう。</p>
+<details id="copy-calculator"><summary>必要枚数を確認する（同名SRの累計）</summary>
+<p class="hint">翠属性：本体込み4枚でUR＋、8枚でLR、20枚でLR＋5（別途同属性素材が必要）。LR＋5でメタトロン武具の装備条件を満たします。</p>
+<div class="tabs"><button aria-pressed="false" data-count="1" data-rank="SR" type="button">SR<span>1枚</span></button><button aria-pressed="false" data-count="4" data-rank="UR＋" type="button">UR＋<span>4枚</span></button><button aria-pressed="false" data-count="8" data-rank="LR" type="button">LR<span>8枚</span></button><button aria-pressed="false" data-count="20" data-rank="LR＋5" type="button">LR＋5<span>20枚</span></button></div>
+<label>確保済み <input inputmode="numeric" max="999" min="0" step="1" type="number" value="0"/> 枚</label><output aria-live="polite"></output><p class="hint">本体・進化に使った分・パック入手分を含む累計です。</p>
+<a class="link" href="../../evolution-guide.html">進化素材・枚数の根拠を見る ↗</a><a class="link" href="../../gacha-calc.html">必要なダイヤとガチャ回数を計算する ↗</a></details></section>
+<section class="box" id="weapon"><div class="k">専用武器　シヤフ・ディシ</div><h2>翠を守るならUR。バフ無効の範囲を広げるならSSR</h2>
+<table><thead><tr><th>段階</th><th>変わる効果</th><th>役立つ場面</th></tr></thead><tbody><tr><td>なし</td><td>S1は敵2体に各620%</td><td>開幕支援と絆は使用可能</td></tr><tr><td>SSR<br><small>専用Lv1</small></td><td>S1が敵3体に</td><td>バフ無効を狙える相手が増える</td></tr><tr><td>UR<br><small>専用Lv2</small></td><td>翠への防御強化が上昇</td><td>物理攻撃から主力を守る</td></tr><tr><td>LR<br><small>専用Lv3</small></td><td>S1が各680%に</td><td>本人の初撃を伸ばす</td></tr></tbody></table>
+<h3>専用URで、誰がどれだけ硬くなる？</h3>
+<table><thead><tr><th>対象</th><th>防御力</th><th>物理防御力</th><th>物理クリダメ緩和</th></tr></thead><tbody><tr><td>本人・翠の味方</td><td>＋80%</td><td>＋80%</td><td>＋40%</td></tr><tr><td>翠以外の味方</td><td>＋20%</td><td>＋20%</td><td>＋20%</td></tr></tbody></table>
+<p>武器なし・SSRは全属性とも3項目が各＋20%。対象は本人と味方1人です。専用URにしても、翠以外の主力への倍率は変わりません。</p>
+<div class="tint"><b>防御力＋80%でも、受けるダメージが80%減るわけではありません。</b> たとえば元の防御力が10万なら増加分は8万、30万なら24万。ほかの補正を除いた例です。主力の防具が育つほど増加分も大きくなります。</div>
+<details><summary>専用パッシブを同じLv240で比較</summary><table><thead><tr><th>武器</th><th>攻撃力</th><th>HP</th><th>弱体効果命中</th></tr></thead><tbody><tr><td>SSR</td><td>＋15%</td><td>＋18%</td><td>＋8%</td></tr><tr><td>UR</td><td>＋16%</td><td>＋20%</td><td>＋9%</td></tr><tr><td>LR</td><td>＋18%</td><td>＋22%</td><td>＋10%</td></tr></tbody></table><p>ゲームデータの写しに基づく参照値。LRのS1は620%から680%へ約9.7%上昇。絆の増加量や上限は変わりません。</p></details></section>
+<h2 id="skillGuide">スキルの説明</h2>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
@@ -98,7 +126,7 @@
         </details>
 
         </div>
-        </details>
+        <p class="tint">すでに付いているバフは残り、解除不可のバフも防げません。70%はスキルの表記値で、実際の成功率は相手の耐性などにも左右されます。</p></details>
       </article>
 
       <article class="skill-card" id="skill-2">
@@ -120,7 +148,7 @@
 
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>攻撃力が最も高い敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">280%</span>×4回</span><span class="flow-total">倍率合計 1120%（4回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">攻撃前に「狼と人の絆」が10スタックなら</span>物理攻撃のダメージが変わる<span class="flow-chip num">物理<span class="ratio">1120%</span></span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>物理攻撃<span class="flow-chip num">物理<span class="ratio">280%</span>×4回</span><span class="flow-total">倍率合計 1120%（4回分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">攻撃前に「狼と人の絆」が10スタックなら</span>物理攻撃のダメージが変わる<span class="flow-chip num">物理<span class="ratio">1120%</span>×4回</span><span class="flow-total">条件時：倍率合計 4480%</span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -133,14 +161,14 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">自身HPを最大HP5%回復。攻撃前、狼と人の絆が10スタックなら物理<span class="ratio">1120%</span></p>
+            <p class="original-text-main">自身HPを最大HP5%回復。攻撃前、狼と人の絆が10スタックなら物理<span class="ratio">1120%</span>×4回（合計4480%）</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/yildiz/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
         </details>
 
         </div>
-        </details>
+        <p class="tint">通常は280%×4回。攻撃前に絆が10なら、1発ごとに1120%へ変わります。通常分との足し算はしません。</p></details>
       </article>
 
       <article class="skill-card" id="skill-3">
@@ -182,14 +210,14 @@
         </details>
 
         </div>
-        </details>
+        <p class="tint">開幕の攻撃力強化が入る前に対象を決めます。最大HPが2倍になるのは本人だけです。</p></details>
       </article>
 
       <article class="skill-card" id="skill-4">
         <details class="skill-fold">
         <summary class="skill-head">
           <h2><span>S4</span> 揺るがぬ誓い <small>パッシブ</small></h2>
-          <span class="summary">回復が発動するたび攻撃力と命中が積み上がるエンジン。</span>
+          <span class="summary">回復が発動するたび、自身と味方1人の攻撃力・命中率が上昇。</span>
 
         </summary>
         <div class="skill-body">
@@ -212,7 +240,7 @@
 
           <div><h3 class="block-title">かみ合わせ</h3><ul class="verification-list synergy-list">
         <li>
-          アクティブ回復を多く供給する味方(例: コベルの3回連続回復、イディーネの3回回復)がいるとS2の解禁条件(10スタック)に早く届く。
+          コベルやイディーネのS2は3回回復。各回が絆に数えられれば、ユルディズのS2を早く強化できます。
           <br><span class="reason">根拠: スタック付与条件がアクティブスキルによるHP回復効果の発動時のため</span>
         </li>
       </ul></div>
@@ -229,7 +257,7 @@
         </details>
 
         </div>
-        </details>
+        <p class="tint">絆を付けるたび、その時点の攻撃力で味方1人を選びます。満HPや不治でも増えたとの検証報告があります。再生は対象外です。</p></details>
       </article>
 </section>
 <!-- pairs:start --><section class="sp" id="matchups">
@@ -268,7 +296,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>[冬暁の渡り鳥]ルスティカ S1</b>　6ターン目まで攻撃前に自己回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./rustica_winter.html#skill-1">[冬暁の渡り鳥]ルスティカ S1　灰雪を纏う乙鳥</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./rustica_winter.html#pair-rustica_winter-1-yurdiz-4">[冬暁の渡り鳥]ルスティカの相性へ →</a></div></details>
 <details class="person" id="pair-yurdiz-1-idyne-3" style="--attr:#086643;--bg:#dcf5e9">
@@ -284,7 +312,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>コベル S2</b>　HP割合が最低の味方を繰り返し回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./kobell.html#skill-2">コベル S2　山の恵み…？</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./kobell.html#pair-kobell-2-yurdiz-4">コベルの相性へ →</a></div></details>
 <details class="person" id="pair-paula-1-yurdiz-4" style="--attr:#086643;--bg:#dcf5e9">
@@ -292,7 +320,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>ポーラ S1</b>　6ターン目まで攻撃前に自己回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./paula.html#skill-1">ポーラ S1　シャインバレット</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./paula.html#pair-paula-1-yurdiz-4">ポーラの相性へ →</a></div></details>
 <details class="person" id="pair-mira-1-yurdiz-4" style="--attr:#086643;--bg:#dcf5e9">
@@ -300,7 +328,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>ミラ S1</b>　遅延の判定後に自身のHPを回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./mira.html#skill-1">ミラ S1　決意のロンド</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./mira.html#pair-mira-1-yurdiz-4">ミラの相性へ →</a></div></details>
 <details class="person" id="pair-yuni-2-yurdiz-4" style="--attr:#086643;--bg:#dcf5e9">
@@ -308,7 +336,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>ユニ S2</b>　HP割合が最低の味方を回復し、再発動を狙える。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./yuni.html#skill-2">ユニ S2　ユニコーンの息吹</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./yuni.html#pair-yuni-2-yurdiz-4">ユニの相性へ →</a></div></details>
 <details class="person" id="pair-fortina_twilight-2-yurdiz-4" style="--attr:#405875;--bg:#edf2f9">
@@ -316,7 +344,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>[黄昏の約束]フォルティナ S2</b>　最後の攻撃後に総与ダメージに応じて自己回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./fortina_twilight.html#skill-2">[黄昏の約束]フォルティナ S2　天秤の采配</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./fortina_twilight.html#pair-fortina_twilight-2-yurdiz-4">[黄昏の約束]フォルティナの相性へ →</a></div></details>
 <details class="person" id="pair-fortina-2-yurdiz-4" style="--attr:#405875;--bg:#edf2f9">
@@ -324,7 +352,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>フォルティナ S2</b>　HP割合が最低の味方を回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./fortina.html#skill-2">フォルティナ S2　光剣の聖域</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./fortina.html#pair-fortina-2-yurdiz-4">フォルティナの相性へ →</a></div></details>
 <details class="person" id="pair-monica_working_fairy-2-yurdiz-4" style="--attr:#974012;--bg:#ffead6">
@@ -332,7 +360,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>[働く妖精]モニカ S2</b>　連撃後にHP割合が低い味方3人を回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./monica_working_fairy.html#skill-2">[働く妖精]モニカ S2　侍女の務め</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./monica_working_fairy.html#pair-monica_working_fairy-2-yurdiz-4">[働く妖精]モニカの相性へ →</a></div></details>
 <details class="person" id="pair-aa_dark-2-yurdiz-4" style="--attr:#6a3c92;--bg:#f2e7fc">
@@ -340,7 +368,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>A.A. S2</b>　直接攻撃後に総与ダメージに応じて自己回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./aa_dark.html#skill-2">A.A. S2　リミッター解除</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./aa_dark.html#pair-aa_dark-2-yurdiz-4">A.A.の相性へ →</a></div></details>
 <details class="person" id="pair-ophelia-1-yurdiz-4" style="--attr:#6a3c92;--bg:#f2e7fc">
@@ -348,7 +376,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>オフィーリア S1</b>　敵5人を攻撃して自身のHPを回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./ophelia.html#skill-1">オフィーリア S1　目を奪うは眩き刃</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./ophelia.html#pair-ophelia-1-yurdiz-4">オフィーリアの相性へ →</a></div></details>
 <details class="person" id="pair-sivi-2-yurdiz-4" style="--attr:#1f559a;--bg:#e3efff">
@@ -356,7 +384,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>シヴィ S2</b>　攻撃後にスピードの低い味方3人を回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./sivi.html#skill-2">シヴィ S2　アブソーブブレイド</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./sivi.html#pair-sivi-2-yurdiz-4">シヴィの相性へ →</a></div></details>
 <details class="person" id="pair-chiffon-2-yurdiz-4" style="--attr:#a32645;--bg:#ffe8ed">
@@ -364,7 +392,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>シフォン S2</b>　ランダム対象のうち味方に当たると回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./chiffon.html#skill-2">シフォン S2　精霊の加護</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./chiffon.html#pair-chiffon-2-yurdiz-4">シフォンの相性へ →</a></div></details>
 <details class="person" id="pair-stella-2-yurdiz-4" style="--attr:#1f559a;--bg:#e3efff">
@@ -372,7 +400,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>ステラ S2</b>　攻撃後にHP割合が最低の味方を回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./stella.html#skill-2">ステラ S2　邪眼発動</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./stella.html#pair-stella-2-yurdiz-4">ステラの相性へ →</a></div></details>
 <details class="person" id="pair-sophia-2-yurdiz-4" style="--attr:#a32645;--bg:#ffe8ed">
@@ -380,7 +408,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>ソフィア S2</b>　攻撃後に自身のHPが60%未満なら全員を回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./sophia.html#skill-2">ソフィア S2　教育的指導！</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./sophia.html#pair-sophia-2-yurdiz-4">ソフィアの相性へ →</a></div></details>
 <details class="person" id="pair-tropon-1-yurdiz-4" style="--attr:#785600;--bg:#fff0b9">
@@ -388,7 +416,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>トロポン S1</b>　攻撃後に総与ダメージに応じて自己回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./tropon.html#skill-1">トロポン S1　ライアースティング</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./tropon.html#pair-tropon-1-yurdiz-4">トロポンの相性へ →</a></div></details>
 <details class="person" id="pair-priscilla-1-yurdiz-4" style="--attr:#a32645;--bg:#ffe8ed">
@@ -396,7 +424,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>プリシラ S1</b>　攻撃後に攻撃力上位2人を回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./priscilla.html#skill-1">プリシラ S1　聖炎の灯火</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./priscilla.html#pair-priscilla-1-yurdiz-4">プリシラの相性へ →</a></div></details>
 <details class="person" id="pair-freycia-2-yurdiz-4" style="--attr:#a32645;--bg:#ffe8ed">
@@ -404,7 +432,7 @@
 <div class="sp-card"><strong class="sp-order">アクティブで回復 → 発動回数を加算</strong>
 <p><b>フレイシア S2</b>　HP割合が低い味方3人を回復。</p>
 <p><b>ユルディズ S4</b>　回復発動で狼と人の絆を1スタック獲得。最大10。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。反復回復の加算回数や満HP時の挙動は要検証。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復効果が発動するたびに判定。再生やパッシブ回復は含めない。満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./freycia.html#skill-2">フレイシア S2　エデンフラワー</a><a href="#skill-4">ユルディズ S4　揺るがぬ誓い</a></details>
 <a href="./freycia.html#pair-freycia-2-yurdiz-4">フレイシアの相性へ →</a></div></details></details>
 <details class="family sp-g0" data-cat="0"><summary><i>相乗効果</i><b>残り香のスタック</b><small>1人</small></summary>
@@ -423,7 +451,7 @@
 <div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
 <p><b>リリー S2</b>　連撃前に被回復量を4ターン40%下げる。</p>
 <p><b>ユルディズ S1</b>　攻撃前に自身のHPを回復。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。不治でも「狼と人の絆」は増えるとの検証報告があり、絆を止める目的には向かない。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./lily.html#skill-2">リリー S2　ラストグレイン</a><a href="#skill-1">ユルディズ S1　不屈の牙</a></details>
 <a href="./lily.html#pair-lily-2-yurdiz-1">リリーの相性へ →</a></div></details>
 <details class="person" id="pair-amour-2-yurdiz-1" style="--attr:#a32645;--bg:#ffe8ed">
@@ -431,7 +459,7 @@
 <div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
 <p><b>アモール S2</b>　ランダムな敵4人に不治を3ターン付与。</p>
 <p><b>ユルディズ S1</b>　攻撃前に自身のHPを回復。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。不治でも「狼と人の絆」は増えるとの検証報告があり、絆を止める目的には向かない。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./amour.html#skill-2">アモール S2　荊の抱擁</a><a href="#skill-1">ユルディズ S1　不屈の牙</a></details>
 <a href="./amour.html#pair-amour-2-yurdiz-1">アモールの相性へ →</a></div></details>
 <details class="person" id="pair-flack-1-yurdiz-1" style="--attr:#a32645;--bg:#ffe8ed">
@@ -439,7 +467,7 @@
 <div class="sp-card"><strong class="sp-order">回復を妨げる弱体を先に付与</strong>
 <p><b>フラック S1</b>　自傷後、敵3人の被回復量を1ターン下げる。</p>
 <p><b>ユルディズ S1</b>　攻撃前に自身のHPを回復。</p>
-<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。回復発動に連動する効果まで止まるかは未確認。</p>
+<p class="sp-limit"><b>条件・注意</b>　回復する本人に先に付与する。不治や被回復量減少が残る間のHP回復を妨げる。不治でも「狼と人の絆」は増えるとの検証報告があり、絆を止める目的には向かない。</p>
 <details><summary>根拠のスキルを見る</summary><a href="./flack.html#skill-1">フラック S1　トリック＆シュート</a><a href="#skill-1">ユルディズ S1　不屈の牙</a></details>
 <a href="./flack.html#pair-flack-1-yurdiz-1">フラックの相性へ →</a></div></details></details>
 <details class="family sp-g2" data-cat="2"><summary><i>苦手</i><b>弱体を受けてスタック獲得</b><small>4人</small></summary>
@@ -497,6 +525,43 @@
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=yurdiz&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
+<section class="box" id="arcana-fold"><h2>カシオペイアの同盟</h2><p>構成キャラはユルディズとミフリ。2人の進化段階で決まる、全キャラ向けの効果です。</p>
+<details><summary>SRからLR＋10までの効果を見る</summary><table><thead><tr><th>2人の到達段階</th><th>魔法クリダメ緩和</th><th>クリティカル耐性</th></tr></thead><tbody><tr><td>SR</td><td>＋5%</td><td>—</td></tr><tr><td>UR・LR・LR＋5</td><td>＋10%</td><td>Lv×70</td></tr><tr><td>LR＋6</td><td>＋10.5%</td><td>Lv×75</td></tr><tr><td>LR＋7</td><td>＋11%</td><td>Lv×80</td></tr><tr><td>LR＋8</td><td>＋11.5%</td><td>Lv×85</td></tr><tr><td>LR＋9</td><td>＋12%</td><td>Lv×90</td></tr><tr><td>LR＋10</td><td>＋12.5%</td><td>Lv×95</td></tr></tbody></table></details></section>
+<section class="box" id="test"><div class="k">検証　／　狼と人の絆</div><h2>2ターン目の「星狼の爪撃」に間に合う？</h2>
+<p>ユルディズだけなら、1ターン目にS1で1回、2ターン目にS2で1回回復します。最初のS2で最大倍率を狙うには、先に動く味方の回復が必要です。</p>
+<table><thead><tr><th>絆の数</th><th>攻撃力・命中率</th><th>S2の倍率合計</th></tr></thead><tbody><tr><td>1</td><td>各＋8%</td><td>1120%</td></tr><tr><td>5</td><td>各＋40%</td><td>1120%</td></tr><tr><td>9</td><td>各＋72%</td><td>1120%</td></tr><tr><td>10</td><td>各＋80%</td><td>4480%</td></tr></tbody></table>
+<p class="hint">倍率合計は4発分。攻撃力アップや敵の防御を含まないため、実際のダメージとは異なります。</p>
+<div id="sim"><b>味方の行動順を変えてみる</b><p>チェックした味方は2ターン目にユルディズより先に行動します。外すとその味方は後から動きます。</p>
+<label><input checked="" type="checkbox" value="3"/> イディーネ　回復3回（3261）</label>
+<label><input checked="" type="checkbox" value="3"/> コベル　回復3回（3179）</label>
+<label><input checked="" type="checkbox" value="1"/> ミラ　回復1回（3158）</label>
+<output aria-live="polite"></output><progress max="10" value="10"></progress><p id="judge"></p>
+<p>かっこ内は素のスピード。ユルディズは3146。残る1人は回復なしとします。</p></div>
+<p>1ターン目は本人・コベル・ミラで計3回。イディーネのS1は再生なので数えません。2ターン目に3人が先に動くと、3＋3＋1回を追加して計10回です。</p>
+<p class="hint">全員が行動でき、3回連続の回復を3回と数えた場合の試算です。本人のS2による自己回復は除外。9から10になった直後の攻撃で強化されるかは未確認です。</p>
+<details><summary>満HP・不治・再生でも絆は増える？</summary>
+<p>条件はアクティブスキルのHP回復効果が発動すること。ワーズさんの検証では、満HPや不治で実際のHPが増えない場合にも絆が増えています。</p><p>通常攻撃強化に含まれる回復は対象。再生、パッシブによる回復、HPドレイン、復活は対象外です。一度に複数人を回復した際に人数分増えるかは未確認です。</p></details>
+<details><summary>防御と絆が別の味方に付く例</summary><p>戦闘開始時はコルディの攻撃力が最も高く、戦闘中にフィアーが強化されて逆転したとします。開幕の防御強化はコルディに残り、次の回復で絆を受け取るのはフィアーです。すでにコルディが得た絆が移動するわけではありません。</p><p>絆は解除・奪取されませんが、受け取った味方が戦闘不能になると消えます。ユルディズ自身が倒れると新たな付与も止まるとの報告があります。</p></details></section>
+<section class="box" id="team"><h2>相性の良いキャラ・編成</h2>
+<h3>コルディやフィアーが先に倒れるとき</h3><p>守りたい1人を攻撃力トップに調整し、専用URと主力の防具を確認します。物理の連撃に耐えて反撃できるなら好相性。魔法攻撃で負ける場合は魔法防御やシールドも検討しましょう。フィアーのS2は、受けたダメージの合計を元にする直接攻撃です。絆の攻撃力アップで伸びるのは主にS1なので、フィアーには防御強化を目当てに組みましょう。</p>
+<h3>回避されて攻撃が当たらないとき</h3><p>コベルやイディーネを主力より先に動かし、絆の命中率アップを活かします。10まで待つ必要はなく、5でも命中率は＋40%。主力が攻撃する時点の数が大切です。</p>
+<h3>全員が倒れて主力だけ残るとき</h3><p>ユルディズの防御強化は自身と味方1人まで。回復やスキルの再使用を助ける味方が倒れるなら、全体の耐久を支えるミラを試し、主力が何回動けたかを比べましょう。</p>
+<a class="link" href="#matchups">スキル別の相性を見る ↑</a></section>
+<section class="box"><h2>初登場から復刻まで、評価が分かれた理由</h2>
+<p>2025年8月の登場時から注目されたのは、翠の主力を1枚で守れる点。実戦では、同じ専用URでも主力の防具次第で耐えられる攻撃に差が出ました。</p>
+<p>2026年の復刻時には、塔で主力を守りたい人と、メインクエストで味方全員を残したい人で、ミラとの優先順位が分かれました。直近の敗戦を見返して、最初に倒れたのが主力か支援役かを確認すると選びやすくなります。</p></section>
+<section class="box"><h2>目的別の参考動画・資料</h2>
+<a class="link" href="https://www.youtube.com/watch?v=qYWYPmLFiDc" rel="noopener" target="_blank">防具による耐久の違い｜あんだぁそん ↗</a>
+<a class="link" href="https://www.youtube.com/watch?v=JqDqsxBWLFQ" rel="noopener" target="_blank">コルディの保護とクエスト攻略｜えんじゃく ↗</a>
+<a class="link" href="https://note.com/wazu_019/n/n594c586d6571" rel="noopener" target="_blank">回復の発動条件と絆の検証｜ワーズ ↗</a>
+<a class="link" href="https://ichigogames.net/mementomori/video-guides/001/" rel="noopener" target="_blank">無窮の塔・フィアー編成の例｜ichigo Games ↗</a>
+<details><summary>開催情報・スキルの資料と更新履歴</summary>
+<a class="link" href="https://boi.jp/250814o2/" rel="noopener" target="_blank">BOI 初登場のお知らせ ↗</a>
+<a class="link" href="https://gamebiz.jp/news/410780" rel="noopener" target="_blank">初回の開始時刻｜gamebiz ↗</a>
+<a class="link" href="https://x.com/mementomori_boi/status/2030116434995773847" rel="noopener" target="_blank">公式X 3月の復刻予告 ↗</a>
+<a class="link" href="https://x.com/mementomori_boi/status/2094327624952844676" rel="noopener" target="_blank">公式X 8月の復刻 ↗</a>
+<a class="link" href="https://github.com/moonheart/mementomori-masterbook/tree/01fa52b" rel="noopener" target="_blank">有志公開のゲームデータの写し（非公式）↗</a>
+<p>2026年12月31日　評価、育成、絆の試算、開催履歴を整理。S2強化時の倍率を4回分で表記。</p></details></section>
     <!-- ad:bottom -->
     <aside class="ad-slot" aria-label="広告">
       <ins class="adsbygoogle"

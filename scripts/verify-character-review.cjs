@@ -20,6 +20,7 @@ const configs = [
   ["wheeler", "wheeler", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
   ["sophia", "sophia", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
   ["rea", "rea", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
+  ["yurdiz", "yurdiz", [1, 4, 8, 20], "4枚でUR＋、8枚でLR、20枚でLR＋5"],
   ["elfriede_superbia", "elfriede-superbia", [1, 10, 14, 26], "10枚でUR＋、14枚でLR、26枚でLR＋5"],
 ];
 let count = 0;
@@ -276,3 +277,30 @@ assert(!elfPage.includes("弱体効果耐性・無効が問題になる相手と
 assert.match(elfPage, /<table class="compact" id="s1-target-count">/);
 assert.match(read("assets/elfriede-superbia-review.css"), /#s1-target-count th:first-child\{width:7\.6em\}/);
 console.log("冥エルフリンデ：第1稿検収の指定6件 PASS");
+
+const yurdizPage = read("pages/characters/yurdiz.html");
+const yurdizDamage = data.skills.find(s => s.id === "yurdiz-s2").damage;
+assert.equal(yurdizDamage.baseTotal, 280 * 4);
+assert.equal(yurdizDamage.conditionMaxTotal, 1120 * 4);
+assert(yurdizDamage.conditionMaxNote.includes("攻撃前"));
+assert(data.characters.find(c => c.id === "yurdiz").pickupHistory.some(h =>
+  h.round === 2 && h.date === "2026-03-09" && h.endDate === "2026-03-24"));
+for (const phrase of [
+  "フィアーには防御強化を目当てに組みましょう。",
+  "フィアーやコルディを長く生かし、次のスキルまでつなぐ編成に。",
+  "敵の攻撃役への新しい強化も70%で妨げられます（耐性で変動）。",
+  "満HPや不治でも増えたとの検証報告があります。再生は対象外です。",
+  "js/yurdiz-review.js?v="
+]) assert(yurdizPage.includes(phrase), phrase);
+const bondNote = "満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。";
+assert.equal(yurdizPage.split(bondNote).length - 1, 17);
+const bondPairs = [...yurdizPage.matchAll(/id="(pair-([a-z0-9_]+)-[1-4]-yurdiz-4)"/g)];
+assert.equal(bondPairs.length, 17);
+for (const [, key, id] of bondPairs) {
+  const partner = data.characters.find(c => c.id === id);
+  for (const html of [yurdizPage, read("pages/characters/" + (partner.pageSlug || id) + ".html")]) {
+    const card = html.split('id="' + key + '"')[1]?.split("</details>")[0];
+    assert(card?.includes(bondNote), key);
+  }
+}
+console.log("ユルディズ：絆・専用武器・条件倍率・開催・相性の注意文 PASS");
