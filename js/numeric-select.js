@@ -15,9 +15,9 @@
     reset();
     // 一部のタッチ環境では、全選択のままでは再タップしても選択が残る。
     if (pointerType === "touch" && target === document.activeElement &&
-        editable(target) && target.selectionStart === 0 &&
-        target.selectionEnd === target.value.length) {
-      target.setSelectionRange(target.value.length, target.value.length);
+        editable(target) && getSelection().toString() === target.value) {
+      // type="number" は選択位置を読めないため、選択中の文字列で判定する。
+      getSelection().modify("move", "forward", "character");
     }
   }, true);
   document.addEventListener("pointercancel", reset, true);
