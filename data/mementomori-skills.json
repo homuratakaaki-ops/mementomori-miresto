@@ -1,6 +1,6 @@
 {
   "schema": "mementomori_skill_compare_v1",
-  "updatedAt": "2026-12-25T16:30:00+09:00",
+  "updatedAt": "2027-01-01T03:15:00+09:00",
   "gachaStatusUpdatedAt": "2026-12-25",
   "notes": [
     "Skill effects are summarized for comparison and are not copied as full official text.",
@@ -1907,27 +1907,37 @@
       "pickupHistory": [
         {
           "date": "2025-10-30",
+          "startTime": "16:30",
+          "endDate": "2025-11-27",
+          "endTime": "14:29",
           "kind": "PU",
-          "round": 1
+          "round": 1,
+          "endTimeSource": "運営発表 https://boi.jp/251030o/（2025-10-30確認）"
         },
         {
           "date": "2026-04-22",
+          "startTime": "14:30",
           "endDate": "2026-05-07",
+          "endTime": "14:29",
           "kind": "復刻",
-          "round": 2
+          "round": 2,
+          "endTimeSource": "有志の開催記録と公開データで照合。公式告知原文は未確認。"
         },
         {
           "date": "2026-10-22",
+          "startTime": "14:30",
           "endDate": "2026-11-09",
           "endTime": "14:29",
-          "endTimeSource": "アルテマ（2026-10-23確認）",
-          "startTime": "14:30",
           "kind": "復刻",
           "round": 3,
-          "announced": true
+          "announced": true,
+          "startTimeSource": "公式X・ゲーム内データの写し（2026-10-23確認）",
+          "endTimeSource": "アルテマ（2026-10-23確認）"
         }
       ],
-      "pickupCount": 3
+      "pickupCount": 3,
+      "searchTitle": "［魔法のキャンディ］ケルベロスの評価・多重バリア追撃・計算機｜ミレスト",
+      "searchDescription": "冥ケルベロスの多重バリア追撃、優しい魔法の遮断、隣接速度と必要枚数を計算。S2追撃の条件と専用武器を整理。"
     },
     {
       "id": "regina",
@@ -18822,7 +18832,7 @@
                 {
                   "lv": 2,
                   "kind": "change",
-                  "text": "優しい魔法の効果中は被ダメージ85%遮断、解除後は70%遮断",
+                  "text": "優しい魔法の効果中は被ダメージ85%遮断、効果が終わった後は70%遮断",
                   "hint": "遮断"
                 }
               ]
@@ -18853,7 +18863,7 @@
       "noteUrl": "",
       "imageUrl": "",
       "sourceUrl": "https://ichigogames.net/mementomori/cerberus_another/",
-      "plainSummary": "自分の命中保証と、隣2人の底上げ。",
+      "plainSummary": "自分の命中率アップと、隣2人の攻撃力・スピードアップ。",
       "steps": [
         {
           "text": "バトル開始時、自身の命中率+40%(解除不可)"
