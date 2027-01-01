@@ -11,7 +11,7 @@
   <meta property="og:site_name" content="ミレストのメメントモリ分析データ室">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:title" content="［魔法のキャンディ］ケルベロスの評価・多重バリア追撃・計算機｜ミレスト">
-  <meta name="description" content="冥ケルベロスの多重バリア追撃、優しい魔法の遮断、隣接速度と必要枚数を計算。S2追撃の条件と専用武器を整理。">
+  <meta property="og:description" content="冥ケルベロスの多重バリア追撃、優しい魔法の遮断、隣接速度と必要枚数を計算。S2追撃の条件と専用武器を整理。">
   <meta property="og:url" content="https://memento.musoudc.com/pages/characters/cerberus_candy.html">
   <meta property="og:image" content="https://memento.musoudc.com/assets/ogp/ogp-common.png">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,10 +21,10 @@
   <link rel="stylesheet" href="../../assets/character-page.css?v=c9255878">
   <link rel="stylesheet" href="../../assets/skill-fold.css?v=9a8e7cab">
 <!-- pairs:assets --><link rel="stylesheet" href="../../assets/skill-pairs.css?v=4c8e3c93"><script defer src="../../js/skill-pairs.js?v=f4545fd7"></script><!-- /pairs:assets -->
-  <link rel="stylesheet" href="../../assets/cerberus-candy-review.css?v=0101">
+  <link rel="stylesheet" href="../../assets/cerberus-candy-review.css?v=3135eafc">
   <script defer src="../../js/numeric-select.js?v=e47270a2"></script>
   <script defer src="../../js/enuma-review.js?v=763e10b6"></script>
-  <script defer src="../../js/cerberus-candy-review.js?v=0101"></script>
+  <script defer src="../../js/cerberus-candy-review.js?v=7dd7ef20"></script>
   <script src="../../js/gacha-status.js?v=52dd812b" defer></script>
   <script src="../../js/render-character.js?v=c4bed24b" defer></script>
   <script src="../../js/character-page.js?v=5fb4144b" defer></script>
@@ -61,12 +61,12 @@
       このページでは検証済みデータと出典整理に絞ります。評価や編成判断は外部記事で確認してください。<br>
       <a id="noteLink" href="#" target="_blank" rel="noopener">ミレストのnote記事を開く</a>
     </section>
-    <nav class="bn"><a href="#rating">評価</a><a href="#grow">育成</a><a href="#weapon">武器</a><a href="#extra">追撃</a><a href="#guard">遮断</a><a href="#speed">速度</a><a href="#skillGuide">スキル</a><a href="#team">編成</a></nav>
+<nav class="bn"><a href="#rating">評価</a><a href="#grow">育成</a><a href="#weapon">武器</a><a href="#extra">追撃</a><a href="#guard">遮断</a><a href="#speed">速度</a><a href="#skillGuide">スキル</a><a href="#team">編成</a></nav>
 <section class="bouquet" id="rating"><small>ミレスト評価　2027.01.01 ｜ Lv240以上・スキル最大</small>
 <h2>多重バリアに止められるなら、味方の後に撃つ一手</h2>
 <p>味方が大技を撃ったのに、多重バリアに防がれて敵のHPが減らない。そんな対戦が多いなら、冥ケルベロスを引く価値があります。<b>同じターンに仲間の攻撃が防がれた分も、敵ごとに20%を追撃に使えます。</b></p>
 <p class="tip">たとえば仲間の攻撃を敵Aが5,000万、敵Bが1,000万防いだら、S2の追撃はAに1,000万、Bに200万が目安です。S2の最初の魔法攻撃がBに当たらなくても、Bは追撃の対象です。</p>
-<p>隣の2人を先に動かし、自分は後から追撃する流れを作れます。逆に、相手がシールド中心だったり、自分がS2まで持たなかったりするなら、追撃目的の確保は見送ってもよいでしょう。</p>
+<p>隣の2人を先に動かし、自分は後から追撃する流れを作れます。S2の初回は、通常2ターン目です。1ターン目に使い切られた多重バリアの分は、追撃に入りません。逆に、相手がシールド中心だったり、自分がS2まで持たなかったりするなら、追撃目的の確保は見送ってもよいでしょう。</p>
 <h3>どこで使う？</h3><dl>
 <dt>◎ 対人戦</dt><dd>多重バリアを張る相手に。隣の主力を加速しつつ、物理攻撃が通りにくい相手に魔法で攻められます。</dd>
 <dt>△ ギルドバトル</dt><dd>初戦に強い相手を任せる候補。連戦でHP1耐えを毎戦使える前提にはせず、次戦の耐久を確認しましょう。</dd>
@@ -101,8 +101,7 @@
 <section class="bouquet" id="speed"><small>試算 03　お姉ちゃんと一緒！</small><h2>隣に置くと先手を取れる？</h2>
 <div class="fields"><label>隣の味方の元速度<input id="ally" type="number" inputmode="numeric" min="1" max="99999" value="3004"></label><label>比較相手の最終速度<input id="rival" type="number" inputmode="numeric" min="1" max="99999" value="3304"></label></div>
 <output id="order"></output><p>味方の増減前の値に10%を加え、小数はサイトの計算に合わせて切り捨てます。ゲーム内の丸めは未確認。同速では先手を断定できません。ほかの速度補正もある場合は<a href="https://memento.musoudc.com/speed-calc.html">スピード計算</a>へ。</p></section>
-
-    <h2 id="skillGuide">スキルの説明</h2>
+<h2 id="skillGuide">スキルの説明</h2>
     <section class="skill-list" id="skillList">
       <article class="skill-card" id="skill-1">
         <details class="skill-fold">
@@ -118,7 +117,7 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">340%</span>×6回</span><span class="flow-total">倍率合計 2040%（6回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">魔法<span class="ratio">340%</span>×6回 → 魔法<span class="ratio">340%</span>×10回に変更（倍率合計 3400%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">自身が「優しい魔法」を付帯している場合は</span>魔法攻撃のダメージが変わる<span class="flow-chip num">魔法<span class="ratio">510%</span></span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">340%</span>×6回</span><span class="flow-total">倍率合計 2040%（6回分）</span><span class="flow-excl"><span class="flow-chip excl">専用Lv1</span><span class="flow-excl-text">魔法<span class="ratio">340%</span>×6回 → 魔法<span class="ratio">340%</span>×10回に変更（倍率合計 3400%）</span></span></li><li class="flow-cond-line"><span class="flow-chip cond">攻撃前に自身に「優しい魔法」がある場合は</span>魔法攻撃のダメージが変わる<span class="flow-chip num">魔法<span class="ratio">510%</span></span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -155,12 +154,12 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">① 攻撃時</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>ランダムな敵3体</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">1320%</span></span><span class="flow-total">倍率合計 3960%（3体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">「優しい魔法」を付帯している間は</span>魔法攻撃のダメージが変わる<span class="flow-chip num">魔法<span class="ratio">1980%</span></span><span class="flow-total">条件時：倍率合計 5940%</span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li>魔法攻撃<span class="flow-chip num">魔法<span class="ratio">1320%</span></span><span class="flow-total">倍率合計 3960%（3体分）</span></li><li class="flow-cond-line"><span class="flow-chip cond">攻撃前に「優しい魔法」があれば</span>魔法攻撃のダメージが変わる<span class="flow-chip num">魔法<span class="ratio">1980%</span></span><span class="flow-total">条件時：倍率合計 5940%</span></li></ul></div>
           </li>
 
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">② 攻撃後</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>このターン中に多重バリアでダメージを無効化した敵</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>無効化した分の20%の直接攻撃（<span class="term-word">防御効果無視</span>）<span class="flow-note">多重バリアを無視し、クリティカルしない</span></summary><span class="term-box">スキルで指定された防御効果を通り抜けてダメージを与える。効果自体を解除するわけではなく、無視できる種類や対象の攻撃はスキルごとに異なる。<a class="term-guide" href="/pages/status/defense-ignore.html">詳しくは防御効果無視ガイドへ</a></span></details></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary>無効化した分の20%の直接攻撃（<span class="term-word">防御効果無視</span>）<span class="flow-note">多重バリアを無視。シールドは無視せず、クリティカルしない</span></summary><span class="term-box">スキルで指定された防御効果を通り抜けてダメージを与える。効果自体を解除するわけではなく、無視できる種類や対象の攻撃はスキルごとに異なる。<a class="term-guide" href="/pages/status/defense-ignore.html">詳しくは防御効果無視ガイドへ</a></span></details></li></ul></div>
           </li>
         </ol>
         </div>
@@ -202,7 +201,7 @@
           <ol class="flow">
           <li class="flow-block">
             <p class="flow-when"><span class="flow-when-head"><span class="flow-when-text">致命的なダメージを受けたとき</span><span class="flow-when-target"><span class="flow-when-sep">｜</span>自身</span></span></p>
-            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">HP1で耐える</span><span class="flow-note">バトル中1回</span></summary><span class="term-box">条件を満たした致命的なダメージを受けたとき、HPを1残して耐える処理。解除・コピー・奪取の対象外で、発動回数や再発動条件はスキルごとに異なる。自傷ダメージは対象外。<a class="term-guide" href="/pages/status/immortality.html">詳しくはHP1で耐えるガイドへ</a></span></details></li><li>回復前に弱体効果を1つ解除し、最大HP50%回復</li><li>優しい魔法を付与<span class="flow-chip">4ターン</span><span class="flow-note">効果中は被ダメージ30%遮断、解除後も20%遮断</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">優しい魔法の効果中は被ダメージ85%遮断、効果が終わった後は70%遮断に変更</span></span></li></ul></div>
+            <div class="flow-row"><span class="flow-label">効果</span><ul class="flow-effects"><li><details class="term"><summary><span class="term-word">HP1で耐える</span><span class="flow-note">バトル中1回</span></summary><span class="term-box">条件を満たした致命的なダメージを受けたとき、HPを1残して耐える処理。解除・コピー・奪取の対象外で、発動回数や再発動条件はスキルごとに異なる。自傷ダメージは対象外。<a class="term-guide" href="/pages/status/immortality.html">詳しくはHP1で耐えるガイドへ</a></span></details></li><li>回復前に弱体効果を1つ解除し、最大HP50%回復</li><li>優しい魔法を付与（解除不可）<span class="flow-chip">4ターン</span><span class="flow-note">効果中は被ダメージ30%遮断、効果が終わった後も20%遮断</span><span class="flow-excl"><span class="flow-chip excl">専用Lv2</span><span class="flow-excl-text">優しい魔法の効果中は被ダメージ85%遮断、効果が終わった後は70%遮断に変更</span></span></li></ul></div>
           </li>
         </ol>
         </div>
@@ -215,7 +214,7 @@
         <details class="original-text">
           <summary>スキル説明</summary>
           <div class="original-text-body">
-            <p class="original-text-main">致命的ダメージ時HP1で耐える。HP回復前に自身の弱体効果を1つ解除し、最大HP50%回復。4ターン自身に優しい魔法を付与。優しい魔法中、被攻撃時ダメージ30%遮断。優しい魔法解除後、被攻撃時ダメージ20%遮断。HP1耐えはバトル中1回のみ</p>
+            <p class="original-text-main">致命的ダメージ時HP1で耐える。HP回復前に自身の弱体効果を1つ解除し、最大HP50%回復。4ターン自身に優しい魔法を付与（解除不可）。優しい魔法中、被攻撃時ダメージ30%遮断。優しい魔法が終わった後、被攻撃時ダメージ20%遮断。HP1耐えはバトル中1回のみ</p>
             <p class="original-text-note">出典の効果説明を比較用に要約したものです（全文転載ではありません）。数値は専用武器なし・スキルLv最大の値です。</p>
             <p class="original-text-source"><a href="https://ichigogames.net/mementomori/cerberus_another/" target="_blank" rel="noopener">照合した出典ページを開く</a></p>
           </div>
@@ -294,7 +293,7 @@
 <details class="family sp-g1" data-cat="1"><summary><i>対策できる</i><b>多重バリア</b><small>8人</small></summary>
 <details class="person" id="pair-cerberus_candy-2-paladea-4" style="--attr:#6a3c92;--bg:#f2e7fc">
 <summary><b>冥</b><span>パラデア<small>開幕に自身へ3層を付与</small></span></summary>
-<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<div class="sp-card"><strong class="sp-order">敵が多重バリアで防ぐ → 同じターンにS2</strong>
 <p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
 <p><b>パラデア S4</b>　開幕に自身へ3層を付与。</p>
 <p class="sp-limit"><b>条件・注意</b>　同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。</p>
@@ -302,7 +301,7 @@
 <a href="./paladea.html#pair-cerberus_candy-2-paladea-4">パラデアの相性へ →</a></div></details>
 <details class="person" id="pair-cerberus_candy-2-meria-3" style="--attr:#405875;--bg:#edf2f9">
 <summary><b>天</b><span>メリア<small>敵を倒せないと自身に1層を追加。上限時は味方へ付与</small></span></summary>
-<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<div class="sp-card"><strong class="sp-order">敵が多重バリアで防ぐ → 同じターンにS2</strong>
 <p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
 <p><b>メリア S3</b>　敵を倒せないと自身に1層を追加。上限時は味方へ付与。</p>
 <p class="sp-limit"><b>条件・注意</b>　同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。</p>
@@ -310,7 +309,7 @@
 <a href="./meria.html#pair-cerberus_candy-2-meria-3">メリアの相性へ →</a></div></details>
 <details class="person" id="pair-cerberus_candy-2-rivelia-4" style="--attr:#405875;--bg:#edf2f9">
 <summary><b>天</b><span>リヴェリア<small>1・2ターン目の開始時に自身へ1層を付与</small></span></summary>
-<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<div class="sp-card"><strong class="sp-order">敵が多重バリアで防ぐ → 同じターンにS2</strong>
 <p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
 <p><b>リヴェリア S4</b>　1・2ターン目の開始時に自身へ1層を付与。</p>
 <p class="sp-limit"><b>条件・注意</b>　同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。</p>
@@ -318,7 +317,7 @@
 <a href="./rivelia.html#pair-cerberus_candy-2-rivelia-4">リヴェリアの相性へ →</a></div></details>
 <details class="person" id="pair-cerberus_candy-2-rusalka-3" style="--attr:#405875;--bg:#edf2f9">
 <summary><b>天</b><span>ルサールカ<small>復活時に自身へ5層、他の味方へ1層を付与</small></span></summary>
-<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<div class="sp-card"><strong class="sp-order">敵が多重バリアで防ぐ → 同じターンにS2</strong>
 <p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
 <p><b>ルサールカ S3</b>　復活時に自身へ5層、他の味方へ1層を付与。</p>
 <p class="sp-limit"><b>条件・注意</b>　同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。</p>
@@ -326,7 +325,7 @@
 <a href="./rusalka.html#pair-cerberus_candy-2-rusalka-3">ルサールカの相性へ →</a></div></details>
 <details class="person" id="pair-cerberus_candy-2-lunalynn_holy_night-3" style="--attr:#086643;--bg:#dcf5e9">
 <summary><b>翠</b><span>[聖夜の妖精]ルナリンド<small>ターン開始時に最速の味方へ付与。紅・翠なら4層</small></span></summary>
-<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<div class="sp-card"><strong class="sp-order">敵が多重バリアで防ぐ → 同じターンにS2</strong>
 <p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
 <p><b>[聖夜の妖精]ルナリンド S3</b>　ターン開始時に最速の味方へ付与。紅・翠なら4層。</p>
 <p class="sp-limit"><b>条件・注意</b>　同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。</p>
@@ -334,7 +333,7 @@
 <a href="./lunalynn_holy_night.html#pair-cerberus_candy-2-lunalynn_holy_night-3">[聖夜の妖精]ルナリンドの相性へ →</a></div></details>
 <details class="person" id="pair-cerberus_candy-2-tilly_winter-4" style="--attr:#a32645;--bg:#ffe8ed">
 <summary><b>紅</b><span>[冬麗の渡り鳥]ティリー<small>開幕に自身へ多重バリアを1層付与</small></span></summary>
-<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<div class="sp-card"><strong class="sp-order">敵が多重バリアで防ぐ → 同じターンにS2</strong>
 <p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
 <p><b>[冬麗の渡り鳥]ティリー S4</b>　開幕に自身へ多重バリアを1層付与。</p>
 <p class="sp-limit"><b>条件・注意</b>　同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。</p>
@@ -342,7 +341,7 @@
 <a href="./tilly_winter.html#pair-cerberus_candy-2-tilly_winter-4">[冬麗の渡り鳥]ティリーの相性へ →</a></div></details>
 <details class="person" id="pair-cerberus_candy-2-giluial-4" style="--attr:#1f559a;--bg:#e3efff">
 <summary><b>藍</b><span>ギルウィアル<small>開幕に自身へ3層を付与</small></span></summary>
-<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<div class="sp-card"><strong class="sp-order">敵が多重バリアで防ぐ → 同じターンにS2</strong>
 <p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
 <p><b>ギルウィアル S4</b>　開幕に自身へ3層を付与。</p>
 <p class="sp-limit"><b>条件・注意</b>　同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。</p>
@@ -350,7 +349,7 @@
 <a href="./giluial.html#pair-cerberus_candy-2-giluial-4">ギルウィアルの相性へ →</a></div></details>
 <details class="person" id="pair-cerberus_candy-2-soltina-4" style="--attr:#1f559a;--bg:#e3efff">
 <summary><b>藍</b><span>ソルティーナ<small>ターン開始時に自身へ4層を付与</small></span></summary>
-<div class="sp-card"><strong class="sp-order">多重バリアがある敵を攻撃</strong>
+<div class="sp-card"><strong class="sp-order">敵が多重バリアで防ぐ → 同じターンにS2</strong>
 <p><b>[魔法のキャンディ]ケルベロス S2</b>　そのターンの無効化分を参照し、多重バリアを無視する直接攻撃を追加。</p>
 <p><b>ソルティーナ S4</b>　ターン開始時に自身へ4層を付与。</p>
 <p class="sp-limit"><b>条件・注意</b>　同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。</p>
@@ -370,19 +369,7 @@
 <p class="arcana-affiliation-more">このキャラを含むアルカナを検索ページで見る：<a href="../arcana/index.html?character=cerberus_candy&amp;scope=named">アルカナ検索へ</a></p>
 </section>
 <!-- /arcana:affiliation -->
-    <!-- ad:bottom -->
-    <aside class="ad-slot" aria-label="広告">
-      <ins class="adsbygoogle"
-           style="display:block"
-           data-ad-client="ca-pub-6389066329814944"
-           data-ad-slot="6111654373"
-           data-ad-format="auto"
-           data-full-width-responsive="true"></ins>
-      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-    </aside>
-    <!-- /ad:bottom -->
-  
-
+<p class="bouquet">通常のケルベロス（天）との組み合わせ。SR・URは構成2人、LRから全キャラが対象です。UR・LRの命中＋1.5%は能力値への効果で、S4の命中率とは別です。LR＋5で進化上限が1つ上がるのは構成2人だけです。</p>
 <section class="bouquet" id="team"><h2>両隣は、先に動かしたい2人に</h2>
 <p>たとえばパラデア、冥ケルベロス、花束ナターシャの順に並べると、両側に攻撃力とスピードの強化が届きます。冥ケルベロス本人は加速しません。相手が動く前にどちらを動かしたいか、上の試算で確認しましょう。これは配置例で、最適編成の実測比較はしていません。</p>
 <h3>耐えたのに回復しなかったら</h3>
@@ -397,8 +384,17 @@
 <h3>実戦報告を読むときに</h3><p>動画調査の記録をもとに整理しました。編集者は動画本編を直接確認していません。攻撃ごとの無効化額と追撃の実測値は照合できていません。</p>
 <ul><li><a href="https://www.youtube.com/watch?v=rkCys3_Cq2I&amp;t=149s">ichigo Games（2分29秒〜）</a>　多重バリア持ちへの追撃例</li><li><a href="https://www.youtube.com/watch?v=fHwvyKzp2hk&amp;t=14s">へもchannel（14秒〜）</a>　レジーナと組んだ戦闘例</li><li><a href="https://note.com/wazu_019/n/nffc0e4a67346">ワーズさんの解説</a>　追撃の条件と処理順</li></ul>
 <p>2027/1/1　評価・専用武器比較・試算を追加。多重バリアと命中率の説明を修正。</p></section>
-
-
+    <!-- ad:bottom -->
+    <aside class="ad-slot" aria-label="広告">
+      <ins class="adsbygoogle"
+           style="display:block"
+           data-ad-client="ca-pub-6389066329814944"
+           data-ad-slot="6111654373"
+           data-ad-format="auto"
+           data-full-width-responsive="true"></ins>
+      <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </aside>
+    <!-- /ad:bottom -->
   </main>
 
   <footer>
