@@ -71,7 +71,11 @@ ${n===7?orderCheck:''}
      // Prefer the hand-written card and its existing fragment on both pages.
      if(rows.some(r=>r.y===y&&r.g===g&&r.effect===effect))continue;
      const key=(stack?'pair-stack-':'pair-')+a+'-'+i+'-'+b+'-'+j;
-     let pairNote = note;\n     if (effect === "多重バリア" && (a === "cerberus_candy" || b === "cerberus_candy")) {\n       pairNote = "同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。";\n     }
+     let pairNote = note, pairOrder = order;
+     if (effect === "多重バリア" && a === "cerberus_candy") {
+       pairNote = "同じターンに、その敵が多重バリアで防いだダメージが必要。S2の魔法攻撃が当たっていない敵も対象。追加攻撃は残りの層では防がれないが、シールドなどには防がれる。";
+       pairOrder = "敵が多重バリアで防ぐ → 同じターンにS2";
+     }
      if (b === "yurdiz" && j === 4 && effect === "アクティブ回復") {
        pairNote = note.replace("反復回復の加算回数や満HP時の挙動は要検証。",
          "満HPや不治でも『狼と人の絆』が増えたとの検証報告がある。3回連続の回復や複数人への回復で増える数は未確認。");
@@ -82,7 +86,7 @@ ${n===7?orderCheck:''}
      }
      const reason=escape(id===a?right:left);
      const summary='S'+(id===a?i:j)+'　'+escape(id===a?left:right)+'。';
-     rows.push({key,y,g,effect,reason,summary,html:`<strong class="sp-order">${escape(order)}</strong>
+     rows.push({key,y,g,effect,reason,summary,html:`<strong class="sp-order">${escape(pairOrder)}</strong>
 <p><b>${name(a)} ${i?'S'+i:'属性・タイプ'}</b>　${escape(left)}。</p>
 <p><b>${name(b)} ${j?'S'+j:'属性・タイプ'}</b>　${escape(right)}。</p>
 <p class="sp-limit"><b>条件・注意</b>　${escape(pairNote+(id==="rea"&&a==="irene"&&b==="rea"?" レアがアイリーン以外で最も遅い味方の場合のみ。通常は対象になりにくい。":""))}</p>
