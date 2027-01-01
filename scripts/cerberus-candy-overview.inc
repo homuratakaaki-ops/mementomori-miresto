@@ -38,3 +38,4 @@
 <section class="bouquet" id="speed"><small>試算 03　お姉ちゃんと一緒！</small><h2>隣に置くと先手を取れる？</h2>
 <div class="fields"><label>隣の味方の元速度<input id="ally" type="number" inputmode="numeric" min="1" max="99999" value="3004"></label><label>比較相手の最終速度<input id="rival" type="number" inputmode="numeric" min="1" max="99999" value="3304"></label></div>
 <output id="order"></output><p>味方の増減前の値に10%を加え、小数はサイトの計算に合わせて切り捨てます。ゲーム内の丸めは未確認。同速では先手を断定できません。ほかの速度補正もある場合は<a href="https://memento.musoudc.com/speed-calc.html">スピード計算</a>へ。</p></section>
+<h2 id="skillGuide">スキルの説明</h2>
