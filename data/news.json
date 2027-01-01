@@ -1010,6 +1010,13 @@
       "kind": "サイト更新",
       "text": "［魔法のキャンディ］ケルベロスの評価と、多重バリア追撃・遮断・速度の計算機を追加しました。",
       "url": "pages/characters/cerberus_candy.html"
+    },
+    {
+      "id": "2027-01-01-lamis-synergy-correction",
+      "date": "2027-01-01",
+      "kind": "サイト更新",
+      "text": "ラミスの相性欄の聖なる導きとシールドの対象条件、上昇量の表記を修正しました。",
+      "url": "pages/characters/lamis.html"
     }
   ]
 }
