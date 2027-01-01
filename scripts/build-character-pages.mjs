@@ -148,7 +148,7 @@ function characterPageHtml({ pairs, character, metaHtml, skillListHtml, descript
 <!-- pairs:assets --><link rel="stylesheet" href="../../${versioned("assets/skill-pairs.css")}"><script defer src="../../${versioned("js/skill-pairs.js")}"></script><!-- /pairs:assets -->` : ""}
 ${reviewKey ? `  <link rel="stylesheet" href="../../${versioned("assets/" + reviewKey + "-review.css")}">
   <script defer src="../../${versioned("js/numeric-select.js")}"></script>
-  <script defer src="../../${versioned("js/enuma-review.js")}"></script>${["yurdiz", "paladea", "fia", "bouquet"].includes(reviewKey) ? `
+  <script defer src="../../${versioned("js/enuma-review.js")}"></script>${["yurdiz", "paladea", "fia", "bouquet", "cerberus-candy"].includes(reviewKey) ? `
   <script defer src="../../${versioned("js/" + reviewKey + "-review.js")}"></script>` : ""}
 ` : ""}  <script src="../../${versioned("js/gacha-status.js")}" defer></script>
   <script src="../../${versioned("js/render-character.js")}" defer></script>
