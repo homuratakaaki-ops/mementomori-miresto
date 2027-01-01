@@ -16977,12 +16977,17 @@
       "pickupHistory": [
         {
           "date": "2025-10-30",
+          "endDate": "2025-11-27",
+          "startTime": "16:30",
+          "endTime": "14:29",
           "kind": "PU",
           "round": 1
         },
         {
           "date": "2026-04-22",
           "endDate": "2026-05-07",
+          "startTime": "14:30",
+          "endTime": "14:29",
           "kind": "復刻",
           "round": 2
         },
